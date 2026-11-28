@@ -1,5 +1,88 @@
 [
 {
+"t": "Rio Skirt - Dark Green",
+"u": "https://www.jujule-lemonie.com/products/rio-skirt-dark-green",
+"p": 105.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/4B00C8A9-EE4D-4FD7-A05D-783C32DD7CC7.png?v=1795093621&width=400",
+"type": "",
+"tags": [
+"bottomwear",
+"collecting moments",
+"fall",
+"new in",
+"skirts"
+],
+"in": true
+},
+{
+"t": "Malugai Gilet",
+"u": "https://www.jujule-lemonie.com/products/malugai-gilet-copy",
+"p": 225.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/708565FB-F1CB-4913-BF16-FC9A1C74AD51.png?v=1795095539&width=400",
+"type": "",
+"tags": [
+"collecting moments",
+"evening",
+"fall",
+"gilets",
+"new in",
+"outerwear",
+"upperwear"
+],
+"in": true
+},
+{
+"t": "Tracy Top - Dark Green",
+"u": "https://www.jujule-lemonie.com/products/tracy-top-dark-green",
+"p": 115.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/EC876172-7554-4213-82D2-790FAAB3D1F4.png?v=1795093624&width=400",
+"type": "",
+"tags": [
+"collecting moments",
+"fall",
+"new in",
+"tops",
+"upperwear"
+],
+"in": true
+},
+{
+"t": "Eme Pants - Blue",
+"u": "https://www.jujule-lemonie.com/products/joya-pants-blue",
+"p": 145.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/products/JES_7294.jpg?v=1647009304&width=400",
+"type": "Pants",
+"tags": [
+"bottomwear",
+"fall",
+"pants"
+],
+"in": true
+},
+{
+"t": "Isabella Crop - Orange",
+"u": "https://www.jujule-lemonie.com/products/isabella-crop-orange",
+"p": 95.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/0B7A2030_0f55c712-6f17-4a29-b674-3346b8b0d770.jpg?v=1702266286&width=400",
+"type": "",
+"tags": [
+"followthesun",
+"tops",
+"upperwear"
+],
+"in": true
+},
+{
 "t": "Kika Top - Dark Green",
 "u": "https://www.jujule-lemonie.com/products/kika-top-dark-green",
 "p": 195.0,
@@ -47,28 +130,6 @@
 "upperwear",
 "winter"
 ],
-"in": true
-},
-{
-"t": "Betty Boop Jacket - Pink",
-"u": "https://www.jujule-lemonie.com/products/betty-boop-jacket-pink",
-"p": 265.0,
-"c": null,
-"cur": "USD",
-"img": "",
-"type": "",
-"tags": [],
-"in": true
-},
-{
-"t": "Marina Top - White",
-"u": "https://www.jujule-lemonie.com/products/marina-top-white",
-"p": 115.0,
-"c": null,
-"cur": "USD",
-"img": "",
-"type": "",
-"tags": [],
 "in": true
 },
 {
@@ -183,7 +244,7 @@
 "upperwear",
 "winter"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Tracy Top - Brown",
@@ -218,7 +279,7 @@
 "outerwear",
 "upperwear"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Rio Skirt - Brown",
@@ -430,7 +491,7 @@
 {
 "t": "Frida Gilet - Patched Diamond Denim",
 "u": "https://www.jujule-lemonie.com/products/frida-gilet-patched-diamond-denim",
-"p": 245.0,
+"p": 195.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/PatchedDenimGilet_1.jpg?v=1791896025&width=400",
@@ -546,7 +607,7 @@
 "outerwear",
 "upperwear"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sophie Chemise - Stars Denim",
@@ -598,7 +659,7 @@
 "in": true
 },
 {
-"t": "Elena Jacket - Royal Blue Print",
+"t": "Elena Coat - Royal Blue Print",
 "u": "https://www.jujule-lemonie.com/products/elena-jacket-winter-floral-print",
 "p": 345.0,
 "c": null,
@@ -1202,7 +1263,7 @@
 "outerwear",
 "upperwear"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Lynn Pants - Suiko Print",
@@ -1433,7 +1494,7 @@
 "in": true
 },
 {
-"t": "Sole Mio Wrap Skirt - Go Wild",
+"t": "Sole Mio Wrap Skirt - Go Wild Brown",
 "u": "https://www.jujule-lemonie.com/products/sole-mio-wrap-skirt-go-wild",
 "p": 165.0,
 "c": null,
@@ -1681,7 +1742,7 @@
 "Scuba",
 "winter"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Jujule Signature Kaftan",
@@ -3744,7 +3805,7 @@
 "in": true
 },
 {
-"t": "Sun Jumpsuit",
+"t": "Shamsa Jumpsuit - Sun",
 "u": "https://www.jujule-lemonie.com/products/sun-jumpsuit",
 "p": 545.0,
 "c": null,
@@ -3897,10 +3958,10 @@
 "echoes",
 "knitwear"
 ],
-"in": false
+"in": true
 },
 {
-"t": "Mushroom Cardigan",
+"t": "Mushroom Cardigan - Off White",
 "u": "https://www.jujule-lemonie.com/products/mushroom-cardigan",
 "p": 180.0,
 "c": null,
@@ -3928,7 +3989,7 @@
 "in": true
 },
 {
-"t": "Mira Kaftan",
+"t": "Mira Abaya - Brocade Purple",
 "u": "https://www.jujule-lemonie.com/products/mila-kaftan",
 "p": 275.0,
 "c": null,
@@ -3942,7 +4003,7 @@
 "in": true
 },
 {
-"t": "Rhea Kaftan",
+"t": "Rhea Abaya - Brocade Purple",
 "u": "https://www.jujule-lemonie.com/products/dalia-kaftan-copy",
 "p": 275.0,
 "c": null,
@@ -3956,7 +4017,7 @@
 "in": true
 },
 {
-"t": "Dalia Kaftan",
+"t": "Dalia Abaya",
 "u": "https://www.jujule-lemonie.com/products/mila-kaftan-abaya",
 "p": 275.0,
 "c": null,
@@ -3970,7 +4031,7 @@
 "in": true
 },
 {
-"t": "Thalia Kaftan",
+"t": "Thalia Abaya - Brocade Champagne",
 "u": "https://www.jujule-lemonie.com/products/amara-abaya-dress-copy-4",
 "p": 185.0,
 "c": null,
@@ -3984,7 +4045,7 @@
 "in": true
 },
 {
-"t": "Yana Abaya Dress",
+"t": "Yana Kaftan Dress",
 "u": "https://www.jujule-lemonie.com/products/amara-abaya-dress-copy-3",
 "p": 265.0,
 "c": null,
@@ -3997,7 +4058,7 @@
 "in": true
 },
 {
-"t": "Lina Kaftan",
+"t": "Lina Abaya - Silver",
 "u": "https://www.jujule-lemonie.com/products/naia-kaftan-copy",
 "p": 185.0,
 "c": null,
@@ -4011,7 +4072,7 @@
 "in": true
 },
 {
-"t": "Louna Abaya Dress",
+"t": "Louna Kaftan Dress",
 "u": "https://www.jujule-lemonie.com/products/amara-abaya-dress-copy-2",
 "p": 275.0,
 "c": null,
@@ -4038,7 +4099,7 @@
 "in": true
 },
 {
-"t": "Amara Abaya Dress",
+"t": "Amara Kaftan Dress",
 "u": "https://www.jujule-lemonie.com/products/amara-abaya-dress-copy",
 "p": 275.0,
 "c": null,
@@ -4051,7 +4112,7 @@
 "in": true
 },
 {
-"t": "Naia Kaftan",
+"t": "Naia Abaya - Sage Green",
 "u": "https://www.jujule-lemonie.com/products/salma-abaya-copy",
 "p": 185.0,
 "c": null,
@@ -4065,7 +4126,7 @@
 "in": true
 },
 {
-"t": "Salma Abaya Dress",
+"t": "Salma Kaftan Dress - Off White",
 "u": "https://www.jujule-lemonie.com/products/plume-abaya-orange-copy",
 "p": 275.0,
 "c": null,
@@ -4165,7 +4226,7 @@
 "The Lebanese Project",
 "upperwear"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sroud 3a Broud Tshirt",
@@ -4218,7 +4279,7 @@
 "in": true
 },
 {
-"t": "Corine Corset",
+"t": "Corine Corset - Black",
 "u": "https://www.jujule-lemonie.com/products/corine-top",
 "p": 105.0,
 "c": null,
@@ -4243,7 +4304,7 @@
 "tags": [
 "knitwear"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Jujule Tiger Cardigan",
@@ -4324,7 +4385,7 @@
 "in": true
 },
 {
-"t": "Jujule Peacock Cardigan",
+"t": "Jujule Peacock Cardigan - Off White",
 "u": "https://www.jujule-lemonie.com/products/peacock-cardigan",
 "p": 145.0,
 "c": null,
@@ -4337,7 +4398,7 @@
 "in": true
 },
 {
-"t": "Palm & Plume Cardigan",
+"t": "Palm & Plume Cardigan - Dark Green",
 "u": "https://www.jujule-lemonie.com/products/bound-by-wings-cardigan-copy",
 "p": 180.0,
 "c": null,
@@ -4348,10 +4409,10 @@
 "echoes",
 "knitwear"
 ],
-"in": false
+"in": true
 },
 {
-"t": "Primavera Cardigan",
+"t": "Primavera Cardigan - Beige",
 "u": "https://www.jujule-lemonie.com/products/whispering-branches-cardigan-copy",
 "p": 180.0,
 "c": null,
@@ -4362,7 +4423,7 @@
 "echoes",
 "knitwear"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Whispering Branches Cardigan",
@@ -4379,7 +4440,7 @@
 "in": false
 },
 {
-"t": "Cactus Cardigan - Green",
+"t": "Cactus Cardigan - Dark Green",
 "u": "https://www.jujule-lemonie.com/products/cat-cardigan-copy",
 "p": 180.0,
 "c": null,
@@ -4390,7 +4451,7 @@
 "echoes",
 "knitwear"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Cat Cardigan",
@@ -4407,7 +4468,7 @@
 "in": true
 },
 {
-"t": "Palm Cardigan",
+"t": "Palm Cardigan - Pink",
 "u": "https://www.jujule-lemonie.com/products/live-by-the-sun-cardigan-copy-1",
 "p": 180.0,
 "c": null,
@@ -4421,7 +4482,7 @@
 "in": true
 },
 {
-"t": "Mahrousse Cardigan",
+"t": "Mahrousse Cardigan - Black",
 "u": "https://www.jujule-lemonie.com/products/live-by-the-sun-cardigan-copy",
 "p": 180.0,
 "c": null,
@@ -4432,10 +4493,10 @@
 "echoes",
 "knitwear"
 ],
-"in": false
+"in": true
 },
 {
-"t": "Live by the Sun Cardigan",
+"t": "Live by the Sun Cardigan - Pink",
 "u": "https://www.jujule-lemonie.com/products/jujule-santorini-cardigan-copy",
 "p": 180.0,
 "c": null,
@@ -4446,7 +4507,7 @@
 "echoes",
 "knitwear"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Jujule Joy Box",
@@ -5218,7 +5279,7 @@
 "in": true
 },
 {
-"t": "Jayi El Iyam",
+"t": "Jayi El Iyam - Black",
 "u": "https://www.jujule-lemonie.com/products/jayi-el-iyyam",
 "p": 70.0,
 "c": null,
@@ -6555,7 +6616,7 @@
 "in": true
 },
 {
-"t": "Nina Top - Beige",
+"t": "Nina Top - Satin Beige",
 "u": "https://www.jujule-lemonie.com/products/nina-top",
 "p": 75.0,
 "c": null,
@@ -6979,7 +7040,7 @@
 {
 "t": "Manal Top - Black",
 "u": "https://www.jujule-lemonie.com/products/manal-top-black",
-"p": 95.0,
+"p": 115.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/WhatsAppImage2024-12-23at09.17.41_3f7b5639.jpg?v=1734955519&width=400",
@@ -6994,7 +7055,7 @@
 {
 "t": "Manal Top - Grey",
 "u": "https://www.jujule-lemonie.com/products/manal-top-gray",
-"p": 95.0,
+"p": 115.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/WhatsAppImage2024-12-17at12.53.06_ede09996.jpg?v=1734678690&width=400",
@@ -8215,7 +8276,7 @@
 "in": true
 },
 {
-"t": "Michelle Top - White",
+"t": "Michelle Top - Champagne",
 "u": "https://www.jujule-lemonie.com/products/michelle-top",
 "p": 75.0,
 "c": null,
@@ -8492,7 +8553,7 @@
 "in": true
 },
 {
-"t": "Set Me Free Dress",
+"t": "Set Me Free Dress - Satin Red",
 "u": "https://www.jujule-lemonie.com/products/set-me-free-dress",
 "p": 245.0,
 "c": null,
@@ -8866,9 +8927,9 @@
 "in": true
 },
 {
-"t": "Manal Top - Green",
+"t": "Manal Top - Dark Green",
 "u": "https://www.jujule-lemonie.com/products/manal-top-green",
-"p": 95.0,
+"p": 115.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/WhatsAppImage2024-12-17at12.53.06_ff1b6dcf.jpg?v=1734678574&width=400",
@@ -8883,7 +8944,7 @@
 {
 "t": "Manal Top - Red",
 "u": "https://www.jujule-lemonie.com/products/manal-top-red",
-"p": 95.0,
+"p": 115.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/WhatsAppImage2024-12-17at12.53.06_18e8f3fc.jpg?v=1734678841&width=400",
@@ -8971,38 +9032,6 @@
 "sweatshirts",
 "upperwear",
 "winter"
-],
-"in": true
-},
-{
-"t": "Gema Pants - Satin Red",
-"u": "https://www.jujule-lemonie.com/products/gema-satin-pants-red",
-"p": 245.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/products/JES_8189_f43b5c61-cc62-4ac8-bd95-e941252b1a14.jpg?v=1667280381&width=400",
-"type": "",
-"tags": [
-"bottomwear",
-"fall",
-"nur",
-"pants"
-],
-"in": true
-},
-{
-"t": "Blossom Top - Red",
-"u": "https://www.jujule-lemonie.com/products/blossom-top-red",
-"p": 145.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/products/JES_8181.jpg?v=1667280392&width=400",
-"type": "",
-"tags": [
-"fall",
-"nur",
-"tops",
-"upperwear"
 ],
 "in": true
 },
@@ -9682,22 +9711,6 @@
 "in": true
 },
 {
-"t": "Blossom Top - Sage Green",
-"u": "https://www.jujule-lemonie.com/products/blossom-top-light-green",
-"p": 145.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/products/JES_7982_22ed7e9d-07d3-42ae-80b9-5462f2cfe060.jpg?v=1667280426&width=400",
-"type": "",
-"tags": [
-"fall",
-"nur",
-"tops",
-"upperwear"
-],
-"in": true
-},
-{
 "t": "Gema Pants - Satin Lila",
 "u": "https://www.jujule-lemonie.com/products/gema-satin-pants-purple",
 "p": 245.0,
@@ -9709,39 +9722,6 @@
 "bottomwear",
 "nur",
 "pants"
-],
-"in": true
-},
-{
-"t": "Gema Pants - Satin Sage Green",
-"u": "https://www.jujule-lemonie.com/products/gema-satin-pants-light-green",
-"p": 245.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/products/JES_7999.jpg?v=1667280404&width=400",
-"type": "",
-"tags": [
-"bottomwear",
-"fall",
-"nur",
-"pants"
-],
-"in": true
-},
-{
-"t": "Lya Chemise - Dark Orange",
-"u": "https://www.jujule-lemonie.com/products/lya-chemise-dark-orange",
-"p": 185.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/products/JES_7812.jpg?v=1667246331&width=400",
-"type": "",
-"tags": [
-"fall",
-"nur",
-"spring",
-"tops",
-"upperwear"
 ],
 "in": true
 },
@@ -9790,54 +9770,6 @@
 "gift",
 "tops",
 "upperwear"
-],
-"in": true
-},
-{
-"t": "Lya Chemise - Purple",
-"u": "https://www.jujule-lemonie.com/products/lya-chemise-purple",
-"p": 185.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/products/E2A7531.jpg?v=1676447941&width=400",
-"type": "",
-"tags": [
-"fall",
-"nur",
-"tops",
-"upperwear"
-],
-"in": true
-},
-{
-"t": "Lya Chemise - Pink",
-"u": "https://www.jujule-lemonie.com/products/lya-chemise",
-"p": 185.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/products/JES_7872.jpg?v=1667240595&width=400",
-"type": "",
-"tags": [
-"fall",
-"nur",
-"spring",
-"tops",
-"upperwear"
-],
-"in": true
-},
-{
-"t": "Signature Dress",
-"u": "https://www.jujule-lemonie.com/products/signature-dress",
-"p": 195.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/products/JES_0224e.jpg?v=1664893224&width=400",
-"type": "Dresses",
-"tags": [
-"dress",
-"fall",
-"oriental"
 ],
 "in": true
 },
@@ -10007,7 +9939,7 @@
 "in": true
 },
 {
-"t": "Thora Top",
+"t": "Thora Top - Black",
 "u": "https://www.jujule-lemonie.com/products/thora-top",
 "p": 125.0,
 "c": null,
@@ -10021,7 +9953,7 @@
 "in": true
 },
 {
-"t": "Thora Skirt",
+"t": "Thora Skirt - Black",
 "u": "https://www.jujule-lemonie.com/products/thora-skirt",
 "p": 225.0,
 "c": null,
@@ -10035,7 +9967,7 @@
 "in": true
 },
 {
-"t": "Thea Top",
+"t": "Thea Top - Satin White",
 "u": "https://www.jujule-lemonie.com/products/thea-top",
 "p": 65.0,
 "c": null,
@@ -10286,7 +10218,7 @@
 "outerwear",
 "The Lebanese Project"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gemayzeh Crop Top",
