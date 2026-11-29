@@ -1,5 +1,24 @@
 [
 {
+"t": "MALFY ORIGINAL",
+"u": "https://themaltgallery.com/products/malfy-original",
+"p": 22.0,
+"c": 46.94,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/products/TMG-0379.jpg?v=1621940628&width=400",
+"type": "GIN",
+"tags": [
+"Dry Gin",
+"Gin",
+"Italy",
+"Spirits",
+"Spring Essentials",
+"TMG10",
+"TMG15"
+],
+"in": true
+},
+{
 "t": "CHATEAU HAUT FLORIN BORDEAUX 2021 RED 75 CL",
 "u": "https://themaltgallery.com/products/chateau-haut-florin-bordeaux-2021-red-75-cl",
 "p": 11.34,
@@ -36,7 +55,7 @@
 "Sprts New",
 "Syrup"
 ],
-"in": false
+"in": true
 },
 {
 "t": "SALVETO PINOT GRIGIO BLANC",
@@ -51,7 +70,7 @@
 "New at the Malt Gallery",
 "Our New Discoveries"
 ],
-"in": false
+"in": true
 },
 {
 "t": "SALVETO PINOT GRIGIO ROSE 2024",
@@ -151,7 +170,7 @@
 {
 "t": "TAMNAVULIN WHITE WINE CASK",
 "u": "https://themaltgallery.com/products/tamnavulin-white-wine-cask",
-"p": 38.05,
+"p": 24.73,
 "c": 38.05,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/tamnavulin.jpg?v=1776425963&width=400",
@@ -374,14 +393,13 @@
 {
 "t": "EL JIMADOR CRISTALLINO 70 CL",
 "u": "https://themaltgallery.com/products/el-jimador-cristallino-70-cl",
-"p": 42.0,
+"p": 33.6,
 "c": 42.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/el-jimador.jpg?v=1779356784&width=400",
 "type": "Tequila",
 "tags": [
 "Mexico",
-"new",
 "Tequila",
 "Top Tequilas"
 ],
@@ -390,14 +408,13 @@
 {
 "t": "EL JIMADOR ANEJO 70 CL",
 "u": "https://themaltgallery.com/products/el-jimador-anejo-70-cl",
-"p": 28.0,
+"p": 22.4,
 "c": 28.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/anejo.jpg?v=1779357657&width=400",
 "type": "Tequila",
 "tags": [
 "Anejo",
-"new",
 "Tequila",
 "Top Tequilas"
 ],
@@ -406,13 +423,12 @@
 {
 "t": "EL JIMADOR REPOSADO 70 CL",
 "u": "https://themaltgallery.com/products/el-jimador-reposado-70-cl",
-"p": 24.0,
+"p": 19.2,
 "c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/el-jimador-reposado.jpg?v=1779357634&width=400",
 "type": "Tequila",
 "tags": [
-"new",
 "Reposado",
 "Spring Essentials",
 "Tequila",
@@ -423,13 +439,12 @@
 {
 "t": "EL JIMADOR BLANCO 70 CL",
 "u": "https://themaltgallery.com/products/el-jimador-blanco-70-cl",
-"p": 22.0,
+"p": 17.6,
 "c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/el-jimador-blanco.jpg?v=1779357928&width=400",
 "type": "Tequila",
 "tags": [
-"new",
 "Tequila",
 "Top Tequilas"
 ],
@@ -493,7 +508,7 @@
 {
 "t": "ESPOLON REPOSADO 70CL",
 "u": "https://themaltgallery.com/products/espolon-reposado-70cl-1",
-"p": 29.0,
+"p": 23.2,
 "c": 29.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/GCS-0004_80d0f5d6-c81c-4363-810f-267291bd5374.jpg?v=1778675014&width=400",
@@ -507,7 +522,7 @@
 {
 "t": "ESPOLON BLANCO",
 "u": "https://themaltgallery.com/products/espolon-blanco-1",
-"p": 27.0,
+"p": 21.6,
 "c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/1080x1080blanco.jpg?v=1742989380&width=400",
@@ -521,7 +536,7 @@
 {
 "t": "ESPOLON ANEJO BOURBON",
 "u": "https://themaltgallery.com/products/espolon-anejo-bourbon",
-"p": 33.0,
+"p": 26.4,
 "c": 33.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/1080x1080Anejo.jpg?v=1742983792&width=400",
@@ -730,7 +745,7 @@
 "White",
 "Wine"
 ],
-"in": true
+"in": false
 },
 {
 "t": "MALMA RESERVA DE FAMILIA CHARDONNAY 2023",
@@ -899,7 +914,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/DCC-0007_ae9dbcff-3eac-43d9-8262-a674e23a0357.jpg?v=1787579574&width=400",
 "type": "WINE",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "DOMAINE CHAVY CHOUET POMMARD 1ER CRU LES CHANLINS 2023",
@@ -1665,7 +1680,7 @@
 {
 "t": "KILCHOMAN BATCH STRENGTH 57%",
 "u": "https://themaltgallery.com/products/kilchoman-batch-strength-57",
-"p": 100.64,
+"p": 80.51,
 "c": 100.64,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/KilchomanBatchStrengh.jpg?v=1759409932&width=400",
@@ -1800,7 +1815,7 @@
 {
 "t": "KILCHOMAN LOCH GORM 10YO SHERRY EDITION 2025",
 "u": "https://themaltgallery.com/products/kilchoman-loch-gorm-10-yo-sherry-ed-2025",
-"p": 122.05,
+"p": 97.64,
 "c": 122.05,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/KilchomanLochGorm.jpg?v=1759409979&width=400",
@@ -2212,7 +2227,7 @@
 "TMG10",
 "TMG15"
 ],
-"in": false
+"in": true
 },
 {
 "t": "DASSAI 45 JUNMAI DAI GINJO",
@@ -2833,7 +2848,7 @@
 "RED",
 "Red Meat"
 ],
-"in": false
+"in": true
 },
 {
 "t": "CHATEAU HAUT PEYRUGUET, 2020",
@@ -3292,8 +3307,8 @@
 {
 "t": "ROSEBLOOD WHITE 2024",
 "u": "https://themaltgallery.com/products/roseblood-white-2025",
-"p": 31.65,
-"c": 31.65,
+"p": 21.0,
+"c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/RBW-0012_712bb201-5490-4d09-b952-1c16c690296b.jpg?v=1754400788&width=400",
 "type": "WINE",
@@ -3311,8 +3326,8 @@
 {
 "t": "ROSEBLOOD ROSE 2024",
 "u": "https://themaltgallery.com/products/roseblood-rose-2025",
-"p": 31.65,
-"c": 31.65,
+"p": 21.0,
+"c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/RBW-0009_a16c9821-4d81-4d91-a147-3c2c06fc160b_1.jpg?v=1754401262&width=400",
 "type": "WINE",
@@ -3942,19 +3957,6 @@
 "c": 241.98,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/MCH-0019.jpg?v=1745405079&width=400",
-"type": "TEQUILA & MEZCAL",
-"tags": [
-"Mezcal"
-],
-"in": true
-},
-{
-"t": "LOS SIETE MISTERIOS COYOTE",
-"u": "https://themaltgallery.com/products/los-siete-misterios-coyote",
-"p": 241.98,
-"c": 241.98,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/MCH-0018.jpg?v=1745405354&width=400",
 "type": "TEQUILA & MEZCAL",
 "tags": [
 "Mezcal"
