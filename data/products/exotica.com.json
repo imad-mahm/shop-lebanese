@@ -37,7 +37,7 @@
 "For Friends",
 "For Her"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Poinsettia Velvet",
@@ -56,26 +56,6 @@
 "For Him",
 "For Mom",
 "For Teta"
-],
-"in": false
-},
-{
-"t": "Cinnamon Glow",
-"u": "https://exotica.com/products/cinnamon-glow",
-"p": 110.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/CinnamonGlow.png?v=1795601524&width=400",
-"type": "Flowers",
-"tags": [
-"Birthdays",
-"Cream",
-"Flowers",
-"For Dad",
-"For Friends",
-"For Her",
-"For Him",
-"For Mom"
 ],
 "in": false
 },
@@ -117,7 +97,7 @@
 "For Him",
 "For Mom"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Slice of Joy",
@@ -137,7 +117,7 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Merry in Red",
@@ -157,7 +137,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Sip & Be Merry",
@@ -197,27 +177,7 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": false
-},
-{
-"t": "Scarlet Snow",
-"u": "https://exotica.com/products/scarlet-snow",
-"p": 116.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/ScraletSnow.png?v=1795601489&width=400",
-"type": "Flowers",
-"tags": [
-"Brown",
-"Flowers",
-"For Dad",
-"For Friends",
-"For Her",
-"For Him",
-"For Mom",
-"For Teta"
-],
-"in": false
+"in": true
 },
 {
 "t": "Bronze Noël",
@@ -237,7 +197,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Tropical Bliss",
@@ -347,7 +307,7 @@
 "Housewarming",
 "Indoor Plants"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Garden Reverie",
@@ -476,7 +436,7 @@
 "For Her",
 "For Him"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Christmas Cheers!",
@@ -496,7 +456,7 @@
 "For Friends",
 "For Her"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Holiday Pines",
@@ -516,7 +476,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Mistletoe Dreams",
@@ -536,7 +496,7 @@
 "For Friends",
 "For Her"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Forest Pinks",
@@ -576,7 +536,7 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Joy to the World",
@@ -616,7 +576,7 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Winter Cottage",
@@ -636,7 +596,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Holiday Forest",
@@ -767,7 +727,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Poinsettia Classics",
@@ -787,7 +747,7 @@
 "For Him",
 "For Mom"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Frosted Blooms",
@@ -807,7 +767,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Falalalala",
@@ -827,7 +787,7 @@
 "Gift Bundles",
 "Green"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Holiday Lantern",
@@ -849,7 +809,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/festive_feeling.png?v=1795598305&width=400",
 "type": "Flowers",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Mon Beau Sapin",
@@ -869,7 +829,7 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Poinsettia Magic",
@@ -1250,7 +1210,7 @@
 "Pink",
 "Roses"
 ],
-"in": false
+"in": true
 },
 {
 "t": "50 Pink Roses",
@@ -1330,7 +1290,7 @@
 {
 "t": "Medium Yucca",
 "u": "https://exotica.com/products/medium-yucca",
-"p": 154.0,
+"p": 170.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Medium_Yucca.jpg?v=1793947765&width=400",
@@ -1340,7 +1300,7 @@
 "Indoor Plants",
 "Plants"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Small Dracaena Fragrans",
@@ -1825,7 +1785,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Sagittarius__Celebrations.jpg?v=1791283160&width=400",
 "type": "Flowers",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Cozy Box",
@@ -2178,7 +2138,7 @@
 "p": 86.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Berry_Blush.jpg?v=1791443253&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Berry_Blush1.jpg?v=1795784697&width=400",
 "type": "Flowers",
 "tags": [],
 "in": true
@@ -2326,7 +2286,7 @@
 "Plants",
 "Succulents & Cacti"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Olea Tree",
@@ -2370,7 +2330,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Strong_Roots_Strong_Dad_LIFESTYLE.jpg?v=1781685841&width=400",
 "type": "Plants",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Little Prince",
@@ -2406,7 +2366,7 @@
 "Mixed Flowers",
 "New Born"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Little Princess",
@@ -2584,7 +2544,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/sables_mini.jpg?v=1779106320&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Mionetto Prosecco Rosé Mini",
@@ -2846,7 +2806,7 @@
 "p": 96.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Rose_Prestige.jpg?v=1793957028&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Rose_Prestige1.jpg?v=1795784644&width=400",
 "type": "Flowers",
 "tags": [
 "Birthdays",
@@ -2866,7 +2826,7 @@
 "p": 96.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Vanilla_Rose.jpg?v=1775722997&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Vanilla_Roses1.jpg?v=1795784599&width=400",
 "type": "Flowers",
 "tags": [
 "Birthdays",
@@ -3705,7 +3665,7 @@
 "Housewarming",
 "Indoor Plants"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Rooted Love",
@@ -3885,7 +3845,7 @@
 "For Him",
 "For Kids"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Hallab Baklava Tin Box - 630 g",
@@ -4012,7 +3972,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Santa's Forest",
@@ -4106,7 +4066,7 @@
 "Plants",
 "Thank You"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Tulips Blast",
@@ -4126,7 +4086,7 @@
 "For Him",
 "For Kids"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Life in Color",
@@ -4146,7 +4106,7 @@
 "GET WELL SOON",
 "MIXED COLORS"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Seagrass Weave Tapered Planter Duo",
@@ -4835,7 +4795,7 @@
 "Large Vase",
 "Mixed Colors"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cascading Roses",
@@ -4912,7 +4872,7 @@
 "For Mom",
 "Mixed Colors"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Rush of Feelings",
@@ -5202,7 +5162,7 @@
 "p": 75.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/blooms-of-youth.jpg?v=1735638162&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Blooms_Of_Youth11.jpg?v=1795782791&width=400",
 "type": "Flowers",
 "tags": [
 "Birthdays",
@@ -5368,7 +5328,7 @@
 "p": 75.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/peace-and-love_ef657299-9226-4482-9979-e2953b948e42.jpg?v=1735637890&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Peace_Love1.jpg?v=1795776103&width=400",
 "type": "Flowers",
 "tags": [
 "Birthdays",
@@ -5388,7 +5348,7 @@
 "p": 90.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/small-kisses.jpg?v=1735637889&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Small_Kisses1.jpg?v=1795775202&width=400",
 "type": "Flowers",
 "tags": [
 "Birthdays",
@@ -5400,7 +5360,7 @@
 "Fuschia",
 "Graduation"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Bonsai Essence",
@@ -5521,7 +5481,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Shades Of Passion",
@@ -5680,7 +5640,7 @@
 "p": 90.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/love.jpg?v=1735637891&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Love1.jpg?v=1795780509&width=400",
 "type": "Flowers",
 "tags": [
 "Birthdays",
@@ -5700,7 +5660,7 @@
 "p": 75.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Yellow-Puffs.jpg?v=1735637896&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Yellow_Puffs1.jpg?v=1795783832&width=400",
 "type": "Flowers",
 "tags": [
 "Birthdays",
@@ -5740,7 +5700,7 @@
 "p": 90.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/blushing-petals.jpg?v=1735638116&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Blushing_Petals1.jpg?v=1795777561&width=400",
 "type": "Flowers",
 "tags": [
 "Birthdays",
@@ -5823,7 +5783,7 @@
 "p": 90.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/for-my-baby.jpg?v=1735637892&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/For_My_Baby1.jpg?v=1795776881&width=400",
 "type": "Flowers",
 "tags": [
 "Birthdays",
@@ -5881,7 +5841,7 @@
 "tags": [
 "Wine & Spirits"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Add Vase",
@@ -6744,7 +6704,7 @@
 "Love & Romance",
 "Red"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Moulin Rouge",

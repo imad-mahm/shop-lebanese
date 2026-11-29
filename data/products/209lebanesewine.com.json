@@ -89,7 +89,7 @@
 "Grape Varieties:Syrah",
 "Levain"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Vertical 33 Carignan 2020",
@@ -709,7 +709,7 @@
 "Food Pairing:Cold cuts",
 "Food Pairing:Grilled fish and seafood"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Aurora Crystal Chardonnay 2024",
@@ -2123,7 +2123,7 @@
 "Grape Varieties:Cabernet Sauvignon",
 "Grape Varieties:Tempranillo"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Karam Wines Cloud Nine 2023",
@@ -2680,7 +2680,7 @@
 "Food Pairing:Desserts",
 "Food Pairing:Foie gras"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Batroun Mountains Arak 7",
@@ -2705,8 +2705,8 @@
 {
 "t": "Chateau Nakad Misk mastiha liqueur 75cl",
 "u": "https://www.209lebanesewine.com/products/chateau-nakad-misk-mastiha-liqueur",
-"p": 6.9,
-"c": 12.0,
+"p": 12.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/products/chateau-nakad-misk-mastiha-liqueur.png?v=1691568767&width=400",
 "type": "Liqueur",
@@ -2720,7 +2720,7 @@
 "Region:Bekaa Valley",
 "Type:Liqueur"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Chateau Cana Selection Speciale 2006",
