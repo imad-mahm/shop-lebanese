@@ -1,5 +1,19 @@
 [
 {
+"t": "Pendulums",
+"u": "https://www.onyxstoneslb.com/products/pendulums",
+"p": 15.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/library-DE525E43-224B-4469-8480-933778B368FB-L0-001.jpg?v=1793526108&width=400",
+"type": "essential",
+"tags": [
+"new arraivals",
+"New2026"
+],
+"in": true
+},
+{
 "t": "Necklace Luna",
 "u": "https://www.onyxstoneslb.com/products/necklace-luna",
 "p": 30.0,
@@ -14,7 +28,7 @@
 "in": true
 },
 {
-"t": "Necklace The Moon Collection Silver",
+"t": "Necklace The Moon Collection Silver Color",
 "u": "https://www.onyxstoneslb.com/products/necklace-moon-collection-silver",
 "p": 30.0,
 "c": null,
@@ -56,20 +70,6 @@
 "in": true
 },
 {
-"t": "Necklace Colorful Thread / Fish Collection",
-"u": "https://www.onyxstoneslb.com/products/necklace-colorful-thread-fish-collection",
-"p": 25.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/WhatsAppImage2026-07-01at3.22.53PM_1.png?v=1783328015&width=400",
-"type": "Necklaces Woman",
-"tags": [
-"FISH",
-"New2026"
-],
-"in": false
-},
-{
 "t": "Bracelet Elastic Colorful Beads 6mm",
 "u": "https://www.onyxstoneslb.com/products/bracelet-elastic-colorful-beads-6mm",
 "p": 15.0,
@@ -99,7 +99,7 @@
 {
 "t": "Necklace Full Beads Rosary",
 "u": "https://www.onyxstoneslb.com/products/untitled-oct24_14-41",
-"p": 31.0,
+"p": 28.0,
 "c": 45.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/ImagendeWhatsApp2023-11-14alas13.54.12_cf2abef8.png?v=1773339159&width=400",
@@ -126,8 +126,8 @@
 {
 "t": "Necklace Fortune",
 "u": "https://www.onyxstoneslb.com/products/necklace-fortune",
-"p": 30.0,
-"c": null,
+"p": 18.0,
+"c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/9E858CEA-BF4D-42EB-B353-8FCA74856D24.jpg?v=1786733916&width=400",
 "type": "Necklaces Woman",
@@ -284,7 +284,7 @@
 {
 "t": "Bracelet Threaded Beads",
 "u": "https://www.onyxstoneslb.com/products/bracelet-threaded-beads",
-"p": 12.0,
+"p": 10.0,
 "c": 15.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1IMG_8098.jpg?v=1744578849&width=400",
@@ -315,7 +315,7 @@
 "p": 20.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/8C524997-3DB0-4863-BA16-7A2D680E567D.jpg?v=1787302094&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/49FCC25D-330B-4DE6-AE2A-5CD1FF1F4705.jpg?v=1785441315&width=400",
 "type": "Necklaces Woman",
 "tags": [
 "FISH",
@@ -372,23 +372,12 @@
 "in": true
 },
 {
-"t": "Titanium Quartz Stone Metal Base",
-"u": "https://www.onyxstoneslb.com/products/aura-quartz",
-"p": 50.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/products/WhatsAppImage2021-10-12at9.40.51PM.jpg?v=1716193186&width=400",
-"type": "Stone",
-"tags": [],
-"in": false
-},
-{
 "t": "Amethyst Stone Metal Base",
 "u": "https://www.onyxstoneslb.com/products/amethyst-stone-metal-base",
 "p": 60.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/image_9f28a6f1-4050-42e2-a405-83e17c7fe618.jpg?v=1715969489&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/image_a30a0d52-4b30-4ad6-9ef9-1084e890fe80.jpg?v=1695059454&width=400",
 "type": "Stones & Crystals",
 "tags": [],
 "in": true
@@ -413,7 +402,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/image_7640e3ee-ed2e-43ed-859b-870825e3b472.jpg?v=1716193084&width=400",
 "type": "Stones & Crystals",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Apatite Stone Pointer Generator",
@@ -425,17 +414,6 @@
 "type": "Stones & Crystals",
 "tags": [],
 "in": true
-},
-{
-"t": "Fluorite Pointer Generator",
-"u": "https://www.onyxstoneslb.com/products/untitled-sep4_19-32",
-"p": 40.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/ImagendeWhatsApp2023-09-22alas13.51.49.jpg?v=1715865937&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
 },
 {
 "t": "Amazonite Stone Pointer Generator",
@@ -555,7 +533,7 @@
 {
 "t": "Necklace Classic One Stone with Charms",
 "u": "https://www.onyxstoneslb.com/products/necklace-classic-with-charms",
-"p": 24.0,
+"p": 22.0,
 "c": 35.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/WhatsAppImage2026-02-11at1.28.40PM_3.jpg?v=1770830741&width=400",
@@ -565,45 +543,6 @@
 "New2026"
 ],
 "in": true
-},
-{
-"t": "Crystal Trees Brazil X Small",
-"u": "https://www.onyxstoneslb.com/products/crystal-trees-small",
-"p": 20.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/products/WhatsAppImage2021-10-12at10.15.33PM_1.jpg?v=1743237458&width=400",
-"type": "Stones & Crystals",
-"tags": [
-"Crystal Tree"
-],
-"in": false
-},
-{
-"t": "Crystal Trees Brazil X Large",
-"u": "https://www.onyxstoneslb.com/products/crystal-trees-x-large",
-"p": 150.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1586.png?v=1747395987&width=400",
-"type": "Stones & Crystals",
-"tags": [
-"Crystal Tree"
-],
-"in": false
-},
-{
-"t": "Crystal Trees Brazil Small",
-"u": "https://www.onyxstoneslb.com/products/crystals-trees",
-"p": 30.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1581_4a859622-b893-443b-8001-acd685214fce.jpg?v=1743619558&width=400",
-"type": "Stones & Crystals",
-"tags": [
-"Crystal Tree"
-],
-"in": false
 },
 {
 "t": "Crystal Trees Chopped Stones MINI XSmall",
@@ -649,7 +588,7 @@
 {
 "t": "Necklace One Bead Semi-Precious Stone",
 "u": "https://www.onyxstoneslb.com/products/necklace-acorn-stone",
-"p": 21.0,
+"p": 18.0,
 "c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/54311D8C-09BB-48FA-9BE1-BAC1D7347815.jpg?v=1771078772&width=400",
@@ -721,19 +660,6 @@
 "in": true
 },
 {
-"t": "Bracelet Man Howlite/Onyx 8mm",
-"u": "https://www.onyxstoneslb.com/products/mens-bracelet-howlite-onyx-8mm",
-"p": 25.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_15_f1cbd6b4-40b6-439a-bc4a-d46c81cfb5dd.jpg?v=1743688131&width=400",
-"type": "Bracelet Beads Man",
-"tags": [
-"Man Bracelets"
-],
-"in": false
-},
-{
 "t": "Fluorite Polish Stone",
 "u": "https://www.onyxstoneslb.com/products/fluorite-polish",
 "p": 60.0,
@@ -747,7 +673,7 @@
 {
 "t": "Necklace Heishi Beads",
 "u": "https://www.onyxstoneslb.com/products/necklace-heishi-beads",
-"p": 28.0,
+"p": 24.0,
 "c": 40.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/WhatsApp_Image_2026-04-01_at_2.44.23_PM_753bd831-bc6e-4522-81d8-402f49f04a54.png?v=1783947101&width=400",
@@ -761,7 +687,7 @@
 {
 "t": "Necklace 10mm Heishi Beads with Pearl/Stone",
 "u": "https://www.onyxstoneslb.com/products/necklace-10mm-beads-with-pearl-stone-copy",
-"p": 32.0,
+"p": 28.0,
 "c": 45.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/WhatsAppImage2026-04-01at2.42.21PM_ad70175f-0def-4ed5-bde3-300d0744cb54.png?v=1775216754&width=400",
@@ -802,37 +728,9 @@
 "in": true
 },
 {
-"t": "Bracelet Red 7 Knot with Charms",
-"u": "https://www.onyxstoneslb.com/products/bracelet-lucky-7-knot-whit-charms",
-"p": 20.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/WhatsApp_Image_2026-01-30_at_6.38.59_PM.jpg?v=1769791299&width=400",
-"type": "Bracelets Woman",
-"tags": [
-"New2026"
-],
-"in": false
-},
-{
-"t": "Rings Hindu Pink Tourmaline",
-"u": "https://www.onyxstoneslb.com/products/rings-hindu-pink-tourmaline",
-"p": 15.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/WhatsApp_Image_2026-03-25_at_11.31.25_AM_dd49e0b9-28fa-41b3-84b1-e25297a25e7b.png?v=1774468296&width=400",
-"type": "Ring",
-"tags": [
-"New2026",
-"NewS2025",
-"ring stone"
-],
-"in": false
-},
-{
 "t": "Necklace Herringbone Chain with Interlocking Clasp",
 "u": "https://www.onyxstoneslb.com/products/necklace-herringbone-chain-with-interlocking-clasp",
-"p": 21.0,
+"p": 18.0,
 "c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/WhatsApp_Image_2026-01-30_at_6.15.28_PM.png?v=1769790495&width=400",
@@ -846,7 +744,7 @@
 {
 "t": "Necklace Harmony with Beads",
 "u": "https://www.onyxstoneslb.com/products/necklace-harmony-with-beads",
-"p": 31.0,
+"p": 28.0,
 "c": 45.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/FullSizeRender_607e4ffe-e9cf-493b-bdb9-8ed63a0c564f.png?v=1776259007&width=400",
@@ -861,7 +759,7 @@
 {
 "t": "Necklace 3 Layers with Stones and Charms",
 "u": "https://www.onyxstoneslb.com/products/necklace-3-layers-with-stones-and-charms",
-"p": 42.0,
+"p": 36.0,
 "c": 60.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/WhatsApp_Image_2026-02-19_at_1.42.25_PM_5.jpg?v=1773653249&width=400",
@@ -871,21 +769,6 @@
 "New2026"
 ],
 "in": true
-},
-{
-"t": "Rings Hindu Coral",
-"u": "https://www.onyxstoneslb.com/products/rings-hindu-coral",
-"p": 15.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/8EFC75D8-E8D2-40AB-B606-212CF6623059.jpg?v=1774468634&width=400",
-"type": "Ring",
-"tags": [
-"New2026",
-"NewS2025",
-"ring stone"
-],
-"in": false
 },
 {
 "t": "Rings  Hindu Lapis Lazuli",
@@ -1069,7 +952,7 @@
 "p": 15.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/2F69E557-8EB9-48B1-9D28-EEA0F9B7AFD7.jpg?v=1771960916&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/AA3323F1-65CA-4097-8E31-0141D9301F24.jpg?v=1771960916&width=400",
 "type": "Phone Strap",
 "tags": [],
 "in": true
@@ -1080,27 +963,13 @@
 "p": 25.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/WhatsAppImage2026-02-12at12.21.55PM.jpg?v=1770891796&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/4008aa88-1649-41c5-8692-9005495f302c.jpg?v=1795171519&width=400",
 "type": "Bracelets Woman",
 "tags": [
 "New",
 "New2026"
 ],
 "in": true
-},
-{
-"t": "Rose Quartz Pointer Generator",
-"u": "https://www.onyxstoneslb.com/products/rose-quartz-generator",
-"p": 60.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/products/WhatsAppImage2020-10-05at10.14.46PM.jpg?v=1601928308&width=400",
-"type": "Stone",
-"tags": [
-"onyxstoneslb",
-"rose quartz"
-],
-"in": false
 },
 {
 "t": "Tiger Eye's pointer Generator",
@@ -1127,8 +996,8 @@
 {
 "t": "Earrings Thick Hoops with 2 Square Beads",
 "u": "https://www.onyxstoneslb.com/products/earrings-thick-hoops-with-2-square-beads",
-"p": 25.0,
-"c": null,
+"p": 16.0,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/CDC4D00B-60E8-4007-8323-C92FBF0999B1.jpg?v=1774025309&width=400",
 "type": "Earring",
@@ -1149,17 +1018,6 @@
 "in": true
 },
 {
-"t": "Tumbled Stone Polish Aventurine",
-"u": "https://www.onyxstoneslb.com/products/tumbled-stone-polished-aventurine",
-"p": 10.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/new-moon-beginnings-green-aventurine-tumbled-stone-polished-natural-green-aventurine-crystal-cts-aa163-parent__23956.jpg?v=1765191699&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
-},
-{
 "t": "Tumbled Stone Polish Serpentine",
 "u": "https://www.onyxstoneslb.com/products/tumbled-stone-polish-serpentine",
 "p": 6.0,
@@ -1176,12 +1034,12 @@
 "p": 20.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/41A0C8AD-7F2C-465C-9F90-A54DC2B6DE4E.jpg?v=1751120566&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/WhatsApp_Image_2026-03-31_at_1.43.07_PM_3.jpg?v=1774957048&width=400",
 "type": "Stones & Crystals",
 "tags": [
 "Crystal Tree"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Necklace 2 Charms with Stone",
@@ -1203,7 +1061,7 @@
 {
 "t": "Necklace Protective Eye",
 "u": "https://www.onyxstoneslb.com/products/necklace-squared-beads-with-abstract-stone-copy",
-"p": 31.0,
+"p": 28.0,
 "c": 45.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/5ACDC5F9-4EC1-47F3-A34C-DAEA9AB83FDB.jpg?v=1771081640&width=400",
@@ -1220,7 +1078,7 @@
 {
 "t": "Necklace Lotus Flower",
 "u": "https://www.onyxstoneslb.com/products/necklace-lotus-flower",
-"p": 31.0,
+"p": 28.0,
 "c": 45.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/2A780A82-3A26-4759-9733-89B41E21C812.png?v=1793535554&width=400",
@@ -1237,7 +1095,7 @@
 {
 "t": "Necklace Tree Of Life",
 "u": "https://www.onyxstoneslb.com/products/tree-of-life-necklace",
-"p": 31.0,
+"p": 28.0,
 "c": 45.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/8BEA58D6-8F11-404F-B63B-B6B9EEECE979.jpg?v=1771081240&width=400",
@@ -1269,7 +1127,7 @@
 {
 "t": "Earrings Amethyst Thick Hoops with Small Charms",
 "u": "https://www.onyxstoneslb.com/products/earrings-amethyst-thick-hoops-with-small-charms",
-"p": 17.0,
+"p": 16.0,
 "c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/3522D71F-310E-4739-B6A6-93C4364FDB9B.png?v=1772364321&width=400",
@@ -1390,28 +1248,6 @@
 "in": true
 },
 {
-"t": "Citrine Stone Metal Base",
-"u": "https://www.onyxstoneslb.com/products/citrine-stone-metal-base",
-"p": 40.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/IMG-6545.jpg?v=1749726971&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
-},
-{
-"t": "Amazonite Stone Metal Base",
-"u": "https://www.onyxstoneslb.com/products/amazonite-stone-metal-base",
-"p": 40.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/IMG-6543.jpg?v=1749726687&width=400",
-"type": "Stone",
-"tags": [],
-"in": false
-},
-{
 "t": "Pink Tourmaline Stone Metal Base",
 "u": "https://www.onyxstoneslb.com/products/tiger-eye-stone-metal-base-copy",
 "p": 40.0,
@@ -1421,20 +1257,6 @@
 "type": "Stone",
 "tags": [],
 "in": true
-},
-{
-"t": "Necklace Threaded Beads with Stone",
-"u": "https://www.onyxstoneslb.com/products/necklace-threaded-beads-with-stone",
-"p": 31.0,
-"c": 45.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/A6095933-A9C2-4F16-9CA4-E3A3CF5BDF65.jpg?v=1772625051&width=400",
-"type": "Necklaces Woman",
-"tags": [
-"new arraivals",
-"NewS2025"
-],
-"in": false
 },
 {
 "t": "Necklace Double Chain Hindu",
@@ -1455,7 +1277,7 @@
 {
 "t": "Necklace Astrology Collection",
 "u": "https://www.onyxstoneslb.com/products/necklace-astrology-collection",
-"p": 21.0,
+"p": 18.0,
 "c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1IMG_7943.jpg?v=1773755810&width=400",
@@ -1470,8 +1292,8 @@
 {
 "t": "Necklace Squared Beads with Abstract Stone",
 "u": "https://www.onyxstoneslb.com/products/necklace-squared-beads-with-abstract-stone",
-"p": 45.0,
-"c": null,
+"p": 28.0,
+"c": 45.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1IMG_8581.jpg?v=1744578377&width=400",
 "type": "Necklaces Woman",
@@ -1486,7 +1308,7 @@
 {
 "t": "Necklace Horizontal Stone",
 "u": "https://www.onyxstoneslb.com/products/necklace-horizontal-stone",
-"p": 22.99,
+"p": 18.0,
 "c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1IMG_7704.jpg?v=1744578134&width=400",
@@ -1559,20 +1381,6 @@
 "in": true
 },
 {
-"t": "Necklace Charms with Natural Stones",
-"u": "https://www.onyxstoneslb.com/products/necklace-lotus-charm-with-4-natural-stones",
-"p": 45.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/EEB6400F-2470-496C-8BB1-F5691EB7F9EF.jpg?v=1771705874&width=400",
-"type": "Necklaces Woman",
-"tags": [
-"Necklaces",
-"NewS2025"
-],
-"in": false
-},
-{
 "t": "Sphere Mini Various Stones",
 "u": "https://www.onyxstoneslb.com/products/sphere-mini-various-stones",
 "p": 6.0,
@@ -1599,32 +1407,6 @@
 "in": true
 },
 {
-"t": "Tumbled Stone Polish Flat Lapis Lazuli",
-"u": "https://www.onyxstoneslb.com/products/tumbled-stone-polished-flat-lapis-lazuli",
-"p": 6.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/lapisssq_11d18052-dffd-47db-bd02-2a284365b712.jpg?v=1775491133&width=400",
-"type": "Stones & Crystals",
-"tags": [
-"Pocket Stones"
-],
-"in": false
-},
-{
-"t": "Tumbled Stone Polish Malachite",
-"u": "https://www.onyxstoneslb.com/products/tumbled-stone-polish-malachite",
-"p": 6.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/Captura_ae8495ce-4ccb-41f9-8eab-e59804580d0c.jpg?v=1747921224&width=400",
-"type": "Stones & Crystals",
-"tags": [
-"Pocket Stones"
-],
-"in": false
-},
-{
 "t": "Tumbled Stone Polish Lepidolite",
 "u": "https://www.onyxstoneslb.com/products/tumbled-stone-polish-lepidolite",
 "p": 6.0,
@@ -1636,19 +1418,6 @@
 "Pocket Stones"
 ],
 "in": true
-},
-{
-"t": "Bracelet Man Onyx/Labradorite/Hematite 8mm",
-"u": "https://www.onyxstoneslb.com/products/bracelet-man-onyx-labradorite-hematite",
-"p": 25.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1IMG-20250201-WA0009.jpg?v=1774953519&width=400",
-"type": "Bracelet Beads Man",
-"tags": [
-"Man Bracelets"
-],
-"in": false
 },
 {
 "t": "Bracelet Man Onyx/Agate/Hematite 8mm",
@@ -1690,19 +1459,6 @@
 "in": true
 },
 {
-"t": "Bracelet Man Onyx/Mix Cat Eye/Hematite 8mm",
-"u": "https://www.onyxstoneslb.com/products/bracelet-man-onyx-green-cat-eye-hematite-copy",
-"p": 25.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1261.jpg?v=1774954315&width=400",
-"type": "Bracelet Beads Man",
-"tags": [
-"Man Bracelets"
-],
-"in": false
-},
-{
 "t": "Bracelet Onyx/Lava 6mm Various Stones",
 "u": "https://www.onyxstoneslb.com/products/bracelet-unisex-new-collection-6mm-various-stones",
 "p": 25.0,
@@ -1733,7 +1489,7 @@
 {
 "t": "Necklace Beads with one Stone",
 "u": "https://www.onyxstoneslb.com/products/necklace-beads-with-one-stone",
-"p": 21.0,
+"p": 18.0,
 "c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_130.jpg?v=1743850607&width=400",
@@ -1833,28 +1589,6 @@
 "in": true
 },
 {
-"t": "Tumbled Stone Polish Lapis Lazuli",
-"u": "https://www.onyxstoneslb.com/products/tumbled-stone-polished-lapis-lazuli",
-"p": 6.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/2F25ED44-3519-4074-8FB9-BE1ACF05EB9E.png?v=1793637770&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
-},
-{
-"t": "Tumbled Stone Polish Rhodonite",
-"u": "https://www.onyxstoneslb.com/products/tumbled-stone-polished-rodonita",
-"p": 6.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/Screenshot_2026-11-03_165750.png?v=1793717946&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
-},
-{
 "t": "Earrings Hoops Wrapped Chopped Stones",
 "u": "https://www.onyxstoneslb.com/products/earrings-hoops-wrapped-chopped-stones",
 "p": 25.0,
@@ -1877,19 +1611,6 @@
 "Man Bracelets"
 ],
 "in": true
-},
-{
-"t": "Bracelet Man Hematite Beads 5mm Chambala",
-"u": "https://www.onyxstoneslb.com/products/bracelet-man-hematite-beads-5mm",
-"p": 15.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/6FD8B1B3-EA12-406C-93BC-B8C37A282C9F.jpg?v=1776337094&width=400",
-"type": "Bracelet Beads Man",
-"tags": [
-"Man Bracelets"
-],
-"in": false
 },
 {
 "t": "Engrave Craft Inspirational Stones",
@@ -1944,8 +1665,8 @@
 {
 "t": "Bracelet Raw Natural Stones",
 "u": "https://www.onyxstoneslb.com/products/bracelet-raw-stones-classic-perforated",
-"p": 25.0,
-"c": null,
+"p": 16.0,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1batch_1untitled_1of1_-70_1.jpg?v=1793637751&width=400",
 "type": "Bracelets Woman",
@@ -1957,8 +1678,8 @@
 {
 "t": "Bracelet Cage Natural Stones",
 "u": "https://www.onyxstoneslb.com/products/bracelet-raw-cage-natural-stones",
-"p": 25.0,
-"c": null,
+"p": 16.0,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_140_12995150-eb6f-4a8d-803e-ac66ca357732.jpg?v=1743690652&width=400",
 "type": "Bracelets Woman",
@@ -1968,9 +1689,9 @@
 "in": true
 },
 {
-"t": "Bracelet Raw Natural Stones (Silver)",
+"t": "Bracelet Raw Natural Stones (Silver Color)",
 "u": "https://www.onyxstoneslb.com/products/bracelet-raw-natural-stones-silver",
-"p": 18.99,
+"p": 16.0,
 "c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/8131A8A3-D79E-4BB5-A10A-D3A9E9AA48F4.jpg?v=1773661562&width=400",
@@ -1994,7 +1715,7 @@
 "in": true
 },
 {
-"t": "Necklace Classic Cage Natural Stones (Silver)",
+"t": "Necklace Classic Cage Natural Stones (Silver Color)",
 "u": "https://www.onyxstoneslb.com/products/necklace-classic-cage-natural-stones-silver",
 "p": 30.0,
 "c": null,
@@ -2050,8 +1771,8 @@
 {
 "t": "Necklace Raw Natural Stones",
 "u": "https://www.onyxstoneslb.com/products/necklace-raw-natural-stones",
-"p": 30.0,
-"c": null,
+"p": 18.0,
+"c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1untitled_1of1_-63.jpg?v=1743609451&width=400",
 "type": "Necklaces Woman",
@@ -2138,7 +1859,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/7155YA93pYL.jpg?v=1715784232&width=400",
 "type": "Stones & Crystals",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Tumbled Stone Raw Garnet",
@@ -2163,17 +1884,6 @@
 "in": true
 },
 {
-"t": "Tumbled Stone Raw Labradorite",
-"u": "https://www.onyxstoneslb.com/products/tumbled-stone-raw-labradorite",
-"p": 6.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/LN03RGL250_02-1.jpg?v=1715779616&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
-},
-{
 "t": "Necklace Magnetic with Semiprecious Raw Stone",
 "u": "https://www.onyxstoneslb.com/products/necklace-magnetic-with-semiprecious-raw-stone",
 "p": 20.0,
@@ -2196,17 +1906,6 @@
 "type": "Bracelet Kids",
 "tags": [],
 "in": true
-},
-{
-"t": "Bracelet Elastic with Gold/Silver Charms",
-"u": "https://www.onyxstoneslb.com/products/bracelet-elastic-with-silver-charms",
-"p": 20.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/ImagendeWhatsApp2024-03-02alas15.03.36_041d6e2b.jpg?v=1743346776&width=400",
-"type": "Bracelets Woman",
-"tags": [],
-"in": false
 },
 {
 "t": "Necklace Hindu Charms",
@@ -2260,19 +1959,6 @@
 "in": true
 },
 {
-"t": "Crystal Trees (Tree Of Life)  Chopped Stones Small Agate Base",
-"u": "https://www.onyxstoneslb.com/products/copy-of-crystal-trees-tree-of-life-chopped-stones-small",
-"p": 35.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/F3AD700E-8BA4-4F2E-8636-BF5AFD2E175F.jpg?v=1776163616&width=400",
-"type": "Stones & Crystals",
-"tags": [
-"Crystal Tree"
-],
-"in": false
-},
-{
 "t": "Crystal Trees (Tree Of Life)  Chopped Stones XSmall",
 "u": "https://www.onyxstoneslb.com/products/crystal-trees-tree-of-life-chopped-stones-xsmall-1",
 "p": 25.0,
@@ -2284,19 +1970,6 @@
 "Crystal Tree"
 ],
 "in": false
-},
-{
-"t": "Hair Pins with semiprecious stones Mini Polished",
-"u": "https://www.onyxstoneslb.com/products/hair-pins",
-"p": 6.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/BEC2B970-DF23-45C3-BD81-5F7BDFAAFB66.jpg?v=1708551695&width=400",
-"type": "Hair Pin",
-"tags": [
-"Hair Pins"
-],
-"in": true
 },
 {
 "t": "Earrings Square Hoops",
@@ -2354,23 +2027,12 @@
 "in": true
 },
 {
-"t": "Aventurine Stone Pointer Generator",
-"u": "https://www.onyxstoneslb.com/products/jade-stone-pointer-generator",
-"p": 40.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/images_96b72afa-6860-49b9-aecc-b1915ddc9277.jpg?v=1751308737&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
-},
-{
 "t": "Rosary / Masbaha Natural Stones Sterling Silver",
 "u": "https://www.onyxstoneslb.com/products/rosary-masbaha-natural-stones-sterling-silver",
 "p": 25.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/IMG-9373.jpg?v=1770401956&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/604D85AF-8C65-45C5-AB78-E6D61960B1B4.jpg?v=1770401956&width=400",
 "type": "Stones & Crystals",
 "tags": [],
 "in": true
@@ -2400,17 +2062,6 @@
 "in": true
 },
 {
-"t": "Gem Stone Phone Grips",
-"u": "https://www.onyxstoneslb.com/products/pop-socket",
-"p": 8.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/greendruzzyphone_grip.png?v=1701772482&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
-},
-{
 "t": "Black Tourmaline Stone Metal Base",
 "u": "https://www.onyxstoneslb.com/products/black-tourmaline-stone-metal-base",
 "p": 40.0,
@@ -2419,7 +2070,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/IMG-0967.jpg?v=1715857515&width=400",
 "type": "Stone",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Bracelet Linked 5 Charms",
@@ -2457,17 +2108,6 @@
 "in": true
 },
 {
-"t": "Smoky Quartz Stone Pointer Generator",
-"u": "https://www.onyxstoneslb.com/products/smoky-quartz-stone-pointer-generator",
-"p": 30.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/FullSizeRender_a42b6500-a34a-407a-9caf-76c886cf96a8.jpg?v=1715857895&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
-},
-{
 "t": "Bracelet Full Beads Rosary",
 "u": "https://www.onyxstoneslb.com/products/bracelet-full-beads-rosary",
 "p": 25.0,
@@ -2481,17 +2121,6 @@
 "in": true
 },
 {
-"t": "Tumbled Stone Raw Rhodonite",
-"u": "https://www.onyxstoneslb.com/products/raw-stones-rhodonite",
-"p": 6.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1new-moon-beginnings-raw-rhodonite-stone-crr-aa873__16762.jpg?v=1695383125&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
-},
-{
 "t": "Sodalite Stone Pointer Generator",
 "u": "https://www.onyxstoneslb.com/products/sodalite-stone-pointer-generator",
 "p": 40.0,
@@ -2501,39 +2130,6 @@
 "type": "Stones & Crystals",
 "tags": [],
 "in": true
-},
-{
-"t": "Amethyst Geode Stone Heart",
-"u": "https://www.onyxstoneslb.com/products/amethyst-geode-stone-heart",
-"p": 30.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/DDB2DC0D-9FAA-46C2-A50F-06D64AA32847.jpg?v=1733420044&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
-},
-{
-"t": "Orchid Calcite Stone Pointer Generator",
-"u": "https://www.onyxstoneslb.com/products/orchid-calcite-stone-pointer-generator",
-"p": 30.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1IMG-20230922-WA0025.jpg?v=1715858607&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
-},
-{
-"t": "Cobra Jasper Green Stone Pointer Generator",
-"u": "https://www.onyxstoneslb.com/products/cobra-jasper-green-stone-pointer-generator",
-"p": 30.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1IMG-20230922-WA0022.jpg?v=1715864544&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
 },
 {
 "t": "Titanium Quartz Geode",
@@ -2569,17 +2165,6 @@
 "in": true
 },
 {
-"t": "Aragonite Pointer Generator",
-"u": "https://www.onyxstoneslb.com/products/untitled-aug22_20-15",
-"p": 50.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/C1883850-E1D2-4C56-B2E7-28CEAEC18E4F.jpg?v=1695058337&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
-},
-{
 "t": "Howlite Polished Stone",
 "u": "https://www.onyxstoneslb.com/products/howlite-polished-stone",
 "p": 50.0,
@@ -2599,7 +2184,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/WhatsAppImage2023-07-27at8.32.35PM.jpg?v=1715940738&width=400",
 "type": "Stone",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Rose Quartz Stone Metal Base",
@@ -2648,17 +2233,6 @@
 "type": "Stones & Crystals",
 "tags": [],
 "in": true
-},
-{
-"t": "Earrings Ear-Cuff Chain",
-"u": "https://www.onyxstoneslb.com/products/earrings-ear-cuff-chain",
-"p": 10.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_142_15021e87-672e-4610-9e6f-1ff1ffc6de70.jpg?v=1746986649&width=400",
-"type": "Earing",
-"tags": [],
-"in": false
 },
 {
 "t": "Tumbled Stone Polish Coral",
@@ -2730,17 +2304,6 @@
 "in": true
 },
 {
-"t": "Tumbled Stone Raw Mica",
-"u": "https://www.onyxstoneslb.com/products/mika-raw-stone",
-"p": 20.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/MICASTONE.jpg?v=1716658762&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
-},
-{
 "t": "Tumbled Stone Raw Carnelian",
 "u": "https://www.onyxstoneslb.com/products/carnelian-raw-stone",
 "p": 6.0,
@@ -2779,7 +2342,7 @@
 "p": 25.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/2_2048x2048_02f2c53f-fab6-4271-9ff8-5ad8bc7e6b6c.png?v=1774955002&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/2_2048x2048_296f466a-8f84-4a30-a1cd-4f516bcb6e1d.png?v=1794827109&width=400",
 "type": "Bracelet Beads Man",
 "tags": [
 "Man Bracelets"
@@ -2835,9 +2398,9 @@
 "in": true
 },
 {
-"t": "Necklaces Long Silver",
+"t": "Necklaces Long Silver Color",
 "u": "https://www.onyxstoneslb.com/products/necklaces-long-sliver",
-"p": 36.0,
+"p": 28.0,
 "c": 45.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_untitled_1of1_-87.jpg?v=1773258399&width=400",
@@ -2858,19 +2421,6 @@
 "type": "Earring",
 "tags": [],
 "in": true
-},
-{
-"t": "Crystal Trees Brazil Large",
-"u": "https://www.onyxstoneslb.com/products/crystal-trees-large",
-"p": 100.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1579.png?v=1747396405&width=400",
-"type": "Stones & Crystals",
-"tags": [
-"Crystal Tree"
-],
-"in": false
 },
 {
 "t": "Tumbled Stone Polish Fuchsia Agate",
@@ -2906,19 +2456,6 @@
 "type": "Stone",
 "tags": [],
 "in": true
-},
-{
-"t": "Crystal Trees Brazil Medium",
-"u": "https://www.onyxstoneslb.com/products/crystal-trees-medium",
-"p": 40.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1untitled_1of1_-88.jpg?v=1747395816&width=400",
-"type": "Stones & Crystals",
-"tags": [
-"Crystal Tree"
-],
-"in": false
 },
 {
 "t": "Selenite Oval",
@@ -2964,12 +2501,12 @@
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1untitled_1of1_-44_de05789a-554c-452e-8b04-7920198d9268.png?v=1774614287&width=400",
 "type": "Earring",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Necklace Sailor with Crystals and Pearls",
 "u": "https://www.onyxstoneslb.com/products/necklace-sailor-with-crystals-and-pearls",
-"p": 28.0,
+"p": 24.0,
 "c": 40.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1untitled_1of1_-52.jpg?v=1771962761&width=400",
@@ -3122,17 +2659,6 @@
 "in": true
 },
 {
-"t": "Tumbled Stone Raw Citrine Clusters",
-"u": "https://www.onyxstoneslb.com/products/raw-stones-citrine-clusters",
-"p": 15.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/products/Gemstone_Citrine_Cluster_Medium_WM_580x_2c50d2d9-2832-415a-8c5f-a9d88b43fb8d.jpg?v=1633435205&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
-},
-{
 "t": "Tumbled Stone Polish Orange Calcite",
 "u": "https://www.onyxstoneslb.com/products/tumbled-stones-orange-calcite",
 "p": 6.0,
@@ -3177,28 +2703,6 @@
 "in": true
 },
 {
-"t": "Selenite Stick",
-"u": "https://www.onyxstoneslb.com/products/selenite-stick-large",
-"p": 15.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/products/image_7a05da02-43ba-4456-b5fd-52469fae7872.jpg?v=1634190109&width=400",
-"type": "Stone",
-"tags": [],
-"in": false
-},
-{
-"t": "Sticks Tumbled Stone Raw Selenite",
-"u": "https://www.onyxstoneslb.com/products/raw-stones-selenite-sticks",
-"p": 10.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/71obcblzQdL.jpg?v=1793717024&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
-},
-{
 "t": "Selenite Egg",
 "u": "https://www.onyxstoneslb.com/products/selenite-egg",
 "p": 20.0,
@@ -3219,17 +2723,6 @@
 "type": "Stones & Crystals",
 "tags": [],
 "in": true
-},
-{
-"t": "Selenite Hearts",
-"u": "https://www.onyxstoneslb.com/products/selenite-hearts",
-"p": 25.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/products/image_39fbee4a-6e81-472b-99e0-00e637af891d.jpg?v=1627129666&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
 },
 {
 "t": "Tumbled Stone Raw Rose Quartz",
@@ -3291,17 +2784,6 @@
 "in": true
 },
 {
-"t": "Tumbled Stone Polish Turquoise",
-"u": "https://www.onyxstoneslb.com/products/tumbled-stone-polish-turquoise",
-"p": 6.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/products/image_84a8fc2b-7d97-4511-b420-91a5b2381f9f.jpg?v=1725558464&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
-},
-{
 "t": "Tumbled Stone Polish Hematite",
 "u": "https://www.onyxstoneslb.com/products/tumbled-stones-hematite-polished",
 "p": 6.0,
@@ -3311,17 +2793,6 @@
 "type": "Stones & Crystals",
 "tags": [],
 "in": true
-},
-{
-"t": "Tumbled Stone Polish Selenite",
-"u": "https://www.onyxstoneslb.com/products/tumbled-stones-selenite-polished",
-"p": 10.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/products/image_55134c3b-51da-4bf9-8a92-661f422ce8c6.jpg?v=1633472577&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
 },
 {
 "t": "Tumbled Stone Polish Green Agate",
@@ -3352,17 +2823,6 @@
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/products/image_4b6f4fb8-009c-4f81-b8b2-68b525892e6d.jpg?v=1725553916&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": true
-},
-{
-"t": "Tumbled Stone Polish Amethyst",
-"u": "https://www.onyxstoneslb.com/products/tumbled-stones-amethyst-polished",
-"p": 6.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/products/image_3d80deb2-b440-42a1-a7e5-44292e53fb5d.jpg?v=1725554053&width=400",
 "type": "Stones & Crystals",
 "tags": [],
 "in": true
@@ -3456,17 +2916,6 @@
 "in": true
 },
 {
-"t": "Tumbled Stone Raw Pyrite Cube",
-"u": "https://www.onyxstoneslb.com/products/tumbled-stones-pyrite-raw-square",
-"p": 15.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/products/image_c985f00a-4a8f-4fd0-afa6-4c5bef552c77.jpg?v=1725566410&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": true
-},
-{
 "t": "Tumbled Stone Raw Pyrite",
 "u": "https://www.onyxstoneslb.com/products/tumbled-stones-pyrite-raw",
 "p": 25.0,
@@ -3475,7 +2924,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/products/image_4f0ae051-a132-43cd-aaee-4a8af8e48e13.jpg?v=1725566309&width=400",
 "type": "Stones & Crystals",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Tumbled Stone Raw Fluorite",
@@ -3520,17 +2969,6 @@
 "type": "Stones & Crystals",
 "tags": [],
 "in": true
-},
-{
-"t": "Tumbled Stone Raw Black Tourmaline",
-"u": "https://www.onyxstoneslb.com/products/tumbled-stones-black-tourmaline-raw",
-"p": 10.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/products/image_4a9a414e-955e-4acd-9c3b-48bf1b0591cb.jpg?v=1725561072&width=400",
-"type": "Stones & Crystals",
-"tags": [],
-"in": false
 },
 {
 "t": "Tumbled Stone Raw Sodalite",
@@ -3647,19 +3085,6 @@
 "in": true
 },
 {
-"t": "Bracelet Man Blue Green Jasper/Tiger Eye 8mm",
-"u": "https://www.onyxstoneslb.com/products/bracelet-blue-jasper-man",
-"p": 20.0,
-"c": 25.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1253.png?v=1774959713&width=400",
-"type": "Bracelet Beads Man",
-"tags": [
-"Man Bracelets"
-],
-"in": false
-},
-{
 "t": "Kids Bracelet",
 "u": "https://www.onyxstoneslb.com/products/kids-bracelet",
 "p": 5.0,
@@ -3758,7 +3183,7 @@
 {
 "t": "Necklace Chopped Natural Stones",
 "u": "https://www.onyxstoneslb.com/products/necklace-chopped-natural-stones",
-"p": 21.0,
+"p": 18.0,
 "c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/079E5992-44B4-4520-A40D-AA7D51135A74.jpg?v=1773065065&width=400",
@@ -3811,7 +3236,7 @@
 {
 "t": "Bracelet Man Howlite/Onyx/Hematite 8mm",
 "u": "https://www.onyxstoneslb.com/products/bracelet-howlite-man",
-"p": 20.0,
+"p": 16.0,
 "c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1252.png?v=1774959085&width=400",
@@ -3859,19 +3284,6 @@
 "Man Bracelets"
 ],
 "in": true
-},
-{
-"t": "Bracelet Man Tiger's Eye/Hematite 8mm",
-"u": "https://www.onyxstoneslb.com/products/mens-bracelet-tigers-eye-hematite-8mm",
-"p": 25.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0094/1925/9959/files/batch_1254.png?v=1774958471&width=400",
-"type": "Bracelet Beads Man",
-"tags": [
-"Man Bracelets"
-],
-"in": false
 },
 {
 "t": "Bracelet Man Lava Stone/Hematite/Onyx 8mm",
