@@ -1,5 +1,18 @@
 [
 {
+"t": "TAPESTRY RED SLIP BAG",
+"u": "https://sarahsbag.com/products/tapestry-red-slip-bag",
+"p": 355.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0828/5483/8550/files/TAPESTRY-RED-SLIP-BAG-SIDE.jpg?v=1796045602&width=400",
+"type": "Shoulder Bag",
+"tags": [
+"Bags"
+],
+"in": true
+},
+{
 "t": "MOON RAYS SILVER NECKLACE",
 "u": "https://sarahsbag.com/products/moon-rays-silver-necklace",
 "p": 155.0,
@@ -42,7 +55,7 @@
 "p": 355.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0828/5483/8550/files/TAPESTRY-BLUE-SLIP-BAG-FRONT2.jpg?v=1795505496&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0828/5483/8550/files/TAPESTRY-BLUE-SLIP-BAG-SIDE.jpg?v=1796047333&width=400",
 "type": "Shoulder Bag",
 "tags": [
 "Bags"
@@ -68,7 +81,7 @@
 "p": 335.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0828/5483/8550/files/TAPESTRY-BLUE-CLASSIC-BAG-FRONT.jpg?v=1795505495&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0828/5483/8550/files/TAPESTRY-BLUE-CLASSIC-BAG-FRONT_6b8b475d-db42-4357-a684-e813a56abe23.jpg?v=1796049888&width=400",
 "type": "Classic Bag",
 "tags": [
 "Bags"
@@ -81,7 +94,7 @@
 "p": 375.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0828/5483/8550/files/TAPESTRY-BLUE-LE-LONG-FRONT.jpg?v=1795505495&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0828/5483/8550/files/TAPESTRY-BLUE-LE-LONG-FRONT_5acf81dc-4e06-4099-8d3e-dc22dd3e32a1.jpg?v=1796050451&width=400",
 "type": "Clutch",
 "tags": [
 "Bags"
@@ -281,7 +294,7 @@
 "tags": [
 "Apparel"
 ],
-"in": true
+"in": false
 },
 {
 "t": "MOON ON BLACK VELVET CLASSIC BAG",
@@ -385,7 +398,7 @@
 "tags": [
 "BAGS"
 ],
-"in": true
+"in": false
 },
 {
 "t": "RED VELVET KIMONO",
@@ -1611,7 +1624,7 @@
 "tags": [
 "BAGS"
 ],
-"in": true
+"in": false
 },
 {
 "t": "MUREX PEARL BOX CLUTCH",
@@ -2875,7 +2888,7 @@
 "tags": [
 "Bags"
 ],
-"in": true
+"in": false
 },
 {
 "t": "LOVE LEBANON GOLD ON BLACK CLASSIC BAG",

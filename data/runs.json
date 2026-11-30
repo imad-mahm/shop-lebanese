@@ -1,23 +1,5 @@
 [
  {
-  "at": "2026-10-01T18:57:44+00:00",
-  "new_candidates": 20,
-  "probed": 30,
-  "new_stores": [],
-  "synced": 7,
-  "sources": {
-   "seeds": 0,
-   "submissions": 0,
-   "removals": 0,
-   "hubs": 0,
-   "search": 0,
-   "commoncrawl": 0,
-   "links": 20
-  },
-  "seconds": 243,
-  "total_stores": 44
- },
- {
   "at": "2026-10-01T23:00:16+00:00",
   "new_candidates": 50,
   "probed": 30,
@@ -3607,6 +3589,24 @@
    "links": 0
   },
   "seconds": 186,
+  "total_stores": 42
+ },
+ {
+  "at": "2026-11-30T22:42:34+00:00",
+  "new_candidates": 1,
+  "probed": 30,
+  "new_stores": [],
+  "synced": 8,
+  "sources": {
+   "seeds": 0,
+   "submissions": 0,
+   "removals": 0,
+   "hubs": 0,
+   "search": 0,
+   "commoncrawl": 0,
+   "links": 1
+  },
+  "seconds": 237,
   "total_stores": 42
  }
 ]
