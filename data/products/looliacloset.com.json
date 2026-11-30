@@ -837,7 +837,7 @@
 "Gift Box",
 "Loolia Closet"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gift From La Roche-Posay:  Blue Pouch",
@@ -1875,7 +1875,7 @@
 {
 "t": "Very Sensitive Skin-Soothing Cleansing Gel",
 "u": "https://looliacloset.com/products/mustela-soothing-cleansing-gel-very-sensitive-skin-300ml",
-"p": 9.32,
+"p": 7.77,
 "c": 15.54,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_Design_-_2026-10-30T112021.289.png?v=1793352044&width=400",
@@ -1890,7 +1890,7 @@
 {
 "t": "Organic Nursing Balm",
 "u": "https://looliacloset.com/products/mustela-organic-nursing-balm-30ml",
-"p": 9.32,
+"p": 7.77,
 "c": 15.54,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_Design_-_2026-10-30T112852.552.png?v=1793352584&width=400",
@@ -1905,7 +1905,7 @@
 {
 "t": "Maternity Essential Care",
 "u": "https://looliacloset.com/products/mustela-organic-maternity-essential-lotion-200ml",
-"p": 23.31,
+"p": 19.43,
 "c": 38.85,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_Design_-_2026-10-30T114553.368.png?v=1793353570&width=400",
@@ -1920,7 +1920,7 @@
 {
 "t": "Cradle Cap-Foam Shampoo For Newborns",
 "u": "https://looliacloset.com/products/mustela-foam-shampoo-newborns-cradle-cap-150ml",
-"p": 6.66,
+"p": 5.55,
 "c": 11.1,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Mustela_Foam_Shampoo.jpg?v=1793308992&width=400",
@@ -1930,12 +1930,12 @@
 "FEATURED_PRODUCTS",
 "Mustela"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Dry Skin-Nourishing Cream With Cold Cream",
 "u": "https://looliacloset.com/products/mustela-nourishing-face-cream-cold-cream-40ml",
-"p": 4.66,
+"p": 3.88,
 "c": 7.77,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Mustela_Nourishing_Face_Cream_with_Cold_Cream.jpg?v=1793309611&width=400",
@@ -1945,12 +1945,12 @@
 "FEATURED_PRODUCTS",
 "Mustela"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Dry Skin-Gentle Soap Cold Cream 100G",
 "u": "https://looliacloset.com/products/mustela-nourishing-soap-cold-cream-organic-beeswax-100g",
-"p": 4.66,
+"p": 3.88,
 "c": 7.77,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_Design_-_2026-10-30T115815.141.png?v=1793354312&width=400",
@@ -1965,7 +1965,7 @@
 {
 "t": "Stelatopia+ Lipid Replenishing Cream",
 "u": "https://looliacloset.com/products/mustela-stelatopia-lipid-replenishing-baby-cream-150ml",
-"p": 10.66,
+"p": 8.88,
 "c": 17.76,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_Design_-_2026-10-30T120252.599.png?v=1793354590&width=400",
@@ -2114,7 +2114,7 @@
 "hide_product_status",
 "SEARCHANISE_IGNORE"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gift From La Roche-Posay: Pouch",
@@ -2562,7 +2562,7 @@
 "hide_product_status",
 "SEARCHANISE_IGNORE"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gift from Kérastase: Genesis Bain Hydra Fortifiant 30ml",
@@ -2714,7 +2714,7 @@
 "Skinactive_BF",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "2x Super UV Invisible Air Mist Sunscreen + FREE Pouch At 25% OFF",
@@ -2772,7 +2772,7 @@
 "Skinactive_BF",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Micellar Water Pink 700ml + Micellar Water Pink 400ml + Micellar Water Pink 100ml + FREE Cotton Pouch At 25% OFF",
@@ -2924,7 +2924,7 @@
 "Loolia Closet",
 "SEARCHANISE_IGNORE"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gift From Loolia Closet: Eye Mask",
@@ -3114,7 +3114,7 @@
 "Garnier_UD_BF",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Any Ultra Doux Shampoo + Conditioner + Leave In + FREE Floral String Bag At 20% OFF",
@@ -3287,7 +3287,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/La_Roche-Posay_Anthelios_UVMune_400_Invisible_Sunscreen_SPF50.jpg?v=1739983604&width=400",
 "type": "GWP",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Ultra Doux Honey Treasures Shampoo + Conditioner + Leave In + Serum + FREE Floral String Bag At 25% OFF",
@@ -4125,7 +4125,7 @@
 "OAP_MU_BF",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Any Micellar Water + Panorama Mascara Black + FREE Disposable Face Towel At 25% OFF",
@@ -4224,7 +4224,7 @@
 "OAP_MU_BF",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Infaillible Setting Mist Spray 75ml + Tinted Serum + FREE Pouch At 25% OFF",
@@ -4595,7 +4595,7 @@
 "Loolia Closet",
 "SEARCHANISE_IGNORE"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gift From L'Oréal Paris: Disposable Face Towel",
@@ -6985,7 +6985,7 @@
 "L'Oréal Professionnel",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Revitalift Triple Power Serum + Day Cream + Night Cream At 15% OFF",
@@ -7021,7 +7021,7 @@
 "Revitalift_bundles",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Revitalift Triple Power Serum + Eye Corrector + Day Cream At 15% OFF",
@@ -7518,7 +7518,7 @@
 "LRP_B_Gift",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "The Daily Defense Routine +10%off +Gift",
@@ -7787,7 +7787,6 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_18_85ce02fb-c52d-43da-9e8a-e797ef95f62e.png?v=1791374360&width=400",
 "type": "Bundle",
 "tags": [
-"All_Set",
 "Ducray",
 "Factory Sync Transfer",
 "Set",
@@ -11238,7 +11237,7 @@
 "Skin Care Set",
 "The Ordinary"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Rice Lipids + Ectoin Microemulsion",
@@ -12128,7 +12127,6 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/UltraDouxGrapeShampoo_Conditioner_Leave-In_Mask_FREEPouch_14.png?v=1782829850&width=400",
 "type": "Bundle",
 "tags": [
-"All_Set",
 "BP_France",
 "bundle",
 "Hairbundles_PF",
@@ -12280,7 +12278,6 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/UltraDouxGrapeShampoo_Conditioner_Leave-In_Mask_FREEPouch_5.png?v=1782821391&width=400",
 "type": "Bundle",
 "tags": [
-"All_Set",
 "BP_France",
 "bundle",
 "Ducray",
@@ -13149,7 +13146,7 @@
 {
 "t": "Cleansing Water With Avocado 500 mL",
 "u": "https://looliacloset.com/products/mustela-cleansing-water-avocado-500ml",
-"p": 9.32,
+"p": 7.77,
 "c": 15.54,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2026-06-16T143507.742.png?v=1781611036&width=400",
@@ -17665,7 +17662,7 @@
 "Discount_26",
 "Face Serum"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L’Oréal Glass Skin Mask + Glass Skin Liquid Cream + FREE Silver Pouch",
@@ -22955,7 +22952,7 @@
 "CPD_ex_april26",
 "CPD_EXC_17March"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Panthenol Comfort Body Lotion 250ml",
@@ -23015,7 +23012,7 @@
 "cpd-exc-0426",
 "CPD_ex_626"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Urea Cica Repair+ Body Lotion For Keratosis Pilaris, Rough, Fragile Skin & Tiny Reddish Bumps 250 ml",
@@ -23035,7 +23032,7 @@
 "cpd-exc-0426",
 "CPD_ex_626"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Urea Cica Repair Moisturizing Cream Jar For Keratosis Pilaris With 10% Urea and Niacinamide For Face, Hands & Body 400 ml",
@@ -23651,7 +23648,7 @@
 {
 "t": "Soothing Moisturising Cream",
 "u": "https://looliacloset.com/products/soothing-moisturising-cream-40ml",
-"p": 5.33,
+"p": 4.44,
 "c": 8.88,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-01-22T160117.105.png?v=1769090491&width=400",
@@ -23669,7 +23666,7 @@
 {
 "t": "STELATOPIA® Cleansing Gel",
 "u": "https://looliacloset.com/products/stelatopia®-cleansing-gel-200ml",
-"p": 8.33,
+"p": 6.94,
 "c": 13.88,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-01-22T162011.426.png?v=1769091627&width=400",
@@ -23687,7 +23684,7 @@
 {
 "t": "Soothing Moisturizing Lotion",
 "u": "https://looliacloset.com/products/soothing-moisturizing-lotion-200ml",
-"p": 8.33,
+"p": 6.94,
 "c": 13.88,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-01-22T163020.185.png?v=1769092235&width=400",
@@ -23706,7 +23703,7 @@
 {
 "t": "Nourishing Cleansing Gel with Cold Cream and Beeswax",
 "u": "https://looliacloset.com/products/nourishing-cleansing-gel-with-cold-cream-300ml",
-"p": 6.33,
+"p": 5.28,
 "c": 10.55,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-01-22T165744.990.png?v=1769093876&width=400",
@@ -23725,7 +23722,7 @@
 {
 "t": "Baby Intimate Cleansing Gel",
 "u": "https://looliacloset.com/products/intimate-hygiene-gel-200ml",
-"p": 8.99,
+"p": 7.5,
 "c": 14.99,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2026-01-22T170408.890.png?v=1769094260&width=400",
@@ -23744,7 +23741,7 @@
 {
 "t": "Cradle Cap Cream",
 "u": "https://looliacloset.com/products/cradle-cap-cream-40ml",
-"p": 6.66,
+"p": 5.55,
 "c": 11.1,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-01-22T171158.121.png?v=1769094728&width=400",
@@ -23757,12 +23754,12 @@
 "Mustela",
 "Skin Glow Edit"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Nourishing Lotion with Cold Cream and Beeswax",
 "u": "https://looliacloset.com/products/nourishing-lotion-with-cold-cream-200ml",
-"p": 8.33,
+"p": 6.94,
 "c": 13.88,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-01-22T172140.785.png?v=1769095312&width=400",
@@ -26329,7 +26326,7 @@
 "Skin Glow Edit",
 "Skincare Set"
 ],
-"in": true
+"in": false
 },
 {
 "t": "YEE HAW! Shiny Lipgloss",
@@ -26871,7 +26868,7 @@
 {
 "t": "Musti Coffrets Terracota 2025",
 "u": "https://looliacloset.com/products/musti-coffrets-terracota-2025",
-"p": 9.66,
+"p": 8.05,
 "c": 16.1,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Tarracota.png?v=1765289134&width=400",
@@ -26891,7 +26888,7 @@
 {
 "t": "Musti Coffret Pastel 2025",
 "u": "https://looliacloset.com/products/musti-coffret-pastel-2025",
-"p": 9.66,
+"p": 8.05,
 "c": 16.1,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Pastel_1.png?v=1765289018&width=400",
@@ -32179,7 +32176,7 @@
 {
 "t": "Newborn Essentials Pastel Gift Set",
 "u": "https://looliacloset.com/products/newborn-essentials-pastel-gift-set",
-"p": 34.3,
+"p": 28.59,
 "c": 57.17,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Mustela__3_-removebg-preview.png?v=1760450841&width=400",
@@ -32199,7 +32196,7 @@
 {
 "t": "Newborn Essentials Terracota Gift Set",
 "u": "https://looliacloset.com/products/newborn-essentials-terracota-gift-set",
-"p": 34.3,
+"p": 28.59,
 "c": 57.17,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Mustela__2_-removebg-preview.png?v=1760450823&width=400",
@@ -35422,7 +35419,7 @@
 "Skin Glow Edit",
 "The Ordinary"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Natural Moisturizing Factors + HA",
@@ -35540,7 +35537,7 @@
 "The_Ordinary",
 "TREAT"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Multi-Peptide Serum for Hair Density",
@@ -39010,7 +39007,7 @@
 {
 "t": "High Protection Sun Spray SPF50",
 "u": "https://looliacloset.com/products/high-protection-sun-spray-spf50",
-"p": 25.31,
+"p": 21.09,
 "c": 42.18,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Beesline_6_4c62af9a-02c9-4fda-8364-256dc25566cd.jpg?v=1754986150&width=400",
@@ -41289,7 +41286,7 @@
 "discount-20-and-under",
 "Essence"
 ],
-"in": true
+"in": false
 },
 {
 "t": "* Pucker Up Lip Trio",
@@ -43570,7 +43567,7 @@
 {
 "t": "Very High Protection Facial Sun Lotion SPF50+",
 "u": "https://looliacloset.com/products/mustela-very-high-protection-facial-sun-lotion-spf50",
-"p": 11.32,
+"p": 9.44,
 "c": 18.87,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Mustela_1.jpg?v=1750686971&width=400",
@@ -43725,7 +43722,7 @@
 "CPD_ex_april26",
 "CPD_EXC_17March"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Elvive Glycolic Gloss Conditioner home glossing treatment 5% [Gloss Complex] with Glycolic Acid",
@@ -43745,7 +43742,7 @@
 "CPD_ex_626",
 "CPD_ex_april26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Ultra Doux Pure Avocado and Shea Butter Hair Nourisher",
@@ -45264,7 +45261,7 @@
 {
 "t": "Stelatopia Emollient Cream for Face",
 "u": "https://looliacloset.com/products/stela-face-cream",
-"p": 7.0,
+"p": 5.83,
 "c": 11.66,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_1_71e940c3-b2a4-4ab8-821d-011b6bc2a285.png?v=1747655899&width=400",
@@ -45284,7 +45281,7 @@
 {
 "t": "Cicastela Repairing Cream",
 "u": "https://looliacloset.com/products/cicastela-repairing-cream",
-"p": 9.32,
+"p": 7.77,
 "c": 15.54,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Mustela_-Cicastela_Repairing_Cream.jpg?v=1759235663&width=400",
@@ -45299,12 +45296,12 @@
 "check-sets",
 "Cica_cica"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Certified Organic Micellar Water",
 "u": "https://looliacloset.com/products/certified-organic-micellar-water",
-"p": 10.33,
+"p": 8.61,
 "c": 17.21,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3504105037963.jpg?v=1747656386&width=400",
@@ -45324,7 +45321,7 @@
 {
 "t": "Nourishing Stick with Cold Cream",
 "u": "https://looliacloset.com/products/nourishing-stick-cold-cream",
-"p": 8.66,
+"p": 7.21,
 "c": 14.43,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3504105036157_1200x_2377e4d9-0dcc-4d28-ac82-e72927a61a71.jpg?v=1747312950&width=400",
@@ -45344,7 +45341,7 @@
 {
 "t": "Stelatopia Foam Shampoo",
 "u": "https://looliacloset.com/products/stelatopia-foam-shampoo",
-"p": 9.32,
+"p": 7.77,
 "c": 15.54,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3504105030544_1200x_20b172c3-6631-4489-9d1c-47b24848a1a2.jpg?v=1747314960&width=400",
@@ -45364,7 +45361,7 @@
 {
 "t": "Detangling & Nourishing Cream Shampoo",
 "u": "https://looliacloset.com/products/detangling-cream-shampoo",
-"p": 9.99,
+"p": 8.32,
 "c": 16.65,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/CustomShopifySize-106_1920x_3850df55-e6f1-475e-8a0c-c94c2c71fafa.jpg?v=1747317864&width=400",
@@ -51131,7 +51128,7 @@
 "dermo must",
 "discount-20-to-30"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Liftactiv Supreme HA Filler Hyaluronic Acid Serum To Reduce Wrinkles, Plump, & Smooth",
@@ -51511,7 +51508,7 @@
 "discount-20-to-30",
 "Hair Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Dercos Anti Dandruff Shampoo for Sensitive Scalp",
@@ -51831,7 +51828,7 @@
 "Day4_Ramadan",
 "dermo must"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Normaderm Phytosolution Face Cleanser Gel for Oily/Acne Skin with Salicylic Acid",
@@ -52271,7 +52268,7 @@
 "glow-night",
 "Kiehl Sampling Campaign"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cicaplast Baume B5+ Ultra Reparing Soothing Balm",
@@ -53175,7 +53172,7 @@
 {
 "t": "Vitamin Barrier Cream",
 "u": "https://looliacloset.com/products/vitamin-barrier-cream-1-94oz-50ml-55g",
-"p": 3.5,
+"p": 2.92,
 "c": 5.83,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Mustela_Vitamin_Barrier_Cream.jpg?v=1758546208&width=400",
