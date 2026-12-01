@@ -1,5 +1,81 @@
 [
 {
+"t": "Samoa Holiday Crush Set at 15% off",
+"u": "https://sohaticare.com/products/samoa-holiday-crush-bundle-syrup-602",
+"p": 22.7,
+"c": 26.7,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/592.9ColorRushBrown-15_Syrup_606_1.jpg?v=1795790369&width=400",
+"type": "Set",
+"tags": [
+"COMPENSATION_DEC26",
+"COMPENSATION_NOV26",
+"Giftset"
+],
+"in": true
+},
+{
+"t": "Samoa Holiday Nail Affair Set  at 12% off",
+"u": "https://sohaticare.com/products/samoa-holiday-nail-affair-bundle-162",
+"p": 15.0,
+"c": 17.1,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/557.21BeyondOrdinaryNails161-162.jpg?v=1795789812&width=400",
+"type": "Set",
+"tags": [
+"COMPENSATION_DEC26",
+"COMPENSATION_NOV26",
+"Giftset"
+],
+"in": true
+},
+{
+"t": "Samoa Holiday Nail Affair Set at 12% off",
+"u": "https://sohaticare.com/products/samoa-holiday-nail-affair-bundle-160",
+"p": 15.0,
+"c": 17.1,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/557.21BeyondOrdinaryNails161-160.jpg?v=1795789575&width=400",
+"type": "Set",
+"tags": [
+"COMPENSATION_DEC26",
+"COMPENSATION_NOV26",
+"Giftset"
+],
+"in": true
+},
+{
+"t": "Samoa Ooh La La, It's Christmas! Set at 20% off",
+"u": "https://sohaticare.com/products/samoa-ooh-la-la-its-christmas-bundle",
+"p": 14.76,
+"c": 18.45,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/397.3Oohlalash.jpg?v=1795787367&width=400",
+"type": "Set",
+"tags": [
+"COMPENSATION_DEC26",
+"COMPENSATION_NOV26",
+"Giftset"
+],
+"in": true
+},
+{
+"t": "ColorRush Burgundy Bundle",
+"u": "https://sohaticare.com/products/colorrush-burgundy-bundle",
+"p": 19.55,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/bur.jpg?v=1764847827&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"drafting-bundles-nov26",
+"exclusivedeals_may26",
+"Giftset"
+],
+"in": true
+},
+{
 "t": "GWP of CR/7 Cream 75ML  *or an equivalent based on availability",
 "u": "https://sohaticare.com/products/gwp-of-cr-7-cream-75ml",
 "p": 0.0,
@@ -16,26 +92,6 @@
 "Dermo-Cosmetics",
 "EASTER23",
 "EASTER23_20%"
-],
-"in": true
-},
-{
-"t": "Buy One Get One A-Derma Epitheliale AH Ultra Anti-mark Ultra Repairing cream 40ml",
-"u": "https://sohaticare.com/products/buy-one-get-one-a-derma-epitheliale-ah-ultra-anti-mark-ultra-repairing-cream-40ml",
-"p": 11.13,
-"c": 17.12,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/50_8ba49e81-0942-435f-9db3-b25b00ed2143.png?v=1775728221&width=400",
-"type": "Bundle",
-"tags": [
-"backtoschool-exclusive",
-"BOGO-Collection",
-"bogo_pierrefabre",
-"discount-change-pf-oct26",
-"drafting-bundles-nov26",
-"PF_Sale_25",
-"price-update-nov26",
-"priceUpdate"
 ],
 "in": true
 },
@@ -185,8 +241,8 @@
 {
 "t": "Braun Black Hair Dryer HD410E",
 "u": "https://sohaticare.com/products/braun-black-hair-dryer-hd410e",
-"p": 56.25,
-"c": 75.0,
+"p": 75.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/292085-large.webp?v=1795608875&width=400",
 "type": "Hair Dryer",
@@ -196,8 +252,8 @@
 {
 "t": "Braun Black Hair Dryer HD150E",
 "u": "https://sohaticare.com/products/braun-black-hair-dryer-hd150e",
-"p": 28.5,
-"c": 38.0,
+"p": 38.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/343eb164c7e8f9519e06670801f55d84_jpg.avif?v=1795608997&width=400",
 "type": "Hair Dryer",
@@ -207,8 +263,8 @@
 {
 "t": "Braun Grey Airstyle AS221E",
 "u": "https://sohaticare.com/products/braun-grey-airstyle-as221e",
-"p": 48.75,
-"c": 65.0,
+"p": 65.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/292078.jpg?v=1795609197&width=400",
 "type": "Air Styler",
@@ -1095,7 +1151,7 @@
 "Giftset",
 "HAIR_BUNDLE"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Buy Ducray Keracnyl Glycolic+ anti-blackhead cream 30ml & get a FREE 5ml Keracnyl Glycolic+ cream + 5ml Keracnyl PP+ soothing cream + Pouch",
@@ -1235,159 +1291,6 @@
 "in": true
 },
 {
-"t": "The Whole Trop",
-"u": "https://sohaticare.com/products/the-whole-trop",
-"p": 79.0,
-"c": 160.9,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/WhatsAppImage2026-11-11at4.03.11PM.jpg?v=1794412308&width=400",
-"type": "Bundle",
-"tags": [
-"All",
-"black-friday-2026",
-"bundle",
-"Giftset",
-"testing-app10"
-],
-"in": true
-},
-{
-"t": "Slept 4 Hours Face",
-"u": "https://sohaticare.com/products/slept-4-hours-face",
-"p": 19.97,
-"c": 39.9,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/WhatsAppImage2026-11-11at4.03.03PM.jpg?v=1794412271&width=400",
-"type": "Bundle",
-"tags": [
-"All",
-"black-friday-2026",
-"bundle",
-"Giftset",
-"testing-app10"
-],
-"in": true
-},
-{
-"t": "One for Me, One for Her",
-"u": "https://sohaticare.com/products/one-for-me-one-for-her",
-"p": 12.97,
-"c": 26.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/WhatsAppImage2026-11-11at4.02.53PM.jpg?v=1794412238&width=400",
-"type": "Bundle",
-"tags": [
-"All",
-"black-friday-2026",
-"bundle",
-"Giftset",
-"testing-app10"
-],
-"in": true
-},
-{
-"t": "Day & Night Lips",
-"u": "https://sohaticare.com/products/day-night-lips",
-"p": 19.97,
-"c": 40.95,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/WhatsAppImage2026-11-11at4.02.40PM.jpg?v=1794412197&width=400",
-"type": "Bundle",
-"tags": [
-"All",
-"black-friday-2026",
-"bundle",
-"Giftset",
-"testing-app10"
-],
-"in": true
-},
-{
-"t": "Never Touch-Up Lips",
-"u": "https://sohaticare.com/products/never-touch-up-lips",
-"p": 24.97,
-"c": 47.95,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/WhatsAppImage2026-11-11at4.02.26PM.jpg?v=1794412156&width=400",
-"type": "Bundle",
-"tags": [
-"All",
-"black-friday-2026",
-"bundle",
-"Giftset",
-"testing-app10"
-],
-"in": true
-},
-{
-"t": "The Full Face Kit",
-"u": "https://sohaticare.com/products/the-full-face-kit",
-"p": 45.0,
-"c": 97.95,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/WhatsAppImage2026-11-11at4.01.39PM.jpg?v=1794412123&width=400",
-"type": "Bundle",
-"tags": [
-"All",
-"black-friday-2026",
-"bundle",
-"Giftset",
-"testing-app10"
-],
-"in": true
-},
-{
-"t": "The Glow Box",
-"u": "https://sohaticare.com/products/the-glow-box",
-"p": 39.97,
-"c": 73.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/WhatsAppImage2026-11-11at4.02.11PM.jpg?v=1794412074&width=400",
-"type": "Bundle",
-"tags": [
-"All",
-"black-friday-2026",
-"bundle",
-"Giftset",
-"testing-app10"
-],
-"in": true
-},
-{
-"t": "Eye Wake-Up Kit",
-"u": "https://sohaticare.com/products/eye-wake-up-kit",
-"p": 33.89,
-"c": 57.9,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/WhatsAppImage2026-11-11at4.01.36PM.jpg?v=1794412041&width=400",
-"type": "Bundle",
-"tags": [
-"All",
-"black-friday-2026",
-"bundle",
-"Giftset",
-"testing-app10"
-],
-"in": true
-},
-{
-"t": "Kiss & Tell Duo",
-"u": "https://sohaticare.com/products/kiss-tell-duo",
-"p": 24.92,
-"c": 44.9,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/WhatsAppImage2026-11-11at4.01.51PM.jpg?v=1794412003&width=400",
-"type": "Bundle",
-"tags": [
-"All",
-"black-friday-2026",
-"bundle",
-"Giftset",
-"testing-app10"
-],
-"in": true
-},
-{
 "t": "The Ordinary The Skin Support Duo: Hyaluronic Acid 2% + B5 Serum 30ml + Natural Moisturizing Factors + HA 100ml",
 "u": "https://sohaticare.com/products/the-ordinary-the-skin-support-duo-hyaluronic-acid-2-b5-serum-30ml-natural-moisturizing-factors-ha-100ml-free-pouch",
 "p": 25.2,
@@ -1422,20 +1325,6 @@
 "TOPOFFER"
 ],
 "in": false
-},
-{
-"t": "Buy Eucerin Even Pigment Perfector Body Lotion 250ml & get a FREE Even Pigment Perfector Hand Cream 75ml",
-"u": "https://sohaticare.com/products/buy-eucerin-even-pigment-perfector-body-lotion-250ml-get-a-free-even-pigment-perfector-hand-cream-75ml",
-"p": 31.08,
-"c": 52.73,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/EucerinBundlesPackshot1_1_ececfda2-1b56-4fae-b98f-2878db5fa295.jpg?v=1794430975&width=400",
-"type": "Bundle",
-"tags": [
-"Bundle",
-"Giftset"
-],
-"in": true
 },
 {
 "t": "Buy 2 Eucerin DermoPure Clinical Purifying Cleanser 200ml & get 1 FREE",
@@ -1664,8 +1553,8 @@
 {
 "t": "Gentle Eye Make-up Remover 125ML",
 "u": "https://sohaticare.com/products/gentle-eye-make-up-remover",
-"p": 18.0,
-"c": null,
+"p": 15.3,
+"c": 18.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/avene-gentle-eye-make-up-remover-125ml.jpg?v=1596714416&width=400",
 "type": "Eye Makeup Remover",
@@ -2145,7 +2034,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/360a50a3-6526-48b6-83ec-e6d793ab5e3f_png.webp?v=1793711942&width=400",
 "type": "Face Cream",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Medicube PDRN Pink One Day Serum 1.5ml x 10",
@@ -2842,8 +2731,8 @@
 {
 "t": "Lierac Glow Fresh The Revitalizing Express Mask 75ml",
 "u": "https://sohaticare.com/products/lierac-glow-fresh-the-revitalizing-express-mask-75ml",
-"p": 25.97,
-"c": 39.96,
+"p": 39.96,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/GlowFreshPackshots4.jpg?v=1793096699&width=400",
 "type": "Face Mask",
@@ -2855,8 +2744,8 @@
 {
 "t": "Lierac Glow Fresh The Plumping Lip Gloss 10ml",
 "u": "https://sohaticare.com/products/lierac-glow-fresh-the-plumping-lip-gloss-10ml",
-"p": 16.59,
-"c": 25.53,
+"p": 25.53,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/GlowFreshPackshots5.jpg?v=1793096666&width=400",
 "type": "Lip Gloss",
@@ -2868,8 +2757,8 @@
 {
 "t": "Lierac Glow Fresh The Radiance Booster Serum 30ml",
 "u": "https://sohaticare.com/products/lierac-glow-fresh-the-radiance-booster-serum-30ml",
-"p": 35.35,
-"c": 54.39,
+"p": 54.39,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/GlowFreshPackshots1.jpg?v=1793096607&width=400",
 "type": "Face Serum",
@@ -2881,8 +2770,8 @@
 {
 "t": "Lierac Glow Fresh The Fresh Radiance Gel-Cream 50ml",
 "u": "https://sohaticare.com/products/lierac-glow-fresh-the-fresh-radiance-gel-cream-50ml",
-"p": 33.19,
-"c": 51.06,
+"p": 51.06,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/GlowFreshPackshots2.jpg?v=1793096534&width=400",
 "type": "Face Cream",
@@ -2894,8 +2783,8 @@
 {
 "t": "Lierac Glow Fresh The Radiance Plumping Cream 50ml",
 "u": "https://sohaticare.com/products/lierac-glow-fresh-the-radiance-plumping-cream-50ml",
-"p": 33.19,
-"c": 51.06,
+"p": 51.06,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/GlowFreshPackshots3.jpg?v=1793096465&width=400",
 "type": "Face Cream",
@@ -3287,7 +3176,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Zero-Pore-Peel-Pads-MEDICUBE.webp?v=1792572764&width=400",
 "type": "Pad",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Azelaic Acid 20% B5 redness soothing cream 30ML",
@@ -3646,25 +3535,6 @@
 "in": false
 },
 {
-"t": "Buy Eucerin Hyaluron-Filler 3xEffect Hydra Boost Serum 30ml & get a FREE PhotoAging Control Fluid SPF 50+ 50ml",
-"u": "https://sohaticare.com/products/buy-eucerin-hyaluron-filler-3xeffect-hydra-boost-serum-30ml-get-a-free-photoaging-control-fluid-spf-50-50ml-copy",
-"p": 43.96,
-"c": 73.04,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/EucerinBundlesPackshot3.jpg?v=1790931162&width=400",
-"type": "Bundle",
-"tags": [
-"BOGO-Collection",
-"Bundle",
-"COMPENSATION_OCT26",
-"eucerin-bundles",
-"eucerin_pinkoct_26",
-"Giftset",
-"TOPOFFER"
-],
-"in": false
-},
-{
 "t": "Buy Eucerin Urea Repair Plus 10% Urea Lotion 250ml + Hand Cream 5% 75ml & get a FREE Foot Cream 10% 100ml",
 "u": "https://sohaticare.com/products/buy-eucerin-urea-repair-plus-10-urea-lotion-250ml-hand-cream-5-75ml-get-a-free-foot-cream-10-100ml-copy",
 "p": 40.51,
@@ -3678,42 +3548,6 @@
 "COMPENSATION_OCT26",
 "eucerin-bundles",
 "eucerin_pinkoct_26",
-"Giftset",
-"TOPOFFER"
-],
-"in": true
-},
-{
-"t": "Buy Eucerin DermoPure Clinical Purifying Cleanser 200ml + Triple Action 40ml & get a FREE Oil Control Sun Gel-Cream Dry Touch SPF 50+ 50ml",
-"u": "https://sohaticare.com/products/buy-eucerin-dermopure-clinical-purifying-cleanser-200ml-triple-action-40ml-get-a-free-oil-control-sun-gel-cream-dry-touch-spf-50-50ml-copy",
-"p": 51.17,
-"c": 81.14,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/EucerinBundlesPackshot1_e319b4eb-1253-45f1-92b4-291812fb8c9d.jpg?v=1790931753&width=400",
-"type": "Bundle",
-"tags": [
-"BOGO-Collection",
-"Bundle",
-"COMPENSATION_OCT26",
-"eucerin-bundles",
-"eucerin_pinkoct_26",
-"Giftset",
-"TOPOFFER"
-],
-"in": false
-},
-{
-"t": "Buy Frezyderm Anti-Wrinkle Rich Day Cream 45+ 50ml + Anti-Wrinkle Rich Night Cream 45+ 50ml & get a FREE Color Eye Balm 15ml",
-"u": "https://sohaticare.com/products/buy-frezyderm-anti-wrinkle-rich-day-cream-45-50ml-anti-wrinkle-rich-night-cream-45-50ml-get-a-free-color-eye-balm-15ml",
-"p": 94.0,
-"c": 132.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/FrezydermBundlesPackshot1.jpg?v=1791540877&width=400",
-"type": "Bundle",
-"tags": [
-"Bundle",
-"COMPENSATION_OCT26",
-"Frezyderm_OCT26",
 "Giftset",
 "TOPOFFER"
 ],
@@ -3950,8 +3784,8 @@
 {
 "t": "Eucerin Sun Oil Control Ultra-Light Serum SPF50+ 30ml",
 "u": "https://sohaticare.com/products/eucerin-sun-oil-control-ultra-light-serum-spf50-30ml",
-"p": 38.85,
-"c": null,
+"p": 33.02,
+"c": 38.85,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/99554_4006000233796-EucerinOilControlSerum30ml_Original.jpg?v=1791374894&width=400",
 "type": "Sunscreen",
@@ -4174,7 +4008,7 @@
 {
 "t": "Trop™ Magic Touch Concealer - Instant Skin Revival (6 ML)",
 "u": "https://sohaticare.com/products/trop™-magic-touch-concealer-instant-skin-revival-6-ml",
-"p": 9.95,
+"p": 10.97,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/concealer2.png?v=1790582824&width=400",
@@ -4207,7 +4041,7 @@
 {
 "t": "A-Derma Epitheliale Ultra-Repair Balm-Patch 50g",
 "u": "https://sohaticare.com/products/a-derma-epitheliale-ultra-repair-balm-patch-50g",
-"p": 16.5,
+"p": 18.7,
 "c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_11_943e6b0b-76a3-4916-bae3-9a77d911eca0.png?v=1790593215&width=400",
@@ -4227,7 +4061,7 @@
 {
 "t": "Klorane Growth Accelerating Shampoo 200ml",
 "u": "https://sohaticare.com/products/klorane-growth-accelerating-shampoo-200ml",
-"p": 7.5,
+"p": 8.5,
 "c": 10.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_14_a4097557-021d-4d4b-9d61-2f9e39001829.png?v=1790593459&width=400",
@@ -4247,7 +4081,7 @@
 {
 "t": "Klorane Growth Accelerating Conditioner 200ml",
 "u": "https://sohaticare.com/products/klorane-growth-accelerating-conditioner-200ml",
-"p": 9.75,
+"p": 11.05,
 "c": 13.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_13_4fac8574-75ad-4564-b296-fa42ac646c5a.png?v=1790593395&width=400",
@@ -4267,8 +4101,8 @@
 {
 "t": "Klorane Quinine Intense Growth Accelerator Serum with Adenosine 100ml",
 "u": "https://sohaticare.com/products/klorane-quinine-intense-growth-accelerator-serum-with-adenosine-100ml",
-"p": 20.99,
-"c": 27.99,
+"p": 21.0,
+"c": 28.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_12_f9a5ffbb-d0ac-46dd-a235-c2e669c2084d.png?v=1790593300&width=400",
 "type": "Hair Serum",
@@ -4698,7 +4532,7 @@
 {
 "t": "Ducray Kelual DS Intensive Anti-Dandruff Treatment Shampoo 100ml",
 "u": "https://sohaticare.com/products/ducray-kelual-ds-intensive-anti-dandruff-treatment-shampoo-100ml",
-"p": 15.75,
+"p": 17.85,
 "c": 21.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_17_d9df861e-7790-4ade-9818-695a1eeb6e68.png?v=1790596323&width=400",
@@ -4876,7 +4710,7 @@
 {
 "t": "Ducray Ictyane Moisturizing Lip Balm for dry to damaged lips 4g",
 "u": "https://sohaticare.com/products/ducray-ictyane-moisturizing-lip-balm-for-dry-to-damaged-lips-4g",
-"p": 8.25,
+"p": 9.35,
 "c": 11.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/d1_80811cd1-eb65-4b3d-98e2-da1ec4cfeab6.png?v=1778491060&width=400",
@@ -4890,7 +4724,7 @@
 {
 "t": "Ducray Melascreen Tinted protective anti-stain fluid SPF50+ 30ml",
 "u": "https://sohaticare.com/products/ducray-melascreen-tinted-protective-anti-stain-fluid-spf50-30ml",
-"p": 20.99,
+"p": 23.79,
 "c": 27.99,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/t1_8d833fe1-a953-45de-8aef-16937516b345.png?v=1781164629&width=400",
@@ -4904,7 +4738,7 @@
 {
 "t": "Ducray Melascreen Fluid SPF 50+ 40ml",
 "u": "https://sohaticare.com/products/melascreen-light-cream-spf50-uva",
-"p": 20.25,
+"p": 22.95,
 "c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NewProject_1_3dc768b7-1927-485e-bb6c-9b9a0be4e71e.png?v=1700511676&width=400",
@@ -4924,7 +4758,7 @@
 {
 "t": "A-Derma Exomega Emollient sunscreen SPF50+, for dry to atopic skin, 150ml",
 "u": "https://sohaticare.com/products/a-derma-exomega-emollient-sunscreen-spf50-for-dry-to-atopic-skin-150ml",
-"p": 19.5,
+"p": 22.1,
 "c": 26.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/a1_151e724b-f768-4f12-a68a-fec54e8a07c4.png?v=1781261638&width=400",
@@ -4938,7 +4772,7 @@
 {
 "t": "Avène High Protection Compact tinted, Sand, SPF 50 10g",
 "u": "https://sohaticare.com/products/avene-high-protection-compact-tinted-sand-spf-50-10g",
-"p": 27.0,
+"p": 30.6,
 "c": 36.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/a1_57e40bc4-498c-49e5-9008-4c90ef930fc5.png?v=1778489857&width=400",
@@ -5124,8 +4958,8 @@
 {
 "t": "Dispenser ETP Leopard Collector 30 Patch",
 "u": "https://sohaticare.com/products/dispenser-etp-leopard-collector-30-patch",
-"p": 133.2,
-"c": 222.0,
+"p": 222.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/SACHETLEOPARD_3_1.png?v=1788511641&width=400",
 "type": "Eye Patch",
@@ -5138,8 +4972,8 @@
 {
 "t": "Sachet ETP Leopard 1 Patch",
 "u": "https://sohaticare.com/products/sachet-etp-leopard-1-patch",
-"p": 4.66,
-"c": 7.77,
+"p": 7.77,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/talika-eye-therapy-patch-limited-edition-leopard-1x2-eye-patches.png?v=1788511470&width=400",
 "type": "Eye Patch",
@@ -5410,8 +5244,8 @@
 {
 "t": "Neutrogena Collagen Bank Day Cream SPF 50ml",
 "u": "https://sohaticare.com/products/neutrogena-collagen-bank-day-cream-spf-50ml",
-"p": 21.03,
-"c": 35.05,
+"p": 35.05,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3574661840505.jpg?v=1782718725&width=400",
 "type": "Day Cream",
@@ -5817,8 +5651,8 @@
 {
 "t": "Neutrogena Collagen Night Cream 50 ml",
 "u": "https://sohaticare.com/products/neutrogena-collagen-night-cream-50-ml",
-"p": 21.03,
-"c": 35.05,
+"p": 35.05,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3574661840352_1.jpg?v=1782718401&width=400",
 "type": "Night Cream",
@@ -6606,8 +6440,8 @@
 {
 "t": "SkinCeuticals A.G.E Interrupter Ultra Skin Lifting & Tightening Serum 30ml",
 "u": "https://sohaticare.com/products/skinceuticals-a-g-e-interrupter-ultra-skin-lifting-tightening-serum-30ml",
-"p": 123.94,
-"c": 154.92,
+"p": 154.92,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3337875917919_1.png?v=1785237853&width=400",
 "type": "Serum",
@@ -6714,7 +6548,7 @@
 {
 "t": "Avène Xeracalm AD Lipid-Replenishing Cleansing Oil for dry skin 1L",
 "u": "https://sohaticare.com/products/avene-xeracalm-ad-lipid-replenishing-cleansing-oil-for-dry-skin-1l",
-"p": 31.5,
+"p": 35.7,
 "c": 42.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/avene-xeracalm-a-d-lipid-replenishing-cleansing-oil-750ml_1_1.jpg?v=1775894012&width=400",
@@ -6739,8 +6573,8 @@
 {
 "t": "No Rinse Cleansing Water 500ML",
 "u": "https://sohaticare.com/products/no-rinse-cleansing-water-500ml",
-"p": 9.32,
-"c": 15.54,
+"p": 15.54,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Mustela-No-Rinse-Cleansing-Water-FamiliaList-37262305558764_1024x1024_1c8a29b6-b01f-4733-a070-a9e7d7207d92.webp?v=1784711161&width=400",
 "type": "cleanser",
@@ -6924,8 +6758,8 @@
 {
 "t": "Neutrogena Ultra Sheer Invisible Fluid Sunscreen SPF 50+ Face 50ml, for Face Oil Control, With Niacinamide, Lightweight Non-Greasy Hydrating for Normal to Oily Skin, Hypoallergenic Sunscreen",
 "u": "https://sohaticare.com/products/neutrogena-ultra-sheer-oil-control-sp50-fluid-50-ml",
-"p": 13.2,
-"c": 22.0,
+"p": 22.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/8a519551-c9cf-4588-9969-f4da7a747815-1000x1000-FIUkR3awV10MYjl8i7mWXWdGYbVWfwJCUWHIGuR0.webp?v=1784201826&width=400",
 "type": "Sunscreen",
@@ -7409,7 +7243,7 @@
 {
 "t": "Ducray Kelual DS Anti-dandruff cleansing gel 200ml",
 "u": "https://sohaticare.com/products/ducray-kelual-ds-anti-dandruff-cleansing-gel-200ml",
-"p": 12.74,
+"p": 14.44,
 "c": 16.99,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_9_b8ed4a34-4e40-43c6-adcf-076ad800d569.png?v=1784288564&width=400",
@@ -7425,7 +7259,7 @@
 {
 "t": "Avène Hydrance SPF 30 Moisturizing Cream,40ml",
 "u": "https://sohaticare.com/products/avene-hydrance-spf-30-moisturizing-cream-40ml",
-"p": 21.75,
+"p": 24.65,
 "c": 29.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_8_68e1d3c2-2c3a-42cd-8f45-763aabe020f5.png?v=1784288445&width=400",
@@ -7440,7 +7274,7 @@
 {
 "t": "Avène Ultra fluid Eclat Radiance SPF50+ Sunscreen 50ml  | Ultra Light Hydrating Micropigments Tinted Sunscreen",
 "u": "https://sohaticare.com/products/avene-ultra-fluid-eclat-radiance-spf50-sunscreen-50ml-ultra-light-hydrating-micropigments-tinted-sunscreen",
-"p": 24.75,
+"p": 28.05,
 "c": 33.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_7_ae5b9fdd-eb3a-494e-bf93-5e3a77dbac56.png?v=1784288193&width=400",
@@ -7455,8 +7289,8 @@
 {
 "t": "Anti dandruff shampoo 250ML",
 "u": "https://sohaticare.com/products/antidandruff-shamp-250ml",
-"p": 11.66,
-"c": 19.43,
+"p": 19.43,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/antidandruff.png?v=1742295093&width=400",
 "type": "Shampoo",
@@ -7632,7 +7466,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Vitamin-C-Booster-Shot-30ml-ARENCIA.webp?v=1784107101&width=400",
 "type": "Vitamin C",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Centella Hyalu-Cica Water-Fit Sun Serum 15ML",
@@ -8392,7 +8226,7 @@
 "medi_game",
 "os_june26_2"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Anua heartleaf pore control cleansing oil",
@@ -8603,7 +8437,7 @@
 {
 "t": "Avène mineral fluid SPF50+ Sunscreen 40ml | Ultra Light 100% Mineral Filter for Intolerant Skin - Matte Finish",
 "u": "https://sohaticare.com/products/avene-mineral-fluid-spf50-sunscreen-40ml-ultra-light-100-mineral-filter-for-intolerant-skin-matte-finish",
-"p": 22.5,
+"p": 25.5,
 "c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_7_d5d2dbe5-ca1e-41c0-946c-03e7230cfb3d.png?v=1772703686&width=400",
@@ -9263,7 +9097,7 @@
 {
 "t": "Aquaporin Active Day for Dry Skin 50ml",
 "u": "https://sohaticare.com/products/eucerin-aquaporin-active-cr-dry-sens-riche",
-"p": 25.56,
+"p": 28.97,
 "c": 34.08,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Aquaporin_Day.png?v=1719491285&width=400",
@@ -9283,8 +9117,8 @@
 {
 "t": "Gamarde Moisturizing Serum 30ml",
 "u": "https://sohaticare.com/products/gamarde-moisturizing-serum-30ml",
-"p": 20.83,
-"c": 29.75,
+"p": 29.75,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/elixir_grande_f4c958df-3650-4461-a643-842b9cb60e95.webp?v=1782204751&width=400",
 "type": "Serum",
@@ -9297,8 +9131,8 @@
 {
 "t": "Gamarde Tonifying Shampoo (Menthe Poivree) Greasy Hair 500ml",
 "u": "https://sohaticare.com/products/gamarde-tonifying-shampoo-menthe-poivree-greasy-hair-500ml",
-"p": 13.21,
-"c": 18.87,
+"p": 18.87,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/gamarde-shampoing-tonifiant-bio-menthe-poivree-cheveux-gras-500ml.jpg?v=1782205487&width=400",
 "type": "Shampoo",
@@ -9311,8 +9145,8 @@
 {
 "t": "Gamarde Purifying Shampoo (Bois De Cade) Dandruff 500ml",
 "u": "https://sohaticare.com/products/gamarde-purifying-shampoo-bois-de-cade-dandruff-500ml",
-"p": 13.21,
-"c": 18.87,
+"p": 18.87,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/gamardepurifiant.webp?v=1782205575&width=400",
 "type": "Shampoo",
@@ -9325,8 +9159,8 @@
 {
 "t": "Gamarde Brightening Shampoo (Aloe Vera) Dull Hair 500ml",
 "u": "https://sohaticare.com/products/gamarde-brightening-shampoo-aloe-vera-dull-hair-500ml",
-"p": 13.21,
-"c": 18.87,
+"p": 18.87,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/gamardeeclat.webp?v=1782205720&width=400",
 "type": "Shampoo",
@@ -9339,8 +9173,8 @@
 {
 "t": "Gamarde Nourrishing Shampoo (Miel D'accacia) Dy or Damaged Hair 500ml",
 "u": "https://sohaticare.com/products/gamarde-nourrishing-shampoo-miel-daccacia-dy-or-damaged-hair-500ml",
-"p": 13.21,
-"c": 18.87,
+"p": 18.87,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/168802.webp?v=1782205769&width=400",
 "type": "Shampoo",
@@ -9353,8 +9187,8 @@
 {
 "t": "Gamarde Vitality Shampoo (Orange) Normal Hair 500ml",
 "u": "https://sohaticare.com/products/gamarde-vitality-shampoo-orange-normal-hair-500ml",
-"p": 13.21,
-"c": 18.87,
+"p": 18.87,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/102262.webp?v=1782205832&width=400",
 "type": "Shampoo",
@@ -9367,8 +9201,8 @@
 {
 "t": "Gamarde Moisturizing Hand 40ml",
 "u": "https://sohaticare.com/products/gamarde-moisturizing-hand-40ml",
-"p": 3.42,
-"c": 4.88,
+"p": 4.88,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/61BNqb4et6L.jpg?v=1782205876&width=400",
 "type": "Hand Cream",
@@ -9381,8 +9215,8 @@
 {
 "t": "Gamarde Balancing Anti-Spots care - Stop Imperfections roll on\t10ml",
 "u": "https://sohaticare.com/products/gamarde-balancing-anti-spots-care-stop-imperfections-roll-on-10ml",
-"p": 9.72,
-"c": 13.88,
+"p": 13.88,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/80291.webp?v=1782205925&width=400",
 "type": "Roll-On",
@@ -9395,8 +9229,8 @@
 {
 "t": "Gamarde Face Foaming Cleanser 160ml",
 "u": "https://sohaticare.com/products/gamarde-face-foaming-cleanser-160ml",
-"p": 11.5,
-"c": 16.43,
+"p": 16.43,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/gamardenettoyant.webp?v=1782205977&width=400",
 "type": "Face Cleanser",
@@ -9409,8 +9243,8 @@
 {
 "t": "Gamarde Balancing Fluid 40ml",
 "u": "https://sohaticare.com/products/gamarde-balancing-fluid-40ml",
-"p": 10.8,
-"c": 15.43,
+"p": 15.43,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/67771.webp?v=1782206049&width=400",
 "type": "Fluid",
@@ -9423,8 +9257,8 @@
 {
 "t": "Gamarde Thermal Water Spray \t100ml",
 "u": "https://sohaticare.com/products/gamarde-thermal-water-spray-100ml",
-"p": 6.61,
-"c": 9.44,
+"p": 9.44,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/eauthermalgamarde_grande_d54b0b0c-85e0-48a1-a923-5fb83cbf5d9e.webp?v=1782206158&width=400",
 "type": "Face Spray",
@@ -9437,8 +9271,8 @@
 {
 "t": "Gamarde Thermal Water Spray \t250ml",
 "u": "https://sohaticare.com/products/gamarde-thermal-water-spray-250ml",
-"p": 9.4,
-"c": 13.43,
+"p": 13.43,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/EAU-DE-GAMARDE-250ML-BD.jpg?v=1782206241&width=400",
 "type": "Face Spray",
@@ -9451,8 +9285,8 @@
 {
 "t": "Gamarde Protective Shower Gel 200ml",
 "u": "https://sohaticare.com/products/gamarde-protective-shower-gel-200ml",
-"p": 13.13,
-"c": 18.76,
+"p": 18.76,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/gamardeprotectshowergel_grande_529a4805-8d2a-4846-ab13-df209832a213.webp?v=1782206318&width=400",
 "type": "Shower Gel",
@@ -9465,8 +9299,8 @@
 {
 "t": "Gamarde Soft Shampoo For Daily Use  200ml",
 "u": "https://sohaticare.com/products/gamarde-soft-shampoo-for-daily-use-200ml",
-"p": 13.13,
-"c": 18.76,
+"p": 18.76,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/gamardesoft_grande_c560ae82-1946-4e76-8f6a-20ed5a4f239e.webp?v=1782206374&width=400",
 "type": "Shampoo",
@@ -9479,8 +9313,8 @@
 {
 "t": "Gamarde Lip Stick  3,8g",
 "u": "https://sohaticare.com/products/gamarde-lip-stick-3-8g",
-"p": 5.91,
-"c": 8.44,
+"p": 8.44,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/download_00cdd9a9-c938-4300-9093-c79f60871f8a.webp?v=1782206427&width=400",
 "type": "Lipstick",
@@ -9493,8 +9327,8 @@
 {
 "t": "Gamarde Lip Balm 10ml",
 "u": "https://sohaticare.com/products/gamarde-lip-balm-10ml",
-"p": 8.32,
-"c": 11.88,
+"p": 11.88,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/80300.webp?v=1782206479&width=400",
 "type": "Lip Balm",
@@ -9508,8 +9342,8 @@
 {
 "t": "Gamarde Baby Nourishing Face & Body - Soin Nourissant\t100ml",
 "u": "https://sohaticare.com/products/gamarde-baby-nourishing-face-body-soin-nourissant-100ml",
-"p": 3.88,
-"c": 5.55,
+"p": 5.55,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/SOINNOURRISSANT-G649.jpg?v=1781867730&width=400",
 "type": "Cream",
@@ -9522,8 +9356,8 @@
 {
 "t": "Gamarde Baby Diaper Cream - Crème Change 100ml",
 "u": "https://sohaticare.com/products/gamarde-baby-diaper-cream-creme-change-100ml",
-"p": 11.5,
-"c": 16.43,
+"p": 16.43,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/CREMECHANGE-G647.jpg?v=1781867636&width=400",
 "type": "Changing Cream",
@@ -9536,8 +9370,8 @@
 {
 "t": "Gamarde Baby Body & Hair Cls Gel - Gel Lavant Corps et Cheveux 400ml",
 "u": "https://sohaticare.com/products/gamarde-baby-body-hair-cls-gel-gel-lavant-corps-et-cheveux-400ml",
-"p": 23.0,
-"c": 32.86,
+"p": 32.86,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/GELLAVANT-G644.jpg?v=1781867590&width=400",
 "type": "Shower Gel",
@@ -9550,8 +9384,8 @@
 {
 "t": "Gamarde Roll on Deo Floral Bouquet  50ml",
 "u": "https://sohaticare.com/products/gamarde-roll-on-deo-floral-bouquet-50ml",
-"p": 10.8,
-"c": 15.43,
+"p": 15.43,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/gamardebouquet.webp?v=1782206590&width=400",
 "type": "Roll-On",
@@ -9564,8 +9398,8 @@
 {
 "t": "Gamarde Roll on Deo Green Tea Fragrance - Fraicheur \t50ml",
 "u": "https://sohaticare.com/products/gamarde-roll-on-deo-green-tea-fragrance-fraicheur-50ml",
-"p": 10.8,
-"c": 15.43,
+"p": 15.43,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/gamardethe.webp?v=1782206655&width=400",
 "type": "Roll-On",
@@ -9578,8 +9412,8 @@
 {
 "t": "Gamarde Rich Cream 40ml",
 "u": "https://sohaticare.com/products/gamarde-rich-cream-40ml",
-"p": 12.36,
-"c": 17.65,
+"p": 17.65,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/77133.webp?v=1782206711&width=400",
 "type": "Face Cream",
@@ -9592,8 +9426,8 @@
 {
 "t": "Gamarde Light Fluid 40ml",
 "u": "https://sohaticare.com/products/gamarde-light-fluid-40ml",
-"p": 11.58,
-"c": 16.54,
+"p": 16.54,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/gamarde-024944g0_01.webp?v=1782206872&width=400",
 "type": "Fluid",
@@ -9606,8 +9440,8 @@
 {
 "t": "Gamarde Intimate Hygiene Gel \t200ml",
 "u": "https://sohaticare.com/products/gamarde-intimate-hygiene-gel-200ml",
-"p": 11.11,
-"c": 15.87,
+"p": 15.87,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/gamardegel_grande_e250c808-52bf-48ce-8b47-1552de805683.webp?v=1782206922&width=400",
 "type": "Gel",
@@ -9620,8 +9454,8 @@
 {
 "t": "Gamarde Repairing Cream \t100ml",
 "u": "https://sohaticare.com/products/gamarde-repairing-cream-100ml",
-"p": 12.51,
-"c": 17.87,
+"p": 17.87,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/gamardecremerepa_grande_8009fd46-f91a-4e84-b952-1caa76288e47.webp?v=1782206984&width=400",
 "type": "Body Cream",
@@ -9634,8 +9468,8 @@
 {
 "t": "Gamarde Beauté Pailletée Golden Glittering Body Lotion 90ml",
 "u": "https://sohaticare.com/products/gamarde-beaute-pailletee-golden-glittering-body-lotion-90ml",
-"p": 23.0,
-"c": 32.86,
+"p": 32.86,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/gamarde-025011g0_01.webp?v=1782207057&width=400",
 "type": "Body Lotion",
@@ -9648,8 +9482,8 @@
 {
 "t": "Gamarde Stimulating Lotion (Lavande-Myrtille-Cassis) Revivifying Lotion\t6*5ml",
 "u": "https://sohaticare.com/products/gamarde-stimulating-lotion-lavande-myrtille-cassis-revivifying-lotion-6-5ml",
-"p": 12.51,
-"c": 17.87,
+"p": 17.87,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/gamardelotionstimulante.webp?v=1782207135&width=400",
 "type": "Hair Lotion",
@@ -9892,7 +9726,7 @@
 {
 "t": "Dermopure Clinical Purifying Toner 200ML",
 "u": "https://sohaticare.com/products/dermopure-clinical-purifying-toner-200ml",
-"p": 14.74,
+"p": 16.7,
 "c": 19.65,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/940cf8aab1134f29b68d9aefbdfe53ad-screen.webp?v=1781863449&width=400",
@@ -10330,7 +10164,7 @@
 {
 "t": "Avène Ultra Fluid Tinted Perfector SPF 50+ Sunscreen 50ml | Ultra Light Tinted Sunscreen for Sensitive Skin - no white cast",
 "u": "https://sohaticare.com/products/avene-ultra-fluid-tinted-perfector-spf-50-sunscreen-50ml-ultra-light-tinted-sunscreen-for-sensitive-skin-no-white-cast",
-"p": 22.5,
+"p": 25.5,
 "c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_6_108dcb95-2eea-4535-94f1-28dba61d29a4.png?v=1772703590&width=400",
@@ -10347,7 +10181,7 @@
 {
 "t": "Avène Ultra Glow Serum SPF50+ | Activates Glow 30ml",
 "u": "https://sohaticare.com/products/avene-ultra-glow-serum-spf50-activates-glow-30ml",
-"p": 39.0,
+"p": 44.2,
 "c": 52.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/v1_49fe693b-a213-4e2f-9244-ad60caf27390.png?v=1778490435&width=400",
@@ -10404,7 +10238,7 @@
 {
 "t": "Hyaluron Activ B3 Renewal Firming Aqua Cream-in-gel 50ml",
 "u": "https://sohaticare.com/products/hyaluron-activ-b3-aqua-cream-in-gel",
-"p": 39.75,
+"p": 45.05,
 "c": 53.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_b1b83a44-e8c5-4280-ab7c-748dd81d4d6e.png?v=1782715682&width=400",
@@ -10564,8 +10398,8 @@
 {
 "t": "MartiDerm Black Diamond Sublime Expert Eye Contour, 15ml",
 "u": "https://sohaticare.com/products/martiderm-black-diamond-sublime-expert-eye-contour-15ml",
-"p": 54.0,
-"c": 77.14,
+"p": 77.14,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/marti.webp?v=1780296838&width=400",
 "type": "Eye Contour",
@@ -10575,7 +10409,7 @@
 {
 "t": "Klorane Anti-dandruff Treatment and Rebalancing Shampoo 400ml",
 "u": "https://sohaticare.com/products/klorane-anti-dandruff-treatment-and-rebalancing-shampoo-400ml",
-"p": 12.76,
+"p": 14.46,
 "c": 17.01,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/k1.png?v=1778491257&width=400",
@@ -10599,7 +10433,7 @@
 "rush_collection",
 "samoa_eid26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Samoa Color Rush Electric Blue",
@@ -10617,7 +10451,7 @@
 {
 "t": "Eucerin Sun Hydro Protect Ultra Light Fluid SPF 50+",
 "u": "https://sohaticare.com/products/eucerin-hydro-protect-ultra-light-fluid-spf-50",
-"p": 22.47,
+"p": 25.47,
 "c": 29.97,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Sun_Hydro_protect.jpg?v=1719490254&width=400",
@@ -10821,7 +10655,7 @@
 {
 "t": "Avène Hyaluron Activ Procedure Retinal Lifting Cream - 0.1% Retinal",
 "u": "https://sohaticare.com/products/avene-hyaluron-activ-procedure-retinal-lifting-cream-0-1-retinal",
-"p": 49.5,
+"p": 56.1,
 "c": 66.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/h1.png?v=1779099357&width=400",
@@ -11448,8 +11282,8 @@
 {
 "t": "SkinCeuticals Simply Clean Gel Cleanser for All Skin Types 195ml",
 "u": "https://sohaticare.com/products/skinceuticals-simply-clean-gel-cleanser-for-all-skin-types-195ml",
-"p": 48.94,
-"c": 61.17,
+"p": 61.17,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/s1_69d2eccc-63d2-4107-a674-33644fa791fb.png?v=1777881481&width=400",
 "type": "Gel Wash",
@@ -11544,8 +11378,8 @@
 {
 "t": "Neutrogena Ultra Sheer Invisible Body Lotion Sunscreen SPF50",
 "u": "https://sohaticare.com/products/neutrogena-ultra-sheer-body-sunscreen-spf50",
-"p": 15.0,
-"c": 25.0,
+"p": 25.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_AE_3574661875482_Sheer_Lotion_Sunscreen_SPF50_200ml_000.png?v=1775223020&width=400",
 "type": "Sunscreen",
@@ -11561,8 +11395,8 @@
 {
 "t": "Neutrogena Ultra Sheer Invisible Body Lotion Sunscreen SPF30",
 "u": "https://sohaticare.com/products/neutrogena-ultra-sheer-body-sunscreen-spf30",
-"p": 15.0,
-"c": 25.0,
+"p": 25.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_AE_3574661875408_90821200_666201_Sheer_Lotion_Snscrn_SPF30_200ml_000.png?v=1775222725&width=400",
 "type": "Sunscreen",
@@ -11578,8 +11412,8 @@
 {
 "t": "Neutrogena Ultra Sheer Invisible Cream Sunscreen SPF50",
 "u": "https://sohaticare.com/products/neutrogena-ultrasheer-hydration-cream-spf50",
-"p": 13.2,
-"c": 22.0,
+"p": 22.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_AE_3574661875125_90818500_601303_Invisible_Cream_Sunscreen_SPF50_50ml_010.png?v=1775221885&width=400",
 "type": "Sunscreen Cream",
@@ -11595,8 +11429,8 @@
 {
 "t": "Neutrogena Ultra Sheer Invisible Fluid Sunscreen SPF50",
 "u": "https://sohaticare.com/products/neutrogena-ultrasheer-hydration-fluid-spf50",
-"p": 13.2,
-"c": 22.0,
+"p": 22.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_AE_3574661875156_90818800_601103_Invis_Sunscreen_Hydr_SPF50_50ml_OBWB.png?v=1775221052&width=400",
 "type": "Sunscreen Fluid",
@@ -11612,8 +11446,8 @@
 {
 "t": "Neutrogena Ultrasheer Age Shield Fluid Sunscreen SPF 50",
 "u": "https://sohaticare.com/products/neutrogena-ultrasheer-age-shield-fluid-sunscreen-spf-50",
-"p": 15.0,
-"c": 25.0,
+"p": 25.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_AE_3574661874876__Invisible_Fluid_Sunscreen_AS_SPF50_50ml_010.png?v=1775220125&width=400",
 "type": "Sunscreen Fluid",
@@ -11629,7 +11463,7 @@
 {
 "t": "Avene Ultra Fluid Invisible SPF50 50ml",
 "u": "https://sohaticare.com/products/avene-ultra-fluid-invisible-spf50-50ml",
-"p": 22.49,
+"p": 25.49,
 "c": 29.99,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3282770392654.webp?v=1762956581&width=400",
@@ -11649,7 +11483,7 @@
 {
 "t": "Avène Ultra Serum SPF 50+ Sunscreen 30ML | Ultra Light Hydrating Hyaluronic Acid Serum",
 "u": "https://sohaticare.com/products/avene-ultra-serum-spf-50-sunscreen-30ml-ultra-light-hydrating-hyaluronic-acid-serum",
-"p": 39.0,
+"p": 44.2,
 "c": 52.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Aveneultraserum.png?v=1772703646&width=400",
@@ -11669,7 +11503,7 @@
 {
 "t": "Avène Body 24-hour effective deodorant, 50ml",
 "u": "https://sohaticare.com/products/avene-body-24-hour-effective-deodorant-50ml",
-"p": 12.76,
+"p": 14.46,
 "c": 17.01,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_12.png?v=1775728798&width=400",
@@ -11689,7 +11523,7 @@
 {
 "t": "Avène Hyaluron Activ Firming Serum l 10% Hexapeptide Solution 18ml l Anti-Aging Lifting Serum for Wrinkles & Firmness",
 "u": "https://sohaticare.com/products/avene-hyaluron-activ-firming-serum-l-10-hexapeptide-solution-18ml-l-anti-aging-lifting-serum-for-wrinkles-firmness",
-"p": 71.25,
+"p": 80.75,
 "c": 95.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/v1.webp?v=1779094878&width=400",
@@ -11709,8 +11543,8 @@
 {
 "t": "Avène Hyaluron Activ Micro-Lift Eye & Lip Cream l 0.05% Retinal 3x more active than retinol 15ml",
 "u": "https://sohaticare.com/products/avene-hyaluron-activ-micro-lift-eye-lip-cream-l-0-05-retinal-3x-more-active-than-retinol",
-"p": 53.99,
-"c": 71.99,
+"p": 61.2,
+"c": 72.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/7_1200x_43171d9f-9ed9-47fb-9aeb-412c4b6f8dbe.webp?v=1777281374&width=400",
 "type": "Eye & Lip Care",
@@ -11748,7 +11582,7 @@
 {
 "t": "Avène Cleanance Detox Mask 50ml",
 "u": "https://sohaticare.com/products/avene-cleanance-masque-detox-peaux-sensibles-a-imperfections-50ml",
-"p": 16.5,
+"p": 18.7,
 "c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3282770390445_1.webp?v=1760598736&width=400",
@@ -11800,8 +11634,8 @@
 {
 "t": "Babyliss  Super-X Metal Multitrimmer 15 in 1 Special Edition",
 "u": "https://sohaticare.com/products/babyliss-super-x-metal-multitrimmer-15-in-1-special-edition",
-"p": 109.0,
-"c": 161.0,
+"p": 161.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/r1.webp?v=1777018136&width=400",
 "type": "Electric Shaver",
@@ -11809,7 +11643,7 @@
 "babyliss_father_june26",
 "mencorner"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Toothbrush Replacement Heads White",
@@ -12045,7 +11879,7 @@
 "exclude_flash26",
 "glassskin-collection"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L’Oréal Paris Infaillible 24H Power Glow Loose Powder in Mesh, Pore Blurring, Radiant Glow, and Hydrating Formula with 2 Shades, 9.5g.",
@@ -12507,8 +12341,8 @@
 {
 "t": "Hair System Anti Hair-Loss Ampoules 28 Ampoules 84ML",
 "u": "https://sohaticare.com/products/hair-system-anti-hair-loss-ampoules-28amp-84ml",
-"p": 67.99,
-"c": 97.13,
+"p": 97.13,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/martiderm-hair-system-3gf-28-anti-hair-loss-ampoules.jpg?v=1775812420&width=400",
 "type": "Hair Treatment",
@@ -12641,7 +12475,7 @@
 {
 "t": "A-Derma Exomega Control Emollient anti-scratch soothing & cleansing oil for eczema-prone skin 1L",
 "u": "https://sohaticare.com/products/a-derma-exomega-control-emollient-anti-scratch-soothing-cleansing-oil-for-eczema-prone-skin-1l",
-"p": 28.5,
+"p": 32.3,
 "c": 38.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_11_72774b2b-0558-4632-b244-c94cb30263ee.png?v=1775728658&width=400",
@@ -13523,8 +13357,8 @@
 {
 "t": "Lip Care - Shimmery Cherry",
 "u": "https://sohaticare.com/products/lip-care-shimmery-cherry",
-"p": 2.03,
-"c": 2.9,
+"p": 2.9,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/lip-care---shimmery-cherrybeeslinesohati-care-14524005_abb0c988-ab84-424e-99d4-8f0c79df5f1f.png?v=1581596847&width=400",
 "type": "Lip Stick Balm",
@@ -13604,7 +13438,7 @@
 "tags": [
 "facefacts_25%_apr26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Firming Collagen Eye Mask x 4 pairs",
@@ -13755,7 +13589,7 @@
 {
 "t": "Avène Hydrance UV Light SPF 30 Emulsion 40ml",
 "u": "https://sohaticare.com/products/new-hydrance-optimal-uv-light-spf30-40ml",
-"p": 22.5,
+"p": 25.5,
 "c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/Hydrance_UV_light.jpg?v=1600425706&width=400",
@@ -14443,8 +14277,8 @@
 {
 "t": "C325E Babyliss Curling Iron",
 "u": "https://sohaticare.com/products/c325e-babyliss-curling-iron",
-"p": 39.0,
-"c": 56.0,
+"p": 56.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/b5.webp?v=1773847641&width=400",
 "type": "Hair Curler",
@@ -14728,15 +14562,15 @@
 {
 "t": "Babyliss AS136E Air Style 1000",
 "u": "https://sohaticare.com/products/babyliss-as136e-air-style-1000",
-"p": 65.0,
-"c": 86.0,
+"p": 86.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/b1_c0d035fc-38a4-47d6-8b92-bcee4813f0e9.webp?v=1773133039&width=400",
 "type": "Hair Dryer",
 "tags": [
 "restock_june26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Garnier Ultra Doux Grape Moisture Leave in 200 ml",
@@ -14829,7 +14663,7 @@
 {
 "t": "Rene Furterer Style fixing gel for hair styling 150ml",
 "u": "https://sohaticare.com/products/rene-furterer-style-fixing-gel-for-hair-styling-150ml",
-"p": 16.5,
+"p": 18.7,
 "c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_9_24a7b15b-bf8c-4a6f-9ade-06348a1a8c35.png?v=1772704165&width=400",
@@ -14845,7 +14679,7 @@
 {
 "t": "Ducray Melascreen SPF50+ Protective Anti-stain Fluid Invisible for pigmented skin, 30ml",
 "u": "https://sohaticare.com/products/ducray-melascreen-tinted-anti-spots-fluid-sunscreen-spf50-30ml-i-reduces-dark-spots-prevents-dark-spots-prevents-photoaging",
-"p": 20.25,
+"p": 22.95,
 "c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_1200x_2b1e8e32-0953-4b5e-abab-b43242eb0e17.webp?v=1780643633&width=400",
@@ -14865,7 +14699,7 @@
 {
 "t": "A-Derma Protect invisible Sunscreen Stick SPF50+ I Body - face - lips 8g",
 "u": "https://sohaticare.com/products/a-derma-protect-invisible-sunscreen-stick-spf50-i-body-face-lips",
-"p": 17.25,
+"p": 19.55,
 "c": 23.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_4_2fd122ca-fd96-49f1-8c54-2875fa3a7210.png?v=1772702667&width=400",
@@ -14884,7 +14718,7 @@
 {
 "t": "Dermopure Clinical Correcting Cleanser 150ML",
 "u": "https://sohaticare.com/products/dermopure-clinical-correcting-cleanser",
-"p": 14.73,
+"p": 16.7,
 "c": 19.65,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/e1.webp?v=1772627581&width=400",
@@ -15601,7 +15435,7 @@
 {
 "t": "Ducray Sabal sebum-regulating treatment shampoo for oily hair 200ml",
 "u": "https://sohaticare.com/products/ducray-sabal-sebum-regulating-treatment-shampoo-for-oily-hair-200ml",
-"p": 11.25,
+"p": 12.75,
 "c": 15.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/7_95560dfe-6e00-407d-b54c-69c2656e1fd7.png?v=1772096363&width=400",
@@ -15621,7 +15455,7 @@
 {
 "t": "Ducray Sabal Argeal daily sebum-absorbing shampoo for oily hair 200ml",
 "u": "https://sohaticare.com/products/ducray-sabal-argeal-daily-sebum-absorbing-shampoo-for-oily-hair-200ml",
-"p": 14.25,
+"p": 16.15,
 "c": 19.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_a124b2f8-2deb-4b55-9f94-c4921179ea44.png?v=1772096299&width=400",
@@ -15937,8 +15771,8 @@
 {
 "t": "Babyliss ST250E Hair Straightener",
 "u": "https://sohaticare.com/products/babyliss-st250e-hair-straightener",
-"p": 63.0,
-"c": 77.0,
+"p": 77.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/st250e-zehlicka-na-vlasy-babyliss.jpg?v=1669370573&width=400",
 "type": "Hair Straightener",
@@ -15952,7 +15786,7 @@
 "BBLISS_CLOSESTOCK_SEP24",
 "ELECTRONICS_ACTIVE25"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Magnesium B6 - 30 Tablets",
@@ -16187,7 +16021,7 @@
 {
 "t": "Rene Furterer Triphasic active grow Growth-activating shampoo 200ml - Accelerates hair growth",
 "u": "https://sohaticare.com/products/rene-furterer-triphasic-active-grow-growth-activating-shampoo-200ml-accelerates-hair-growth",
-"p": 21.75,
+"p": 24.65,
 "c": 29.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/furterer-triphasic-active-grow-shampoo-200-ml.jpg?v=1771409788&width=400",
@@ -16203,7 +16037,7 @@
 {
 "t": "Rene Furterer Triphasic active grow Strengthening anti-breakage mask for damaged hair 200ml - Accelerates hair growth",
 "u": "https://sohaticare.com/products/rene-furterer-triphasic-active-grow-strengthening-anti-breakage-mask-for-damaged-hair-200ml-accelerates-hair-growth",
-"p": 32.25,
+"p": 36.55,
 "c": 43.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/rene-furterer-triphasic-active-grow-masque-fortifiant-anti-casse-200ml.webp?v=1771409748&width=400",
@@ -16219,7 +16053,7 @@
 {
 "t": "A-Derma Biology Hydra-protective dermatological cleansing mousse for sensitive oily to combination skin 150ml",
 "u": "https://sohaticare.com/products/a-derma-biology-hydra-protective-dermatological-cleansing-mousse-for-sensitive-oily-to-combination-skin-150ml",
-"p": 14.25,
+"p": 16.15,
 "c": 19.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3282770154085.webp?v=1771409689&width=400",
@@ -16649,8 +16483,8 @@
 {
 "t": "Talika Eye Therapy Patches Zebra",
 "u": "https://sohaticare.com/products/talika-eye-therapy-patches-zebra",
-"p": 4.66,
-"c": 7.77,
+"p": 7.77,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/sachetfondblanc.jpg?v=1770108507&width=400",
 "type": "Eye Patch",
@@ -16678,7 +16512,7 @@
 {
 "t": "A-Derma Biology AC Mattifying anti-blemish treatment 40ml for anti-blemishes anti-marks",
 "u": "https://sohaticare.com/products/a-derma-biology-ac-mattifying-anti-blemish-treatment-40ml-for-anti-blemishes-anti-marks",
-"p": 18.75,
+"p": 21.25,
 "c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/a-derma-biology-ac-global-anti-blemish-mattifying-care-40ml.webp?v=1770798575&width=400",
@@ -17129,7 +16963,7 @@
 {
 "t": "Rene Furterer Color Glow Thermo-protective Radiance Cream 100ml",
 "u": "https://sohaticare.com/products/rene-furterer-color-glow-thermo-protective-radiance-cream",
-"p": 18.75,
+"p": 21.25,
 "c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/rene-furterer-color-glow-creme-eclat-100ml-boticinal.webp?v=1757406891&width=400",
@@ -18213,7 +18047,7 @@
 "available-korean",
 "os_june26_2"
 ],
-"in": true
+"in": false
 },
 {
 "t": "PDRN Glow Set",
@@ -18272,7 +18106,7 @@
 "os_june26",
 "os_june26_2"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Triple Collagen Serum 55 ML",
@@ -19084,7 +18918,7 @@
 {
 "t": "Matte Waterproof Dipliner Black",
 "u": "https://sohaticare.com/products/matte-waterproof-dipliner-black",
-"p": 10.8,
+"p": 13.5,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/8690604536481_1.jpg?v=1760714661&width=400",
@@ -20366,8 +20200,8 @@
 {
 "t": "Sunscreen Lotion SPF30 200ML",
 "u": "https://sohaticare.com/products/sunscreen-lotion-spf30",
-"p": 2.69,
-"c": 3.84,
+"p": 3.84,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/sunscreen-lotion-spf30beeslinesohati-care-14524421.png?v=1581596838&width=400",
 "type": "Lotion",
@@ -20386,8 +20220,8 @@
 {
 "t": "Kids Sunscreen Lotion SPF50 200ML",
 "u": "https://sohaticare.com/products/kids-sunscreen-lotion-spf50",
-"p": 8.94,
-"c": 12.77,
+"p": 12.77,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/kids-sunscreen-lotion-spf50beeslinesohati-care-14523987_0de59824-9c61-4184-8c08-396e8d2a40e0.png?v=1581596835&width=400",
 "type": "Sunscreen",
@@ -20426,8 +20260,8 @@
 {
 "t": "Qamar Body Butter - 200 g",
 "u": "https://sohaticare.com/products/qamar-butter",
-"p": 16.2,
-"c": 18.0,
+"p": 18.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/body-butter-qamar.webp?v=1768573518&width=400",
 "type": "Body Butter",
@@ -20439,8 +20273,8 @@
 {
 "t": "Qamar Body Oil - 100 ml",
 "u": "https://sohaticare.com/products/qamar-oil",
-"p": 22.5,
-"c": 25.0,
+"p": 25.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/body-oil-qamar.webp?v=1768573318&width=400",
 "type": "Body Oil",
@@ -20452,8 +20286,8 @@
 {
 "t": "Ghazal Body Butter - 200 g",
 "u": "https://sohaticare.com/products/ghazal-butter",
-"p": 16.2,
-"c": 18.0,
+"p": 18.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/BodyButterGhazal.webp?v=1768573056&width=400",
 "type": "Body Butter",
@@ -20465,8 +20299,8 @@
 {
 "t": "Ghazal Body Oil - 100 ml",
 "u": "https://sohaticare.com/products/ghazal-oil",
-"p": 22.5,
-"c": 25.0,
+"p": 25.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/body_oil_ghazal.webp?v=1768572953&width=400",
 "type": "Body Oil",
@@ -20478,8 +20312,8 @@
 {
 "t": "Ghazal Body Scrub - 500 g",
 "u": "https://sohaticare.com/products/ghazal-scrub",
-"p": 22.5,
-"c": 25.0,
+"p": 25.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/GhazalBodyScrub.webp?v=1768572722&width=400",
 "type": "Body Scrub",
@@ -20491,8 +20325,8 @@
 {
 "t": "Qamar Body Scrub - 500 g",
 "u": "https://sohaticare.com/products/qamar-scrub",
-"p": 22.5,
-"c": 25.0,
+"p": 25.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/body-scrub-qamar.webp?v=1768573203&width=400",
 "type": "Body Scrub",
@@ -20504,8 +20338,8 @@
 {
 "t": "Neutrogena | Sérum de Nuit Intense Anti-Âge Retinol Boost+ (flacon de 30 ml avec pipette) – Sérum anti-âge nourrissant au rétinol – Soin du visage pour aider à réduire l'apparence des rides même profondes",
 "u": "https://sohaticare.com/products/ng-rb-serum-intense-nuit-30ml",
-"p": 21.8,
-"c": 36.33,
+"p": 36.33,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/x6.jpg?v=1768486647&width=400",
 "type": "serum",
@@ -20538,8 +20372,8 @@
 {
 "t": "Neutrogena – Gel-Crème Yeux Revitalisant Collagen Bank (pot de 15 g) – Crème yeux anti-cernes pour aider à préserver le collagène – Soin contour des yeux pour réduire visiblement cernes & poches",
 "u": "https://sohaticare.com/products/ng-collag-bank-rev-eyegel-cream-15g",
-"p": 11.99,
-"c": 19.98,
+"p": 19.98,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/k1.jpg?v=1768486204&width=400",
 "type": "Eye Cream",
@@ -20553,8 +20387,8 @@
 {
 "t": "Neutrogena Crème de Nuit Anti-Âge Intense Retinol Boost+ 50 ml",
 "u": "https://sohaticare.com/products/ng-rb-intense-pot-50ml",
-"p": 19.62,
-"c": 32.7,
+"p": 32.7,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/l1.jpg?v=1768485812&width=400",
 "type": "Night Cream",
@@ -20571,8 +20405,8 @@
 {
 "t": "Lipocils Mascara XXL Volume Black 8.5ml L4 NEW",
 "u": "https://sohaticare.com/products/lipocils-mascara-xxl-volume-black-8-5ml-l4-new",
-"p": 21.31,
-"c": 35.52,
+"p": 35.52,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/talikan.png?v=1768225661&width=400",
 "type": "Mascara",
@@ -20587,8 +20421,8 @@
 {
 "t": "PIGMENT CONTROL PATCH MIXED",
 "u": "https://sohaticare.com/products/pigment-control-patch-mixed",
-"p": 7.99,
-"c": 13.32,
+"p": 13.32,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/talika1.jpg?v=1768226315&width=400",
 "type": "Patches",
@@ -20602,8 +20436,8 @@
 {
 "t": "Glowtion 100ML",
 "u": "https://sohaticare.com/products/glowtion-100ml",
-"p": 17.32,
-"c": 28.86,
+"p": 28.86,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/product_in_scene_1f0bbeb8-ffbf-6c10-8da2-0e7096e35e93_0_0.webp?v=1768485160&width=400",
 "type": "lotion",
@@ -20657,8 +20491,8 @@
 {
 "t": "Neutrogena Spot Controlling+ Serum , Boosts Skin Radiance, powerful combination of Salicylic acid - a purifying agent and glycolic acid, 30ml",
 "u": "https://sohaticare.com/products/ng-anti-boutons-serum-30ml",
-"p": 10.33,
-"c": 17.21,
+"p": 17.21,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/d1_ed530578-cb3e-4443-920b-7ad0e39b4894.jpg?v=1768479138&width=400",
 "type": "Serum",
@@ -20672,8 +20506,8 @@
 {
 "t": "Neutrogena, Retinol Boost Eye Cream,  developed with dermatologists to fight visible signs of ageing by improving skin tone and texture and reducing the appearance of fine lines, 15ml",
 "u": "https://sohaticare.com/products/ng-rb-eye-cream-15ml-ne-uk-ie",
-"p": 11.93,
-"c": 19.89,
+"p": 19.89,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/m1.jpg?v=1768478696&width=400",
 "type": "Eye Cream",
@@ -20690,8 +20524,8 @@
 {
 "t": "Neutrogena, Anti Boutons + Facial Wash - Gel Netttoyant, combination of Salicylic acid - a purifying agent and glycolic acid, Clearer Skin In 1 Week, 200ml",
 "u": "https://sohaticare.com/products/ng-anti-boutons-gel-nettoyant-200ml",
-"p": 8.4,
-"c": 14.0,
+"p": 14.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Medium_NTG_EMEA_FR_3574661797663_Spot_Controlling_Wash_200ml_MOBILE.webp?v=1785226427&width=400",
 "type": "Facial Wash",
@@ -20718,8 +20552,8 @@
 {
 "t": "Neutrogena Spot Control+ Liquid Exfoliant, with 7% AHA + Panthenol, 5% Glycolic Acid and 2% Citric Acid, diminish marks and refine skin texture, 125ml",
 "u": "https://sohaticare.com/products/ng-anti-boutons-exfoliant-liquide-125ml",
-"p": 10.33,
-"c": 17.21,
+"p": 17.21,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/a1.jpg?v=1768475654&width=400",
 "type": "Spot Treatment",
@@ -20733,8 +20567,8 @@
 {
 "t": "Neutrogena Spot Control+ Gel Hydrator, with 4% Niacinamide + Panthenol, provides immediate hydration to fortify and protect skin barrier, 50ml",
 "u": "https://sohaticare.com/products/ng-anti-boutons-gel-hydratant-50ml",
-"p": 8.4,
-"c": 14.0,
+"p": 14.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/p1_c4eda70f-ca48-4a4d-ba08-93f457b24b43.jpg?v=1768475382&width=400",
 "type": "Spot Treatment",
@@ -20748,8 +20582,8 @@
 {
 "t": "Neutrogena Retinol Boost Serum, Fights visible signs of ageing and reduces the appearance of wrinkles, dryness, and age spots, 30ml",
 "u": "https://sohaticare.com/products/ng-retinol-boost-serum-30ml",
-"p": 13.54,
-"c": 22.57,
+"p": 22.57,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/r1_816762ad-dec1-4e12-b60c-4c28269f6f4e.jpg?v=1768475109&width=400",
 "type": "Serum",
@@ -20766,8 +20600,8 @@
 {
 "t": "Neutrogena Retinol Boost Night Cream, Fights visible signs of ageing and reduces the appearance of wrinkles, dryness, and age spots, 50ml",
 "u": "https://sohaticare.com/products/ng-rb-cream-sef-50-ml",
-"p": 15.61,
-"c": 26.01,
+"p": 26.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/neutrogena-retinol-boost-creme-50ml.png?v=1775641335&width=400",
 "type": "",
@@ -21903,8 +21737,8 @@
 {
 "t": "Pimple Clear Patch",
 "u": "https://sohaticare.com/products/pimple-clear-patch",
-"p": 11.0,
-"c": 18.34,
+"p": 18.34,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/CP1.jpg?v=1766748936&width=400",
 "type": "Pimple Patch",
@@ -21917,8 +21751,8 @@
 {
 "t": "Gentle exfoliating SA Lotion",
 "u": "https://sohaticare.com/products/gentle-exfoliating-sa-lotion",
-"p": 19.42,
-"c": 32.36,
+"p": 32.36,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/CL1.jpg?v=1766748492&width=400",
 "type": "Lotion",
@@ -21931,8 +21765,8 @@
 {
 "t": "Gentle exfoliating SA cleanser",
 "u": "https://sohaticare.com/products/gentle-exfoliating-sa-cleanser",
-"p": 17.8,
-"c": 29.67,
+"p": 29.67,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Untitled_design_27.png?v=1769160898&width=400",
 "type": "Cleanser",
@@ -21945,8 +21779,8 @@
 {
 "t": "Lift Integral Day Cream Gel",
 "u": "https://sohaticare.com/products/lift-integral-day-cream-gel",
-"p": 46.9,
-"c": 72.15,
+"p": 72.15,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/LIERAC_2024_LIFT_INTEGRAL_GEL-CREME_JOUR.png?v=1767795336&width=400",
 "type": "",
@@ -21962,8 +21796,8 @@
 {
 "t": "Hydragenist Plumping Mask",
 "u": "https://sohaticare.com/products/hydragenist-plumping-mask",
-"p": 19.43,
-"c": 38.85,
+"p": 38.85,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/LC9009711AA-HYDRAGENIST-MASQUE-TUBE-75ml_1.jpg?v=1767795572&width=400",
 "type": "",
@@ -21979,8 +21813,8 @@
 {
 "t": "Cryoactive for Cellulite 150ML",
 "u": "https://sohaticare.com/products/cryoactive-for-cellulite",
-"p": 36.08,
-"c": 55.5,
+"p": 55.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Lierac_2023_Body-Sculpt_Concentre_Cryoactif.jpg?v=1767795511&width=400",
 "type": "",
@@ -22145,7 +21979,7 @@
 "openstock_april26",
 "os_june26_2"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Uriage Age Absolu Eye Balm",
@@ -22753,8 +22587,8 @@
 {
 "t": "Lip Balm CherryBerry",
 "u": "https://sohaticare.com/products/lip-balm-cherryberry",
-"p": 5.4,
-"c": 6.0,
+"p": 6.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/cb1.jpg?v=1765532501&width=400",
 "type": "Lip Balm",
@@ -22767,8 +22601,8 @@
 {
 "t": "Lip Balm BloodyTint",
 "u": "https://sohaticare.com/products/lip-balm-bloodytint",
-"p": 5.4,
-"c": 6.0,
+"p": 6.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/bt2.jpg?v=1765532320&width=400",
 "type": "Lip Balm",
@@ -22781,8 +22615,8 @@
 {
 "t": "Lip Balm ShortCake",
 "u": "https://sohaticare.com/products/lip-balm-shortcake",
-"p": 5.4,
-"c": 6.0,
+"p": 6.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/sc1.jpg?v=1765528666&width=400",
 "type": "Lip Balm",
@@ -22815,8 +22649,8 @@
 {
 "t": "Lip Balm VanillaBee",
 "u": "https://sohaticare.com/products/lip-balm",
-"p": 5.4,
-"c": 6.0,
+"p": 6.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/VanillaBeeLipBalm.jpg?v=1765528388&width=400",
 "type": "Lip Balm",
@@ -22829,8 +22663,8 @@
 {
 "t": "Lip Scrub 70 g",
 "u": "https://sohaticare.com/products/lip-scrub-70-g",
-"p": 13.5,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/bt.jpg?v=1765527460&width=400",
 "type": "Lip Scrub",
@@ -23016,8 +22850,8 @@
 {
 "t": "Musti Coffrets Terracota 2025",
 "u": "https://sohaticare.com/products/musti-coffrets-terracota-2025",
-"p": 9.66,
-"c": 16.1,
+"p": 16.1,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Terracota.png?v=1765290670&width=400",
 "type": "Coffret",
@@ -23048,7 +22882,7 @@
 {
 "t": "Rene Furterer Color Glow Repairing Mask 200ml",
 "u": "https://sohaticare.com/products/rene-furterer-color-glow-repairing-mask",
-"p": 29.26,
+"p": 33.16,
 "c": 39.01,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/rene-furterer-masque-eclat-reparateur-color-glow-200-ml-920582.webp?v=1757406897&width=400",
@@ -23063,7 +22897,7 @@
 "NOV25DISCOUNTS_RF",
 "PF_Sale_25"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Body Butter 100 g",
@@ -23240,7 +23074,7 @@
 "tags": [
 "samoa_eid26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Age Lift Peel Crème Nuit Peau Neuve 40ml + Age Lift Crème Jour Lissante SPF30 40ml + Gift Crème Lavante 200ml",
@@ -25251,7 +25085,7 @@
 {
 "t": "Klorane Anti-dandruff Treatment and Rebalancing Shampoo 200ml",
 "u": "https://sohaticare.com/products/klorane-anti-dandruff-treatment-and-rebalancing-shampoo-200ml",
-"p": 7.5,
+"p": 8.5,
 "c": 10.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Untitleddesign_3.webp?v=1762956718&width=400",
@@ -25717,7 +25551,7 @@
 "near_expiry26_6_10",
 "slowor_nearexpiry25"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Shower Gel Vanilla Berries 650ML X2 15%",
@@ -27979,8 +27813,8 @@
 {
 "t": "DUO X2 Deo Whitening Roll-On - Arabian Oud",
 "u": "https://sohaticare.com/products/duo-x2-deo-whitening-roll-on-arabian-oud",
-"p": 6.41,
-"c": 9.16,
+"p": 9.16,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/oud.jpg?v=1607373090&width=400",
 "type": "Deodorant",
@@ -28507,8 +28341,8 @@
 {
 "t": "Black Diamond Ultimate Antiox Serum 30ml",
 "u": "https://sohaticare.com/products/black-diamond-ultimate-antiox-serum-30ml",
-"p": 69.31,
-"c": 99.01,
+"p": 99.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/PACKAGINGSERUMULTIMATEANTIOX30ml.webp?v=1759735757&width=400",
 "type": "Serum",
@@ -28524,8 +28358,8 @@
 {
 "t": "Black Diamond Advanced Renew Serum 30ml",
 "u": "https://sohaticare.com/products/black-diamond-advanced-renew-serum-30ml",
-"p": 69.31,
-"c": 99.01,
+"p": 99.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/martiderm-black-diamond-advanced-renew-serum-30ml.webp?v=1759735682&width=400",
 "type": "Serum",
@@ -28541,8 +28375,8 @@
 {
 "t": "Black Diamond Absolute Lift Serum 30ml",
 "u": "https://sohaticare.com/products/black-diamond-absolute-lift-serum-30ml",
-"p": 69.31,
-"c": 99.01,
+"p": 99.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/PACKAGINGSERUMABSOLUTELIFT30ml.webp?v=1759735609&width=400",
 "type": "",
@@ -28558,8 +28392,8 @@
 {
 "t": "Platinum Neck-Line Correct Serum 50ml",
 "u": "https://sohaticare.com/products/platinum-neck-line-correct-serum-50ml",
-"p": 48.33,
-"c": 69.04,
+"p": 69.04,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/MartidermWeb20210569copy_1.jpg?v=1759735515&width=400",
 "type": "",
@@ -30574,7 +30408,7 @@
 {
 "t": "Klorane Organic Nettle Dry Shampoo 150ml",
 "u": "https://sohaticare.com/products/klorane-organic-nettle-dry-shampoo",
-"p": 13.5,
+"p": 15.3,
 "c": 18.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/04579-01.webp?v=1758022503&width=400",
@@ -30592,7 +30426,7 @@
 {
 "t": "Klorane Organic Nettle Shampoo",
 "u": "https://sohaticare.com/products/klorane-organic-nettle-shampoo",
-"p": 7.5,
+"p": 8.5,
 "c": 10.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/03838-01.webp?v=1758022429&width=400",
@@ -31625,7 +31459,7 @@
 "mencorner",
 "Soap"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Antati Antimicrobial Stainless Steel Spatula",
@@ -31658,7 +31492,7 @@
 {
 "t": "AtopiControl Rich Calming Lotion 250ML",
 "u": "https://sohaticare.com/products/atopicontrol-rich-calming-lotion-250ml",
-"p": 23.15,
+"p": 26.23,
 "c": 30.86,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Eucerin_AtopiControl_Rich_Calming_Lotion_250ML.webp?v=1771841152&width=400",
@@ -31675,7 +31509,7 @@
 {
 "t": "PH5 Shower Gel And Oil 400ML",
 "u": "https://sohaticare.com/products/ph5-shower-gel-and-oil-400ml",
-"p": 16.98,
+"p": 19.24,
 "c": 22.64,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/314655889fae49449017c9d0d981ece7-Original.jpg?v=1757064823&width=400",
@@ -32122,8 +31956,8 @@
 {
 "t": "Phyto 7 Nourishing Day Cream 50ML",
 "u": "https://sohaticare.com/products/phyto-7-soins-50ml",
-"p": 5.55,
-"c": 9.25,
+"p": 9.25,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/5d3876d0c1f5c_phyto_paris_phyto7_cheveux_secs_reflexion.webp?v=1756299987&width=400",
 "type": "Leave-in Cream",
@@ -32142,8 +31976,8 @@
 {
 "t": "PHYTO 7 Nourishing Day Cream 50ML",
 "u": "https://sohaticare.com/products/phyto-7-nourishing-day-cream-nutrition-50ml",
-"p": 14.65,
-"c": 24.42,
+"p": 24.42,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/phyto_nourishing_haircream.png?v=1726666253&width=400",
 "type": "Hair Cream",
@@ -32182,8 +32016,8 @@
 {
 "t": "KERATINE Repairing Thermal Spray 150ML",
 "u": "https://sohaticare.com/products/phytokeratine-repairing-spray-200ml",
-"p": 7.18,
-"c": 11.96,
+"p": 11.96,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/57_485e4b10-025c-4532-9157-6f76efc7cd79.jpg?v=1756299246&width=400",
 "type": "Hair Spray",
@@ -32202,8 +32036,8 @@
 {
 "t": "PhytoCyane 12 Ampoules",
 "u": "https://sohaticare.com/products/phytocyane-12-ampoules",
-"p": 16.57,
-"c": 27.62,
+"p": 27.62,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/cyaneampoule.jpg?v=1756298456&width=400",
 "type": "Hair Serum",
@@ -32222,8 +32056,8 @@
 {
 "t": "Kératine Repairing Shampoo 250ML",
 "u": "https://sohaticare.com/products/phytokeratine-repairing-shampoo-200ml",
-"p": 5.71,
-"c": 9.52,
+"p": 9.52,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/aebc4c63b96a43d98937b1bed470f75a-Original.png?v=1720172441&width=400",
 "type": "Shampoo",
@@ -32627,7 +32461,7 @@
 {
 "t": "René Furterer Thermoprotective Style Spray 100ml",
 "u": "https://sohaticare.com/products/rena©-furterer-thermoprotective-style-spray-100ml",
-"p": 12.0,
+"p": 13.6,
 "c": 16.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Rene-Furterer-Style-Laque-pharmassistglyfada.webp?v=1757409813&width=400",
@@ -32647,7 +32481,7 @@
 {
 "t": "René Furterer Sublime Karité Hydrating Smoothing Shampoo 200ml",
 "u": "https://sohaticare.com/products/rena©-furterer-sublime-shea-butter-hydrating-disciplining-shampoo-200ml",
-"p": 20.25,
+"p": 22.95,
 "c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Untitled_design_63_1.webp?v=1757415213&width=400",
@@ -32667,7 +32501,7 @@
 {
 "t": "Klorane Thirst-quenching serum with prickly pear & hyaluronic acid 100ml",
 "u": "https://sohaticare.com/products/klorane-thirst-quenching-serum-with-prickly-pear-hyaluronic-acid",
-"p": 14.25,
+"p": 16.15,
 "c": 19.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_c4b2b753-d87e-433b-a470-80375d03d3b0.png?v=1776169649&width=400",
@@ -32687,7 +32521,7 @@
 {
 "t": "Klorane Prickly Pear Thirst-Quenching Shampoo 200ml",
 "u": "https://sohaticare.com/products/klorane-prickly-pear-thirst-quenching-shampoo",
-"p": 8.25,
+"p": 9.35,
 "c": 11.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Untitleddesign_62.webp?v=1755589381&width=400",
@@ -32707,7 +32541,7 @@
 {
 "t": "Klorane Plumping Mask with Prickly Pear 250ml",
 "u": "https://sohaticare.com/products/klorane-plumping-mask-with-prickly-pear",
-"p": 20.25,
+"p": 22.95,
 "c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Untitleddesign_59.webp?v=1755589122&width=400",
@@ -33559,8 +33393,8 @@
 {
 "t": "Polleine concentrate 30ML",
 "u": "https://sohaticare.com/products/polleine-concentrate-30ml",
-"p": 25.97,
-"c": 43.29,
+"p": 43.29,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/polleineshampoo.png?v=1742299956&width=400",
 "type": "CONCENTRATE",
@@ -33579,8 +33413,8 @@
 {
 "t": "Oil control shampoo 250ML",
 "u": "https://sohaticare.com/products/oil-control-shamp-250ml",
-"p": 11.66,
-"c": 19.43,
+"p": 19.43,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/oilcontrolshampoo.png?v=1742300296&width=400",
 "type": "Shampoo",
@@ -33599,8 +33433,8 @@
 {
 "t": "High protection Sun spray SPF50",
 "u": "https://sohaticare.com/products/high-protection-sun-spray-spf50",
-"p": 25.31,
-"c": 42.18,
+"p": 42.18,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/SUN_CARE_TIO2_FREE_high_protection_sun_spray_200ml_XL_FRONT_SHADOW_1000x750px_2_1.png?v=1689319456&width=400",
 "type": "",
@@ -34649,8 +34483,8 @@
 {
 "t": "Blooming toner",
 "u": "https://sohaticare.com/products/blooming-toner",
-"p": 17.49,
-"c": 24.98,
+"p": 24.98,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/bloomingtoner.jpg?v=1753340378&width=400",
 "type": "Toner",
@@ -34902,8 +34736,8 @@
 {
 "t": "PhytoPolléine Elixir 20ML",
 "u": "https://sohaticare.com/products/phytopolleine-25ml",
-"p": 7.11,
-"c": 11.85,
+"p": 11.85,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/phytopolleine_a489e048-be99-44a6-82cb-1d861d103ec8.jpg?v=1625306443&width=400",
 "type": "Hair Oil Treatment",
@@ -35061,8 +34895,8 @@
 {
 "t": "Retinol 1.0 30ML",
 "u": "https://sohaticare.com/products/retinol-1-0-30ml",
-"p": 97.07,
-"c": 121.34,
+"p": 121.34,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Retinol-1.webp?v=1752226729&width=400",
 "type": "Anti Aging",
@@ -35092,8 +34926,8 @@
 {
 "t": "Sunissime Milk SPF30 150 ml",
 "u": "https://sohaticare.com/products/sunissime-milk-spf30-150-ml",
-"p": 28.86,
-"c": 44.4,
+"p": 44.4,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Sunissime_Body_milk_SPF_40.jpg?v=1752151279&width=400",
 "type": "Sunscreen",
@@ -35112,8 +34946,8 @@
 {
 "t": "Sunissime Fluid SPF50+ 40 ml",
 "u": "https://sohaticare.com/products/sunissime-fluid-spf50-40-ml",
-"p": 23.09,
-"c": 35.52,
+"p": 35.52,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/SunissimeSPF50_40ml.jpg?v=1752150929&width=400",
 "type": "Sunscreen",
@@ -35132,8 +34966,8 @@
 {
 "t": "Sunissime Fluid SPF30 40 ml",
 "u": "https://sohaticare.com/products/sunissime-fluid-spf30-40-ml",
-"p": 23.09,
-"c": 35.52,
+"p": 35.52,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/SunissimeSPF3040ml.jpg?v=1752150905&width=400",
 "type": "Sunscreen",
@@ -35270,7 +35104,7 @@
 {
 "t": "Klorane Petit Brin Scented Water 50ml",
 "u": "https://sohaticare.com/products/klorane-petit-brin-perfumed-water-bebe",
-"p": 18.0,
+"p": 20.4,
 "c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/klorane-baby-petit-brin-scented-water-for-baby-50ml_1_ef1888aa-7bcb-4204-bc7a-99c1ee493cc8.jpg?v=1752049082&width=400",
@@ -35665,7 +35499,7 @@
 {
 "t": "A-derma Biology AC Night Peel Anti-Blemish Serum 30ml",
 "u": "https://sohaticare.com/products/a-derma-biology-ac-anti-blemish-serum",
-"p": 21.75,
+"p": 24.65,
 "c": 29.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_f0912998-909d-4ba9-9a4e-629d8470bd30.webp?v=1757922012&width=400",
@@ -36167,8 +36001,8 @@
 {
 "t": "CICA REPAIR+  MASK  20 g",
 "u": "https://sohaticare.com/products/cica-repair-mask-20-g",
-"p": 5.99,
-"c": 9.99,
+"p": 9.99,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3d518c9aa4ba0fd9bd6f5e02336cf61d_jpg.webp?v=1750665218&width=400",
 "type": "Face Mask",
@@ -36187,8 +36021,8 @@
 {
 "t": "FREE SKIN PATCH x25 patches",
 "u": "https://sohaticare.com/products/free-skin-patch-x25-patches",
-"p": 6.6,
-"c": 11.0,
+"p": 11.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Talika-FreeSkinPatch-PatchesBoutons-x25Patches.jpg?v=1750664847&width=400",
 "type": "Face Mask",
@@ -36287,8 +36121,8 @@
 {
 "t": "Heat Protectant",
 "u": "https://sohaticare.com/products/heat-protectant",
-"p": 16.2,
-"c": 18.0,
+"p": 18.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/heat_pro.jpg?v=1766502536&width=400",
 "type": "Heat protectant",
@@ -36307,8 +36141,8 @@
 {
 "t": "Facial Mist - Watermelon",
 "u": "https://sohaticare.com/products/facial-mist-watermelon",
-"p": 13.5,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/facialmistwatermelon.png?v=1749123427&width=400",
 "type": "face mist",
@@ -36326,8 +36160,8 @@
 {
 "t": "After Tan Gel",
 "u": "https://sohaticare.com/products/after-tan-gel",
-"p": 13.5,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/aftertangel.png?v=1749123420&width=400",
 "type": "after sun",
@@ -36345,8 +36179,8 @@
 {
 "t": "Shimmer Tanning Oil",
 "u": "https://sohaticare.com/products/shimmer-tanning-oil",
-"p": 16.2,
-"c": 18.0,
+"p": 18.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/tanningoilshimmer_d5f61589-e77c-4485-a3ac-aa9046ed29d8.png?v=1749123412&width=400",
 "type": "tanning oil",
@@ -36365,8 +36199,8 @@
 {
 "t": "Tanning Oil",
 "u": "https://sohaticare.com/products/tanning-oil",
-"p": 13.5,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/tanningoilnormal.png?v=1749123391&width=400",
 "type": "tanning oil",
@@ -36453,8 +36287,8 @@
 {
 "t": "Mavala Double Brow",
 "u": "https://sohaticare.com/products/mavala-double-brow",
-"p": 16.65,
-"c": 27.75,
+"p": 27.75,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/MAVALA_DOUBLE-BROW_bottle_open.png?v=1750146901&width=400",
 "type": "Brow Serum",
@@ -36473,8 +36307,8 @@
 {
 "t": "Talika Cica Repair After-Sun Mask",
 "u": "https://sohaticare.com/products/talika-cica-repair-after-sun-mask",
-"p": 5.99,
-"c": 9.99,
+"p": 9.99,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/cicarepairaftersun.jpg?v=1750146484&width=400",
 "type": "Sheet Mask",
@@ -36493,8 +36327,8 @@
 {
 "t": "Glycolic 10 Renew Overnight",
 "u": "https://sohaticare.com/products/glycolic-10-renew-overnight",
-"p": 84.83,
-"c": 106.04,
+"p": 106.04,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3606000480964_1.jpg?v=1705911636&width=400",
 "type": "Night Cream",
@@ -36739,7 +36573,7 @@
 "tags": [
 "Tools"
 ],
-"in": true
+"in": false
 },
 {
 "t": "PLASTIC HAIR BRUSH COMB BROWN BIG",
@@ -36838,7 +36672,7 @@
 "tags": [
 "lipcarecollec"
 ],
-"in": true
+"in": false
 },
 {
 "t": "BAMBOO BATH GLOVE",
@@ -37016,7 +36850,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/887_103825.jpg?v=1749626335&width=400",
 "type": "Tools",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "ACRYLIC NAIL FILE",
@@ -38012,8 +37846,8 @@
 {
 "t": "Face Sunscreen - Oily Skin 65 ml",
 "u": "https://sohaticare.com/products/face-sunscreen-oily-skin",
-"p": 13.5,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Oily-combinationSPF.jpg?v=1778239020&width=400",
 "type": "Sunscreen",
@@ -38031,8 +37865,8 @@
 {
 "t": "Body sunscreen - 150 ml",
 "u": "https://sohaticare.com/products/body-sunscreen",
-"p": 13.5,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/BodySunscreen.png?v=1748940209&width=400",
 "type": "Sunscreen",
@@ -38051,8 +37885,8 @@
 {
 "t": "Face Sunscreen - Dry Skin 65 ml",
 "u": "https://sohaticare.com/products/face-sunscreen-dry-skin-65-ml",
-"p": 13.5,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Normal-DrySPF.jpg?v=1778238986&width=400",
 "type": "Sunscreen",
@@ -38081,7 +37915,7 @@
 {
 "t": "Avène Comedomed Peeling Intensive Breakouts Cream 40ml",
 "u": "https://sohaticare.com/products/avene-cleanance-comedomed-peeling-40ml",
-"p": 23.25,
+"p": 26.35,
 "c": 31.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/avene_cleanance_comedomed_peeling.png?v=1760597591&width=400",
@@ -38188,8 +38022,8 @@
 {
 "t": "SPF 30+ Bronze [D] Body Spray, 155ml",
 "u": "https://sohaticare.com/products/spf30-bronzed-body-spray-155ml",
-"p": 26.57,
-"c": 37.96,
+"p": 37.96,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/martidermbodyspray.jpg?v=1748606869&width=400",
 "type": "Body Spray",
@@ -38208,8 +38042,8 @@
 {
 "t": "SPF 50+ Mineral [D] Fluid, 50ml",
 "u": "https://sohaticare.com/products/spf-50-mineral-d-fluid-50ml",
-"p": 22.53,
-"c": 32.19,
+"p": 32.19,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/marti3.jpg?v=1748607571&width=400",
 "type": "Sunscreen",
@@ -38228,8 +38062,8 @@
 {
 "t": "SPF 50+ Active [D] Fluid, 50ml",
 "u": "https://sohaticare.com/products/spf-50-active-d-fluid-50ml",
-"p": 22.53,
-"c": 32.19,
+"p": 32.19,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/marti2.jpg?v=1748607271&width=400",
 "type": "Sunscreen",
@@ -38248,8 +38082,8 @@
 {
 "t": "SPF 50+ Active [D] Hydra Gel, 50ml",
 "u": "https://sohaticare.com/products/spf-50-active-d-hydra-gel-50ml",
-"p": 22.53,
-"c": 32.19,
+"p": 32.19,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/marti1.jpg?v=1748606970&width=400",
 "type": "Sunscreen",
@@ -38614,7 +38448,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/OPT-3047-1.jpg?v=1748511587&width=400",
 "type": "Tools",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "BIG ROUND BEECH HAIR BRUSH",
@@ -38687,7 +38521,7 @@
 {
 "t": "Hyaluron-Filler Epicelline Serum 30 ml",
 "u": "https://sohaticare.com/products/hyaluron-filler-epicelline-serum-30-ml",
-"p": 64.1,
+"p": 72.65,
 "c": 85.47,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/eucerinnew.png?v=1748512527&width=400",
@@ -38884,7 +38718,7 @@
 "NA_BABYLISS_FEB25",
 "restock_june26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "BaByliss C451E Curling Iron",
@@ -38949,8 +38783,8 @@
 {
 "t": "Babyliss ST393E Hair Straightener",
 "u": "https://sohaticare.com/products/babyliss-st393e-hair-straightener",
-"p": 89.0,
-"c": 117.0,
+"p": 117.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/ST393E.jpg?v=1707123823&width=400",
 "type": "Hair Straighneter",
@@ -39029,8 +38863,8 @@
 {
 "t": "Babyliss 6709DE AC Hair Dryer",
 "u": "https://sohaticare.com/products/babyliss-6709de-ac-hair-dryer",
-"p": 59.0,
-"c": 79.0,
+"p": 79.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/6709DE.jpg?v=1707383110&width=400",
 "type": "Hair Dryer",
@@ -39089,8 +38923,8 @@
 {
 "t": "BaByliss 6 in 1 Trimmer - MT725SDE",
 "u": "https://sohaticare.com/products/babyliss-6-in-1-trimmer-mt725sde",
-"p": 42.0,
-"c": 58.0,
+"p": 58.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/Mt725.jpg?v=1669616699&width=400",
 "type": "Trimmer",
@@ -39229,8 +39063,8 @@
 {
 "t": "Babyliss C319E 19 mm Hair Curler Pro 180",
 "u": "https://sohaticare.com/products/curler-c319e",
-"p": 35.0,
-"c": 50.0,
+"p": 50.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/BABWSHAC319E-3-768x768.jpg?v=1606428328&width=400",
 "type": "Hair Curler",
@@ -41152,8 +40986,8 @@
 {
 "t": "Babyliss DC Dryer 2000W 5344SDE Black",
 "u": "https://sohaticare.com/products/babyliss-dc-dryer-2000w-5344sde-black",
-"p": 29.0,
-"c": 39.0,
+"p": 39.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/5344SDE.jpg?v=1630408186&width=400",
 "type": "Hair Dryer",
@@ -41172,8 +41006,8 @@
 {
 "t": "Babyliss D215DE Hair Dryer",
 "u": "https://sohaticare.com/products/babyliss-d215de-hair-dryer",
-"p": 35.0,
-"c": 47.0,
+"p": 47.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Babyliss_D215DE.jpg?v=1727421448&width=400",
 "type": "Hair Dryer",
@@ -41187,7 +41021,7 @@
 "BLACKFRIDAY24_TPS.BBLISS.OON.PK",
 "BLACKNOV24_COLLECTION"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Nail Polish Remover 125ml",
@@ -41232,8 +41066,8 @@
 {
 "t": "Normal skin-hydra bebe corps 500ML",
 "u": "https://sohaticare.com/products/normal-skin-hydra-bebe-corps-500ml",
-"p": 12.32,
-"c": 20.54,
+"p": 20.54,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/mustela-baby-hydra-bebe-body-lotion-500ml_44605a09-6dca-4211-a6d3-d3c7eee2336c.jpg?v=1747650164&width=400",
 "type": "Baby Lotion",
@@ -41442,8 +41276,8 @@
 {
 "t": "Blond spray 150ML",
 "u": "https://sohaticare.com/products/blond-spray-150ml",
-"p": 14.65,
-"c": 24.42,
+"p": 24.42,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/blondspray.png?v=1742295197&width=400",
 "type": "Spray",
@@ -41462,8 +41296,8 @@
 {
 "t": "Blonde conditioner 175ML",
 "u": "https://sohaticare.com/products/blond-cond-175ml",
-"p": 14.65,
-"c": 24.42,
+"p": 24.42,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/blondconditionner.webp?v=1742301189&width=400",
 "type": "Conditioner",
@@ -41482,8 +41316,8 @@
 {
 "t": "Blond shampoo 250ML",
 "u": "https://sohaticare.com/products/blond-shamp-250ml",
-"p": 11.65,
-"c": 19.43,
+"p": 19.43,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/blondshampoo.webp?v=1742301168&width=400",
 "type": "Shampoo",
@@ -41608,8 +41442,8 @@
 {
 "t": "Nourishing Stick cold cream 9.2GR",
 "u": "https://sohaticare.com/products/nourishing-stick-cold-cream-9-2gr",
-"p": 8.66,
-"c": 14.43,
+"p": 14.43,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/2a4b15438ea4459c9f30fa50e734eeb7-Original.jpg?v=1747650492&width=400",
 "type": "Cold Cream",
@@ -41628,8 +41462,8 @@
 {
 "t": "123 Creme change 100ml",
 "u": "https://sohaticare.com/products/123-creme-change-100ml",
-"p": 5.99,
-"c": 9.99,
+"p": 9.99,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3504105025854-mustela-creme-change-123-100ml-previent-soulage-repare-creme-pour-le-change-de-bebe-irrita.jpg?v=1747650328&width=400",
 "type": "Changing Cream",
@@ -41648,8 +41482,8 @@
 {
 "t": "Stelatopia foam shampoo 150ML",
 "u": "https://sohaticare.com/products/stelatopia-foam-shampoo-150ml",
-"p": 9.32,
-"c": 15.54,
+"p": 15.54,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/mustela-stelatopia-foam-shampoo-150ml.jpg?v=1747649954&width=400",
 "type": "Baby Shampoo",
@@ -41668,8 +41502,8 @@
 {
 "t": "Stelatopia emollient face cream 40ML",
 "u": "https://sohaticare.com/products/stelatopia-emollient-face-cream-40ml",
-"p": 7.0,
-"c": 11.66,
+"p": 11.66,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/mustela-stelatopia-dry-atopic-skin-emollient-face-cream-40ml_1.jpg?v=1747649781&width=400",
 "type": "Face Cream",
@@ -43069,5 +42903,180 @@
 "tommee tippee"
 ],
 "in": false
+},
+{
+"t": "Tommee tippee digital thermometer for Baby Bath and Room",
+"u": "https://sohaticare.com/products/tommee-tippee-digital-thermometer-for-baby-bath-and-room",
+"p": 29.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/94720fe0a0274000a6c289d442836b8d-Original.jpg?v=1746526062&width=400",
+"type": "Baby Care",
+"tags": [
+"10% on first order",
+"closer to nature",
+"digital thermometer",
+"digital thermometer refills",
+"ear thermometer",
+"ear thermometre",
+"OPENSTOCK",
+"Refills"
+],
+"in": true
+},
+{
+"t": "Tommee Tippee Food Pots",
+"u": "https://sohaticare.com/products/tommee-tippee-food-pots",
+"p": 14.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/6efc58cb246f4a83972b4ac858daa3fe-Original.jpg?v=1746526061&width=400",
+"type": "Feeding",
+"tags": [
+"10% on first order",
+"feeding kit",
+"Feeding pots",
+"OPENSTOCK",
+"pot",
+"pots",
+"tommee tippee"
+],
+"in": true
+},
+{
+"t": "Tommee Tippee Easy Scoop Bowls",
+"u": "https://sohaticare.com/products/tommee-tippee-easy-scoop-bowls",
+"p": 13.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/446714-2.jpg?v=1754313122&width=400",
+"type": "Feeding",
+"tags": [
+"10% on first order",
+"bowl",
+"bowls",
+"Feeding",
+"feeding utensils",
+"OPENSTOCK",
+"tommee tippee"
+],
+"in": true
+},
+{
+"t": "Tommee Tippee Grown Up Cutlery Set",
+"u": "https://sohaticare.com/products/tommee-tippee-grown-up-cutlery-set",
+"p": 14.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/e96d89de204140928b454524f272772f-Original.jpg?v=1746526058&width=400",
+"type": "Feeding",
+"tags": [
+"10% on first order",
+"cuterly set",
+"fork",
+"OPENSTOCK",
+"spoon",
+"spoons",
+"tommee tippee"
+],
+"in": true
+},
+{
+"t": "Tommee Tippee Heat Sensing Baby Spoons",
+"u": "https://sohaticare.com/products/tommee-tippee-heat-sensing-baby-spoons",
+"p": 14.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/25fb0361c8564a239671502e555dbf50-Original.jpg?v=1746526056&width=400",
+"type": "Feeding",
+"tags": [
+"10% on first order",
+"cuterly set",
+"fork",
+"OPENSTOCK",
+"spoon",
+"spoons",
+"tommee tippee"
+],
+"in": true
+},
+{
+"t": "Tommee Tippee Easi Grip Baby Spoons",
+"u": "https://sohaticare.com/products/tommee-tippee-easi-grip-baby-spoons",
+"p": 14.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/e75c4f6906d04bcc8020b95b45504d51-Original.jpg?v=1746526054&width=400",
+"type": "Feeding",
+"tags": [
+"10% on first order",
+"cuterly set",
+"fork",
+"OPENSTOCK",
+"spoon",
+"spoons",
+"tommee tippee"
+],
+"in": true
+},
+{
+"t": "Tommee Tippee Insulated Sportee Straw Cup",
+"u": "https://sohaticare.com/products/tommee-tippee-insulated-sportee-straw-cup",
+"p": 18.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/5e36cb3d88b14f5aa14ce7933951e066-Original.jpg?v=1746526052&width=400",
+"type": "Feeding",
+"tags": [
+"10% on first order",
+"bottle",
+"bottles",
+"cup",
+"cups",
+"feeding bottles",
+"OPENSTOCK",
+"tommee tippee"
+],
+"in": true
+},
+{
+"t": "Tommee Tippee Ins Straw Cup",
+"u": "https://sohaticare.com/products/tommee-tippee-ins-straw-cup",
+"p": 17.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/25f4c7cc264d45a1ba1448de2662cb58-Original.jpg?v=1746526051&width=400",
+"type": "Feeding",
+"tags": [
+"10% on first order",
+"bottle",
+"bottles",
+"cup",
+"cups",
+"feeding bottles",
+"OPENSTOCK",
+"tommee tippee"
+],
+"in": true
+},
+{
+"t": "Tommee Tippee Trainer Sipper Cup",
+"u": "https://sohaticare.com/products/tommee-tippee-trainer-sipper-cup",
+"p": 17.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/43078a14d2d044949312a74a08e4ece8-Original.jpg?v=1746526049&width=400",
+"type": "Feeding",
+"tags": [
+"10% on first order",
+"bottle",
+"bottles",
+"cup",
+"cups",
+"feeding bottles",
+"OPENSTOCK",
+"tommee tippee"
+],
+"in": true
 }
 ]

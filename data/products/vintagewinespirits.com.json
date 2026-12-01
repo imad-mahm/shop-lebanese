@@ -1,5 +1,45 @@
 [
 {
+"t": "Côtes du Rhône Parallèle 45 Rouge 2025",
+"u": "https://vintagewinespirits.com/products/cotes-du-rhone-parallele-45-rouge-2023-copy",
+"p": 18.5,
+"c": 25.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/ParalleleRouge.png?v=1731572992&width=400",
+"type": "Wine",
+"tags": [
+"2017",
+"<50",
+"appetizers",
+"Backinstock",
+"Cotes du rhone",
+"France",
+"Gifts_of_Love_Wine",
+"LightBodied"
+],
+"in": true
+},
+{
+"t": "Côtes Du Rhône \"Parallèle 45\" White 2025",
+"u": "https://vintagewinespirits.com/products/cotes-du-rhone-parallele-45-white-2024-copy",
+"p": 19.5,
+"c": 25.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/Cotes-Du-Rhone-Prallele-White.png?v=1732178878&width=400",
+"type": "Wine",
+"tags": [
+"2017",
+"<50",
+"appetizers",
+"BFW",
+"BNWines",
+"Cotes du rhone",
+"flash",
+"France"
+],
+"in": true
+},
+{
 "t": "Don Julio 1942",
 "u": "https://vintagewinespirits.com/products/don-julio-1942-copy-1",
 "p": 128.0,
@@ -17,7 +57,7 @@
 "OED",
 "Premium Deals 25"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Piccini Venetian Dress Prosecco Rosé 2025",
@@ -97,7 +137,7 @@
 "medium bodied",
 "poultry"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Jose Cuervo Especial Silver \"Day of the Dead\" limited edition",
@@ -405,7 +445,7 @@
 "JD0825",
 "july14"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Cheval Noir Bordeaux Rouge 2023",
@@ -425,7 +465,7 @@
 "meat",
 "medium bodied"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Glenfiddich 18 Years Old",
@@ -893,7 +933,7 @@
 "gift ideas",
 "LightBodied"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Jose Cuervo Tradicional Reposado",
@@ -2385,26 +2425,6 @@
 "in": false
 },
 {
-"t": "Côtes Du Rhône \"Parallèle 45\" White 2024",
-"u": "https://vintagewinespirits.com/products/cotes-du-rhone-parallele-45-white-2022-copy",
-"p": 22.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/Cotes-Du-Rhone-Prallele-White.png?v=1732178878&width=400",
-"type": "Wine",
-"tags": [
-"2017",
-"<50",
-"appetizers",
-"BFW",
-"BNWines",
-"Cotes du rhone",
-"flash",
-"France"
-],
-"in": false
-},
-{
 "t": "Cognac Rémy Martin LOUIS XIII",
 "u": "https://vintagewinespirits.com/products/remy-martin-xo-copy-1",
 "p": 3900.0,
@@ -2869,7 +2889,7 @@
 "Premium Deals 25",
 "Premium Picks"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Château La Croix Saint-Vincent",
@@ -2980,7 +3000,7 @@
 "Premium Deals 25",
 "Rare"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Hendrick's Oasium Gin",
@@ -3770,7 +3790,7 @@
 "white",
 "white wine"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Vina Sol White 2024",
@@ -5379,26 +5399,6 @@
 "France",
 "meat",
 "medium bodied"
-],
-"in": false
-},
-{
-"t": "Côtes du Rhône Parallèle 45 Rouge 2023",
-"u": "https://vintagewinespirits.com/products/cotes-du-rhone-parallele-45-rouge-2021-copy",
-"p": 25.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/ParalleleRouge.png?v=1731572992&width=400",
-"type": "Wine",
-"tags": [
-"2017",
-"<50",
-"appetizers",
-"Backinstock",
-"Cotes du rhone",
-"France",
-"Gifts_of_Love_Wine",
-"LightBodied"
 ],
 "in": false
 },
@@ -7132,7 +7132,7 @@
 {
 "t": "Herencia de Plata Reposado Tequila",
 "u": "https://vintagewinespirits.com/products/herencia-de-plata-silver-tequila-copy",
-"p": 45.0,
+"p": 46.0,
 "c": 50.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/Herencia-anejoUPDATED_3.jpg?v=1727339515&width=400",
@@ -7142,7 +7142,7 @@
 "spirits",
 "tequila"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Herencia de Plata Coffee Liqueur",
@@ -9573,7 +9573,7 @@
 "FlashSale07.25",
 "FWS"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Stoli Premium 70Cl",
@@ -13840,26 +13840,6 @@
 "fathers-day",
 "Whiskey",
 "whisky"
-],
-"in": true
-},
-{
-"t": "Maison Chanzy Bouzeron Clos De La Fortune 2019",
-"u": "https://vintagewinespirits.com/products/copy-of-gevry-chambertin-2016",
-"p": 30.0,
-"c": 36.5,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/products/CHANZYBOUZERON.png?v=1680180809&width=400",
-"type": "Wine",
-"tags": [
-"2018",
-"Bourgogne",
-"BRIGHT DAYS",
-"France",
-"medium bodied",
-"Summer White Wines",
-"white",
-"wine"
 ],
 "in": true
 },

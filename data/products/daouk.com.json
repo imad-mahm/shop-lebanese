@@ -60,7 +60,7 @@
 "in": true
 },
 {
-"t": "REMINGTON CI98X8 PROLUXE YOU STYLER",
+"t": "Remington Proluxe You Adaptive Styler CI98X8",
 "u": "https://daouk.com/products/remington-ci98x8-proluxe-you-adaptive-styler",
 "p": 89.0,
 "c": null,
@@ -72,15 +72,15 @@
 "BF_10",
 "Black_Friday_2026",
 "CI98X8",
+"kb-rewritten",
 "Proluxe",
 "Remington",
-"specialprice",
-"Styler"
+"specialprice"
 ],
 "in": true
 },
 {
-"t": "Solis Home & Away Hair Dryer",
+"t": "Solis Home and Away Hair Dryer",
 "u": "https://daouk.com/products/solis-home-away-hair-dryer",
 "p": 85.0,
 "c": null,
@@ -89,7 +89,8 @@
 "type": "Hair Dryers",
 "tags": [
 "BF_10",
-"Black_Friday_2026"
+"Black_Friday_2026",
+"kb-rewritten"
 ],
 "in": true
 },
@@ -3570,7 +3571,7 @@
 "in": true
 },
 {
-"t": "Sephora Favorites - Lip Kit Value Set (2026-2027)",
+"t": "Sephora Favorites Lip Kit Value Set",
 "u": "https://daouk.com/products/sephora-favorites-lip-kit-value-set-2026-2027",
 "p": 119.0,
 "c": null,
@@ -3580,17 +3581,17 @@
 "tags": [
 "2026",
 "Gift Set",
+"kb-rewritten",
 "Lip",
 "Makeup",
 "seo-rewritten",
 "Sephora",
-"Sephora Favorites",
-"Sephora Gift Collection 2026"
+"Sephora Favorites"
 ],
 "in": true
 },
 {
-"t": "Sephora Favorites - Vacay All Day Makeup and Skincare Value Set (New 2026)",
+"t": "Sephora Favorites Vacay All Day Makeup and Skincare Value Set",
 "u": "https://daouk.com/products/sephora-favorites-vacay-all-day-makeup-and-skincare-value-set-new-2026",
 "p": 125.0,
 "c": null,
@@ -3600,17 +3601,17 @@
 "tags": [
 "2026",
 "Gift Set",
+"kb-rewritten",
 "Makeup",
 "seo-rewritten",
 "Sephora",
 "Sephora Favorites",
-"Sephora Gift Collection 2026",
-"Skincare"
+"Sephora Gift Collection 2026"
 ],
 "in": true
 },
 {
-"t": "Sol de Janeiro - Hydrating Jet Set",
+"t": "Sol de Janeiro Hydrating Jet Set",
 "u": "https://daouk.com/products/sol-de-janeiro-hydrating-jet-set",
 "p": 75.0,
 "c": null,
@@ -3622,15 +3623,15 @@
 "Gift Set",
 "Hydration",
 "Jet Set",
+"kb-rewritten",
 "seo-rewritten",
 "Sephora Gift Collection 2026",
-"Sol de Janeiro",
-"Travel Size"
+"Sol de Janeiro"
 ],
 "in": true
 },
 {
-"t": "Sol de Janeiro - Bom Dia Jet Set",
+"t": "Sol de Janeiro Bom Dia Jet Set",
 "u": "https://daouk.com/products/sol-de-janeiro-bom-dia-jet-set",
 "p": 69.0,
 "c": null,
@@ -3642,15 +3643,15 @@
 "Bom Dia",
 "Gift Set",
 "Jet Set",
+"kb-rewritten",
 "seo-rewritten",
 "Sephora Gift Collection 2026",
-"Sol de Janeiro",
-"Travel Size"
+"Sol de Janeiro"
 ],
 "in": true
 },
 {
-"t": "Sol de Janeiro - Lifted Bum Bums & Spirits Body Ritual Gift Set",
+"t": "Sol de Janeiro Lifted Bum Bums and Spirits Body Ritual Gift Set",
 "u": "https://daouk.com/products/sol-de-janeiro-lifted-bum-bums-spirits-body-ritual-gift-set",
 "p": 139.0,
 "c": null,
@@ -3663,14 +3664,14 @@
 "Body Ritual",
 "Bum Bum",
 "Gift Set",
+"kb-rewritten",
 "seo-rewritten",
-"Sephora Gift Collection 2026",
-"Sol de Janeiro"
+"Sephora Gift Collection 2026"
 ],
 "in": true
 },
 {
-"t": "Sol de Janeiro - Rosa & Shine Dewy Body Cream & Floral Gourmand Fragrance Duo",
+"t": "Sol de Janeiro Rosa and Shine Dewy Body Cream and Floral Gourmand Fragrance Duo",
 "u": "https://daouk.com/products/sol-de-janeiro-rosa-shine-dewy-body-cream-floral-gourmand-fragrance-duo",
 "p": 69.0,
 "c": null,
@@ -3683,14 +3684,14 @@
 "Duo",
 "Fragrance",
 "Gift Set",
+"kb-rewritten",
 "seo-rewritten",
-"Sephora Gift Collection 2026",
-"Sol de Janeiro"
+"Sephora Gift Collection 2026"
 ],
 "in": true
 },
 {
-"t": "Sol de Janeiro - Splash of Sol Refreshing Body Lotion & Body Mist Duo (2026-2027)",
+"t": "Sol de Janeiro Splash of Sol Refreshing Body Lotion and Body Mist Duo",
 "u": "https://daouk.com/products/sol-de-janeiro-splash-of-sol-refreshing-body-lotion-body-mist-duo-2026-2027",
 "p": 119.0,
 "c": null,
@@ -3703,14 +3704,14 @@
 "Body Mist",
 "Duo",
 "Gift Set",
+"kb-rewritten",
 "seo-rewritten",
-"Sephora Gift Collection 2026",
-"Sol de Janeiro"
+"Sephora Gift Collection 2026"
 ],
 "in": true
 },
 {
-"t": "Sol de Janeiro - Sol Much Hydration Set",
+"t": "Sol de Janeiro Sol Much Hydration Set",
 "u": "https://daouk.com/products/sol-de-janeiro-sol-much-hydration-set",
 "p": 95.0,
 "c": null,
@@ -3722,6 +3723,7 @@
 "Body Care",
 "Gift Set",
 "Hydration",
+"kb-rewritten",
 "seo-rewritten",
 "Sephora Gift Collection 2026",
 "Sol de Janeiro"
@@ -3729,7 +3731,7 @@
 "in": true
 },
 {
-"t": "Sol de Janeiro - Spritz & Sol Cheirosa Mini Perfume Mist Gift Set (2026-2027)",
+"t": "Sol de Janeiro Spritz and Sol Cheirosa Mini Perfume Mist Gift Set",
 "u": "https://daouk.com/products/sol-de-janeiro-spritz-sol-cheirosa-mini-perfume-mist-gift-set-2026-2027",
 "p": 99.0,
 "c": null,
@@ -3741,15 +3743,15 @@
 "Body Mist",
 "Cheirosa",
 "Gift Set",
+"kb-rewritten",
 "Perfume Mist",
 "seo-rewritten",
-"Sephora Gift Collection 2026",
-"Sol de Janeiro"
+"Sephora Gift Collection 2026"
 ],
 "in": true
 },
 {
-"t": "Benefit - Glam Cube Makeup Advent Calendar Gift Set",
+"t": "Benefit Cosmetics Glam Cube Makeup Advent Calendar Gift Set",
 "u": "https://daouk.com/products/benefit-glam-cube-makeup-advent-calendar-gift-set",
 "p": 349.0,
 "c": null,
@@ -3762,14 +3764,14 @@
 "Benefit",
 "Benefit Cosmetics",
 "Gift Set",
+"kb-rewritten",
 "Makeup",
-"seo-rewritten",
-"Sephora Gift Collection 2026"
+"seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "KUNDAL - ADVENT CALENDER 2026",
+"t": "Kundal Advent Calendar 2026",
 "u": "https://daouk.com/products/kundal-advent-calender-2026",
 "p": 199.0,
 "c": null,
@@ -3782,14 +3784,14 @@
 "Body Care",
 "Gift Set",
 "Hair Care",
+"kb-rewritten",
 "Kundal",
-"seo-rewritten",
-"Sephora Gift Collection 2026"
+"seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "Charlotte Tilbury - PILLOW TALK ICONIC LIP + CHEEK KIT",
+"t": "Charlotte Tilbury Pillow Talk Iconic Lip and Cheek Kit",
 "u": "https://daouk.com/products/charlotte-tilbury-pillow-talk-lip-and-cheek-kit-coffret",
 "p": 79.0,
 "c": 94.76,
@@ -3797,6 +3799,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/charlotte-tilbury-pillow-talk-iconic-lip-and-cheek-kit-izzat-daouk-1.png?v=1794899549&width=400",
 "type": "MAKEUP SET",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -3830,7 +3833,7 @@
 "in": true
 },
 {
-"t": "Keplex Foam Royal Blue 100 Ml",
+"t": "Keplex Foam Royal Blue 100ml",
 "u": "https://daouk.com/products/keplex-foam-royal-blue-100-ml",
 "p": 11.9,
 "c": null,
@@ -3838,12 +3841,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/keplex-foam-royal-blue-100ml-izzat-daouk-1.jpg?v=1794899550&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "Keplex Foam Cherry Red 100 ml",
+"t": "Keplex Foam Cherry Red 100ml",
 "u": "https://daouk.com/products/keplex-foam-cherry-red-100-ml",
 "p": 11.9,
 "c": null,
@@ -3851,12 +3855,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/keplex-foam-cherry-red-100ml-izzat-daouk-1.jpg?v=1794899549&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": false
 },
 {
-"t": "Keplex Foam Magenta Pink 100 mL",
+"t": "Keplex Foam Magenta Pink 100ml",
 "u": "https://daouk.com/products/keplex-foam-magenta-pink-100-ml",
 "p": 11.9,
 "c": null,
@@ -3864,6 +3869,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/keplex-foam-magenta-pink-100ml-izzat-daouk-1.jpg?v=1794899549&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -3884,7 +3890,7 @@
 "in": true
 },
 {
-"t": "BABYLISS T812E LITHIUM POWER BEARD TRIMMER",
+"t": "BaByliss T812E Lithium Power Beard Trimmer",
 "u": "https://daouk.com/products/babyliss-t812e-lithium-power-beard-trimmer",
 "p": 60.0,
 "c": null,
@@ -3892,12 +3898,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/babyliss-t812e-lithium-power-beard-trimmer-izzat-daouk-1.webp?v=1794726527&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "Remington Ci5519 Pro Spiral Curl (19Mm Tong)",
+"t": "Remington Pro Spiral Curl Tong CI5519 19mm",
 "u": "https://daouk.com/products/remington-ci5519-pro-spiral-curl-19mm-tong",
 "p": 69.0,
 "c": null,
@@ -3910,9 +3917,9 @@
 "Black_Friday_2026",
 "Ci5519",
 "Curl",
+"kb-rewritten",
 "Pro",
-"Remington",
-"seo-rewritten"
+"Remington"
 ],
 "in": true
 },
@@ -3925,6 +3932,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/white-ring-magnifying-lamp-stand-izzat-daouk-1.png?v=1794467457&width=400",
 "type": "Salon Lighting",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -3938,6 +3946,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/white-pedicure-spa-chair-izzat-daouk-1.png?v=1794467457&width=400",
 "type": "Pedicure Stations",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -3951,6 +3960,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/white-3-tier-mesh-metal-trolley-utility-cart-izzat-daouk-1.png?v=1794467457&width=400",
 "type": "Salon Trolleys",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -3964,6 +3974,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/washpoint-white-salon-shampoo-station-izzat-daouk-1.png?v=1794467457&width=400",
 "type": "Shampoo Stations",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -3977,6 +3988,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/washpoint-black-salon-shampoo-station-izzat-daouk-1.png?v=1794467457&width=400",
 "type": "Shampoo Stations",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -3990,6 +4002,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/salon-trolley-black-qa-izzat-daouk-1.png?v=1794467457&width=400",
 "type": "Salon Trolleys",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -4003,6 +4016,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/salon-stool-black-as-izzat-daouk-1.png?v=1794467457&width=400",
 "type": "Salon Chairs and Stools",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -4016,6 +4030,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/salon-3-piece-waiting-set-black-izzat-daouk-1.png?v=1794467458&width=400",
 "type": "Salon Furniture",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -4029,6 +4044,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/professional-facial-steamer-on-rolling-stand-deluxe-izzat-daouk-1.png?v=1794467458&width=400",
 "type": "Facial Equipment",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -4042,6 +4058,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/professional-facial-steamer-on-rolling-stand-izzat-daouk-1.png?v=1794467458&width=400",
 "type": "Facial Equipment",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -4055,12 +4072,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/modern-arch-led-lamp-with-cord-izzat-daouk-1.png?v=1794467458&width=400",
 "type": "Salon Lighting",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "Modern Black Bed Table Health and Beauty",
+"t": "Modern Black Health and Beauty Treatment Bed",
 "u": "https://daouk.com/products/modern-black-bed-table-health-and-beauty",
 "p": 299.0,
 "c": null,
@@ -4068,6 +4086,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/modern-black-bed-table-health-and-beauty-izzat-daouk-1.png?v=1794467458&width=400",
 "type": "Spa Beds",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -4081,6 +4100,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/mira-chair-white-salon-stool-with-backrest-izzat-daouk-1.png?v=1794467458&width=400",
 "type": "Salon Chairs and Stools",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -4094,6 +4114,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/mira-chair-black-salon-stool-with-backrest-izzat-daouk-1.png?v=1794467458&width=400",
 "type": "Salon Chairs and Stools",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -4107,6 +4128,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/metal-salon-tool-stand-black-izzat-daouk-1.png?v=1794467458&width=400",
 "type": "Salon Accessories",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -4120,6 +4142,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/glossy-black-salon-shampoo-basin-stand-izzat-daouk-1.png?v=1794467458&width=400",
 "type": "Shampoo Stations",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -4133,6 +4156,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/black-and-cream-salon-trolley-izzat-daouk-1.png?v=1794467458&width=400",
 "type": "Salon Trolleys",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -4146,6 +4170,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/black-salon-trolley-with-tray-izzat-daouk-1.png?v=1794467458&width=400",
 "type": "Salon Trolleys",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -4159,6 +4184,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/black-rolling-makeup-workstation-izzat-daouk-1.png?v=1794467458&width=400",
 "type": "Workstations",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -4172,6 +4198,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/black-pedicure-spa-station-izzat-daouk-1.png?v=1794467458&width=400",
 "type": "Pedicure Stations",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -4185,12 +4212,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/black-3-tier-mesh-metal-trolley-utility-cart-izzat-daouk-1.png?v=1794467461&width=400",
 "type": "Salon Trolleys",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "Fashion Professional Hair Iron Multi Function Hair Dryer Comb",
+"t": "Fashion Professional Multi Function Hair Iron Set",
 "u": "https://daouk.com/products/fashion-professional-hair-iron-multi-function",
 "p": 15.0,
 "c": 35.0,
@@ -4201,6 +4229,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Curler",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4219,6 +4248,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Dryer",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4237,6 +4267,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Curler",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4255,6 +4286,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Curler",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4262,7 +4294,7 @@
 "in": true
 },
 {
-"t": "IHC Interchangeable Hair Curler 6pcs with Brush",
+"t": "IHC Interchangeable Hair Curler 6 Pieces with Brush",
 "u": "https://daouk.com/products/ihc-interchangeable-hair-curler-6pcs-with-brush",
 "p": 59.0,
 "c": 69.0,
@@ -4273,6 +4305,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Curler",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4291,6 +4324,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Styler",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4309,6 +4343,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Straightener",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4316,7 +4351,7 @@
 "in": true
 },
 {
-"t": "Eagle Fortress 19mm Curler",
+"t": "Eagle Fortress Curler 19mm",
 "u": "https://daouk.com/products/eagle-fortress-19mm-curler",
 "p": 59.0,
 "c": 79.0,
@@ -4327,6 +4362,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Curler",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4334,7 +4370,7 @@
 "in": true
 },
 {
-"t": "Eagle Fortress 26mm Curler",
+"t": "Eagle Fortress Curler 26mm",
 "u": "https://daouk.com/products/eagle-fortress-26mm-curler",
 "p": 59.0,
 "c": 79.0,
@@ -4345,6 +4381,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Curler",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4363,6 +4400,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Styler",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4381,6 +4419,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Curler",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4397,6 +4436,7 @@
 "type": "Trimmers",
 "tags": [
 "11.11 Sale",
+"kb-rewritten",
 "Men",
 "New",
 "seo-rewritten",
@@ -4416,6 +4456,7 @@
 "11.11 Sale",
 "Diffuser",
 "Hair",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4432,6 +4473,7 @@
 "type": "Trimmers",
 "tags": [
 "11.11 Sale",
+"kb-rewritten",
 "Men",
 "New",
 "seo-rewritten",
@@ -4449,6 +4491,7 @@
 "type": "Trimmers",
 "tags": [
 "11.11 Sale",
+"kb-rewritten",
 "Men",
 "New",
 "seo-rewritten",
@@ -4457,7 +4500,7 @@
 "in": true
 },
 {
-"t": "Energy Max Professional Ceramic Curler 680",
+"t": "Energy Max Professional Ceramic Curler 680 32mm",
 "u": "https://daouk.com/products/energy-max-professional-ceramic-curler-680",
 "p": 25.0,
 "c": 45.0,
@@ -4468,6 +4511,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Curler",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4475,7 +4519,7 @@
 "in": true
 },
 {
-"t": "Kemei KM1320 Professional Hair Straight Comb",
+"t": "Kemei KM1320 Professional Hair Straightening Comb",
 "u": "https://daouk.com/products/kemei-km1320-professional-hair-straight-comb",
 "p": 19.0,
 "c": 35.0,
@@ -4486,6 +4530,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Straightener",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4493,7 +4538,7 @@
 "in": false
 },
 {
-"t": "Energy Max Professional Satin Hair Color Straightener EM9038 1688",
+"t": "Energy Max Professional Satin Hair Color Straightener EM9038",
 "u": "https://daouk.com/products/energy-max-professional-satin-hair-straightener-em9038-1688",
 "p": 29.0,
 "c": 49.0,
@@ -4504,6 +4549,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Straightener",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4522,6 +4568,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Dryer",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4540,6 +4587,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Styler",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4558,6 +4606,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Styler",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4565,7 +4614,7 @@
 "in": true
 },
 {
-"t": "Green Lion Bella Hair Styling Comb 3 in 1 Styling 70W",
+"t": "Green Lion Bella Hair Styling Comb 3 in 1 70W",
 "u": "https://daouk.com/products/green-lion-bella-hair-styling-comb-3-in-1-70w",
 "p": 29.0,
 "c": 39.0,
@@ -4576,6 +4625,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Styler",
+"kb-rewritten",
 "New",
 "seo-rewritten",
 "Women"
@@ -4583,7 +4633,7 @@
 "in": false
 },
 {
-"t": "CAMPOMATIC HS23ID HAIR STRAIGHTENER",
+"t": "Campomatic HS23ID Hair Straightener",
 "u": "https://daouk.com/products/campomatic-hs23id-hair-straightener",
 "p": 49.0,
 "c": null,
@@ -4591,12 +4641,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/campomatic-hs23id-hair-straightener-izzat-daouk-1.jpg?v=1794295056&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "CAMPOMATIC HP24AC PRO HAIR DRYER + DIFFUSER",
+"t": "Campomatic HP24AC Pro Hair Dryer with Diffuser",
 "u": "https://daouk.com/products/campomatic-hp24ac-pro-hair-dryer-diffuser",
 "p": 59.0,
 "c": null,
@@ -4604,12 +4655,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/campomatic-hp24ac-pro-hair-dryer-with-diffuser-izzat-daouk-1.jpg?v=1794295057&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "CAMPOMATIC BG300 BEARD & BODY GROOMER",
+"t": "Campomatic BG300 Beard and Body Groomer",
 "u": "https://daouk.com/products/campomatic-bg300-beard-body-groomer",
 "p": 35.0,
 "c": null,
@@ -4617,12 +4669,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/campomatic-bg300-beard-and-body-groomer-izzat-daouk-1.jpg?v=1794295057&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "CAMPOMATIC HD21F FOLDABLE HAIR DRYER 2100W",
+"t": "Campomatic HD21F Foldable Hair Dryer 2100W",
 "u": "https://daouk.com/products/campomatic-hd21f-foldable-hair-dryer-2100w",
 "p": 45.0,
 "c": null,
@@ -4630,12 +4683,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/campomatic-hd21f-foldable-hair-dryer-2100w-izzat-daouk-1.jpg?v=1794295057&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "CAMPOMATIC HC30B 5 in 1 HAIR & BEARD TRIMMER",
+"t": "Campomatic HC30B 5 in 1 Hair and Beard Trimmer",
 "u": "https://daouk.com/products/campomatic-hc30b-5-in-1-hair-beard-trimmer",
 "p": 45.0,
 "c": null,
@@ -4643,6 +4697,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/campomatic-hc30b-5-in-1-hair-and-beard-trimmer-izzat-daouk-1.jpg?v=1794295057&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -4666,7 +4721,7 @@
 "in": true
 },
 {
-"t": "URBAN CARE TWISTED CURLS HIBISCUS & SHEA BUTTER CURL TEXTURE FOAM",
+"t": "Urban Care Twisted Curls Hibiscus and Shea Butter Curl Texture Foam",
 "u": "https://daouk.com/products/urban-care-twisted-curls-hibiscus-shea-butter-curl-texture-foam",
 "p": 16.56,
 "c": null,
@@ -4674,12 +4729,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/urban-care-twisted-curls-hibiscus-and-shea-butter-curl-texture-foam-izzat-daouk-1.jpg?v=1794295057&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "URBAN CARE HEAT PROTECTION HAIR SPRAY (230°C)",
+"t": "Urban Care Heat Protection Hair Spray 230°C",
 "u": "https://daouk.com/products/urban-care-heat-protection-hair-spray-230-c",
 "p": 16.56,
 "c": null,
@@ -4687,12 +4743,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/urban-care-heat-protection-hair-spray-230c-izzat-daouk-1.jpg?v=1794295057&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "URBAN CARE STYLE GUIDE FIBER GUM",
+"t": "Urban Care Style Guide Fiber Gum",
 "u": "https://daouk.com/products/urban-care-style-guide-fiber-gum",
 "p": 14.17,
 "c": null,
@@ -4700,12 +4757,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/urban-care-style-guide-fiber-gum-izzat-daouk-1.webp?v=1794295057&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "URBAN CARE GLYCOLIC RETINOL GLOSSING CARE HAIR SERUM",
+"t": "Urban Care Glycolic and Retinol Glossing Care Hair Serum",
 "u": "https://daouk.com/products/urban-care-glycolic-retinol-glossing-care-hair-serum",
 "p": 20.18,
 "c": null,
@@ -4713,12 +4771,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/urban-care-glycolic-and-retinol-glossing-care-hair-serum-izzat-daouk-1.webp?v=1794295057&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "URBAN CARE GLYCOLIC RETINOL CRYSTAL GLOSSING BOOSTER MILK",
+"t": "Urban Care Glycolic and Retinol Crystal Glossing Booster Milk 200ml",
 "u": "https://daouk.com/products/urban-care-glycolic-retinol-crystal-glossing-booster-milk",
 "p": 12.94,
 "c": null,
@@ -4726,12 +4785,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/urban-care-glycolic-and-retinol-crystal-glossing-booster-milk-200ml-izzat-daouk-1.webp?v=1794295057&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "URBAN CARE GLYCOLIC RETINOL GLOSSING CARE CONDITIONER",
+"t": "Urban Care Glycolic and Retinol Glossing Care Conditioner",
 "u": "https://daouk.com/products/urban-care-glycolic-retinol-glossing-care-conditioner",
 "p": 12.42,
 "c": null,
@@ -4739,12 +4799,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/urban-care-glycolic-and-retinol-glossing-care-conditioner-izzat-daouk-1.webp?v=1794295057&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "URBAN CARE GLYCOLIC RETINOL GLOSSING CARE SHAMPOO",
+"t": "Urban Care Glycolic and Retinol Glossing Care Shampoo",
 "u": "https://daouk.com/products/urban-care-glycolic-retinol-glossing-care-shampoo",
 "p": 12.42,
 "c": null,
@@ -4752,12 +4813,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/urban-care-glycolic-and-retinol-glossing-care-shampoo-izzat-daouk-1.webp?v=1794295057&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "F.W 3Me Wood Hair Brush 1404",
+"t": "3ME Wood Hair Brush 1404",
 "u": "https://daouk.com/products/f-w-3me-wood-hair-brush-1404",
 "p": 22.09,
 "c": null,
@@ -4765,12 +4827,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/f-w-3me-wood-hair-brush-1404-izzat-daouk-1.webp?v=1794295057&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "SERIE EXPERT ABSOLUT REPAIR MOLECULAR PEPTIDES BONDER + 5 AMINO ACIDS RINSE-OFF SERUM",
+"t": "L'Oreal Professionnel Serie Expert Absolut Repair Molecular Rinse Off Serum",
 "u": "https://daouk.com/products/serie-expert-absolut-repair-molecular-peptides-bonder-5-amino-acids-rinse-off-serum",
 "p": 39.96,
 "c": null,
@@ -4778,12 +4841,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/loreal-serie-expert-absolut-repair-molecular-rinse-off-serum-izzat-daouk-1.png?v=1793775867&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "LOREAL SERIE EXPERT ABSOLUT REPAIR MOLECULAR  PEPTIDES BONDER + 5 AMINO ACIDS SHAMPOO",
+"t": "L'Oreal Professionnel Serie Expert Absolut Repair Molecular Shampoo",
 "u": "https://daouk.com/products/loreal-serie-expert-absolut-repair-molecular-peptides-bonder-5-amino-acids-shampoo",
 "p": 20.98,
 "c": null,
@@ -4791,12 +4855,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/loreal-serie-expert-absolut-repair-molecular-shampoo-izzat-daouk-1.png?v=1793775866&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "CALLISTA COLOR UP NAIL POLISH 420",
+"t": "Callista Color Up Nail Polish 420 Feminine Red 9ml",
 "u": "https://daouk.com/products/callista-color-up-nail-polish-420",
 "p": 1.11,
 "c": null,
@@ -4804,12 +4869,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/callista-color-up-nail-polish-420-feminine-red-izzat-daouk-1.jpg?v=1793689517&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "LION GATE NECK BRUSH WITH POWE",
+"t": "Lion Gate Neck Brush with Powder Dispenser",
 "u": "https://daouk.com/products/lion-gate-neck-brush-with-powe",
 "p": 2.21,
 "c": null,
@@ -4817,12 +4883,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lion-gate-neck-brush-with-powder-dispenser-izzat-daouk-1.webp?v=1793689517&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "JUMBO RICH  COTTON EAR BUD",
+"t": "Jumbo Rich Cotton Ear Buds 100 Pieces",
 "u": "https://daouk.com/products/jumbo-rich-cotton-ear-bud",
 "p": 0.41,
 "c": null,
@@ -4830,12 +4897,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/jumbo-rich-cotton-ear-buds-100-pcs-izzat-daouk-1.webp?v=1793689517&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "CALA 76283 SPONGE & HOLDER - MINT TEARDROP",
+"t": "Cala Sponge and Holder Mint Teardrop",
 "u": "https://daouk.com/products/cala-76283-sponge-holder-mint-teardrop",
 "p": 12.8,
 "c": null,
@@ -4843,12 +4911,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/cala-sponge-and-holder-76283-mint-teardrop-izzat-daouk-1.webp?v=1793689517&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "CALA 76284 SPONGE & HOLDER - HOT PINK SLANT",
+"t": "Cala Sponge and Holder Hot Pink Slant",
 "u": "https://daouk.com/products/cala-76284-sponge-holder-hot-pink-slant",
 "p": 12.8,
 "c": null,
@@ -4856,12 +4925,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/cala-sponge-and-holder-76284-hot-pink-slant-izzat-daouk-1.jpg?v=1793689517&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "SECRET COLOT HAIR EXTENTION",
+"t": "Secret Color Hair Extension Purple",
 "u": "https://daouk.com/products/secret-colot-hair-extention",
 "p": 1.58,
 "c": null,
@@ -4869,12 +4939,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/secret-color-hair-extension-purple-izzat-daouk-1.jpg?v=1793689513&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "CALA FRENCH GLMOUR FAKE NAILS  87839",
+"t": "Cala French Glamour Fake Nails",
 "u": "https://daouk.com/products/cala-french-glmour-fake-nails-87839",
 "p": 3.14,
 "c": null,
@@ -4882,12 +4953,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/cala-french-glamour-fake-nails-87839-izzat-daouk-1.jpg?v=1793689513&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "LOUFA KAF EXTRA TOWEL",
+"t": "Loufa Kaf Extra Towel",
 "u": "https://daouk.com/products/loufa-kaf-extra-towel",
 "p": 1.58,
 "c": null,
@@ -4895,12 +4967,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/loufa-kaf-extra-towel-izzat-daouk-1.webp?v=1793689512&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "TAKOF MKEUP CORRECTOR SWAB 100",
+"t": "Takof Makeup Corrector Swabs 100 Pieces",
 "u": "https://daouk.com/products/takof-mkeup-corrector-swab-100",
 "p": 0.53,
 "c": null,
@@ -4908,12 +4981,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/takof-makeup-corrector-swabs-100-pcs-izzat-daouk-1.avif?v=1793689512&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "B.T COLORATION BRUSH SMALL",
+"t": "B.T Coloration Brush Small",
 "u": "https://daouk.com/products/b-t-coloration-brush-small",
 "p": 0.61,
 "c": null,
@@ -4921,12 +4995,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/b-t-hair-color-brush-small-izzat-daouk-1.jpg?v=1793689512&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "JUMBO RICH CAVIAR NAIL P BLACK",
+"t": "Jumbo Rich Caviar Nail Pearls Black",
 "u": "https://daouk.com/products/jumbo-rich-caviar-nail-p-black",
 "p": 2.1,
 "c": null,
@@ -4934,12 +5009,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/jumbo-rich-caviar-nail-art-beads-black-izzat-daouk-1.jpg?v=1793689512&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "IBP PENCIL SHARPNER  5816",
+"t": "IBP Makeup Pencil Sharpener",
 "u": "https://daouk.com/products/ibp-pencil-sharpner-5816",
 "p": 1.11,
 "c": null,
@@ -4947,12 +5023,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/ibp-makeup-pencil-sharpener-5816-izzat-daouk-1.webp?v=1793689512&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "GP LOUFA SPONGE PINK",
+"t": "GP Loufa Sponge Pink",
 "u": "https://daouk.com/products/gp-loufa-sponge-pink",
 "p": 2.21,
 "c": null,
@@ -4960,12 +5037,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/gp-loofah-sponge-pink-izzat-daouk-1.jpg?v=1793689512&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "Vitality's Applicator Bottle Hair",
+"t": "Vitality's Hair Color Applicator Bottle",
 "u": "https://daouk.com/products/vitalitys-applicator-bottle-hair",
 "p": 1.1,
 "c": null,
@@ -4973,12 +5051,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/vitalitys-hair-color-applicator-bottle-izzat-daouk-1.webp?v=1793689512&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "JOE KIDS MASK WASHABLE+ FILTER",
+"t": "Joe Kids Washable Face Mask with Filter Mermaid White",
 "u": "https://daouk.com/products/joe-kids-mask-washable-filter",
 "p": 0.61,
 "c": null,
@@ -4986,12 +5065,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/joe-kids-washable-face-mask-with-filters-izzat-daouk-1.webp?v=1793689512&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "CHEUNG SYNTHETIC HAIR BAND LAR",
+"t": "Cheung Synthetic Hair Band",
 "u": "https://daouk.com/products/cheung-synthetic-hair-band-lar",
 "p": 2.22,
 "c": null,
@@ -4999,12 +5079,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/cheung-synthetic-hair-band-izzat-daouk-1.jpg?v=1793689505&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "ZHEJIANG TOWEL FOR FACE WHITE",
+"t": "Zhejiang Face Towel White",
 "u": "https://daouk.com/products/zhejiang-towel-for-face-white",
 "p": 3.32,
 "c": null,
@@ -5012,12 +5093,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/zhejiang-face-towel-white-izzat-daouk-1.jpg?v=1793689505&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "HOT BUNS STYLING SET OF 2",
+"t": "JML Hot Buns Styling Set of 2",
 "u": "https://daouk.com/products/hot-buns-styling-set-of-2",
 "p": 3.14,
 "c": null,
@@ -5025,12 +5107,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/hot-buns-hair-styling-set-of-2-izzat-daouk-1.jpg?v=1793689504&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "Foamy Instant Hand Sanitizer 5100 mL",
+"t": "Foamy Instant Hand Sanitizer 5100ml",
 "u": "https://daouk.com/products/foamy-instant-hand-sanitizer-5100-ml",
 "p": 5.24,
 "c": null,
@@ -5038,6 +5121,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/foamy-instant-hand-sanitizer-5100ml-izzat-daouk-1.jpg?v=1793689504&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -5600,7 +5684,7 @@
 "kb-rewritten",
 "seo-rewritten"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Heatless Curling Rod Headband Set, Colored",
@@ -20531,7 +20615,7 @@
 "kb-rewritten",
 "seo-rewritten"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L'Oreal Professionnel Metal Detox Anti Metal Cleansing Cream Shampoo 300ml",

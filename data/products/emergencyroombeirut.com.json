@@ -1,5 +1,27 @@
 [
 {
+"t": "FLORAL DROPPED SHOULDER SHIRT ( CHAMI)",
+"u": "https://emergencyroombeirut.com/products/floral-dropped-shoulder-shirt-chami",
+"p": 0.0,
+"c": null,
+"cur": "USD",
+"img": "",
+"type": "Shirts",
+"tags": [],
+"in": false
+},
+{
+"t": "VELVET DROPPED SHOULDER JACKET (BLACK)",
+"u": "https://emergencyroombeirut.com/products/velvet-dropped-shoulder-jacket-black",
+"p": 240.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/IMG_0736.heic?v=1796053763&width=400",
+"type": "Jackets",
+"tags": [],
+"in": false
+},
+{
 "t": "PETIT SOLEIL (BLACK)",
 "u": "https://emergencyroombeirut.com/products/petit-soleil",
 "p": 30.0,
@@ -1672,7 +1694,7 @@
 "tags": [
 "checked"
 ],
-"in": true
+"in": false
 },
 {
 "t": "LACE SHEER SKIRT  (FUSCHIA)",
@@ -1834,7 +1856,7 @@
 "small",
 "women"
 ],
-"in": true
+"in": false
 },
 {
 "t": "EMBROIDERED LINEN MINI SKIRT",
@@ -3556,7 +3578,7 @@
 "dresses",
 "small"
 ],
-"in": true
+"in": false
 },
 {
 "t": "HALF HALF TOTE BAG",
