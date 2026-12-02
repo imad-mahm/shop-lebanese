@@ -1,5 +1,109 @@
 [
 {
+"t": "Queen Chef, Electric Safe Box",
+"u": "https://youneselectric.com/products/queen-chef-electric-safe-box",
+"p": 65.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/qcsf25_1.jpg?v=1755334714&width=400",
+"type": "Large Appliances",
+"tags": [
+"Queen Chef"
+],
+"in": true
+},
+{
+"t": "Hitachi, Top Mount Refrigerator",
+"u": "https://youneselectric.com/products/hitachi-top-mount-refrigerator",
+"p": 978.0,
+"c": 1200.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/HIT-RV765PUQ_jpg.webp?v=1796064656&width=400",
+"type": "Large Appliances",
+"tags": [
+"Hitachi"
+],
+"in": true
+},
+{
+"t": "Hitachi, No Frost Refrigerator R-V765PU Inverter Control, Dual Fan cooling",
+"u": "https://youneselectric.com/products/hitachi-no-frost-refrigerator-r-v765pu-inverter-control-dual-fan-cooling",
+"p": 989.0,
+"c": 1200.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/41OUfkXbVVL._AC_SL1080.jpg?v=1796064428&width=400",
+"type": "Large Appliances",
+"tags": [
+"Hitachi"
+],
+"in": true
+},
+{
+"t": "Nutricook, Mini Waffle Maker, Beige",
+"u": "https://youneselectric.com/products/nutricook-mini-waffle-maker-beige",
+"p": 28.0,
+"c": 40.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/beige.webp?v=1779007515&width=400",
+"type": "Small Appliances",
+"tags": [
+"Nutricook"
+],
+"in": true
+},
+{
+"t": "Nutricook, Mini Waffle Maker, Red",
+"u": "https://youneselectric.com/products/nutricook-mini-waffle-maker-red",
+"p": 28.0,
+"c": 40.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/red.webp?v=1779007721&width=400",
+"type": "Small Appliances",
+"tags": [
+"Nutricook"
+],
+"in": true
+},
+{
+"t": "Queen Chef, Washing Machine Inverter 10Kg",
+"u": "https://youneselectric.com/products/queen-chef-washing-machine-inverter-10kg",
+"p": 580.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/qcwf-10ddi_1.jpg?v=1795978159&width=400",
+"type": "Large Appliances",
+"tags": [
+"Queen Chef"
+],
+"in": true
+},
+{
+"t": "Queen Chef,  Washing Machine Inverter 9 kg",
+"u": "https://youneselectric.com/products/queen-chef-washing-machine-inverter-9-kg",
+"p": 520.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Photo_QCWF-90IDS.jpg?v=1795977978&width=400",
+"type": "Large Appliances",
+"tags": [
+"Queen Chef"
+],
+"in": true
+},
+{
+"t": "Queen Chef, Washing Machine Inverter 9 kg",
+"u": "https://youneselectric.com/products/queen-chef-washing-machine-9-kg",
+"p": 500.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Photo_QCWF-90IW.jpg?v=1795977838&width=400",
+"type": "Large Appliances",
+"tags": [
+"Queen Chef"
+],
+"in": true
+},
+{
 "t": "Queen Chef, Clothes Dryer, Nanni",
 "u": "https://youneselectric.com/products/queen-chef-clothes-dryer-nanni",
 "p": 40.0,
@@ -786,32 +890,6 @@
 "c": 105.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/wnwPzu4Tzky6K6otmAWKNfbfx2MKvs8PVWVQuafx.webp?v=1795875653&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi, Watch S4 41mm AMOLED display with a Slim, Elegant Design, Strap Sunset Gold",
-"u": "https://youneselectric.com/products/xiaomi-watch-s4-41mm-amoled-display-with-a-slim-elegant-design-strap-sunset-gold",
-"p": 0.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/xiaomi-jewelry-xiaomi-watch-s4-41mm-amoled-display-with-a-slim-elegant-design-strap-sunset-gold-1239231432_2048x2048_a505e32a-f8e6-43c1-9a4d-96f6f847c14b.webp?v=1795868344&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Watch S5",
-"u": "https://youneselectric.com/products/xiaomi-watch-s5",
-"p": 230.0,
-"c": 288.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/811qyOHy-rL._AC_SX466.jpg?v=1795868101&width=400",
 "type": "Electronics",
 "tags": [
 "Xiaomi"
@@ -2211,7 +2289,7 @@
 "t": "Hitachi Top Mount Refrigerator Black",
 "u": "https://youneselectric.com/products/hitachi-top-mount-refrigerator-black",
 "p": 1075.0,
-"c": null,
+"c": 1300.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/library-07B132FA-09DD-4D21-ACE4-7F659A099F1E-L0-001.png?v=1794841592&width=400",
 "type": "Large Appliances",
@@ -2224,7 +2302,7 @@
 "t": "Hitachi French Door Bottom Freezer Refrigerator",
 "u": "https://youneselectric.com/products/hitachi-french-door-bottom-freezer-refrigerator",
 "p": 1640.0,
-"c": null,
+"c": 1800.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/library-37B9DC1C-B24C-455D-8D5A-824CA570BC88-L0-001.jpg?v=1794840894&width=400",
 "type": "Large Appliances",
@@ -2237,7 +2315,7 @@
 "t": "Hitachi Refrigerator 540L",
 "u": "https://youneselectric.com/products/hitachi-refrigerator-540l",
 "p": 1149.0,
-"c": null,
+"c": 1350.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/IMG_4165.jpg?v=1794840429&width=400",
 "type": "Large Appliances",
@@ -7562,19 +7640,6 @@
 "in": true
 },
 {
-"t": "Dyson, V8 Cordless Vacuum Cleaner – 150AW, 60 Min, 494706-01",
-"u": "https://youneselectric.com/products/dyson-v8-cordless-vacuum-cleaner-150aw-60-min-494706-01",
-"p": 339.0,
-"c": 449.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/61eOe7Ng49L._AC_SL1500.webp?v=1791439909&width=400",
-"type": "Cleaning Tools And Laundry",
-"tags": [
-"Dyson"
-],
-"in": true
-},
-{
 "t": "Dyson, V16 Animal Piston Submarine",
 "u": "https://youneselectric.com/products/dyson-v16-animal-piston-submarine",
 "p": 999.0,
@@ -9727,19 +9792,6 @@
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/DEL-DDSX220_jpg.webp?v=1789320464&width=400",
 "type": "Air Treatment",
-"tags": [
-"Delonghi"
-],
-"in": true
-},
-{
-"t": "Delonghi, DKG-CG298 Grigliatutto Contact Grill",
-"u": "https://youneselectric.com/products/delonghi-dkg-cg298-grigliatutto-contact-grill-1",
-"p": 83.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/DKG-CG298.jpg?v=1789320290&width=400",
-"type": "Small Appliances",
 "tags": [
 "Delonghi"
 ],
@@ -31800,19 +31852,6 @@
 "in": true
 },
 {
-"t": "Sharp, EC-CA2422 Vacuum Cleaner - 22 Liter",
-"u": "https://youneselectric.com/products/sharp-ec-ca2422-vacuum-cleaner-22-liter",
-"p": 129.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/81bPQYJT6QL._AC_SL1500.jpg?v=1702125770&width=400",
-"type": "Cleaning Tools And Laundry",
-"tags": [
-"Sharp"
-],
-"in": true
-},
-{
 "t": "Joseph Joseph, CupboardStore™ Grey Under-shelf Coffee Pod Drawer",
 "u": "https://youneselectric.com/products/joseph-joseph-cupboardstore™-grey-under-shelf-coffee-pod-drawer",
 "p": 19.0,
@@ -32301,19 +32340,6 @@
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/g20148-dsc9410.jpg?v=1735415593&width=400",
 "type": "Home & Kitchen",
-"tags": [
-"G3 Ferrari"
-],
-"in": true
-},
-{
-"t": "G3 Ferrari, Antelao Kit Hand Blender with Kit",
-"u": "https://youneselectric.com/products/g3-ferrari-antelao-kit-hand-blender-with-kit",
-"p": 58.0,
-"c": 68.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/g20143_1.jpg?v=1735414984&width=400",
-"type": "Small Appliances",
 "tags": [
 "G3 Ferrari"
 ],
@@ -38777,32 +38803,6 @@
 "c": 990.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/3354.jpg?v=1715430854&width=400",
-"type": "Large Appliances",
-"tags": [
-"Landmann"
-],
-"in": true
-},
-{
-"t": "Landmann, 3 Burner Gas BBQ Rexon 4991",
-"u": "https://youneselectric.com/products/landmann-3-burner-gas-bbq-rexon-4991",
-"p": 510.0,
-"c": 990.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/I120459.jpg?v=1715430735&width=400",
-"type": "Large Appliances",
-"tags": [
-"Landmann"
-],
-"in": true
-},
-{
-"t": "Landmann, Rexon Flex 2.0- 2 Burner Gas Bbq, Pts System( Max.",
-"u": "https://youneselectric.com/products/landmann-rexon-flex-2-0-2-burner-gas-bbq-pts-system-max",
-"p": 395.0,
-"c": 690.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/landmann-rexon-flex-20-2-burner-gas-bbq-p12367-68147_image.jpg?v=1715430580&width=400",
 "type": "Large Appliances",
 "tags": [
 "Landmann"

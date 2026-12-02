@@ -2,8 +2,8 @@
 {
 "t": "Smokey Night Kajal",
 "u": "https://juicybeauty.online/shop/smokey-night-kajal/",
-"p": 9.5,
-"c": 12.0,
+"p": 12.0,
+"c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2026/11/bf098230-d162-4ce1-bd62-d09645cdaaaa-500x500.jpeg?wsr",
 "type": "Eye Liners, Eyes",
@@ -13,8 +13,8 @@
 {
 "t": "Late night eyeliner",
 "u": "https://juicybeauty.online/shop/late-night-eyeliner/",
-"p": 9.5,
-"c": 12.0,
+"p": 12.0,
+"c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2026/11/CB991EEE-A709-4365-802B-4C6444640183-3-500x500.png?wsr",
 "type": "Eye Liners, Eyes",
@@ -79,8 +79,8 @@
 {
 "t": "Flawless Start Bundle",
 "u": "https://juicybeauty.online/shop/flawless-start-bundle/",
-"p": 35.0,
-"c": 44.0,
+"p": 44.0,
+"c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2026/09/2.jpg-500x500.jpeg?wsr",
 "type": "Bundles",
@@ -90,7 +90,7 @@
 {
 "t": "Vivid Metallic Eyeshadow Palettes",
 "u": "https://juicybeauty.online/shop/vivid-metallic-eyeshadow-palettes/",
-"p": 0.0,
+"p": 18.0,
 "c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2026/07/img_7851-1-500x500.jpeg?wsr",
@@ -101,7 +101,7 @@
 {
 "t": "Melty Matte Lipstick",
 "u": "https://juicybeauty.online/shop/melty-matte-lipstick/",
-"p": 0.0,
+"p": 6.0,
 "c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2026/06/img_7622-1-500x500.jpeg?wsr",
@@ -112,7 +112,7 @@
 {
 "t": "Hair And Body Mists",
 "u": "https://juicybeauty.online/shop/hair-and-body-mists/",
-"p": 0.0,
+"p": 12.0,
 "c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2026/06/img_7596-1-500x500.jpeg?wsr",
@@ -167,8 +167,8 @@
 {
 "t": "Icy Eyebrow Freeze Colored",
 "u": "https://juicybeauty.online/shop/icy-eyebrow-freeze-colored/",
-"p": 5.5,
-"c": 11.0,
+"p": 11.0,
+"c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2026/06/copy_e9c6d2e1-f063-4049-872c-2d37832218c6-500x500.png?wsr",
 "type": "Gel, Juicy Brows",
@@ -189,7 +189,7 @@
 {
 "t": "Chase The Sun Bronzer",
 "u": "https://juicybeauty.online/shop/chase-the-sun-bronzer/",
-"p": 0.0,
+"p": 9.0,
 "c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2026/06/img_7171-500x500.jpeg?wsr",
@@ -200,7 +200,7 @@
 {
 "t": "Soft & Sexy Powder",
 "u": "https://juicybeauty.online/shop/soft-sexy-powder/",
-"p": 0.0,
+"p": 12.0,
 "c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2026/06/a755839b-2f07-4b86-9e34-ea1e79b96490-2-500x500.jpeg?wsr",
@@ -211,7 +211,7 @@
 {
 "t": "Bold Liquid Concealer",
 "u": "https://juicybeauty.online/shop/bold-liquid-concealer/",
-"p": 0.0,
+"p": 12.0,
 "c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2026/06/img_7066-500x500.jpeg?wsr",
@@ -277,8 +277,8 @@
 {
 "t": "Flawless Start Brush Collection",
 "u": "https://juicybeauty.online/shop/flawless-start-brush-collection/",
-"p": 35.0,
-"c": 44.0,
+"p": 44.0,
+"c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2026/01/img_4879-1-500x500.jpeg?wsr",
 "type": "Brushes",
@@ -299,7 +299,7 @@
 {
 "t": "Lippy Plump Gloss",
 "u": "https://juicybeauty.online/shop/lippy-plump-gloss/",
-"p": 0.0,
+"p": 6.0,
 "c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2025/12/img_2810-500x500.jpeg?wsr",
@@ -354,13 +354,13 @@
 {
 "t": "Princess Powder Blush",
 "u": "https://juicybeauty.online/shop/princess-powder-blush/",
-"p": 15.0,
+"p": 0.0,
 "c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2024/10/blush001-copy-500x500.webp?wsr",
 "type": "Blushers, Bridal, Face",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Blue Bratz Lash Mascara",
@@ -409,7 +409,7 @@
 {
 "t": "Ibiza Sunset Bronzer",
 "u": "https://juicybeauty.online/shop/ibiza-sunset-bronzer/",
-"p": 0.0,
+"p": 12.0,
 "c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2024/07/img_7354-1-500x500.png?wsr",
@@ -431,7 +431,7 @@
 {
 "t": "Liquid Lip & Blush",
 "u": "https://juicybeauty.online/shop/lip-blush/",
-"p": 0.0,
+"p": 11.0,
 "c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2024/05/Website-pictures-01-500x500.png?wsr",
@@ -442,7 +442,7 @@
 {
 "t": "Forever Matte Lipstick",
 "u": "https://juicybeauty.online/shop/forever-matte-liptstick/",
-"p": 0.0,
+"p": 5.0,
 "c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2024/04/forever-matte-lipstick-500x500.webp?wsr",
@@ -453,7 +453,7 @@
 {
 "t": "Forever Matte Concealer",
 "u": "https://juicybeauty.online/shop/forever-matte-concealer/",
-"p": 0.0,
+"p": 9.0,
 "c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2024/04/forever-matt-consealer2-copy-500x500.webp?wsr",
@@ -552,7 +552,7 @@
 {
 "t": "Bébé Foundation",
 "u": "https://juicybeauty.online/shop/bebe-foundation/",
-"p": 0.0,
+"p": 15.0,
 "c": null,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2024/02/Website-pictures-09-500x500.png?wsr",
@@ -1345,7 +1345,7 @@
 "img": "https://juicybeauty.online/wp-content/uploads/2020/11/2455FF50-53E1-46EF-8F9A-E1CB7AA33FAB-500x500.jpeg?wsr",
 "type": "Eyes, Mascara",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Rendezvous 8-Color Eyeshadow Palette No.770",
@@ -3134,8 +3134,8 @@
 {
 "t": "Princess Blue Eyeliner",
 "u": "https://juicybeauty.online/shop/princess-blue-eyeliner/",
-"p": 12.0,
-"c": null,
+"p": 5.0,
+"c": 12.0,
 "cur": "USD",
 "img": "https://juicybeauty.online/wp-content/uploads/2019/10/1K7A0493-500x500.jpg?wsr",
 "type": "Eye Liners, Eyes",
