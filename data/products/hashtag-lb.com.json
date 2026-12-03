@@ -1,5 +1,60 @@
 [
 {
+"t": "G-hoodie 1103",
+"u": "https://www.hashtag-lb.com/products/g-hoodie-1103",
+"p": 45.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/1001501741.jpg?v=1796212430&width=400",
+"type": "TOP",
+"tags": [],
+"in": true
+},
+{
+"t": "G-pants",
+"u": "https://www.hashtag-lb.com/products/g-pants",
+"p": 35.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/3e9d24de-b9d4-4ad4-992f-808f929c738b.jpg?v=1796120688&width=400",
+"type": "Pants",
+"tags": [],
+"in": true
+},
+{
+"t": "G-blazer 5719",
+"u": "https://www.hashtag-lb.com/products/g-blazer",
+"p": 49.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/362a0dfb-d029-438c-8bac-914a2b7731f3.jpg?v=1796113051&width=400",
+"type": "BLAZERS",
+"tags": [],
+"in": true
+},
+{
+"t": "G-hashtag set 2009",
+"u": "https://www.hashtag-lb.com/products/g-hashtag-set-2009",
+"p": 45.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/965a6ab7-ee89-45c5-a330-fb0bbcb0a0cf.jpg?v=1796040535&width=400",
+"type": "Set",
+"tags": [],
+"in": true
+},
+{
+"t": "G-top 179",
+"u": "https://www.hashtag-lb.com/products/g-top-179",
+"p": 17.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/8a2b40a8-f067-40fa-8649-7612b62c9fe6.jpg?v=1796040085&width=400",
+"type": "TOP",
+"tags": [],
+"in": true
+},
+{
 "t": "G- hoodie jacket",
 "u": "https://www.hashtag-lb.com/products/g-hoodie-jacket",
 "p": 29.0,
@@ -8,7 +63,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/fd26d062-2840-471a-95a5-2a582c23c6da.jpg?v=1795959354&width=400",
 "type": "jacket",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "G-set",
@@ -294,7 +349,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/ca31e8ec-e709-454a-95a9-656b7fc21bc3_1.jpg?v=1795338554&width=400",
 "type": "jacket",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "G-hoodie 22887",
@@ -305,7 +360,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/0a8721f2-f0a5-41f8-9ff3-1e4ad320475e.jpg?v=1795338398&width=400",
 "type": "jacket",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "G-hoodie 23297",
@@ -316,7 +371,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/f04e5735-6f62-4a7b-a018-d0b722f60a80.jpg?v=1795337906&width=400",
 "type": "jacket",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "G-hoodie 22873",
@@ -327,7 +382,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/29eeda73-4a85-40a8-8084-36ce5ae3a7f1.jpg?v=1795337585&width=400",
 "type": "TOP",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "G-hoodie 22869",
@@ -1427,7 +1482,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/1b8a1c3f-9bd8-4a67-821f-8ca3eaa351ba.jpg?v=1792420019&width=400",
 "type": "jacket",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "vest 268362",
