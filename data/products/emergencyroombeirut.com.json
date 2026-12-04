@@ -1,25 +1,16 @@
 [
 {
-"t": "FLORAL DROPPED SHOULDER SHIRT ( CHAMI)",
-"u": "https://emergencyroombeirut.com/products/floral-dropped-shoulder-shirt-chami",
-"p": 0.0,
+"t": "CHANEL JACKET (BLUE WITH SNOW FLAKE)",
+"u": "https://emergencyroombeirut.com/products/lace-strap-top-white-copy",
+"p": 400.0,
 "c": null,
 "cur": "USD",
-"img": "",
-"type": "Shirts",
-"tags": [],
-"in": false
-},
-{
-"t": "VELVET DROPPED SHOULDER JACKET (BLACK)",
-"u": "https://emergencyroombeirut.com/products/velvet-dropped-shoulder-jacket-black",
-"p": 240.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/IMG_0736.heic?v=1796053763&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/IMG_5858.jpg?v=1781526337&width=400",
 "type": "Jackets",
-"tags": [],
-"in": false
+"tags": [
+"Jackets"
+],
+"in": true
 },
 {
 "t": "PETIT SOLEIL (BLACK)",
@@ -69,7 +60,7 @@
 "men",
 "women"
 ],
-"in": true
+"in": false
 },
 {
 "t": "PINK TARTAN BLANKET COAT",
@@ -190,7 +181,7 @@
 "men",
 "women"
 ],
-"in": true
+"in": false
 },
 {
 "t": "COMBINED TAILORED PANTS (GREY)",
@@ -522,7 +513,7 @@
 "tops",
 "women"
 ],
-"in": true
+"in": false
 },
 {
 "t": "COIN-FRINGED CAP",
@@ -538,22 +529,6 @@
 "code yellow",
 "Hats",
 "headpieces",
-"men",
-"women"
-],
-"in": true
-},
-{
-"t": "PEACOCK TAPESTRY DENIM-CUT JACKET",
-"u": "https://emergencyroombeirut.com/products/peacock-tapestry-denim-cut-jacket",
-"p": 720.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/JacketFront.jpg?v=1795041031&width=400",
-"type": "Jackets",
-"tags": [
-"code orange",
-"Jackets",
 "men",
 "women"
 ],
@@ -587,7 +562,7 @@
 "Jackets",
 "women"
 ],
-"in": true
+"in": false
 },
 {
 "t": "PATCHWORK JACQUARD PERFECTO JACKET",
@@ -602,22 +577,7 @@
 "Jackets",
 "women"
 ],
-"in": true
-},
-{
-"t": "PATCHWORK JACQUARD PERFECTO JACKET",
-"u": "https://emergencyroombeirut.com/products/patchwork-jacquard-perfecto-jacket-03",
-"p": 320.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Perfecto05.jpg?v=1795030220&width=400",
-"type": "Jackets",
-"tags": [
-"code orange",
-"Jackets",
-"women"
-],
-"in": true
+"in": false
 },
 {
 "t": "PATCHWORK JACQUARD PERFECTO JACKET",
@@ -647,7 +607,7 @@
 "Jackets",
 "women"
 ],
-"in": true
+"in": false
 },
 {
 "t": "TOWEL SHORTS IN TROPICAL PRINT",
@@ -673,19 +633,6 @@
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Pants11_Front.jpg?v=1790858763&width=400",
 "type": "Pants",
-"tags": [
-"checked"
-],
-"in": true
-},
-{
-"t": "BACKLESS TOP WITH TASSELS (GREEN AND GOLD)",
-"u": "https://emergencyroombeirut.com/products/floral-fringe-backless-top-colorful-copy",
-"p": 50.0,
-"c": 120.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Top15_Front_04221f23-4f98-41d7-a817-206ca6abc6ed.jpg?v=1790851813&width=400",
-"type": "Tops",
 "tags": [
 "checked"
 ],
@@ -784,7 +731,7 @@
 "tags": [
 "checked"
 ],
-"in": true
+"in": false
 },
 {
 "t": "WRAP PANTS",
@@ -878,19 +825,6 @@
 "in": true
 },
 {
-"t": "BALLOON PANTS (BEIGE)",
-"u": "https://emergencyroombeirut.com/products/motif-mini-skirt-colorful-copy",
-"p": 80.0,
-"c": 160.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Pants14_Front_bff68bd4-573a-4680-9832-b20176896a0f.jpg?v=1790691724&width=400",
-"type": "Pants",
-"tags": [
-"checked"
-],
-"in": false
-},
-{
 "t": "DENIM SHERWEL (BLACK)",
 "u": "https://emergencyroombeirut.com/products/dress-pants-black-copy-3",
 "p": 180.0,
@@ -930,32 +864,6 @@
 "in": true
 },
 {
-"t": "SQUARE NECK TOP",
-"u": "https://emergencyroombeirut.com/products/square-neck-mini-dress",
-"p": 60.0,
-"c": 120.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Top32_Front.jpg?v=1790334064&width=400",
-"type": "Tops",
-"tags": [
-"checked"
-],
-"in": false
-},
-{
-"t": "SHEER CAMISOLE TOP",
-"u": "https://emergencyroombeirut.com/products/bejeweled-off-shoulder-sheer-top-copy",
-"p": 40.0,
-"c": 90.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Top09_Front.jpg?v=1790333309&width=400",
-"type": "Tops",
-"tags": [
-"checked"
-],
-"in": false
-},
-{
 "t": "DRAPED ASYMMETRIC POINTELLE TOP (YELLOW)",
 "u": "https://emergencyroombeirut.com/products/strap-lace-top-white-copy",
 "p": 60.0,
@@ -967,19 +875,6 @@
 "checked"
 ],
 "in": true
-},
-{
-"t": "BEJEWELED OFF-SHOULDER SHEER TOP",
-"u": "https://emergencyroombeirut.com/products/off-shoulder-sheer-top",
-"p": 120.0,
-"c": 250.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Top11_Front.jpg?v=1790332559&width=400",
-"type": "Tops",
-"tags": [
-"checked"
-],
-"in": false
 },
 {
 "t": "SHEER TANK TOP WITH A BEJEWELED NECKLINE",
@@ -1001,19 +896,6 @@
 "c": 120.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Top04_Front_ddfba85e-6e49-4444-a289-1c8ee13c4f45.jpg?v=1790330647&width=400",
-"type": "Tops",
-"tags": [
-"checked"
-],
-"in": true
-},
-{
-"t": "BACKLESS TOP WITH TASSELS (CREAM AND GOLD)",
-"u": "https://emergencyroombeirut.com/products/backless-top-with-tassels-green-and-gold-copy",
-"p": 50.0,
-"c": 120.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Top16_Front_36df76d5-1658-4a1a-950a-2819fe1320a3.jpg?v=1790262551&width=400",
 "type": "Tops",
 "tags": [
 "checked"
@@ -1684,32 +1566,6 @@
 "in": true
 },
 {
-"t": "SHEER LACE SKIRT (WHITE)",
-"u": "https://emergencyroombeirut.com/products/sheer-lace-skirt-blue-copy",
-"p": 40.0,
-"c": 90.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Skirt23_Front.jpg?v=1789393836&width=400",
-"type": "Skirts",
-"tags": [
-"checked"
-],
-"in": false
-},
-{
-"t": "LACE SHEER SKIRT  (FUSCHIA)",
-"u": "https://emergencyroombeirut.com/products/one-sleeve-pointelle-dress-yellow-copy",
-"p": 40.0,
-"c": 80.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Skirt25_Front.jpg?v=1789393740&width=400",
-"type": "Skirts",
-"tags": [
-"checked"
-],
-"in": false
-},
-{
 "t": "LAME SKIRT WITH CIRCLE SIDES (COLORFUL)",
 "u": "https://emergencyroombeirut.com/products/print-strap-dress-green-copy",
 "p": 40.0,
@@ -1749,19 +1605,6 @@
 "in": true
 },
 {
-"t": "TABLE LINEN EMBROIDERED SKIRT WITH CIRCLE SIDES (WHITE)",
-"u": "https://emergencyroombeirut.com/products/floral-skirt-colorful-copy",
-"p": 100.0,
-"c": 210.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Skirt02_Front.jpg?v=1789392867&width=400",
-"type": "Skirts",
-"tags": [
-"checked"
-],
-"in": true
-},
-{
 "t": "SKIRT WITH CIRCLE FLORAL",
 "u": "https://emergencyroombeirut.com/products/boxer-shorts-white-copy",
 "p": 60.0,
@@ -1772,7 +1615,7 @@
 "tags": [
 "checked"
 ],
-"in": true
+"in": false
 },
 {
 "t": "SKIRT WITH CIRCLE CROCHET SIDES (OFF-WHITE)",
@@ -1825,88 +1668,6 @@
 "checked"
 ],
 "in": true
-},
-{
-"t": "BLOCK PRINTED MINI SKIRT",
-"u": "https://emergencyroombeirut.com/products/crochet-skirt-white-copy",
-"p": 60.0,
-"c": 120.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Skirt08_Main.jpg?v=1789391283&width=400",
-"type": "Skirts",
-"tags": [
-"checked",
-"code orange",
-"skirts",
-"women"
-],
-"in": false
-},
-{
-"t": "RHINESTONE SILK ORGANDI SKIRT",
-"u": "https://emergencyroombeirut.com/products/crochet-long-sleeve-button-up-white-copy-copy-1",
-"p": 250.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Skirt18_Quarter.jpg?v=1789202620&width=400",
-"type": "Skirts",
-"tags": [
-"code orange",
-"skirts",
-"small",
-"women"
-],
-"in": false
-},
-{
-"t": "EMBROIDERED LINEN MINI SKIRT",
-"u": "https://emergencyroombeirut.com/products/embroidered-mini-skirt-copy",
-"p": 40.0,
-"c": 90.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Skirt07_Main.jpg?v=1789202245&width=400",
-"type": "Skirts",
-"tags": [
-"checked",
-"code orange",
-"skirts",
-"small",
-"women"
-],
-"in": false
-},
-{
-"t": "ADJUSTABLE SKIRT (SILVER )",
-"u": "https://emergencyroombeirut.com/products/adjustable-skirt-silver",
-"p": 30.0,
-"c": 60.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Skirt10_Front.jpg?v=1789202009&width=400",
-"type": "Skirts",
-"tags": [
-"checked",
-"code yellow",
-"medium",
-"skirts",
-"women"
-],
-"in": false
-},
-{
-"t": "PINK STRIPED CIRCLE SKIRT",
-"u": "https://emergencyroombeirut.com/products/skirt-with-circle-sides",
-"p": 40.0,
-"c": 80.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Skirt05_Front.jpg?v=1789201323&width=400",
-"type": "Skirts",
-"tags": [
-"code blue",
-"skirts",
-"small",
-"women"
-],
-"in": false
 },
 {
 "t": "BLACK SATIN BIAS SKIRT",
@@ -2024,22 +1785,6 @@
 },
 {
 "t": "EMOTIONAL SUPPORT BAG (PATCHWORK)",
-"u": "https://emergencyroombeirut.com/products/emotional-support-bag-patchwork-4",
-"p": 140.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Teddy02Front.jpg?v=1785322522&width=400",
-"type": "Bags",
-"tags": [
-"accessories",
-"bags",
-"checked",
-"code yellow"
-],
-"in": false
-},
-{
-"t": "EMOTIONAL SUPPORT BAG (PATCHWORK)",
 "u": "https://emergencyroombeirut.com/products/emotional-support-bag-patchwork-3",
 "p": 140.0,
 "c": null,
@@ -2152,17 +1897,6 @@
 },
 {
 "t": "MINI POUCH WITH ADJUSTABLE LEATHER STRAP",
-"u": "https://emergencyroombeirut.com/products/mini-pouch-with-adjustable-leather-strap",
-"p": 130.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Strap01.jpg?v=1774963703&width=400",
-"type": "Accessory",
-"tags": [],
-"in": false
-},
-{
-"t": "MINI POUCH WITH ADJUSTABLE LEATHER STRAP",
 "u": "https://emergencyroombeirut.com/products/product-4",
 "p": 130.0,
 "c": null,
@@ -2247,37 +1981,6 @@
 "in": true
 },
 {
-"t": "MINI POUCH WITH MACRAME STRAP",
-"u": "https://emergencyroombeirut.com/products/mini-pouch-with-macrame-strap-3",
-"p": 40.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Pouch027Front.jpg?v=1774606715&width=400",
-"type": "Bags",
-"tags": [
-"accessories",
-"bags",
-"code yellow"
-],
-"in": false
-},
-{
-"t": "FRINGED CAP WITH LACE",
-"u": "https://emergencyroombeirut.com/products/fringed-cap-with-lace",
-"p": 120.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Cap004Main02.jpg?v=1774606640&width=400",
-"type": "Hats",
-"tags": [
-"accessories",
-"code yellow",
-"Hats",
-"headpieces"
-],
-"in": false
-},
-{
 "t": "FRINGED CAP WITH TRIMMINGS",
 "u": "https://emergencyroombeirut.com/products/product-3",
 "p": 120.0,
@@ -2292,22 +1995,6 @@
 "headpieces"
 ],
 "in": true
-},
-{
-"t": "FRINGED CAP WITH EMBROIDERY",
-"u": "https://emergencyroombeirut.com/products/cap-with-fringes-jahez-lil-estekhdam-blue",
-"p": 90.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Cap001Main_9e13394f-6cf4-4c18-981f-84ea57355f89.jpg?v=1774605520&width=400",
-"type": "Hats",
-"tags": [
-"accessories",
-"code yellow",
-"Hats",
-"headpieces"
-],
-"in": false
 },
 {
 "t": "RAINBOW FRINGED CAP",
@@ -2685,20 +2372,6 @@
 },
 {
 "t": "MINI POUCH WITH A MACRAME STRAP",
-"u": "https://emergencyroombeirut.com/products/mini-pouch-with-a-macrame-strap-4",
-"p": 40.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Pouch07Front.jpg?v=1773829026&width=400",
-"type": "Bags",
-"tags": [
-"accessories",
-"code yellow"
-],
-"in": false
-},
-{
-"t": "MINI POUCH WITH A MACRAME STRAP",
 "u": "https://emergencyroombeirut.com/products/mini-pouch-with-a-macrame-strap-3",
 "p": 40.0,
 "c": null,
@@ -2752,20 +2425,6 @@
 "code yellow"
 ],
 "in": true
-},
-{
-"t": "MINI POUCH WITH MACRAME STRAP",
-"u": "https://emergencyroombeirut.com/products/mini-pouch-with-macrame-strap",
-"p": 40.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Pouch02Front.jpg?v=1773828504&width=400",
-"type": "Bags",
-"tags": [
-"accessories",
-"code yellow"
-],
-"in": false
 },
 {
 "t": "MINI POUCH WITH A MACRAME STRAP",
@@ -3010,21 +2669,6 @@
 "in": true
 },
 {
-"t": "MUSTARD TRENCH COAT",
-"u": "https://emergencyroombeirut.com/products/mustard-trench-coat",
-"p": 160.0,
-"c": 280.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/GoldTrenchMain.jpg?v=1766409195&width=400",
-"type": "Coat",
-"tags": [
-"coats",
-"code yellow",
-"medium"
-],
-"in": false
-},
-{
 "t": "OVERSIZED JACQUARD BLAZER",
 "u": "https://emergencyroombeirut.com/products/oversized-jacquard-blazer",
 "p": 180.0,
@@ -3117,20 +2761,6 @@
 "in": true
 },
 {
-"t": "CARPET KIMONO",
-"u": "https://emergencyroombeirut.com/products/carpet-kimono",
-"p": 300.0,
-"c": 600.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/CarpetKimonoMain.jpg?v=1764851366&width=400",
-"type": "Jackets",
-"tags": [
-"code orange",
-"Jackets"
-],
-"in": true
-},
-{
 "t": "CARPET HOODIE",
 "u": "https://emergencyroombeirut.com/products/carpet-hoodie-1",
 "p": 400.0,
@@ -3143,7 +2773,7 @@
 "Jackets",
 "medium"
 ],
-"in": true
+"in": false
 },
 {
 "t": "BOMBER WITH PATCHWORK SLEEVES",
@@ -3397,21 +3027,6 @@
 "in": true
 },
 {
-"t": "LACE HOODIE",
-"u": "https://emergencyroombeirut.com/products/lace-hoodie",
-"p": 120.0,
-"c": 280.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/LaceHoodie1Main.jpg?v=1761911755&width=400",
-"type": "Sweaters",
-"tags": [
-"code orange",
-"hoodies",
-"sweaters"
-],
-"in": true
-},
-{
 "t": "CROCHET HOODIE",
 "u": "https://emergencyroombeirut.com/products/crochet-hoodie",
 "p": 120.0,
@@ -3504,37 +3119,6 @@
 "in": true
 },
 {
-"t": "WRAP SKIRT 1",
-"u": "https://emergencyroombeirut.com/products/wrap-skirt-1",
-"p": 100.0,
-"c": 210.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/WrapSkirt1Side.jpg?v=1754422909&width=400",
-"type": "Skirts",
-"tags": [
-"checked",
-"code orange",
-"skirts",
-"women"
-],
-"in": true
-},
-{
-"t": "BLACK LACE HEM T-SHIRT",
-"u": "https://emergencyroombeirut.com/products/black-lace-hem-t-shirt",
-"p": 50.0,
-"c": 110.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/LaceTeeMain.jpg?v=1754255029&width=400",
-"type": "T-shirts",
-"tags": [
-"code blue",
-"medium",
-"t-shirts"
-],
-"in": false
-},
-{
 "t": "JERSEY HALTER TOP (MULTICOLOR)",
 "u": "https://emergencyroombeirut.com/products/jersey-halter-top-multicolor",
 "p": 20.0,
@@ -3564,21 +3148,6 @@
 "tops"
 ],
 "in": true
-},
-{
-"t": "VELVET BOAT NECK DRESS",
-"u": "https://emergencyroombeirut.com/products/velvet-boat-neck-dress",
-"p": 220.0,
-"c": 480.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/VelvetDressMain.jpg?v=1754116937&width=400",
-"type": "Dress",
-"tags": [
-"code orange",
-"dresses",
-"small"
-],
-"in": false
 },
 {
 "t": "HALF HALF TOTE BAG",
@@ -3611,22 +3180,6 @@
 "in": true
 },
 {
-"t": "ADJUSTABLE SKIRT (NAVY)",
-"u": "https://emergencyroombeirut.com/products/adjustable-skirt-copy",
-"p": 30.0,
-"c": 60.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/IMG_6976copy.jpg?v=1744476153&width=400",
-"type": "Skirts",
-"tags": [
-"checked",
-"code blue",
-"skirts",
-"women"
-],
-"in": false
-},
-{
 "t": "TAILORED MANDARIN SHIRT",
 "u": "https://emergencyroombeirut.com/products/black-classic-shirt",
 "p": 120.0,
@@ -3645,21 +3198,6 @@
 "in": true
 },
 {
-"t": "Embroidered Mini Skirt",
-"u": "https://emergencyroombeirut.com/products/embroidered-mini-skirt",
-"p": 40.0,
-"c": 90.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/1_16bc298b-3805-41e6-b739-a03da58dbad6.jpg?v=1752865060&width=400",
-"type": "Skirts",
-"tags": [
-"checked",
-"code orange",
-"skirts"
-],
-"in": false
-},
-{
 "t": "DROPPED SHOULDER SHIRT (PINK)",
 "u": "https://emergencyroombeirut.com/products/dropped-shoulder-shirt-pink",
 "p": 60.0,
@@ -3669,23 +3207,6 @@
 "type": "Shirts",
 "tags": [
 "code blue",
-"large",
-"medium",
-"Shirts",
-"small"
-],
-"in": true
-},
-{
-"t": "LACE CURTAIN SHORT SLEEVE SHIRT",
-"u": "https://emergencyroombeirut.com/products/lace-curtain-short-shirt",
-"p": 60.0,
-"c": 140.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/1_0f64fd8e-bf66-44e9-9efd-8f58bb744c0d.jpg?v=1752864571&width=400",
-"type": "Shirts",
-"tags": [
-"code orange",
 "large",
 "medium",
 "Shirts",
@@ -3765,58 +3286,6 @@
 "xlarge"
 ],
 "in": true
-},
-{
-"t": "SLEEVELESS TUNIC (BLACK)",
-"u": "https://emergencyroombeirut.com/products/sleeveless-tunic-black",
-"p": 95.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/TunicBlackMain.jpg?v=1752699779&width=400",
-"type": "Shirts & Tops",
-"tags": [
-"code blue",
-"large",
-"medium",
-"men",
-"Shirts",
-"small",
-"tops",
-"unisex"
-],
-"in": false
-},
-{
-"t": "DROPPED SHOULDER SHIRT (NAVY)",
-"u": "https://emergencyroombeirut.com/products/dropped-shoulder-shirt-black-copy",
-"p": 40.0,
-"c": 120.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/DroppedShirtNavy_Main.jpg?v=1752698864&width=400",
-"type": "Shirts & Tops",
-"tags": [
-"Attic",
-"code blue",
-"medium",
-"Shirts"
-],
-"in": false
-},
-{
-"t": "DROPPED SHOULDER SHIRT (BLACK)",
-"u": "https://emergencyroombeirut.com/products/dropped-shoulder-shirt-black",
-"p": 40.0,
-"c": 120.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/DroppedShirtBlack_Side.jpg?v=1752698600&width=400",
-"type": "Shirts & Tops",
-"tags": [
-"Attic",
-"code blue",
-"Shirts",
-"small"
-],
-"in": false
 },
 {
 "t": "FISH POUCH (BLACK)",
@@ -4287,37 +3756,6 @@
 "in": true
 },
 {
-"t": "T-SHIRT 'LUGGAGE TAG' PRINTED",
-"u": "https://emergencyroombeirut.com/products/t-shirt-luggage-tag-printed",
-"p": 20.0,
-"c": 60.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/IMG_5830copy.jpg?v=1744055129&width=400",
-"type": "T-shirts",
-"tags": [
-"code blue",
-"small",
-"t-shirts"
-],
-"in": false
-},
-{
-"t": "T-SHIRT 'DAWA'",
-"u": "https://emergencyroombeirut.com/products/t-shirt-dawa",
-"p": 20.0,
-"c": 60.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/IMG_4684copy.jpg?v=1744054874&width=400",
-"type": "T-shirts",
-"tags": [
-"code blue",
-"medium",
-"small",
-"t-shirts"
-],
-"in": false
-},
-{
 "t": "BLACK 'LUGGAGE TAG' HOODIE",
 "u": "https://emergencyroombeirut.com/products/black-luggage-tag-hoodie",
 "p": 60.0,
@@ -4382,21 +3820,6 @@
 "in": true
 },
 {
-"t": "WIDE CUT KIMONO 012",
-"u": "https://emergencyroombeirut.com/products/wide-cut-kimono-012-copy",
-"p": 600.0,
-"c": 0.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/K12F.png?v=1734361937&width=400",
-"type": "Jackets",
-"tags": [
-"code orange",
-"Jackets",
-"large"
-],
-"in": true
-},
-{
 "t": "WIDE CUT KIMONO 002",
 "u": "https://emergencyroombeirut.com/products/wide-cut-kimono-2",
 "p": 420.0,
@@ -4422,20 +3845,6 @@
 "tags": [
 "large",
 "medium"
-],
-"in": true
-},
-{
-"t": "DENIM CUT JACKET ( BLACK FRINGES)",
-"u": "https://emergencyroombeirut.com/products/denim-cut-jacket-black-fringes",
-"p": 300.0,
-"c": 600.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/IMG_7540copy2.jpg?v=1743163620&width=400",
-"type": "Jackets",
-"tags": [
-"code yellow",
-"large"
 ],
 "in": true
 },
@@ -4801,23 +4210,6 @@
 "shorts"
 ],
 "in": true
-},
-{
-"t": "KNITTED SPIDERWEB TOP",
-"u": "https://emergencyroombeirut.com/products/knitted-spiderweb-top",
-"p": 120.0,
-"c": 250.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0386/1590/8491/files/Look8F_44cee4a5-9809-4124-8cca-6934fa5c5b68.png?v=1734183810&width=400",
-"type": "Sweaters",
-"tags": [
-"code yellow",
-"large",
-"medium",
-"small",
-"xlarge"
-],
-"in": false
 },
 {
 "t": "TAILORED SQUARE CUT SHIRT",
