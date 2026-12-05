@@ -1,5 +1,21 @@
 [
 {
+"t": "Lila Dress - Olive Green",
+"u": "https://www.jujule-lemonie.com/products/lila-dress-olive-green",
+"p": 225.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/library-991136E0-4F7A-4157-9CAD-D2D32A136A7A-L0-001.jpg?v=1796047601&width=400",
+"type": "",
+"tags": [
+"collecting moments",
+"dress",
+"fall",
+"new in"
+],
+"in": false
+},
+{
 "t": "Marina Top - White",
 "u": "https://www.jujule-lemonie.com/products/marina-top-white",
 "p": 115.0,
@@ -540,7 +556,7 @@
 "upperwear",
 "winter"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Marcus Pants - Checkered Brown",
@@ -9604,7 +9620,7 @@
 "upperwear",
 "winter"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Manal Top - Red",
