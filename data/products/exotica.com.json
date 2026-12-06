@@ -82,17 +82,6 @@
 "in": true
 },
 {
-"t": "Custom Order",
-"u": "https://exotica.com/products/custom-order-2",
-"p": 111.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/0000_produced_at_exotica.jpg?v=1744022321&width=400",
-"type": "",
-"tags": [],
-"in": false
-},
-{
 "t": "The Glamorous One",
 "u": "https://exotica.com/products/the-glamorous-one",
 "p": 92.0,
@@ -130,12 +119,12 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Fiery Tulips",
 "u": "https://exotica.com/products/fiery-tulips",
-"p": 74.0,
+"p": 84.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/0004_FRA09344.jpg?v=1767799130&width=400",
@@ -270,7 +259,7 @@
 "For Him",
 "For Mom"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Slice of Joy",
@@ -569,7 +558,7 @@
 "For Her",
 "For Him"
 ],
-"in": true
+"in": false
 },
 {
 "t": "New Year Spark",
@@ -1171,7 +1160,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Dracaena_M.jpg?v=1791201271&width=400",
 "type": "Plants",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Small Peace Lily",
@@ -1916,7 +1905,7 @@
 "Flowers",
 "Mixed Flowers"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sagittarius Celebrations",
@@ -1927,7 +1916,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Sagittarius_Celebrations1.jpg?v=1796138446&width=400",
 "type": "Flowers",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Cozy Box",
@@ -2294,7 +2283,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Lilac_hugs.png?v=1796218444&width=400",
 "type": "Flowers",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Trust our Florists",
@@ -2508,7 +2497,7 @@
 "Mixed Flowers",
 "New Born"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Little Princess",
@@ -3026,7 +3015,7 @@
 "Flowers",
 "Mixed Flowers"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Warm Honey",
@@ -3046,7 +3035,7 @@
 "For Teta",
 "Get Well Soon"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Compact Monstera",
@@ -3948,7 +3937,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/LuxurySablesGourmetsChocolateBox.png?v=1796048579&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "White Nobile",
@@ -4174,7 +4163,7 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Phalaenopsis Boquetto",
@@ -4228,7 +4217,7 @@
 "For Him",
 "For Kids"
 ],
-"in": false
+"in": true
 },
 {
 "t": "12 Mixed Tulips",
@@ -5451,7 +5440,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Blush-Crush.jpg?v=1749537215&width=400",
 "type": "Flowers",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Sablés Gourmets Small Box",
@@ -5794,7 +5783,7 @@
 "Graduation",
 "Handheld Bouquets"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Yellow Puffs",
@@ -5814,7 +5803,7 @@
 "Get Well Soon",
 "Graduation"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Love Tenderly",
@@ -6601,7 +6590,7 @@
 "Love & Romance",
 "Red"
 ],
-"in": true
+"in": false
 },
 {
 "t": "12 Red Roses",
