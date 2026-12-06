@@ -1,5 +1,85 @@
 [
 {
+"t": "Filorga NCEF-Revitalize Serum Set",
+"u": "https://sohaticare.com/products/filorga-ncef-revitalize-serum-set",
+"p": 125.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/FilorgaNCEF-RevitalizeSerumCoffret.png?v=1796384067&width=400",
+"type": "Set",
+"tags": [
+"Christmas_dec26_coffret",
+"Coffret",
+"COMPENSATION_DEC26",
+"filorga_sets-dec26"
+],
+"in": true
+},
+{
+"t": "Filorga Global-Repair Advanced Cream Set",
+"u": "https://sohaticare.com/products/filorga-global-repair-advanced-cream-set",
+"p": 149.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/FilorgaGlobal-RepairCoffret.png?v=1796384011&width=400",
+"type": "Set",
+"tags": [
+"Christmas_dec26_coffret",
+"Coffret",
+"COMPENSATION_DEC26",
+"filorga_sets-dec26"
+],
+"in": true
+},
+{
+"t": "Filorga Time-Filler 5XP Cream Set",
+"u": "https://sohaticare.com/products/filorga-time-filler-5xp-cream-set",
+"p": 109.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/FilorgaTime-Filler5XPCreamCoffret.png?v=1796383868&width=400",
+"type": "Set",
+"tags": [
+"Christmas_dec26_coffret",
+"Coffret",
+"COMPENSATION_DEC26",
+"filorga_sets-dec26"
+],
+"in": true
+},
+{
+"t": "Filorga Hyalu-Filler Cream Set",
+"u": "https://sohaticare.com/products/filorga-hyalu-filler-cream-set",
+"p": 99.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/FilorgaHyalu-FillerCreamCoffret.png?v=1796383756&width=400",
+"type": "Set",
+"tags": [
+"Christmas_dec26_coffret",
+"Coffret",
+"COMPENSATION_DEC26",
+"filorga_sets-dec26"
+],
+"in": true
+},
+{
+"t": "Filorga Hydra-AOX [5] Serum Set",
+"u": "https://sohaticare.com/products/filorga-hydra-aox-5-serum-set",
+"p": 92.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/FilorgaHydra-AOX_5_Coffret.png?v=1796383636&width=400",
+"type": "Set",
+"tags": [
+"Christmas_dec26_coffret",
+"Coffret",
+"COMPENSATION_DEC26",
+"filorga_sets-dec26"
+],
+"in": true
+},
+{
 "t": "Herôme Nail Hardener Extra Strong 10ML + Nail Oil 4ML (Gift)",
 "u": "https://sohaticare.com/products/herome-nail-hardener-extra-strong-10ml-nail-oil-4ml-gift",
 "p": 22.0,
@@ -1367,7 +1447,7 @@
 "Giftset",
 "HAIR_BUNDLE"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Buy Ducray Creastim Reactiv Anti-Hair Loss Lotion, Get Ducray Anaphase Anti-Hair Loss Shampoo 100ml",
@@ -1387,7 +1467,7 @@
 "PF-NOVEMBER-2026",
 "testing-app10"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Buy Avène DermAbsolu Defining Day Cream, Get Avène Micellar Lotion 100ml & Avène DermAbsolu Night Balm 10ml",
@@ -30489,7 +30569,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/30_6221dd94-48cf-4c54-8924-530e336dfad0.png?v=1757660550&width=400",
 "type": "",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "SOOTHING & BARRIER SUPPORT SERUM 30ML/1FLOZ",
@@ -30721,7 +30801,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/10_8517ac85-dfdc-4847-804f-17c63732e7b3.png?v=1757660530&width=400",
 "type": "",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "NATURAL MOISTURIZING FACTORS +HA 30ML/1FLOZ",
@@ -33812,7 +33892,7 @@
 "tags": [
 "NOV25DISCOUNTS_LP"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L’Oréal Professionnel | Scalp Advanced Anti-Discomfort Intense soother treatment | for sensitive scalps | SERIE EXPERT | 200 ml",
@@ -33862,7 +33942,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/prolonger.jpg?v=1751980374&width=400",
 "type": "",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "L’Oréal Professionnel | Pro Longer conditioner | With Filler-A100 and Amino Acid for long hair with thinned ends | SERIE EXPERT | 200ml",
@@ -33897,7 +33977,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/prolongershampoo.jpg?v=1753350010&width=400",
 "type": "Shampoo",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "L’Oréal Professionnel |  Metal Detox Leave-in |  After color, balayage & lightening  | 100 ml",
@@ -42962,60 +43042,5 @@
 "type": "Serum",
 "tags": [],
 "in": false
-},
-{
-"t": "Bio.Hidrat Sensi Calm Cooling Stick",
-"u": "https://sohaticare.com/products/bio-hidrat-sensi-calm-cooling-stick",
-"p": 30.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/bioage6.webp?v=1746801284&width=400",
-"type": "Serum",
-"tags": [],
-"in": false
-},
-{
-"t": "Bio.DMAE Intensive Firming Facial Serum",
-"u": "https://sohaticare.com/products/bio-dmae-intensive-firming-facial-serum",
-"p": 47.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/bioage5.png?v=1746801093&width=400",
-"type": "Serum",
-"tags": [],
-"in": false
-},
-{
-"t": "Bio.Collagen Intensive  Anti-Wrinkle Facial Serum  with Plant Collagen",
-"u": "https://sohaticare.com/products/bio-collagen-intensive-anti-wrinkle-facial-serum-with-plant-collagen",
-"p": 42.3,
-"c": 47.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/bioage4.png?v=1746800850&width=400",
-"type": "Serum",
-"tags": [],
-"in": true
-},
-{
-"t": "Bio.Hyalu 10 Intensive Sleeping Mask of Hyaluronic Acid",
-"u": "https://sohaticare.com/products/bio-hyalu-10-intensive-sleeping-mask-of-hyaluronic-acid",
-"p": 45.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/bioage3.png?v=1746800477&width=400",
-"type": "Mask",
-"tags": [],
-"in": false
-},
-{
-"t": "Bio.Hyalu 10 Intensive Hyaluronic Acid Filler Serum",
-"u": "https://sohaticare.com/products/bio-hyalu-10-intensive-hyaluronic-acid-filler-serum",
-"p": 47.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/bioage2.jpg?v=1746800074&width=400",
-"type": "Serum",
-"tags": [],
-"in": true
 }
 ]
