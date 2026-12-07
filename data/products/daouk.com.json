@@ -5,13 +5,14 @@
 "p": 12.5,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/ar-634929.webp?v=1796463168&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/ardell-professional-1-step-gel-polish-10ml-izzat-daouk-1.webp?v=1796540591&width=400",
 "type": "Nail Polish",
 "tags": [
 "Ardell",
 "Gel Polish",
 "Nail Polish",
-"Nails"
+"Nails",
+"seo-rewritten"
 ],
 "in": true
 },
@@ -7023,23 +7024,6 @@
 "massage bed",
 "massage device",
 "SALON CHAIRS"
-],
-"in": true
-},
-{
-"t": "HF Professional Wide Flat Iron Hair Straightener",
-"u": "https://daouk.com/products/professional-hair-straightener",
-"p": 32.19,
-"c": 36.07,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/hf-professional-wide-flat-iron-hair-straightener-izzat-daouk-1.png?v=1790506048&width=400",
-"type": "HAIR STRAIGHTENER",
-"tags": [
-"HAIR STRAIGHTENER",
-"kb-rewritten",
-"LONG STRAIGHT",
-"seo-rewritten",
-"Straightener"
 ],
 "in": true
 },
@@ -26470,7 +26454,7 @@
 "kb-rewritten",
 "seo-rewritten"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Proraso Refreshing Beard Balm 100ml",
@@ -48904,5 +48888,19 @@
 "seo-rewritten"
 ],
 "in": true
+},
+{
+"t": "Jumbo Rich Plastic Salon Trolley, Standard",
+"u": "https://daouk.com/products/plastic-trolly-for-professionals-6",
+"p": 16.65,
+"c": 2.31,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/jumbo-rich-plastic-salon-trolley-standard-izzat-daouk-1.jpg?v=1791532502&width=400",
+"type": "Accessories",
+"tags": [
+"kb-rewritten",
+"seo-rewritten"
+],
+"in": false
 }
 ]

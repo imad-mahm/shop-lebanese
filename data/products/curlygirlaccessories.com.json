@@ -1,5 +1,1401 @@
 [
 {
+"t": "Xsmart Leave In 200mL",
+"u": "https://curlygirlaccessories.com/products/xsmart-leave-in-200ml",
+"p": 5.5,
+"c": null,
+"cur": "USD",
+"img": "",
+"type": "Leave-In",
+"tags": [],
+"in": false
+},
+{
+"t": "Bounce Curl Chia Seed Clumping Gel",
+"u": "https://curlygirlaccessories.com/products/bounce-curl-chia-seed-clumping-gel",
+"p": 53.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/IMG_4627.webp?v=1796587401&width=400",
+"type": "",
+"tags": [],
+"in": false
+},
+{
+"t": "Amore Gift Hamper",
+"u": "https://curlygirlaccessories.com/products/amore-gift-hamper",
+"p": 77.5,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/amore-gift-hamper.webp?v=1792916602&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#9a1a24",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Gift Hamper - Kids Wavy Hair",
+"u": "https://curlygirlaccessories.com/products/gift-hamper-kids-wavy-hair",
+"p": 72.0,
+"c": 103.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-kids-wavy-hair.webp?v=1792917173&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"cat:kids",
+"migrated-from-wordpress",
+"tint:#792f8c",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Gift Hamper - Curly Boy",
+"u": "https://curlygirlaccessories.com/products/gift-hamper-curly-boy",
+"p": 72.0,
+"c": 103.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-curly-boy.webp?v=1792917171&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#5090cc",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Gift Hamper - Curly Kids Hair",
+"u": "https://curlygirlaccessories.com/products/gift-hamper-curly-kids-hair",
+"p": 72.0,
+"c": 103.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-curly-kids-hair.webp?v=1792917172&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"cat:kids",
+"migrated-from-wordpress",
+"tint:#c44365",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Gift Hamper - Curly & Wavy Hair",
+"u": "https://curlygirlaccessories.com/products/gift-hamper-curly-wavy-hair",
+"p": 72.0,
+"c": 103.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-curly-wavy-hair.webp?v=1792917172&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#c97d22",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Gift Hamper - Wavy Dry Hair",
+"u": "https://curlygirlaccessories.com/products/gift-hamper-wavy-dry-hair",
+"p": 72.0,
+"c": 103.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-wavy-dry-hair.webp?v=1792917170&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#a54978",
+"woo-bundle"
+],
+"in": false
+},
+{
+"t": "Gift Hamper - All Hair Types",
+"u": "https://curlygirlaccessories.com/products/gift-hamper-all-hair-types",
+"p": 72.0,
+"c": 103.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-all-hair-types.webp?v=1792917167&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#9d3045",
+"woo-bundle"
+],
+"in": false
+},
+{
+"t": "Gift Hamper - Wavy Damaged Hair",
+"u": "https://curlygirlaccessories.com/products/gift-hamper-wavy-damaged-hair",
+"p": 72.0,
+"c": 103.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-wavy-damaged-hair.webp?v=1792917170&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#cd7e27",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Gift Hamper - Curly Damaged Hair",
+"u": "https://curlygirlaccessories.com/products/gift-hamper-curly-damaged-hair",
+"p": 72.0,
+"c": 103.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-curly-damaged-hair.webp?v=1792917167&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#ac5f4d",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Gift Hamper - Curly Thick Hair",
+"u": "https://curlygirlaccessories.com/products/gift-hamper-curly-thick-hair",
+"p": 72.0,
+"c": 103.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-curly-thick-hair.webp?v=1792917169&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#c97e0e",
+"woo-bundle"
+],
+"in": false
+},
+{
+"t": "Gift Hamper - Curly Low Porosity Hair",
+"u": "https://curlygirlaccessories.com/products/gift-hamper-curly-low-porosity-hair",
+"p": 72.0,
+"c": 103.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-curly-low-porosity-hair.webp?v=1792917167&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#9e8e17",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Gift Hamper - Curly Oily Scalp",
+"u": "https://curlygirlaccessories.com/products/gift-hamper-curly-oily-scalp",
+"p": 72.0,
+"c": 103.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-curly-oily-scalp.webp?v=1792917167&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#9f5144",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Gift Hamper - Kinky Damaged Hair",
+"u": "https://curlygirlaccessories.com/products/gift-hamper-kinky-damaged-hair",
+"p": 72.0,
+"c": 103.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-kinky-damaged-hair.webp?v=1792917169&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#8e202d",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Gift Hamper - Kinky Dry Hair",
+"u": "https://curlygirlaccessories.com/products/gift-hamper-kinky-dry-hair",
+"p": 72.0,
+"c": 103.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-kinky-dry-hair.webp?v=1792917169&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#bc3d55",
+"woo-bundle"
+],
+"in": false
+},
+{
+"t": "Gift Hamper - Perfect Curly Hair",
+"u": "https://curlygirlaccessories.com/products/gift-hamper-perfect-curly-hair",
+"p": 72.0,
+"c": 103.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-perfect-curly-hair.webp?v=1792917169&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#a73e73",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Back to school kids bundle + free kids detangler",
+"u": "https://curlygirlaccessories.com/products/back-to-school-kids-bundle-free-kids-detangler",
+"p": 39.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/back-to-school-kids-bundle-free-kids-detangler.webp?v=1792916602&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"bundles-app",
+"cat:bundles-sets",
+"cat:kids",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#b63128",
+"woo-bundle"
+],
+"in": false
+},
+{
+"t": "CURLY GIRL ESSETINAL BUNDLE + FREE TOTE BAG",
+"u": "https://curlygirlaccessories.com/products/curly-girl-essetinal-bundle-free-tote-bag",
+"p": 34.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curly-girl-essetinal-bundle-free-tote-bag.webp?v=1792917049&width=400",
+"type": "Bags & Pouches",
+"tags": [
+"bundles-app",
+"cat:bags-pouches",
+"cat:bundles-sets",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#d35db4",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Divino Kids Gift Hamper",
+"u": "https://curlygirlaccessories.com/products/divino-kids-gift-hamper",
+"p": 77.5,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/divino-kids-gift-hamper.webp?v=1792917051&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"cat:kids",
+"migrated-from-wordpress",
+"tint:#c13251",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Mais Cachinhos Gift Hamper",
+"u": "https://curlygirlaccessories.com/products/mais-cachinhos-gift-hamper",
+"p": 77.5,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/mais-cachinhos-gift-hamper.webp?v=1792917526&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#882e94",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Mais Crespinhos Gift Hamper",
+"u": "https://curlygirlaccessories.com/products/mais-crespinhos-gift-hamper",
+"p": 77.5,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/mais-crespinhos-gift-hamper.webp?v=1792917527&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#2a76b7",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Mais Cachos Gift Hamper",
+"u": "https://curlygirlaccessories.com/products/mais-cachos-gift-hamper",
+"p": 77.5,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/mais-cachos-gift-hamper.webp?v=1792917526&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#b62b44",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "The Ultimate Duo",
+"u": "https://curlygirlaccessories.com/products/the-ultimate-duo",
+"p": 65.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/the-ultimate-duo.webp?v=1792918383&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#9f5d4c",
+"woo-bundle"
+],
+"in": false
+},
+{
+"t": "Amido Gift Hamper",
+"u": "https://curlygirlaccessories.com/products/amido-gift-hamper",
+"p": 77.5,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/amido-gift-hamper.webp?v=1792916601&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#d6af2f",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Maracuja Passion Fruit Gift Hamper",
+"u": "https://curlygirlaccessories.com/products/maracuja-passion-fruit-gift-hamper",
+"p": 77.5,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/maracuja-passion-fruit-gift-hamper.webp?v=1792917527&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#d2a71e",
+"woo-bundle"
+],
+"in": false
+},
+{
+"t": "Watermelon Gift Hamper",
+"u": "https://curlygirlaccessories.com/products/watermelon-gift-hamper",
+"p": 77.5,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/watermelon-gift-hamper.webp?v=1792918410&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#d8334d",
+"woo-bundle"
+],
+"in": false
+},
+{
+"t": "Avocado Gift Hamper",
+"u": "https://curlygirlaccessories.com/products/black-gift-hamper",
+"p": 77.5,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/black-gift-hamper.webp?v=1792916700&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#c6ac1b",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Strawberry Gift Hamper",
+"u": "https://curlygirlaccessories.com/products/strawberry-gift-hamper",
+"p": 77.5,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/strawberry-gift-hamper.webp?v=1792918847&width=400",
+"type": "Gift Hampers",
+"tags": [
+"bundles-app",
+"cat:gift-hampers",
+"migrated-from-wordpress",
+"tint:#be2e3f",
+"woo-bundle"
+],
+"in": false
+},
+{
+"t": "Bounce Curl High Definition Bundle",
+"u": "https://curlygirlaccessories.com/products/bounce-curl-high-definition-bundle",
+"p": 178.25,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/bounce-curl-high-definition-bundle.webp?v=1792916657&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bounce Curl",
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#8c6e48"
+],
+"in": false
+},
+{
+"t": "Curly Men Styling Bundle OFFER",
+"u": "https://curlygirlaccessories.com/products/curly-men-styling-bundle-offer",
+"p": 101.2,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curly-men-styling-bundle-offer.webp?v=1792917035&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"cat:men",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#36719b",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "SKALA Buy 2 Get 1 Free - Mais Cachos, Maracujá & Divino Potão",
+"u": "https://curlygirlaccessories.com/products/skala-buy-2-get-1-free-mais-cachos-maracuja-divino-potao",
+"p": 37.5,
+"c": 56.25,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-buy-2-get-1-free.jpg?v=1795093834&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"11.11",
+"bundles-app",
+"migrated-from-wordpress",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "SKALA Mais Cachos Kit + Mais Cachos 2 in 1 1Kg",
+"u": "https://curlygirlaccessories.com/products/skala-mais-cachos-kit-mais-cachos-2-in-1-1kg",
+"p": 44.25,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/singles-day-00b.webp?v=1795093834&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bundles",
+"bundles-app",
+"migrated-from-wordpress",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "SKALA Amor Poderoso Kit + Potao do Amor 1Kg",
+"u": "https://curlygirlaccessories.com/products/skala-amor-poderoso-kit-potao-do-amor-1kg",
+"p": 44.25,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/singles-day-00a.webp?v=1795093833&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bundles",
+"bundles-app",
+"migrated-from-wordpress",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Griffus Gelatina Bundle",
+"u": "https://curlygirlaccessories.com/products/griffus-gelatina-bundle",
+"p": 69.12,
+"c": 86.4,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/griffus-gelatina-bundle.jpg?v=1795093832&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"bundles-app",
+"migrated-from-wordpress",
+"woo-bundle"
+],
+"in": false
+},
+{
+"t": "SKALA Nourishment Bundle - Buy 2 Get 1 Free",
+"u": "https://curlygirlaccessories.com/products/skala-nourishment-bundle-buy-2-get-1-free",
+"p": 37.5,
+"c": 56.25,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-nourishment-bundle.jpg?v=1795093831&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"11.11",
+"bundles-app",
+"migrated-from-wordpress",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Griffus Curly Hair Leave in 1Kg + FREE Cononut Eco gel",
+"u": "https://curlygirlaccessories.com/products/griffus-curly-hair-leave-in-1kg-free-cononut-eco-gel",
+"p": 25.79,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/griffus-curly-hair-leave-in-1kg-free-cononut-eco-gel.webp?v=1792917170&width=400",
+"type": "Leave-In",
+"tags": [
+"cat:leave-in",
+"cf:l|C|||j|0",
+"discount-group-A",
+"discount-group-B",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#8c4f17",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Griffus Kinky Hair Leave in 1kg + FREE Cononut Eco gel",
+"u": "https://curlygirlaccessories.com/products/griffus-kinky-hair-leave-in-1kg-free-cononut-eco-gel",
+"p": 25.79,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/griffus-kinky-hair-leave-in-1kg-free-cononut-eco-gel.webp?v=1792917171&width=400",
+"type": "Leave-In",
+"tags": [
+"cat:leave-in",
+"cf:l|K|||j|0",
+"discount-group-A",
+"discount-group-B",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#8c4f17",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Skala Perfect Curls",
+"u": "https://curlygirlaccessories.com/products/skala-perfect-curls",
+"p": 30.75,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-perfect-curls.webp?v=1792918845&width=400",
+"type": "Hair Care",
+"tags": [
+"All Products",
+"cat:hair-care",
+"discount-group-A",
+"discount-group-B",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#4fbad2"
+],
+"in": true
+},
+{
+"t": "WAVY & CURLY HAIR SKALA PACKAGE",
+"u": "https://curlygirlaccessories.com/products/wavy-curly-hair-skala-package",
+"p": 61.4,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/wavy-curly-hair-skala-package.webp?v=1792918393&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"Heat Damaged & Colored Hair High Porosity Curly Hair",
+"migrated-from-wordpress",
+"tint:#d67611"
+],
+"in": false
+},
+{
+"t": "Curly Deep Hudration Full Routine Bundle OFFER",
+"u": "https://curlygirlaccessories.com/products/curly-deep-hudration-full-routine-bundle-offer",
+"p": 134.55,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curly-deep-hudration-full-routine-bundle-offer.webp?v=1792917011&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#d8b11f",
+"woo-bundle"
+],
+"in": false
+},
+{
+"t": "Skala Mais Cachos Strengthen Bundle OFFER",
+"u": "https://curlygirlaccessories.com/products/skala-mais-cachos-strengthen-bundle-offer",
+"p": 65.4,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-mais-cachos-strengthen-bundle-offer.webp?v=1792918845&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#52b6cd",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Raizes do Morro Shampoo 325ml and Conditioner 325ml Set",
+"u": "https://curlygirlaccessories.com/products/raizes-do-morro-shampoo-325ml-and-conditioner-325ml-set-for-beauty-at-saudi",
+"p": 25.5,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/2915205346_1.jpg?v=1795093832&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"migrated-from-wordpress"
+],
+"in": true
+},
+{
+"t": "CURLY KIDS SKALA PACKAGE DIVINO POTINHO KIDS",
+"u": "https://curlygirlaccessories.com/products/curly-kids-skala-package-divino-potinho-kids-2",
+"p": 44.25,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curly-kids-skala-package-divino-potinho-kids-2.webp?v=1792917039&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"cat:kids",
+"Curly Kids",
+"discount-group-C",
+"migrated-from-wordpress"
+],
+"in": true
+},
+{
+"t": "Griffus love little curls Kids Bundle",
+"u": "https://curlygirlaccessories.com/products/griffus-love-little-curls-kids-bundle",
+"p": 80.0,
+"c": 114.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/griffus-love-little-curls-kids-bundle.webp?v=1792917174&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"bundles-app",
+"cat:bundles-sets",
+"cat:kids",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#98bf6a",
+"woo-bundle"
+],
+"in": false
+},
+{
+"t": "SKALA BRASIL BANANA AND BACURI Bundle",
+"u": "https://curlygirlaccessories.com/products/skala-brasil-banana-and-bacuri-bundle",
+"p": 44.25,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-brasil-banana-and-bacuri-bundle.webp?v=1792917947&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#ddb83d",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "SKALA Divino Potao Bundle",
+"u": "https://curlygirlaccessories.com/products/skala-divino-potao-bundle",
+"p": 44.25,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-divino-potao-bundle.webp?v=1792917983&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#8e5345",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Skala Expert Corn Starch - Amido de Milho Bundle",
+"u": "https://curlygirlaccessories.com/products/skala-expert-corn-starch-amido-de-milho-bundle",
+"p": 44.25,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-expert-corn-starch-amido-de-milho-bundle.webp?v=1792918021&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#dcb42f",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "CURLY KIDS SKALA FULL PACKAGE DIVINO POTINHO KIDS",
+"u": "https://curlygirlaccessories.com/products/curly-kids-skala-full-package-divino-potinho-kids",
+"p": 48.75,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curly-kids-skala-full-package-divino-potinho-kids.webp?v=1792917023&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"cat:kids",
+"Curly Kids",
+"discount-group-C",
+"migrated-from-wordpress"
+],
+"in": true
+},
+{
+"t": "CURLY KIDS SKALA PACKAGE DIVINO POTINHO KIDS",
+"u": "https://curlygirlaccessories.com/products/curly-kids-skala-package-divino-potinho-kids",
+"p": 36.75,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curly-kids-skala-package-divino-potinho-kids.webp?v=1792917025&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"cat:kids",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#d14f66"
+],
+"in": true
+},
+{
+"t": "Skala Mais Cachos Bundle",
+"u": "https://curlygirlaccessories.com/products/skala-mais-cachos-bundle",
+"p": 44.25,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-mais-cachos-bundle.webp?v=1792918845&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#57bad4",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Skala Babosa Bundle",
+"u": "https://curlygirlaccessories.com/products/skala-babosa-bundle",
+"p": 44.25,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-babosa-bundle.webp?v=1792917979&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#46afa9",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "WAVY & CURLY HAIR SKALA PACKAGE",
+"u": "https://curlygirlaccessories.com/products/wavy-curly-hair-skala-package-3",
+"p": 64.8,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/wavy-curly-hair-skala-package-3.webp?v=1792918610&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"Heat Damaged & Colored Hair High Porosity Curly Hair",
+"migrated-from-wordpress",
+"tint:#c87d24"
+],
+"in": true
+},
+{
+"t": "Skala Dyed Hair Bundle",
+"u": "https://curlygirlaccessories.com/products/skala-dyed-hair-bundle-buy-one-get-one-free",
+"p": 25.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-dyed-hair-bundle-buy-one-get-one-free.webp?v=1792918038&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#7db05c",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Griffus Kids Shampoo Conditioner",
+"u": "https://curlygirlaccessories.com/products/griffus-kids-shampoo-conditioner",
+"p": 25.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/griffus-kids-shampoo-conditioner.webp?v=1792917163&width=400",
+"type": "Kids",
+"tags": [
+"bundles-app",
+"cat:kids",
+"cat:shampoo",
+"cf:c|CKW||||1",
+"discount-group-A",
+"discount-group-B",
+"discount-group-C",
+"migrated-from-wordpress"
+],
+"in": true
+},
+{
+"t": "Griffus love little curls kids Essentials",
+"u": "https://curlygirlaccessories.com/products/griffus-love-little-curls-kids-essentials",
+"p": 36.3,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/griffus-love-little-curls-kids-essentials.webp?v=1792917173&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"bundles-app",
+"cat:bundles-sets",
+"cat:hair-care",
+"cat:kids",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#cad26f",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Griffus - Shampoo Condtioner & mask for all hair types",
+"u": "https://curlygirlaccessories.com/products/new-item-griffus-shampoo-condtioner-mask-for-all-hair-types",
+"p": 53.7,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/new-item-griffus-shampoo-condtioner-mask-for-all-hair-types.webp?v=1792917623&width=400",
+"type": "Shampoo",
+"tags": [
+"bundles-app",
+"cat:shampoo",
+"cf:c|CKW||||0",
+"discount-group-A",
+"discount-group-B",
+"discount-group-C",
+"migrated-from-wordpress",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Griffus - Shampoo Condtioner & leave in for kinky hair",
+"u": "https://curlygirlaccessories.com/products/griffus-shampoo-condtioner-leave-in-for-kinky-hair",
+"p": 54.9,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/Untitled-design-16.png?v=1792859103&width=400",
+"type": "Shampoo",
+"tags": [
+"bundles-app",
+"discount-group-A",
+"discount-group-B",
+"discount-group-C",
+"migrated-from-wordpress",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Griffus - Shampoo Condtioner & leave in for wavy hair",
+"u": "https://curlygirlaccessories.com/products/griffus-shampoo-condtioner-leave-in-for-wavy-hair",
+"p": 55.17,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/griffus-shampoo-condtioner-leave-in-for-wavy-hair.webp?v=1792917147&width=400",
+"type": "Shampoo",
+"tags": [
+"bundles-app",
+"cat:shampoo",
+"cf:c|W||||0",
+"discount-group-A",
+"discount-group-B",
+"discount-group-C",
+"migrated-from-wordpress",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Griffus - Shampoo Condtioner & leave in for curly hair",
+"u": "https://curlygirlaccessories.com/products/griffus-shampoo-condtioner-leave-in-for-curly-hair",
+"p": 52.8,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/Untitled-design-14.png?v=1792859101&width=400",
+"type": "Shampoo",
+"tags": [
+"bundles-app",
+"discount-group-A",
+"discount-group-B",
+"discount-group-C",
+"migrated-from-wordpress",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "SKALA EXPERT MAIS LISOS STRAIGHT Bundle",
+"u": "https://curlygirlaccessories.com/products/skala-expert-mais-lisos-straight-bundle",
+"p": 44.25,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-expert-mais-lisos-straight-bundle.webp?v=1792918845&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#b23692",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Skala Expert Passion Fruit and Patauá Oil Bundle",
+"u": "https://curlygirlaccessories.com/products/skala-expert-passion-fruit-and-pataua-oil-bundle",
+"p": 44.25,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-expert-passion-fruit-and-pataua-oil-bundle.webp?v=1792918845&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"Heat Damaged & Colored Hair High Porosity Curly Hair",
+"migrated-from-wordpress",
+"tint:#dcaf0e"
+],
+"in": false
+},
+{
+"t": "Extra hydration Bundle",
+"u": "https://curlygirlaccessories.com/products/skala-3-in-1-dona-skala-styling-cream-250g",
+"p": 37.5,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-3-in-1-dona-skala-styling-cream-250g.webp?v=1792918022&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#858c42",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Curly & Wavy Nourishing Bundle OFFER",
+"u": "https://curlygirlaccessories.com/products/skala-3-in-1-maiscachinhos-styling-cream-250g",
+"p": 75.75,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-3-in-1-maiscachinhos-styling-cream-250g.webp?v=1792918022&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#d9b432",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Skala Expert Mais Crespinhos Bundle",
+"u": "https://curlygirlaccessories.com/products/skala-expert-mais-crespinhos-bundle",
+"p": 44.25,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-expert-mais-crespinhos-bundle.webp?v=1792917978&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"For Him",
+"migrated-from-wordpress",
+"tint:#487da5"
+],
+"in": true
+},
+{
+"t": "Curly & Wavy Styling Bundle OFFER",
+"u": "https://curlygirlaccessories.com/products/skala-expert-raizes-do-morro-hair-treatment-conditioning-cream-1kg",
+"p": 104.65,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-expert-raizes-do-morro-hair-treatment-conditioning-cream-1kg.webp?v=1792918845&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#cf7518",
+"woo-bundle"
+],
+"in": false
+},
+{
+"t": "STRAIGHT HAIR SKALA PACKAGE",
+"u": "https://curlygirlaccessories.com/products/straight-hair-skala-package",
+"p": 63.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/straight-hair-skala-package.webp?v=1792918845&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"Heat Damaged & Colored Hair High Porosity Curly Hair",
+"migrated-from-wordpress",
+"tint:#7b408c"
+],
+"in": true
+},
+{
+"t": "WAVY AND CURLY DYED HAIR SKALA PACKAGE",
+"u": "https://curlygirlaccessories.com/products/wavy-and-curly-dyed-hair-skala-package-2",
+"p": 68.17,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/wavy-and-curly-dyed-hair-skala-package-2.webp?v=1792918372&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"All Products",
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"Deep Treament",
+"discount-group-C",
+"Heat Damaged & Colored Hair High Porosity Curly Hair",
+"migrated-from-wordpress"
+],
+"in": true
+},
+{
+"t": "Hydration Bundle",
+"u": "https://curlygirlaccessories.com/products/hydration-bundle",
+"p": 33.75,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/hydration-bundle.webp?v=1792917288&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#dab02e",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "Skala Avocado Bundle",
+"u": "https://curlygirlaccessories.com/products/skala-3-in-1-amido-de-milho-styling-cream-250g",
+"p": 44.25,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-3-in-1-amido-de-milho-styling-cream-250g.webp?v=1792918036&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"Bundles",
+"bundles-app",
+"cat:bundles-sets",
+"discount-group-C",
+"migrated-from-wordpress",
+"tint:#929c37",
+"woo-bundle"
+],
+"in": true
+},
+{
+"t": "KIT Cronogram Capilar (2A-4C) Love Curls 3P",
+"u": "https://curlygirlaccessories.com/products/kit-cronogram-capilar-2a-4c-love-curls-3p-120438",
+"p": 47.43,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/PAPT0031-KitCronograma-2.jpg?v=1792859202&width=400",
+"type": "Bundles & Sets",
+"tags": [
+"discount-group-A",
+"discount-group-B",
+"discount-group-C",
+"migrated-from-wordpress"
+],
+"in": true
+},
+{
+"t": "Instant Nourishing Mask (2A-4C) Love Curls 250 g",
+"u": "https://curlygirlaccessories.com/products/instant-nourishing-mask-2a-4c-love-curls-250-g-120436",
+"p": 18.68,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/PAPT0034-mascNutri.jpg?v=1792859200&width=400",
+"type": "Masks & Treatments",
+"tags": [
+"discount-group-A",
+"discount-group-B",
+"discount-group-C",
+"migrated-from-wordpress"
+],
+"in": true
+},
+{
+"t": "Instant Hydration Mask (2A-4C) Love Curls 250 g",
+"u": "https://curlygirlaccessories.com/products/instant-hydration-mask-2a-4c-love-curls-250-g-120434",
+"p": 18.68,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/PAPT0033-mascHidrata.jpg?v=1792859199&width=400",
+"type": "Masks & Treatments",
+"tags": [
+"discount-group-A",
+"discount-group-B",
+"discount-group-C",
+"migrated-from-wordpress"
+],
+"in": true
+},
+{
+"t": "Reconstructing and Strengthening Mask (2A-4C) Love Curls 250 g",
+"u": "https://curlygirlaccessories.com/products/reconstructing-and-strengthening-mask-2a-4c-love-curls-250-g-120431",
+"p": 18.68,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/PAPT0032-mascRecon.jpg?v=1792859197&width=400",
+"type": "Masks & Treatments",
+"tags": [
+"discount-group-A",
+"discount-group-B",
+"discount-group-C",
+"migrated-from-wordpress"
+],
+"in": true
+},
+{
+"t": "Snail activating gelatin (2A-4C) LOVE CURLS 420 g",
+"u": "https://curlygirlaccessories.com/products/snail-activating-gelatin-2a-4c-love-curls-420-g-120429",
+"p": 21.55,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/PAPT0039-Ativadora.webp?v=1792859196&width=400",
+"type": "Gels & Custards",
+"tags": [
+"discount-group-A",
+"discount-group-B",
+"discount-group-C",
+"migrated-from-wordpress"
+],
+"in": true
+},
+{
+"t": "Acidifying Gelatin PH Reducer (2A-4C) LOVE CURLS 420 g",
+"u": "https://curlygirlaccessories.com/products/acidifying-gelatin-ph-reducer-2a-4c-love-curls-420-g-120426",
+"p": 21.55,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/PAPT0038-Acidificante.webp?v=1792859195&width=400",
+"type": "Gels & Custards",
+"tags": [
+"discount-group-A",
+"discount-group-B",
+"discount-group-C",
+"migrated-from-wordpress"
+],
+"in": true
+},
+{
+"t": "AC Collection Lightweight Soothing Moisturizer",
+"u": "https://curlygirlaccessories.com/products/ac-collection-lightweight-soothing-moisturizer-120302",
+"p": 0.0,
+"c": null,
+"cur": "USD",
+"img": "",
+"type": "Uncategorized",
+"tags": [
+"discount-group-A",
+"discount-group-B",
+"discount-group-C",
+"migrated-from-wordpress"
+],
+"in": false
+},
+{
+"t": "Flexi Detangling Brush",
+"u": "https://curlygirlaccessories.com/products/la-perla-tech-detangler-hair-brush-for-curly-hair-comb-for-women-color-may-vary-6414202114685",
+"p": 4.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/6414202114685.jpg?v=1792859109&width=400",
+"type": "Brushes & Combs",
+"tags": [
+"discount-group-A",
+"discount-group-B",
+"discount-group-C",
+"migrated-from-wordpress"
+],
+"in": true
+},
+{
 "t": "Cantu, Shea Butter, Leave-In Conditioning Repair Cream, For Curls, Coils & Waves, 16 oz (453 g)",
 "u": "https://curlygirlaccessories.com/products/cantu-shea-butter-leave-in-conditioning-repair-cream-for-curls-coils-waves-16-oz-453-g",
 "p": 19.0,
@@ -44,19 +1440,6 @@
 "in": true
 },
 {
-"t": "Raizes do Morro Shampoo 325ml and Conditioner 325ml Set",
-"u": "https://curlygirlaccessories.com/products/raizes-do-morro-shampoo-325ml-and-conditioner-325ml-set-for-beauty-at-saudi",
-"p": 25.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/2915205346_1.jpg?v=1795093832&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "Colorful Satin Scrunchies",
 "u": "https://curlygirlaccessories.com/products/curloo-silky-satin-scrunchies-set-of-3",
 "p": 5.0,
@@ -75,101 +1458,6 @@
 "in": true
 },
 {
-"t": "Griffus - Shampoo Condtioner & leave in for kinky hair",
-"u": "https://curlygirlaccessories.com/products/griffus-shampoo-condtioner-leave-in-for-kinky-hair",
-"p": 54.9,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/Untitled-design-16.png?v=1792859103&width=400",
-"type": "Shampoo",
-"tags": [
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"woo-bundle"
-],
-"in": false
-},
-{
-"t": "Griffus - Shampoo Condtioner & leave in for curly hair",
-"u": "https://curlygirlaccessories.com/products/griffus-shampoo-condtioner-leave-in-for-curly-hair",
-"p": 52.8,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/Untitled-design-14.png?v=1792859101&width=400",
-"type": "Shampoo",
-"tags": [
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"woo-bundle"
-],
-"in": false
-},
-{
-"t": "SKALA Buy 2 Get 1 Free - Mais Cachos, Maracujá & Divino Potão",
-"u": "https://curlygirlaccessories.com/products/skala-buy-2-get-1-free-mais-cachos-maracuja-divino-potao",
-"p": 37.5,
-"c": 56.25,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-buy-2-get-1-free.jpg?v=1795093834&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"11.11",
-"migrated-from-wordpress",
-"woo-bundle"
-],
-"in": true
-},
-{
-"t": "SKALA Mais Cachos Kit + Mais Cachos 2 in 1 1Kg",
-"u": "https://curlygirlaccessories.com/products/skala-mais-cachos-kit-mais-cachos-2-in-1-1kg",
-"p": 44.25,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/singles-day-00b.webp?v=1795093834&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"migrated-from-wordpress",
-"woo-bundle"
-],
-"in": true
-},
-{
-"t": "SKALA Amor Poderoso Kit + Potao do Amor 1Kg",
-"u": "https://curlygirlaccessories.com/products/skala-amor-poderoso-kit-potao-do-amor-1kg",
-"p": 44.25,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/singles-day-00a.webp?v=1795093833&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"migrated-from-wordpress",
-"woo-bundle"
-],
-"in": true
-},
-{
-"t": "Griffus Gelatina Bundle",
-"u": "https://curlygirlaccessories.com/products/griffus-gelatina-bundle",
-"p": 69.12,
-"c": 86.4,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/griffus-gelatina-bundle.jpg?v=1795093832&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"migrated-from-wordpress",
-"woo-bundle"
-],
-"in": false
-},
-{
 "t": "Griffus Kit (4ABC) Low-Poo Curly Hair",
 "u": "https://curlygirlaccessories.com/products/kit-4abc-low-poo-curly-hair",
 "p": 120.0,
@@ -183,40 +1471,12 @@
 "in": true
 },
 {
-"t": "SKALA Nourishment Bundle - Buy 2 Get 1 Free",
-"u": "https://curlygirlaccessories.com/products/skala-nourishment-bundle-buy-2-get-1-free",
-"p": 37.5,
-"c": 56.25,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-nourishment-bundle.jpg?v=1795093831&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"11.11",
-"migrated-from-wordpress",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Griffus Kit (2ABC) Low-Poo Wavy Hair",
 "u": "https://curlygirlaccessories.com/products/griffus-kit-2abc-low-poo-wavy-hair",
 "p": 120.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/img_0778.jpg?v=1795093831&width=400",
-"type": "Uncategorized",
-"tags": [
-"migrated-from-wordpress"
-],
-"in": true
-},
-{
-"t": "Skala Crespo Divino Conditioner 325mL",
-"u": "https://curlygirlaccessories.com/products/skala-crespo-divino-conditioner-325ml",
-"p": 12.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/o556.png?v=1795093830&width=400",
 "type": "Uncategorized",
 "tags": [
 "migrated-from-wordpress"
@@ -284,26 +1544,6 @@
 "in": true
 },
 {
-"t": "Transparent Strong Hair Claw Clips",
-"u": "https://curlygirlaccessories.com/products/transparent-strong-hair-claw-clips",
-"p": 4.14,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/transparent-strong-hair-claw-clips.webp?v=1792918416&width=400",
-"type": "Clips & Pins",
-"tags": [
-"All Products",
-"cat:clips-pins",
-"Clips",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Hair Accessories",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "CANTU NATURAL HAIR - MOISTURIZING TWIST & LOCK GEL",
 "u": "https://curlygirlaccessories.com/products/cantu-natural-hair-moisturizing-twist-lock-gel",
 "p": 19.0,
@@ -340,24 +1580,6 @@
 "tint:#d69f50"
 ],
 "in": true
-},
-{
-"t": "Magic Curlers Set of 10Pcs",
-"u": "https://curlygirlaccessories.com/products/magic-curlers-set-of-10pcs",
-"p": 13.8,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/magic-curlers-set-of-10pcs.webp?v=1792917492&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"cat:bundles-sets",
-"Curly Girl Accessories SHOP",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#bf357b"
-],
-"in": false
 },
 {
 "t": "Black Rice Moisture Airyfit Daily Sunscreen SPF50+ PA++++",
@@ -418,62 +1640,6 @@
 "in": true
 },
 {
-"t": "Gift Hamper - Kinky Dry Hair",
-"u": "https://curlygirlaccessories.com/products/gift-hamper-kinky-dry-hair",
-"p": 72.0,
-"c": 103.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-kinky-dry-hair.webp?v=1792917169&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#bc3d55",
-"woo-bundle"
-],
-"in": false
-},
-{
-"t": "SheaMoisture, Intensive Hydration Conditioner, Manuka Honey & Mafura Oil, 13 fl oz (384 ml)",
-"u": "https://curlygirlaccessories.com/products/sheamoisture-intensive-hydration-conditioner-manuka-honey-mafura-oil-13-fl-oz-384-ml",
-"p": 30.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/sheamoisture-intensive-hydration-conditioner-manuka-honey-mafura-oil-13-fl-oz-384-ml.webp?v=1792917921&width=400",
-"type": "Conditioner",
-"tags": [
-"All Products",
-"cat:conditioner",
-"cf:n|CKW|db||r|0",
-"Clarifying Shampoo",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Heat Damaged & Colored Hair High Porosity Curly Hair"
-],
-"in": false
-},
-{
-"t": "SheaMoisture, Jamaican Black Castor Oil Strengthen & Restore Conditioner, 13 fl oz (384 ml)",
-"u": "https://curlygirlaccessories.com/products/sheamoisture-jamaican-black-castor-oil-strengthen-restore-conditioner-13-fl-oz-384-ml",
-"p": 30.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/sheamoisture-jamaican-black-castor-oil-strengthen-restore-conditioner-13-fl-oz-384-ml.webp?v=1792917958&width=400",
-"type": "Conditioner",
-"tags": [
-"All Products",
-"cat:conditioner",
-"cf:cn|CKW|fdb||r|0",
-"Clarifying Shampoo",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Heat Damaged & Colored Hair High Porosity Curly Hair"
-],
-"in": false
-},
-{
 "t": "PDRN Pink Vita Coating Mask (10EA)",
 "u": "https://curlygirlaccessories.com/products/pdrn-pink-vita-coating-mask-10ea",
 "p": 35.0,
@@ -527,7 +1693,7 @@
 "migrated-from-wordpress",
 "tint:#a7d00a"
 ],
-"in": false
+"in": true
 },
 {
 "t": "SheaMoisture, Kids Extra-Moisturizing Detangle, Coconut & Hibiscus, 8 fl oz (237 ml)",
@@ -565,7 +1731,7 @@
 "migrated-from-wordpress",
 "tint:#a23b2a"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Yves Rocher Thermo protective Smoothing Fluid",
@@ -608,26 +1774,6 @@
 "in": true
 },
 {
-"t": "Curls, Curl Control Paste, Blueberry Bliss, 4 fl oz (120 ml)",
-"u": "https://curlygirlaccessories.com/products/curls-curl-control-paste-blueberry-bliss-4-fl-oz-120-ml",
-"p": 33.35,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curls-curl-control-paste-blueberry-bliss-4-fl-oz-120-ml.webp?v=1792917031&width=400",
-"type": "Curl Creams",
-"tags": [
-"All Products",
-"cat:curl-creams",
-"cf:s|C|||r|0",
-"Curls",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "As I Am Curl Color Copper Color and Curling Gel 90ml",
 "u": "https://curlygirlaccessories.com/products/as-i-am-curl-color-copper-color-and-curling-gel-90ml",
 "p": 21.0,
@@ -659,45 +1805,6 @@
 "discount-group-B",
 "discount-group-C",
 "migrated-from-wordpress"
-],
-"in": false
-},
-{
-"t": "Retro Frosted Shark Hair clip Korean style RANDOM COLOR",
-"u": "https://curlygirlaccessories.com/products/retro-frosted-shark-hair-clip-korean-style-random-color",
-"p": 3.45,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/retro-frosted-shark-hair-clip-korean-style-random-color.webp?v=1792917841&width=400",
-"type": "Clips & Pins",
-"tags": [
-"All Products",
-"cat:clips-pins",
-"Curly Girl Accessories SHOP",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Hair Accessories",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
-"t": "Skala Expert Bomba Vitaminas 325ml",
-"u": "https://curlygirlaccessories.com/products/skala-expert-bomba-vitaminas-325ml",
-"p": 12.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-expert-bomba-vitaminas-325ml.webp?v=1792918033&width=400",
-"type": "Masks & Treatments",
-"tags": [
-"cat:masks-treatments",
-"cf:t|CKW|dbg||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#0d6f8d"
 ],
 "in": false
 },
@@ -817,26 +1924,6 @@
 "in": true
 },
 {
-"t": "SheaMoisture, Strengthen & Restore Smoothie with Shea Butter, Peppermint & Apple Cider Vinegar, Jamaican Black Castor Oil, 12 oz (340 g)",
-"u": "https://curlygirlaccessories.com/products/sheamoisture-strengthen-restore-smoothie-with-shea-butter-peppermint-apple-cider-vinegar-jamaican-black-castor-oil-12-oz-340-g",
-"p": 30.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/sheamoisture-strengthen-restore-smoothie-with-shea-butter-peppermint-apple-cider-vinegar-jamaican-black-castor-oil-12-oz-340-g.webp?v=1792917948&width=400",
-"type": "Masks & Treatments",
-"tags": [
-"All Products",
-"cat:masks-treatments",
-"cf:t|CKW|fdeb||r|0",
-"Clarifying Shampoo",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Heat Damaged & Colored Hair High Porosity Curly Hair"
-],
-"in": false
-},
-{
 "t": "PDRN Pink Collagen Gel Mask",
 "u": "https://curlygirlaccessories.com/products/pdrn-pink-collagen-gel-mask",
 "p": 25.0,
@@ -894,42 +1981,6 @@
 "in": true
 },
 {
-"t": "Remington D6940Gp Salon Smooth Hairdryer Giftset",
-"u": "https://curlygirlaccessories.com/products/remington-d6940gp-salon-smooth-hairdryer-giftset",
-"p": 213.9,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/remington-d6940gp-salon-smooth-hairdryer-giftset.webp?v=1792917838&width=400",
-"type": "Diffusers & Dryers",
-"tags": [
-"All Products",
-"cat:diffusers-dryers",
-"Curly Tools",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"Remington"
-],
-"in": false
-},
-{
-"t": "Gift Hamper - Perfect Curly Hair",
-"u": "https://curlygirlaccessories.com/products/gift-hamper-perfect-curly-hair",
-"p": 72.0,
-"c": 103.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-perfect-curly-hair.webp?v=1792917169&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#a73e73",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Samsum 3 in 1 Mask Teens - Nourish & Define Curls",
 "u": "https://curlygirlaccessories.com/products/samsum-3-in-1-mask-teens-nourish-define-curls",
 "p": 20.0,
@@ -966,7 +2017,7 @@
 "discount-group-C",
 "migrated-from-wordpress"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Satin Set",
@@ -986,7 +2037,7 @@
 "For Him",
 "migrated-from-wordpress"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Soonjung pH5.5 Relief Toner 200ml",
@@ -1042,7 +2093,7 @@
 "migrated-from-wordpress",
 "tint:#93bb4b"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cantu, Shea Butter for Natural Hair, Moisturizing Curl Activator Cream, 12 fl oz (355 ml)",
@@ -1252,7 +2303,7 @@
 "migrated-from-wordpress",
 "tint:#df9477"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Clear Fit Master Patch",
@@ -1310,26 +2361,6 @@
 "in": true
 },
 {
-"t": "As I Am, Dandruff Cowash, Olive & Tea Tree Oil, 16 oz (454 g)",
-"u": "https://curlygirlaccessories.com/products/as-i-am-dandruff-cowash-olive-tea-tree-oil-16-oz-454-g",
-"p": 34.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/as-i-am-dandruff-cowash-olive-tea-tree-oil-16-oz-454-g.webp?v=1792916578&width=400",
-"type": "Scalp Care",
-"tags": [
-"All Products",
-"cat:scalp-care",
-"cf:p|CK|dp||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#21318c"
-],
-"in": false
-},
-{
 "t": "Samsum Hair Mask for Babies - Gentle & Nourishing Care",
 "u": "https://curlygirlaccessories.com/products/samsum-hair-mask-for-babies-gentle-nourishing-care",
 "p": 13.0,
@@ -1365,7 +2396,7 @@
 "migrated-from-wordpress",
 "tint:#e28d22"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Niacinamide VitaminC Brightening Mask 30ea/400g",
@@ -1404,26 +2435,6 @@
 "discount-group-C"
 ],
 "in": true
-},
-{
-"t": "As I Am, Restore & Repair, Jamaican Black Castor Oil Cowash, 16 fl oz (454 g)",
-"u": "https://curlygirlaccessories.com/products/as-i-am-restore-repair-jamaican-black-castor-oil-cowash-16-fl-oz-454-g",
-"p": 34.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/as-i-am-restore-repair-jamaican-black-castor-oil-cowash-16-fl-oz-454-g.webp?v=1792916588&width=400",
-"type": "Shampoo",
-"tags": [
-"All Products",
-"cat:shampoo",
-"cf:c|CK|dbp||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#ba2c1d"
-],
-"in": false
 },
 {
 "t": "Curlyssa - Shampoo",
@@ -1742,26 +2753,6 @@
 "in": true
 },
 {
-"t": "Giovanni, Smooth As Silk, Deep Moisture Shampoo, For Damaged Hair, 8.5 fl oz (250 ml)",
-"u": "https://curlygirlaccessories.com/products/giovanni-smooth-as-silk-deep-moisture-shampoo-for-damaged-hair-8-5-fl-oz-250-ml",
-"p": 28.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/giovanni-smooth-as-silk-deep-moisture-shampoo-for-damaged-hair-8-5-fl-oz-250-ml.webp?v=1792917106&width=400",
-"type": "Shampoo",
-"tags": [
-"All Products",
-"Approved Shaampoo",
-"cat:shampoo",
-"cf:c|CKW|fdb||r|0",
-"Clarifying Shampoo",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C"
-],
-"in": false
-},
-{
 "t": "Kundal Protein Bonding Care No wash Treatment 130 ML - 50ML",
 "u": "https://curlygirlaccessories.com/products/protein-bonding-care-no-wash-treatment-130-ml-50ml",
 "p": 21.85,
@@ -1815,7 +2806,7 @@
 "migrated-from-wordpress",
 "tint:#638ab2"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Revive Hair Oil",
@@ -1856,26 +2847,6 @@
 "in": true
 },
 {
-"t": "Griffus Curly Hair Leave in 1Kg + FREE Cononut Eco gel",
-"u": "https://curlygirlaccessories.com/products/griffus-curly-hair-leave-in-1kg-free-cononut-eco-gel",
-"p": 25.79,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/griffus-curly-hair-leave-in-1kg-free-cononut-eco-gel.webp?v=1792917170&width=400",
-"type": "Leave-In",
-"tags": [
-"cat:leave-in",
-"cf:l|C|||j|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#8c4f17",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Wet Brush Original Detangler | Sky | BWR830SKYD",
 "u": "https://curlygirlaccessories.com/products/wet-brush-original-detangler-sky-bwr830skyd",
 "p": 8.03,
@@ -1908,7 +2879,7 @@
 "discount-group-C",
 "migrated-from-wordpress"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Easy wet brush",
@@ -2001,43 +2972,6 @@
 "in": false
 },
 {
-"t": "Griffus love little curls Kids Bundle",
-"u": "https://curlygirlaccessories.com/products/griffus-love-little-curls-kids-bundle",
-"p": 80.0,
-"c": 114.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/griffus-love-little-curls-kids-bundle.webp?v=1792917174&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"cat:bundles-sets",
-"cat:kids",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#98bf6a",
-"woo-bundle"
-],
-"in": false
-},
-{
-"t": "Griffus love little curls kids Essentials",
-"u": "https://curlygirlaccessories.com/products/griffus-love-little-curls-kids-essentials",
-"p": 36.3,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/griffus-love-little-curls-kids-essentials.webp?v=1792917173&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"cat:bundles-sets",
-"cat:hair-care",
-"cat:kids",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#cad26f",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Automatic Spray Bottle 300 ml",
 "u": "https://curlygirlaccessories.com/products/automatic-spray-bottle-300-ml",
 "p": 11.5,
@@ -2072,26 +3006,6 @@
 "discount-group-B",
 "discount-group-C",
 "migrated-from-wordpress"
-],
-"in": true
-},
-{
-"t": "Griffus Kids Shampoo Conditioner",
-"u": "https://curlygirlaccessories.com/products/griffus-kids-shampoo-conditioner",
-"p": 25.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/griffus-kids-shampoo-conditioner.webp?v=1792917163&width=400",
-"type": "Kids",
-"tags": [
-"cat:kids",
-"cat:shampoo",
-"cf:c|CKW||||1",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#cad26e"
 ],
 "in": true
 },
@@ -2148,27 +3062,7 @@
 "migrated-from-wordpress",
 "tint:#d1709c"
 ],
-"in": false
-},
-{
-"t": "SheaMoisture, Jamaican Black Castor Oil, Strengthen & Restore Shampoo, 13 fl oz",
-"u": "https://curlygirlaccessories.com/products/sheamoisture-jamaican-black-castor-oil-strengthen-restore-shampoo-13-fl-oz",
-"p": 30.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/sheamoisture-jamaican-black-castor-oil-strengthen-restore-shampoo-13-fl-oz.webp?v=1792917947&width=400",
-"type": "Shampoo",
-"tags": [
-"All Products",
-"Approved Sahmpoo",
-"cat:shampoo",
-"cf:c|CKW|dbupg||r|0",
-"Clarifying Shampoo",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C"
-],
-"in": false
+"in": true
 },
 {
 "t": "Medium Silky Satin Sleep Cap",
@@ -2189,26 +3083,6 @@
 "migrated-from-wordpress"
 ],
 "in": true
-},
-{
-"t": "VO5 HAIR STYLING GEL MEGA HOLD 50ml - TRAVEL SIZE MINI",
-"u": "https://curlygirlaccessories.com/products/vo5-hair-styling-gel-mega-hold-50ml-travel-size-mini",
-"p": 8.05,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/vo5-hair-styling-gel-mega-hold-50ml-travel-size-mini.webp?v=1792918339&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"cat:gels-custards",
-"cf:s|CKW||s|t|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Gel",
-"migrated-from-wordpress"
-],
-"in": false
 },
 {
 "t": "Tanning Oil - Shimmer",
@@ -2287,26 +3161,6 @@
 "in": true
 },
 {
-"t": "Curl Smith Bond Curl Rehab Salve, 8 fl oz (237 ml)",
-"u": "https://curlygirlaccessories.com/products/curl-smith-bond-curl-rehab-salve-8-fl-oz-237-ml",
-"p": 56.35,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-smith-bond-curl-rehab-salve-8-fl-oz-237-ml.webp?v=1792916857&width=400",
-"type": "Masks & Treatments",
-"tags": [
-"All Products",
-"cat:masks-treatments",
-"cf:t|CKW|db||r|0",
-"Curl Smith",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "Organic Castor Oil With Eyelash Kit 4o",
 "u": "https://curlygirlaccessories.com/products/organic-castor-oil-with-eyelash-kit-4o",
 "p": 19.0,
@@ -2354,46 +3208,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#d84b20"
-],
-"in": true
-},
-{
-"t": "Curl smith Bouncy Strength Volume Foam, 7.5 fl oz (222 ml)",
-"u": "https://curlygirlaccessories.com/products/curl-smith-bouncy-strength-volume-foam-7-5-fl-oz-222-ml",
-"p": 56.35,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-smith-bouncy-strength-volume-foam-7-5-fl-oz-222-ml.webp?v=1792916859&width=400",
-"type": "Mousse & Foams",
-"tags": [
-"All Products",
-"cat:mousse-foams",
-"cf:s|CW|deb|l|r|0",
-"Curl Smith",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
-"t": "Griffus Kinky Hair Leave in 1kg + FREE Cononut Eco gel",
-"u": "https://curlygirlaccessories.com/products/griffus-kinky-hair-leave-in-1kg-free-cononut-eco-gel",
-"p": 25.79,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/griffus-kinky-hair-leave-in-1kg-free-cononut-eco-gel.webp?v=1792917171&width=400",
-"type": "Leave-In",
-"tags": [
-"cat:leave-in",
-"cf:l|K|||j|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#8c4f17",
-"woo-bundle"
 ],
 "in": true
 },
@@ -2507,26 +3321,6 @@
 "in": true
 },
 {
-"t": "Hair Scissors",
-"u": "https://curlygirlaccessories.com/products/hair-scissors",
-"p": 9.2,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/hair-scissors.webp?v=1792917108&width=400",
-"type": "Clips & Pins",
-"tags": [
-"All Products",
-"cat:clips-pins",
-"Curly Girl Accessories SHOP",
-"Curly Tools",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": true
-},
-{
 "t": "Brylcreem Strong Hair Gel 150ml",
 "u": "https://curlygirlaccessories.com/products/brylcreem-strong-hair-gel-150ml",
 "p": 8.05,
@@ -2606,66 +3400,6 @@
 "in": true
 },
 {
-"t": "Curl Smith Weightless Air Dry Cream, 8 fl oz (237 ml)",
-"u": "https://curlygirlaccessories.com/products/curl-smith-weightless-air-dry-cream-8-fl-oz-237-ml",
-"p": 56.35,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-smith-weightless-air-dry-cream-8-fl-oz-237-ml.webp?v=1792916861&width=400",
-"type": "Curl Creams",
-"tags": [
-"All Products",
-"cat:curl-creams",
-"cf:s|CKW|du|l|r|0",
-"Curl Smith",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
-"t": "Cantu Hypoallergenic Shampoo Conditioner Set",
-"u": "https://curlygirlaccessories.com/products/cantu-hypoallergenic-shampoo-conditioner-set",
-"p": 32.2,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/cantu-hypoallergenic-shampoo-conditioner-set.webp?v=1792916747&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Cantu",
-"cat:bundles-sets",
-"cat:shampoo",
-"cf:c|CKW|dbp|||0",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#32bbb2"
-],
-"in": false
-},
-{
-"t": "Bunny Ears Mini Hair Clips",
-"u": "https://curlygirlaccessories.com/products/bunny-ears-mini-hair-clips-buy-one-get-one-free",
-"p": 2.3,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/bunny-ears-mini-hair-clips-buy-one-get-one-free.webp?v=1792916692&width=400",
-"type": "Clips & Pins",
-"tags": [
-"All Products",
-"cat:clips-pins",
-"Clips",
-"Curly Girl Accessories SHOP",
-"Curly Kids",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C"
-],
-"in": false
-},
-{
 "t": "Glowy Girl Hair And Body Mist Cocovanille 100ml",
 "u": "https://curlygirlaccessories.com/products/glowy-girl-hair-and-body-mist-cocovanille-100ml",
 "p": 13.8,
@@ -2740,23 +3474,6 @@
 "in": true
 },
 {
-"t": "Balancium Comfort Ceramide Cream",
-"u": "https://curlygirlaccessories.com/products/balancium-comfort-ceramide-cream",
-"p": 26.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/balancium-comfort-ceramide-cream.webp?v=1792916596&width=400",
-"type": "Moisturisers",
-"tags": [
-"cat:moisturisers",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "Kundal Damage Care Shampoo 500 ML - 50ML",
 "u": "https://curlygirlaccessories.com/products/kundal-damage-care-shampoo-500-ml-50ml",
 "p": 23.0,
@@ -2773,25 +3490,6 @@
 "Kundal",
 "migrated-from-wordpress",
 "tint:#c4695e"
-],
-"in": true
-},
-{
-"t": "Love Curls Modeling Hair Gelatin 420 g - Griffus",
-"u": "https://curlygirlaccessories.com/products/love-curls-modeling-hair-gelatin-420-g-griffus",
-"p": 21.9,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/love-curls-modeling-hair-gelatin-420-g-griffus.webp?v=1792917514&width=400",
-"type": "Gels & Custards",
-"tags": [
-"cat:gels-custards",
-"cf:s|CKW|fdebp|m|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#8bba62"
 ],
 "in": true
 },
@@ -2833,24 +3531,6 @@
 "in": true
 },
 {
-"t": "The Everything Bundle",
-"u": "https://curlygirlaccessories.com/products/the-everything-bundle",
-"p": 127.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/the-everything-bundle.webp?v=1792918610&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"cat:bundles-sets",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#d2306e"
-],
-"in": false
-},
-{
 "t": "Leave In Cream",
 "u": "https://curlygirlaccessories.com/products/leave-in-cream",
 "p": 18.0,
@@ -2883,25 +3563,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#a0bc64"
-],
-"in": true
-},
-{
-"t": "Skala Perfect Curls",
-"u": "https://curlygirlaccessories.com/products/skala-perfect-curls",
-"p": 30.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-perfect-curls.webp?v=1792918845&width=400",
-"type": "Hair Care",
-"tags": [
-"All Products",
-"cat:hair-care",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#4fbad2"
 ],
 "in": true
 },
@@ -2976,45 +3637,6 @@
 "migrated-from-wordpress"
 ],
 "in": true
-},
-{
-"t": "Pearl Pin Set of 2",
-"u": "https://curlygirlaccessories.com/products/pearl-pin-set-of-2",
-"p": 3.45,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/pearl-pin-set-of-2.webp?v=1792917716&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"cat:bundles-sets",
-"Curly Girl Accessories SHOP",
-"discount-group-C",
-"Hair Accessories",
-"migrated-from-wordpress",
-"tint:#8c0005"
-],
-"in": false
-},
-{
-"t": "Curl Smith Hydro Style Flexi Jelly, 8 fl oz (237 ml)",
-"u": "https://curlygirlaccessories.com/products/curl-smith-hydro-style-flexi-jelly-8-fl-oz-237-ml",
-"p": 56.35,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-smith-hydro-style-flexi-jelly-8-fl-oz-237-ml.webp?v=1792916860&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"cat:gels-custards",
-"cf:s|CW|deu|m|r|0",
-"Curl Smith",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
 },
 {
 "t": "Hair Mask",
@@ -3182,25 +3804,6 @@
 "in": true
 },
 {
-"t": "Mielle Organic Hair Care Bundle",
-"u": "https://curlygirlaccessories.com/products/mielle-organic-hair-care-bundle",
-"p": 113.85,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/mielle-organic-hair-care-bundle.webp?v=1792917477&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"Mielle",
-"migrated-from-wordpress",
-"tint:#82ad57",
-"woo-bundle"
-],
-"in": false
-},
-{
 "t": "K18 Molecular Repair Hair Oil 30 ml",
 "u": "https://curlygirlaccessories.com/products/k18-molecular-repair-hair-oil-30-ml",
 "p": 75.0,
@@ -3220,26 +3823,6 @@
 "in": true
 },
 {
-"t": "Eco Style Gel Olive Oil - 100% Pure Olive Oil 473 ml",
-"u": "https://curlygirlaccessories.com/products/eco-style-gel-olive-oil-100-pure-olive-oil-473-ml",
-"p": 21.85,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/eco-style-gel-olive-oil-100-pure-olive-oil-473-ml.webp?v=1792917019&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"cat:gels-custards",
-"cf:s|CKW|deb|s|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Eco Style",
-"For Him"
-],
-"in": false
-},
-{
 "t": "Centella Phyto & 5 Peptide Concentrate Cream",
 "u": "https://curlygirlaccessories.com/products/centella-phyto-5-peptide-concentrate-cream",
 "p": 24.0,
@@ -3256,26 +3839,6 @@
 "tint:#d17853"
 ],
 "in": true
-},
-{
-"t": "Curl Smith Multi-Tasking 3 In 1 Conditioner, For Damaged Hair, 8 fl oz (237 ml)",
-"u": "https://curlygirlaccessories.com/products/curl-smith-multi-tasking-3-in-1-conditioner-for-damaged-hair-8-fl-oz-237-ml",
-"p": 45.08,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-smith-multi-tasking-3-in-1-conditioner-for-damaged-hair-8-fl-oz-237-ml.webp?v=1792916917&width=400",
-"type": "Conditioner",
-"tags": [
-"All Products",
-"cat:conditioner",
-"cf:n|CKW|b||r|0",
-"Curl Smith",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
 },
 {
 "t": "UYU Cream Toner 150ML",
@@ -3409,26 +3972,6 @@
 "in": true
 },
 {
-"t": "Eco Style Gel - Colored Hair",
-"u": "https://curlygirlaccessories.com/products/eco-style-gel-colored-hair",
-"p": 21.85,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/eco-style-gel-colored-hair.webp?v=1792917004&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"cat:gels-custards",
-"cf:s|CKW|dep|s||0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Eco Style",
-"Gel"
-],
-"in": false
-},
-{
 "t": "Cantu Acai Berry Revitalizing Curl Activator",
 "u": "https://curlygirlaccessories.com/products/cantu-acai-berry-revitalizing-curl-activator",
 "p": 19.0,
@@ -3467,26 +4010,6 @@
 "in": true
 },
 {
-"t": "Curl Smith Curl Defining Styling Souffle, 8 fl oz (237 ml)",
-"u": "https://curlygirlaccessories.com/products/curl-smith-curl-defining-styling-souffle-8-fl-oz-237-ml",
-"p": 45.08,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-smith-curl-defining-styling-souffle-8-fl-oz-237-ml.webp?v=1792916904&width=400",
-"type": "Curl Creams",
-"tags": [
-"All Products",
-"cat:curl-creams",
-"cf:s|CW|fde|l|r|0",
-"Curl Smith",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "Conditioner - Curly Hair",
 "u": "https://curlygirlaccessories.com/products/conditioner-curly-hair",
 "p": 15.0,
@@ -3501,26 +4024,6 @@
 "discount-group-B",
 "discount-group-C",
 "migrated-from-wordpress"
-],
-"in": true
-},
-{
-"t": "WAVY & CURLY HAIR SKALA PACKAGE",
-"u": "https://curlygirlaccessories.com/products/wavy-curly-hair-skala-package-3",
-"p": 64.8,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/wavy-curly-hair-skala-package-3.webp?v=1792918610&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"Heat Damaged & Colored Hair High Porosity Curly Hair",
-"migrated-from-wordpress",
-"tint:#c87d24",
-"woo-bundle"
 ],
 "in": true
 },
@@ -3677,26 +4180,6 @@
 "in": true
 },
 {
-"t": "Noughty, Purple Reign, Shampoo, 8.4 fl oz (250 ml)",
-"u": "https://curlygirlaccessories.com/products/noughty-purple-reign-shampoo-8-4-fl-oz-250-ml",
-"p": 26.45,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/noughty-purple-reign-shampoo-8-4-fl-oz-250-ml.webp?v=1792917583&width=400",
-"type": "Shampoo",
-"tags": [
-"All Products",
-"Approved Sahmpoo",
-"cat:shampoo",
-"cf:c|CKW|d||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "Love Curls Conditioner with Solar Filter 400 ml - Griffus",
 "u": "https://curlygirlaccessories.com/products/love-curls-conditioner-with-solar-filter-400-ml-griffus",
 "p": 19.9,
@@ -3712,7 +4195,7 @@
 "discount-group-C",
 "migrated-from-wordpress"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Kundal Honey & Macadamia Nature Shampoo 500ML - 100ML",
@@ -3770,42 +4253,6 @@
 "in": true
 },
 {
-"t": "Mais Cachos Gift Hamper",
-"u": "https://curlygirlaccessories.com/products/mais-cachos-gift-hamper",
-"p": 77.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/mais-cachos-gift-hamper.webp?v=1792917526&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#b62b44",
-"woo-bundle"
-],
-"in": true
-},
-{
-"t": "CURLY KIDS SKALA PACKAGE DIVINO POTINHO KIDS",
-"u": "https://curlygirlaccessories.com/products/curly-kids-skala-package-divino-potinho-kids",
-"p": 36.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curly-kids-skala-package-divino-potinho-kids.webp?v=1792917025&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"cat:bundles-sets",
-"cat:kids",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#d14f66",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Olaplex FOR PERFECT TONE",
 "u": "https://curlygirlaccessories.com/products/olaplex-for-perfect-tone",
 "p": 93.15,
@@ -3823,25 +4270,6 @@
 "Olaplex"
 ],
 "in": true
-},
-{
-"t": "As I Am Born Curly Curl Defining Jelly 240ml",
-"u": "https://curlygirlaccessories.com/products/as-i-am-born-curly-curl-defining-jelly-240ml",
-"p": 20.7,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/as-i-am-born-curly-curl-defining-jelly-240ml.webp?v=1792916552&width=400",
-"type": "Gels & Custards",
-"tags": [
-"cat:gels-custards",
-"cf:s|C|fe|m|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#2ab7c2"
-],
-"in": false
 },
 {
 "t": "Conditioner - Dry Hair",
@@ -3913,26 +4341,6 @@
 "migrated-from-wordpress"
 ],
 "in": true
-},
-{
-"t": "Eco Style Black Castor & Flaxseed Oil Professional Styling Gel 16 OZ",
-"u": "https://curlygirlaccessories.com/products/eco-style-black-castor-flaxseed-oil-professional-styling-gel-16-oz",
-"p": 21.85,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/eco-style-black-castor-flaxseed-oil-professional-styling-gel-16-oz.webp?v=1792917019&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"cat:gels-custards",
-"cf:s|CKW|b|s|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Eco Style",
-"migrated-from-wordpress"
-],
-"in": false
 },
 {
 "t": "Glowy Girl 7 Magic Hair Oil 150ml",
@@ -4025,26 +4433,6 @@
 "tint:#8c5f42"
 ],
 "in": true
-},
-{
-"t": "Curl Smith Scalp Stimulating Booster, 4 fl oz (120 ml)",
-"u": "https://curlygirlaccessories.com/products/curl-smith-scalp-stimulating-booster-4-fl-oz-120-ml",
-"p": 45.08,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-smith-scalp-stimulating-booster-4-fl-oz-120-ml.webp?v=1792916860&width=400",
-"type": "Scalp Care",
-"tags": [
-"All Products",
-"cat:scalp-care",
-"cf:p|C|p||r|0",
-"Curl Smith",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
 },
 {
 "t": "Vita Niacinamide Dark Spot Serum",
@@ -4253,26 +4641,6 @@
 "in": false
 },
 {
-"t": "Marc Anthony STRICTLY CURLS® 3X MOISTURE 2-IN-1 SCALP SCRUB + SHAMPOO",
-"u": "https://curlygirlaccessories.com/products/marc-anthony-strictly-curls-3x-moisture-2-in-1-scalp-scrub-shampoo",
-"p": 10.35,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/marc-anthony-strictly-curls-3x-moisture-2-in-1-scalp-scrub-shampoo.webp?v=1792917462&width=400",
-"type": "Scalp Care",
-"tags": [
-"All Products",
-"cat:scalp-care",
-"cf:p|C|deup|||0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#cdba14"
-],
-"in": false
-},
-{
 "t": "Silky Jojoba Conditioner For All Hair Types 500Ml",
 "u": "https://curlygirlaccessories.com/products/silky-jojoba-conditioner-for-all-hair-types-500ml",
 "p": 2.38,
@@ -4330,79 +4698,6 @@
 "in": true
 },
 {
-"t": "Eco Style Gel - Sport - Long Lasting - Strong Maximum Hold 473 ml",
-"u": "https://curlygirlaccessories.com/products/eco-style-gel-sport-long-lasting-strong-maximum-hold-473-ml",
-"p": 21.85,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/eco-style-gel-sport-long-lasting-strong-maximum-hold-473-ml.webp?v=1792917003&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"cat:gels-custards",
-"cf:s|CKW|d|s|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Eco Style",
-"Gel"
-],
-"in": false
-},
-{
-"t": "The Ultimate Duo",
-"u": "https://curlygirlaccessories.com/products/the-ultimate-duo",
-"p": 65.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/the-ultimate-duo.webp?v=1792918383&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#9f5d4c",
-"woo-bundle"
-],
-"in": false
-},
-{
-"t": "Amido Gift Hamper",
-"u": "https://curlygirlaccessories.com/products/amido-gift-hamper",
-"p": 77.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/amido-gift-hamper.webp?v=1792916601&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#d6af2f",
-"woo-bundle"
-],
-"in": true
-},
-{
-"t": "Noughty, To The Rescue, Moisture Boost Shampoo, For Dry and Damaged Hair, 8.4 fl oz (250 ml)",
-"u": "https://curlygirlaccessories.com/products/noughty-to-the-rescue-moisture-boost-shampoo-for-dry-and-damaged-hair-8-4-fl-oz-250-ml",
-"p": 27.6,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/noughty-to-the-rescue-moisture-boost-shampoo-for-dry-and-damaged-hair-8-4-fl-oz-250-ml.webp?v=1792917584&width=400",
-"type": "Shampoo",
-"tags": [
-"All Products",
-"cat:shampoo",
-"cf:c|CKW|fdb||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"Noughty"
-],
-"in": false
-},
-{
 "t": "Pure Fit Cica Serum",
 "u": "https://curlygirlaccessories.com/products/pure-fit-cica-serum",
 "p": 28.0,
@@ -4450,26 +4745,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#67b4d5"
-],
-"in": true
-},
-{
-"t": "CURLY KIDS SKALA PACKAGE DIVINO POTINHO KIDS",
-"u": "https://curlygirlaccessories.com/products/curly-kids-skala-package-divino-potinho-kids-2",
-"p": 44.25,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curly-kids-skala-package-divino-potinho-kids-2.webp?v=1792917039&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"cat:bundles-sets",
-"cat:kids",
-"Curly Kids",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#bb4c63"
 ],
 "in": true
 },
@@ -4545,26 +4820,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "Olaplex"
-],
-"in": true
-},
-{
-"t": "CURLY KIDS SKALA FULL PACKAGE DIVINO POTINHO KIDS",
-"u": "https://curlygirlaccessories.com/products/curly-kids-skala-full-package-divino-potinho-kids",
-"p": 48.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curly-kids-skala-full-package-divino-potinho-kids.webp?v=1792917023&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"cat:bundles-sets",
-"cat:kids",
-"Curly Kids",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#d15067"
 ],
 "in": true
 },
@@ -4734,46 +4989,6 @@
 "in": false
 },
 {
-"t": "Curl Smith Wash & Scrub Detox Pro-Biotic Shampoo, All Hair Types, Step 2, 8 fl oz (237 ml)",
-"u": "https://curlygirlaccessories.com/products/curl-smith-wash-scrub-detox-pro-biotic-shampoo-all-hair-types-step-2-8-fl-oz-237-ml",
-"p": 45.08,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-smith-wash-scrub-detox-pro-biotic-shampoo-all-hair-types-step-2-8-fl-oz-237-ml.webp?v=1792916860&width=400",
-"type": "Shampoo",
-"tags": [
-"All Products",
-"cat:shampoo",
-"cf:c|CKW|du||r|0",
-"Curl Smith",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
-"t": "Noughty, Purple Reign, Tone Correcting Conditioner, For Blonde, Silver & Gray Hair, 8.4 fl oz (250 ml)",
-"u": "https://curlygirlaccessories.com/products/noughty-purple-reign-tone-correcting-conditioner-for-blonde-silver-gray-hair-8-4-fl-oz-250-ml",
-"p": 25.3,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/noughty-purple-reign-tone-correcting-conditioner-for-blonde-silver-gray-hair-8-4-fl-oz-250-ml.webp?v=1792917583&width=400",
-"type": "Conditioner",
-"tags": [
-"All Products",
-"cat:conditioner",
-"cf:n|CKW|d||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"Noughty"
-],
-"in": false
-},
-{
 "t": "Niacinamide 10 Boosting Shot Ampoule",
 "u": "https://curlygirlaccessories.com/products/niacinamide-10-boosting-shot-ampoule",
 "p": 22.0,
@@ -4808,7 +5023,7 @@
 "discount-group-C",
 "migrated-from-wordpress"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Love Curls Shampoo with Solar Filter 400 ml - Griffus",
@@ -4941,22 +5156,6 @@
 "in": true
 },
 {
-"t": "Maracuja Passion Fruit Gift Hamper",
-"u": "https://curlygirlaccessories.com/products/maracuja-passion-fruit-gift-hamper",
-"p": 77.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/maracuja-passion-fruit-gift-hamper.webp?v=1792917527&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#d2a71e",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Khan El Kaser Body Scrub - Glow 500g",
 "u": "https://curlygirlaccessories.com/products/khan-el-kaser-body-scrub-glow-500g",
 "p": 25.0,
@@ -4991,23 +5190,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#e0a829"
-],
-"in": true
-},
-{
-"t": "OLAPLEX No.5P Blonde Enhancer Toning Lotion 1000Ml",
-"u": "https://curlygirlaccessories.com/products/olaplex-no-5p-blonde-enhancer-toning-lotion-1000ml",
-"p": 101.2,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/olaplex-no-5p-blonde-enhancer-toning-lotion-1000ml.webp?v=1792917672&width=400",
-"type": "Hair Colour",
-"tags": [
-"cat:hair-colour",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
 ],
 "in": true
 },
@@ -5216,44 +5398,6 @@
 "in": true
 },
 {
-"t": "As I Am Curl Color Burgundy",
-"u": "https://curlygirlaccessories.com/products/curl-color-burgundy",
-"p": 24.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-color-burgundy.webp?v=1792916928&width=400",
-"type": "Hair Colour",
-"tags": [
-"cat:hair-colour",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#c26c59"
-],
-"in": false
-},
-{
-"t": "Kinky-Curly Knot Today leave In",
-"u": "https://curlygirlaccessories.com/products/kinky-curly-knot-today-leave-in",
-"p": 15.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/kinky-curly-knot-today-leave-in.webp?v=1792917338&width=400",
-"type": "Leave-In",
-"tags": [
-"All Products",
-"cat:leave-in",
-"cf:l|CKW||||0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Kinky-Curly",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "ORIBE Serene Scalp Oil Control Shampoo (15ml)",
 "u": "https://curlygirlaccessories.com/products/oribe-serene-scalp-oil-control-shampoo-15ml",
 "p": 25.3,
@@ -5458,26 +5602,6 @@
 "in": true
 },
 {
-"t": "Fishnet Stockings",
-"u": "https://curlygirlaccessories.com/products/fishnet-stockings",
-"p": 5.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/fishnet-stockings.webp?v=1792917045&width=400",
-"type": "Tools & Accessories",
-"tags": [
-"All Products",
-"cat:tools-accessories",
-"Curly Girl Accessories SHOP",
-"Curly Tools",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "Kundal Honey & Macadamia Protein Treatment 500 ML - 100ML",
 "u": "https://curlygirlaccessories.com/products/honey-macadamia-protein-treatment-500-ml-100ml",
 "p": 21.85,
@@ -5575,25 +5699,6 @@
 "in": true
 },
 {
-"t": "Skala Expert Corn Starch - Amido de Milho Bundle",
-"u": "https://curlygirlaccessories.com/products/skala-expert-corn-starch-amido-de-milho-bundle",
-"p": 44.25,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-expert-corn-starch-amido-de-milho-bundle.webp?v=1792918021&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#dcb42f",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "SKALA 3-in-1 Mais Cachinhos Styling Cream 250g",
 "u": "https://curlygirlaccessories.com/products/skala-3-in-1-mais-cachinhos-styling-cream-250g",
 "p": 11.25,
@@ -5687,26 +5792,6 @@
 "in": true
 },
 {
-"t": "Curl Smith Double Cream Deep Quencher, For Dry, Dull Hair, 8 fl oz (237 ml)",
-"u": "https://curlygirlaccessories.com/products/curl-smith-double-cream-deep-quencher-for-dry-dull-hair-8-fl-oz-237-ml",
-"p": 45.08,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-smith-double-cream-deep-quencher-for-dry-dull-hair-8-fl-oz-237-ml.webp?v=1792916904&width=400",
-"type": "Curl Creams",
-"tags": [
-"All Products",
-"cat:curl-creams",
-"cf:s|C|d|l|r|0",
-"Curl Smith",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "SKALA EXPERT 2 in 1 Passion Fruit and Patauá Oil Treatment Cream",
 "u": "https://curlygirlaccessories.com/products/skala-expert-2-in-1-passion-fruit-and-pataua-oil-treatment-cream",
 "p": 18.75,
@@ -5725,26 +5810,6 @@
 "migrated-from-wordpress"
 ],
 "in": true
-},
-{
-"t": "Umberto Giannini Crème De Curl Control Cream",
-"u": "https://curlygirlaccessories.com/products/umberto-giannini-creme-de-curl-control-cream",
-"p": 23.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/umberto-giannini-creme-de-curl-control-cream.webp?v=1792918395&width=400",
-"type": "Curl Creams",
-"tags": [
-"All Products",
-"cat:curl-creams",
-"cf:s|CKW|fde|l||0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#ec3383"
-],
-"in": false
 },
 {
 "t": "K18 Leave-In Molecular Repair Hair Mask 50 ml",
@@ -5912,26 +5977,6 @@
 "migrated-from-wordpress"
 ],
 "in": true
-},
-{
-"t": "Kinky Curly Come Clean Natural Moisturizing Shampoo Sulfate Free 8 oz",
-"u": "https://curlygirlaccessories.com/products/kinky-curly-come-clean-natural-moisturizing-shampoo-sulfate-free-8-oz",
-"p": 39.1,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/kinky-curly-come-clean-natural-moisturizing-shampoo-sulfate-free-8-oz.webp?v=1792917336&width=400",
-"type": "Shampoo",
-"tags": [
-"All Products",
-"Approved Shaampoo",
-"cat:shampoo",
-"cf:c|CK|dbu||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Kinky-Curly"
-],
-"in": false
 },
 {
 "t": "Centella 5% Niacinamide Radiance Gel Cream",
@@ -6138,7 +6183,7 @@
 "migrated-from-wordpress",
 "tint:#56c2ac"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Shampoo - Normal Hair",
@@ -6156,42 +6201,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#6abfa6"
-],
-"in": true
-},
-{
-"t": "V Face Massager (2303)",
-"u": "https://curlygirlaccessories.com/products/v-face-massager-2303",
-"p": 15.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/v-face-massager-2303.webp?v=1792918407&width=400",
-"type": "Tools & Accessories",
-"tags": [
-"cat:tools-accessories",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#4f8c73"
-],
-"in": false
-},
-{
-"t": "OLAPLEX No.4C Bond Maintenance Clarifying Shampoo 1000Ml",
-"u": "https://curlygirlaccessories.com/products/olaplex-no-4c-bond-maintenance-clarifying-shampoo-1000ml",
-"p": 101.2,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/olaplex-no-4c-bond-maintenance-clarifying-shampoo-1000ml.webp?v=1792917590&width=400",
-"type": "Shampoo",
-"tags": [
-"cat:shampoo",
-"cf:c|K|dbu||j|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
 ],
 "in": true
 },
@@ -6288,25 +6297,6 @@
 "in": true
 },
 {
-"t": "SKALA Divino Potao Bundle",
-"u": "https://curlygirlaccessories.com/products/skala-divino-potao-bundle",
-"p": 44.25,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-divino-potao-bundle.webp?v=1792917983&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#8e5345",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Skalainha Bebê, Glicerinado Sálvia Shampoo & Coditioner Kit",
 "u": "https://curlygirlaccessories.com/products/skalainha-bebe-glicerinado-salvia-shampoo-coditioner-kit-2",
 "p": 25.5,
@@ -6378,24 +6368,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#dbc03d"
-],
-"in": true
-},
-{
-"t": "SHEA BUTTER & MACADAMIA PURE HAND CREAM 50ML - 4 SCENTS",
-"u": "https://curlygirlaccessories.com/products/shea-butter-macadamia-pure-hand-cream-50ml-4-scents",
-"p": 9.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/shea-butter-macadamia-pure-hand-cream-50ml-4-scents.webp?v=1792917971&width=400",
-"type": "Body Oils & Butters",
-"tags": [
-"cat:body-oils-butters",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#553394"
 ],
 "in": true
 },
@@ -6625,26 +6597,6 @@
 "in": true
 },
 {
-"t": "Curl smith Curl Conditioning Oil-In-Cream, 8 fl oz (237 ml)",
-"u": "https://curlygirlaccessories.com/products/curl-smith-curl-conditioning-oil-in-cream-8-fl-oz-237-ml",
-"p": 45.08,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-smith-curl-conditioning-oil-in-cream-8-fl-oz-237-ml.webp?v=1792916903&width=400",
-"type": "Curl Creams",
-"tags": [
-"All Products",
-"cat:curl-creams",
-"cf:s|CKW||l|r|0",
-"Curl Smith",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "Shampoo - Curly Hair",
 "u": "https://curlygirlaccessories.com/products/shampoo-curly-hair",
 "p": 15.0,
@@ -6779,22 +6731,6 @@
 "in": true
 },
 {
-"t": "Amore Gift Hamper",
-"u": "https://curlygirlaccessories.com/products/amore-gift-hamper",
-"p": 77.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/amore-gift-hamper.webp?v=1792916602&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#9a1a24",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "SKALA EXPERT MAIS CACHINHOS KIDS KIT",
 "u": "https://curlygirlaccessories.com/products/skala-expert-mais-cachinhos-kids-kit",
 "p": 44.25,
@@ -6812,7 +6748,7 @@
 "migrated-from-wordpress",
 "tint:#783a8c"
 ],
-"in": false
+"in": true
 },
 {
 "t": "PDRN Bioleedle 100",
@@ -6850,44 +6786,6 @@
 "Leave-in"
 ],
 "in": true
-},
-{
-"t": "Kinky Curly Curl Custard Gel, 8 oz",
-"u": "https://curlygirlaccessories.com/products/kinky-curly-curl-custard-gel-8-oz",
-"p": 40.25,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/kinky-curly-curl-custard-gel-8-oz.webp?v=1792917368&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"cat:gels-custards",
-"cf:s|CK|fdeb|m|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Gel",
-"Kinky-Curly"
-],
-"in": false
-},
-{
-"t": "Wide retro comb",
-"u": "https://curlygirlaccessories.com/products/wide-retro-comb",
-"p": 3.45,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/wide-retro-comb.webp?v=1792918625&width=400",
-"type": "Brushes & Combs",
-"tags": [
-"cat:brushes-combs",
-"Curly Tools",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
 },
 {
 "t": "Aunt Jackie Power Wash Intense Moisture Clarifying Shampoo",
@@ -7023,24 +6921,6 @@
 "in": true
 },
 {
-"t": "Skala Avocado Bundle",
-"u": "https://curlygirlaccessories.com/products/skala-3-in-1-amido-de-milho-styling-cream-250g",
-"p": 44.25,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-3-in-1-amido-de-milho-styling-cream-250g.webp?v=1792918036&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#929c37",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Khan El Kaser Body Scrub - Myrrh 500g",
 "u": "https://curlygirlaccessories.com/products/khan-el-kaser-body-scrub-myrrh-500g",
 "p": 25.0,
@@ -7075,24 +6955,6 @@
 "migrated-from-wordpress"
 ],
 "in": true
-},
-{
-"t": "Vitamin C Boosting Serum",
-"u": "https://curlygirlaccessories.com/products/vitamin-c-boosting-serum",
-"p": 28.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/vitamin-c-boosting-serum.webp?v=1792918419&width=400",
-"type": "Serums & Ampoules",
-"tags": [
-"cat:serums-ampoules",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#b65e15"
-],
-"in": false
 },
 {
 "t": "Zero Pore Blackhead Mud Mask",
@@ -7149,7 +7011,7 @@
 "migrated-from-wordpress",
 "tint:#c4a91e"
 ],
-"in": true
+"in": false
 },
 {
 "t": "1988 Retinal Serum Liposome 2% + Black Ginseng",
@@ -7225,25 +7087,6 @@
 "in": true
 },
 {
-"t": "SKALA BRASIL BANANA AND BACURI Bundle",
-"u": "https://curlygirlaccessories.com/products/skala-brasil-banana-and-bacuri-bundle",
-"p": 44.25,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-brasil-banana-and-bacuri-bundle.webp?v=1792917947&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#ddb83d",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Pine Calming Cica trial kit",
 "u": "https://curlygirlaccessories.com/products/pine-calming-cica-trial-kit",
 "p": 18.0,
@@ -7258,26 +7101,6 @@
 "tint:#3f818c"
 ],
 "in": true
-},
-{
-"t": "WAVY & CURLY HAIR SKALA PACKAGE",
-"u": "https://curlygirlaccessories.com/products/wavy-curly-hair-skala-package",
-"p": 61.4,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/wavy-curly-hair-skala-package.webp?v=1792918393&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"Heat Damaged & Colored Hair High Porosity Curly Hair",
-"migrated-from-wordpress",
-"tint:#d67611",
-"woo-bundle"
-],
-"in": false
 },
 {
 "t": "Vegan Peptide Bakuchiol Sun Stick SPF50+ PA++++ 18g",
@@ -7500,22 +7323,6 @@
 "migrated-from-wordpress"
 ],
 "in": true
-},
-{
-"t": "Watermelon Gift Hamper",
-"u": "https://curlygirlaccessories.com/products/watermelon-gift-hamper",
-"p": 77.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/watermelon-gift-hamper.webp?v=1792918410&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#d8334d",
-"woo-bundle"
-],
-"in": false
 },
 {
 "t": "Dark Spot Correcting Glow Toner",
@@ -7762,26 +7569,6 @@
 "in": true
 },
 {
-"t": "Skala Expert Passion Fruit and Patauá Oil Bundle",
-"u": "https://curlygirlaccessories.com/products/skala-expert-passion-fruit-and-pataua-oil-bundle",
-"p": 44.25,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-expert-passion-fruit-and-pataua-oil-bundle.webp?v=1792918845&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"Heat Damaged & Colored Hair High Porosity Curly Hair",
-"migrated-from-wordpress",
-"tint:#dcaf0e",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Zero One Day Exosome Pore Serum 7500 30 ML",
 "u": "https://curlygirlaccessories.com/products/zero-one-day-exosome-pore-serum-7500-30-ml",
 "p": 26.0,
@@ -7796,24 +7583,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#143dbe"
-],
-"in": true
-},
-{
-"t": "Extra hydration Bundle",
-"u": "https://curlygirlaccessories.com/products/skala-3-in-1-dona-skala-styling-cream-250g",
-"p": 37.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-3-in-1-dona-skala-styling-cream-250g.webp?v=1792918022&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#858c42",
-"woo-bundle"
 ],
 "in": true
 },
@@ -7836,26 +7605,6 @@
 "discount-group-B"
 ],
 "in": true
-},
-{
-"t": "Curl smith Hold Me Softly Style Balm, 2 fl oz 59 mL",
-"u": "https://curlygirlaccessories.com/products/curl-smith-hold-me-softly-style-balm-8-fl-oz-237-ml",
-"p": 33.35,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-smith-hold-me-softly-style-balm-8-fl-oz-237-ml.webp?v=1792916860&width=400",
-"type": "Curl Creams",
-"tags": [
-"All Products",
-"cat:curl-creams",
-"cf:s|CW|de|l|t|0",
-"Curl Smith",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
 },
 {
 "t": "Love Little Curls Moisturizing Hair Mask 250 g - Griffus",
@@ -8061,26 +7810,6 @@
 "in": true
 },
 {
-"t": "Mielle Twisting Souffle, Pomegranate & Honey, 12 oz (340 g)",
-"u": "https://curlygirlaccessories.com/products/mielle-twisting-souffle-pomegranate-honey-12-oz-340-g",
-"p": 34.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/mielle-twisting-souffle-pomegranate-honey-12-oz-340-g.webp?v=1792917562&width=400",
-"type": "Curl Creams",
-"tags": [
-"All Products",
-"cat:curl-creams",
-"cf:s|CK|de|l|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Leave-in",
-"Mielle"
-],
-"in": false
-},
-{
 "t": "Skala Expert Avocado Shampoo and Conditioner Kit",
 "u": "https://curlygirlaccessories.com/products/skala-expert-avocado-shampoo-and-conditioner-kit",
 "p": 25.5,
@@ -8271,7 +8000,7 @@
 "migrated-from-wordpress",
 "tint:#70e2cc"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Serum Discovery Kit",
@@ -8364,7 +8093,7 @@
 "discount-group-B",
 "discount-group-C"
 ],
-"in": true
+"in": false
 },
 {
 "t": "K18 HeatBounce Conditioning Heat Protectant 236 ml",
@@ -8404,22 +8133,6 @@
 "in": true
 },
 {
-"t": "Avocado Gift Hamper",
-"u": "https://curlygirlaccessories.com/products/black-gift-hamper",
-"p": 77.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/black-gift-hamper.webp?v=1792916700&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#c6ac1b",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Cantu Grapeseed Strengthening Gel",
 "u": "https://curlygirlaccessories.com/products/cantu-grapeseed-strengthening-gel",
 "p": 19.0,
@@ -8455,44 +8168,6 @@
 "migrated-from-wordpress"
 ],
 "in": true
-},
-{
-"t": "Curly & Wavy Nourishing Bundle OFFER",
-"u": "https://curlygirlaccessories.com/products/skala-3-in-1-maiscachinhos-styling-cream-250g",
-"p": 75.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-3-in-1-maiscachinhos-styling-cream-250g.webp?v=1792918022&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#d9b432",
-"woo-bundle"
-],
-"in": true
-},
-{
-"t": "Camille Rose Aloe whipped butter gel",
-"u": "https://curlygirlaccessories.com/products/camille-rose-aloe-whipped-butter-gel",
-"p": 45.44,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/camille-rose-aloe-whipped-butter-gel.webp?v=1792916672&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"Camille Rose",
-"cat:gels-custards",
-"cf:s|CKW|de|s||0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Gel"
-],
-"in": false
 },
 {
 "t": "Toni&Guy Alligator Sectioning Hair Clips",
@@ -8716,24 +8391,6 @@
 "in": true
 },
 {
-"t": "Moist Gleam Body wash 450 ML",
-"u": "https://curlygirlaccessories.com/products/moist-gleam-body-wash-450-ml",
-"p": 25.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/moist-gleam-body-wash-450-ml.webp?v=1792917605&width=400",
-"type": "Body Wash & Soap",
-"tags": [
-"cat:body-wash-soap",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#a3704f"
-],
-"in": true
-},
-{
 "t": "Holiday Silk Glow Edition",
 "u": "https://curlygirlaccessories.com/products/holiday-silk-glow-edition",
 "p": 32.0,
@@ -8901,26 +8558,6 @@
 "in": false
 },
 {
-"t": "Skala Expert Mais Crespinhos Bundle",
-"u": "https://curlygirlaccessories.com/products/skala-expert-mais-crespinhos-bundle",
-"p": 44.25,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-expert-mais-crespinhos-bundle.webp?v=1792917978&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"For Him",
-"migrated-from-wordpress",
-"tint:#487da5",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Bounce Curl Super Smooth Cream Conditioner",
 "u": "https://curlygirlaccessories.com/products/bounce-curl-super-smooth-cream-conditioner",
 "p": 53.0,
@@ -8958,44 +8595,6 @@
 "tint:#e08c00"
 ],
 "in": true
-},
-{
-"t": "Curl smith Curl Quenching Conditioning Wash, All Hair Types, 12 fl oz (355 ml)",
-"u": "https://curlygirlaccessories.com/products/curl-smith-curl-quenching-conditioning-wash-all-hair-types-12-fl-oz-355-ml",
-"p": 41.4,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-smith-curl-quenching-conditioning-wash-all-hair-types-12-fl-oz-355-ml.webp?v=1792916859&width=400",
-"type": "Shampoo",
-"tags": [
-"All Products",
-"cat:shampoo",
-"cf:c|CKW|fdu||r|0",
-"Curl Smith",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
-"t": "Collagen 3R Eye Serum",
-"u": "https://curlygirlaccessories.com/products/collagen-3r-eye-serum",
-"p": 17.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/collagen-3r-eye-serum.webp?v=1792916796&width=400",
-"type": "Serums & Ampoules",
-"tags": [
-"cat:serums-ampoules",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#c31f26"
-],
-"in": false
 },
 {
 "t": "Kundal Caffeine Shampoo 500ML",
@@ -9071,22 +8670,6 @@
 "discount-group-B"
 ],
 "in": true
-},
-{
-"t": "Strawberry Gift Hamper",
-"u": "https://curlygirlaccessories.com/products/strawberry-gift-hamper",
-"p": 77.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/strawberry-gift-hamper.webp?v=1792918847&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#be2e3f",
-"woo-bundle"
-],
-"in": false
 },
 {
 "t": "Fresh Herb Origin Eye Cream",
@@ -9166,24 +8749,6 @@
 "in": false
 },
 {
-"t": "Curly & Wavy Styling Bundle OFFER",
-"u": "https://curlygirlaccessories.com/products/skala-expert-raizes-do-morro-hair-treatment-conditioning-cream-1kg",
-"p": 104.65,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-expert-raizes-do-morro-hair-treatment-conditioning-cream-1kg.webp?v=1792918845&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#cf7518",
-"woo-bundle"
-],
-"in": false
-},
-{
 "t": "Rice Potato Pore Fresh Wash-Off Face Mask",
 "u": "https://curlygirlaccessories.com/products/rice-potato-pore-fresh-wash-off-face-mask",
 "p": 26.0,
@@ -9199,24 +8764,6 @@
 "migrated-from-wordpress"
 ],
 "in": true
-},
-{
-"t": "Thermal Treatment Heat Cap",
-"u": "https://curlygirlaccessories.com/products/thermal-treatment-heat-cap",
-"p": 11.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/thermal-treatment-heat-cap.webp?v=1792918381&width=400",
-"type": "Bonnets, Caps & Towels",
-"tags": [
-"All Products",
-"cat:bonnets-caps-towels",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
 },
 {
 "t": "Divine Musk Hair Mist",
@@ -9427,23 +8974,6 @@
 "in": true
 },
 {
-"t": "Skala Dyed Hair Bundle",
-"u": "https://curlygirlaccessories.com/products/skala-dyed-hair-bundle-buy-one-get-one-free",
-"p": 25.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-dyed-hair-bundle-buy-one-get-one-free.webp?v=1792918038&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#7db05c",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Jeju Yuja Cera Balancing Cream",
 "u": "https://curlygirlaccessories.com/products/jeju-yuja-cera-balancing-cream",
 "p": 20.0,
@@ -9479,26 +9009,6 @@
 "tint:#c8ae26"
 ],
 "in": true
-},
-{
-"t": "As I am , Classic, Curling Jelly, Coil And Curl Definer, 16 oz (456 g)",
-"u": "https://curlygirlaccessories.com/products/as-i-am-classic-curling-jelly-coil-and-curl-definer-16-oz-456-g-2",
-"p": 34.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/as-i-am-classic-curling-jelly-coil-and-curl-definer-16-oz-456-g-2.webp?v=1792916587&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"cat:gels-custards",
-"cf:s|CK|fde|m|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#90301b"
-],
-"in": false
 },
 {
 "t": "Khan Al Saboun Nourishing Shampoo – 250ml",
@@ -9595,26 +9105,6 @@
 "in": true
 },
 {
-"t": "Bounce Curl High Definition Bundle",
-"u": "https://curlygirlaccessories.com/products/bounce-curl-high-definition-bundle",
-"p": 178.25,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/bounce-curl-high-definition-bundle.webp?v=1792916657&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bounce Curl",
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#8c6e48",
-"woo-bundle"
-],
-"in": false
-},
-{
 "t": "Bounce Curl Define EdgeLift Brush",
 "u": "https://curlygirlaccessories.com/products/define-edgelift-brush",
 "p": 49.0,
@@ -9709,44 +9199,6 @@
 "in": true
 },
 {
-"t": "Back to school kids bundle + free kids detangler",
-"u": "https://curlygirlaccessories.com/products/back-to-school-kids-bundle-free-kids-detangler",
-"p": 39.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/back-to-school-kids-bundle-free-kids-detangler.webp?v=1792916602&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"cat:bundles-sets",
-"cat:kids",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#b63128",
-"woo-bundle"
-],
-"in": false
-},
-{
-"t": "Sun-Shaped headband",
-"u": "https://curlygirlaccessories.com/products/sun-shaped-headband",
-"p": 3.45,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/sun-shaped-headband.webp?v=1792918845&width=400",
-"type": "Scrunchies & Hair Ties",
-"tags": [
-"Accessories",
-"All Products",
-"cat:scrunchies-hair-ties",
-"Curly Girl Accessories SHOP",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Hair Accessories"
-],
-"in": false
-},
-{
 "t": "SALMA Conditioner Pure Jasmine 500mL",
 "u": "https://curlygirlaccessories.com/products/salma-conditioner-pure-jasmine-500ml",
 "p": 16.1,
@@ -9837,7 +9289,7 @@
 "migrated-from-wordpress",
 "tint:#8c584c"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Khan El Kaser Hair Mist - Musk al Tahara 60ml",
@@ -9893,7 +9345,7 @@
 "migrated-from-wordpress",
 "tint:#8c3c78"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revuele Shampoo Revive & Nurture 250 ML",
@@ -9929,25 +9381,6 @@
 "tint:#114da1"
 ],
 "in": true
-},
-{
-"t": "Skala Strawberry Conditioner 325ml",
-"u": "https://curlygirlaccessories.com/products/skala-strawberry-conditioner-325ml",
-"p": 12.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-strawberry-conditioner-325ml.webp?v=1792918847&width=400",
-"type": "Conditioner",
-"tags": [
-"cat:conditioner",
-"cf:cn|CKW|d||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#9a2331"
-],
-"in": false
 },
 {
 "t": "Black Rice Probiotics Barrier 2% NAD+ Serum Mist",
@@ -10155,46 +9588,6 @@
 "tint:#1fdde0"
 ],
 "in": true
-},
-{
-"t": "Curl Smith Moisture Memory Reactivator, 8 fl oz (237 ml)",
-"u": "https://curlygirlaccessories.com/products/curl-smith-moisture-memory-reactivator-8-fl-oz-237-ml",
-"p": 56.35,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-smith-moisture-memory-reactivator-8-fl-oz-237-ml.webp?v=1792916860&width=400",
-"type": "Refresher Sprays & Mists",
-"tags": [
-"All Products",
-"cat:refresher-sprays-mists",
-"cf:r|CW|d||r|0",
-"Curl Smith",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
-"t": "AUNT JACKIE'S-Frizz Patrol Anti-Poof Twist & Curl Setting Mousse 244mL (8.5 fl. oz.)",
-"u": "https://curlygirlaccessories.com/products/aunt-jackies-frizz-patrol-anti-poof-twist-curl-setting-mousse-244ml-8-5-fl-oz",
-"p": 18.4,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/aunt-jackies-frizz-patrol-anti-poof-twist-curl-setting-mousse-244ml-8-5-fl-oz.webp?v=1792916549&width=400",
-"type": "Mousse & Foams",
-"tags": [
-"All Products",
-"Aunt Jackie's",
-"cat:mousse-foams",
-"cf:s|CKW|fdeu|l|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
 },
 {
 "t": "Not Your Mother's, Curl Talk, Lasting Definition Flash Freeze Gel",
@@ -10450,23 +9843,6 @@
 "in": true
 },
 {
-"t": "Lip & Eye Set",
-"u": "https://curlygirlaccessories.com/products/lip-eye-set",
-"p": 35.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/lip-eye-set.webp?v=1792917508&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"cat:bundles-sets",
-"cat:lip-care",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#8c513b"
-],
-"in": false
-},
-{
 "t": "BOLD Hair Gel | Oud",
 "u": "https://curlygirlaccessories.com/products/hair-gel-oud",
 "p": 3.3,
@@ -10634,7 +10010,7 @@
 "migrated-from-wordpress",
 "tint:#ad1cb8"
 ],
-"in": false
+"in": true
 },
 {
 "t": "CICA Houttuynia Tea Tree Calming Mask",
@@ -10650,23 +10026,6 @@
 "discount-group-B",
 "discount-group-C",
 "migrated-from-wordpress"
-],
-"in": true
-},
-{
-"t": "Gift Hamper - Kids Wavy Hair",
-"u": "https://curlygirlaccessories.com/products/gift-hamper-kids-wavy-hair",
-"p": 72.0,
-"c": 103.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-kids-wavy-hair.webp?v=1792917173&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"cat:kids",
-"migrated-from-wordpress",
-"tint:#792f8c",
-"woo-bundle"
 ],
 "in": true
 },
@@ -10875,62 +10234,6 @@
 "tint:#43bae7"
 ],
 "in": true
-},
-{
-"t": "POREMIZING QUICK CLAY STICK MASK",
-"u": "https://curlygirlaccessories.com/products/poremizing-quick-clay-stick-mask",
-"p": 22.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/poremizing-quick-clay-stick-mask.webp?v=1792917664&width=400",
-"type": "Face Masks",
-"tags": [
-"cat:face-masks",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
-"t": "Camille Rose CURLAIDE MOISTURE BUTTER - Green tea & Jojoba 240 mL",
-"u": "https://curlygirlaccessories.com/products/camille-rose-curlaide-moisture-butter-green-tea-jojoba-240-ml",
-"p": 45.44,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/camille-rose-curlaide-moisture-butter-green-tea-jojoba-240-ml.webp?v=1792916649&width=400",
-"type": "Curl Creams",
-"tags": [
-"All Products",
-"cat:curl-creams",
-"cf:s|CKW|db|l|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#de7e77"
-],
-"in": false
-},
-{
-"t": "Umberto Giannini, Weather Proof Curls Finishing Cream 75ml",
-"u": "https://curlygirlaccessories.com/products/umberto-giannini-weather-proof-curls-finishing-cream-75ml",
-"p": 24.15,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/umberto-giannini-weather-proof-curls-finishing-cream-75ml.webp?v=1792918393&width=400",
-"type": "Curl Creams",
-"tags": [
-"cat:curl-creams",
-"cf:s|CKW|fde|m|t|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#ee2480"
-],
-"in": false
 },
 {
 "t": "Hola - Body Spray 100ml",
@@ -11306,7 +10609,7 @@
 "Leave-in",
 "migrated-from-wordpress"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Supersonic Hair Dryer",
@@ -11365,26 +10668,6 @@
 "tint:#9b7742"
 ],
 "in": true
-},
-{
-"t": "Curl Smith Core Strength Shampoo, For Damaged Hair, 12 fl oz (355 ml)",
-"u": "https://curlygirlaccessories.com/products/curl-smith-core-strength-shampoo-for-damaged-hair-12-fl-oz-355-ml",
-"p": 45.08,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-smith-core-strength-shampoo-for-damaged-hair-12-fl-oz-355-ml.webp?v=1792916857&width=400",
-"type": "Shampoo",
-"tags": [
-"All Products",
-"cat:shampoo",
-"cf:c|CW|dbu||r|0",
-"Curl Smith",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
 },
 {
 "t": "Spiral Black Hair Ties Pack of 4",
@@ -11556,7 +10839,7 @@
 "Eco Style",
 "Gel"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Khan El Kaser Body Oil - Myrrh 100ml",
@@ -11629,24 +10912,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#dc0605"
-],
-"in": true
-},
-{
-"t": "CURLY GIRL ESSETINAL BUNDLE + FREE TOTE BAG",
-"u": "https://curlygirlaccessories.com/products/curly-girl-essetinal-bundle-free-tote-bag",
-"p": 34.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curly-girl-essetinal-bundle-free-tote-bag.webp?v=1792917049&width=400",
-"type": "Bags & Pouches",
-"tags": [
-"cat:bags-pouches",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#d35db4",
-"woo-bundle"
 ],
 "in": true
 },
@@ -11830,62 +11095,6 @@
 "in": true
 },
 {
-"t": "Gift Hamper - Curly Boy",
-"u": "https://curlygirlaccessories.com/products/gift-hamper-curly-boy",
-"p": 72.0,
-"c": 103.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-curly-boy.webp?v=1792917171&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#5090cc",
-"woo-bundle"
-],
-"in": true
-},
-{
-"t": "Camille Rose Moroccan Pear Conditioning Custard / Moroccan Pear & Cherry Kernal Oil (12 oz. 355 mL.)",
-"u": "https://curlygirlaccessories.com/products/camille-rose-moroccan-pear-conditioning-custard-moroccan-pear-cherry-kernal-oil-12-oz-355-ml",
-"p": 45.44,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/camille-rose-moroccan-pear-conditioning-custard-moroccan-pear-cherry-kernal-oil-12-oz-355-ml.webp?v=1792916650&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"cat:gels-custards",
-"cf:s|CKW|dg|m|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#e37d8b"
-],
-"in": false
-},
-{
-"t": "Giovanni 2chic, D:Tox Exfoliating Scalp Scrub, Activated Charcoal + Volcanic Ash, 7 oz (198 g)",
-"u": "https://curlygirlaccessories.com/products/giovanni-2chic-dtox-exfoliating-scalp-scrub-activated-charcoal-volcanic-ash-7-oz-198-g",
-"p": 34.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/giovanni-2chic-dtox-exfoliating-scalp-scrub-activated-charcoal-volcanic-ash-7-oz-198-g.webp?v=1792917107&width=400",
-"type": "Scalp Care",
-"tags": [
-"All Products",
-"cat:scalp-care",
-"cf:p|CKW|dup||r|0",
-"Clarifying Shampoo",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Heat Damaged & Colored Hair High Porosity Curly Hair"
-],
-"in": false
-},
-{
 "t": "Morfose Milk Therapy Body Wash Mousse",
 "u": "https://curlygirlaccessories.com/products/morfose-milk-therapy-body-wash-mousse",
 "p": 13.32,
@@ -11939,23 +11148,6 @@
 "discount-group-B",
 "discount-group-C",
 "migrated-from-wordpress"
-],
-"in": true
-},
-{
-"t": "6th Anniversary Skala bundle",
-"u": "https://curlygirlaccessories.com/products/6th-anniversary-skala-bundle",
-"p": 112.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/6th-anniversary-skala-bundle.webp?v=1792916605&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#ca3c22",
-"woo-bundle"
 ],
 "in": true
 },
@@ -12059,26 +11251,6 @@
 "in": true
 },
 {
-"t": "Wide Teeth Hair Comb",
-"u": "https://curlygirlaccessories.com/products/wide-teeth-hair-comb",
-"p": 3.45,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/wide-teeth-hair-comb.webp?v=1792918625&width=400",
-"type": "Brushes & Combs",
-"tags": [
-"All Products",
-"cat:brushes-combs",
-"Curly Girl Accessories SHOP",
-"Curly Kids",
-"Curly Tools",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C"
-],
-"in": false
-},
-{
 "t": "Zero Foam Cleanser 120 ML",
 "u": "https://curlygirlaccessories.com/products/zero-foam-cleanser-120-ml",
 "p": 22.0,
@@ -12113,26 +11285,6 @@
 "tint:#4ebcc2"
 ],
 "in": true
-},
-{
-"t": "Curl Smith, Hair Makeup - Ruby 3floz",
-"u": "https://curlygirlaccessories.com/products/curl-smith-hair-makeup-ruby-3floz",
-"p": 34.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-smith-hair-makeup-ruby-3floz.webp?v=1792916855&width=400",
-"type": "Hair Colour",
-"tags": [
-"All Products",
-"cat:hair-colour",
-"Curl Smith",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#e41823"
-],
-"in": false
 },
 {
 "t": "Silicone Scalp Massager",
@@ -12270,7 +11422,7 @@
 "migrated-from-wordpress",
 "tint:#de8600"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Spot The Difference Blemish Treatment",
@@ -12307,25 +11459,6 @@
 "discount-group-C",
 "For Her",
 "For Him"
-],
-"in": true
-},
-{
-"t": "Skala Expert Mais Crespinhos Conditioner 325ml",
-"u": "https://curlygirlaccessories.com/products/skala-expert-mais-crespinhos-conditioner-325ml",
-"p": 12.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-expert-mais-crespinhos-conditioner-325ml.webp?v=1792918033&width=400",
-"type": "Conditioner",
-"tags": [
-"cat:conditioner",
-"cf:cn|K|||r|1",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#5a90b4"
 ],
 "in": true
 },
@@ -12537,24 +11670,6 @@
 "in": true
 },
 {
-"t": "Organic Tamanu Oil 2oz",
-"u": "https://curlygirlaccessories.com/products/organic-tamanu-oil-2oz",
-"p": 17.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/organic-tamanu-oil-2oz.webp?v=1792917730&width=400",
-"type": "Skin Care",
-"tags": [
-"cat:skin-care",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#932607"
-],
-"in": false
-},
-{
 "t": "5.5 SOOTHING CLEANSING FOAM",
 "u": "https://curlygirlaccessories.com/products/5-5-soothing-cleansing-foam",
 "p": 14.0,
@@ -12572,44 +11687,6 @@
 "tint:#06a5bc"
 ],
 "in": true
-},
-{
-"t": "Oils Of Nature Botanical Hair Shampoo 500ml",
-"u": "https://curlygirlaccessories.com/products/oils-of-nature-botanical-hair-shampoo-500ml",
-"p": 20.7,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/oils-of-nature-botanical-hair-shampoo-500ml.webp?v=1792917578&width=400",
-"type": "Shampoo",
-"tags": [
-"All Products",
-"cat:shampoo",
-"cf:c|CKW|dbg||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#8c4024"
-],
-"in": false
-},
-{
-"t": "Collagen Luster Lip Sleeping Mask",
-"u": "https://curlygirlaccessories.com/products/collagen-luster-lip-sleeping-mask",
-"p": 8.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/collagen-luster-lip-sleeping-mask.webp?v=1792916770&width=400",
-"type": "Lip Care",
-"tags": [
-"cat:lip-care",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#ef565c"
-],
-"in": false
 },
 {
 "t": "Cosmal Cure Professional Sulfate Free Balsam 500ML",
@@ -12646,26 +11723,6 @@
 "migrated-from-wordpress"
 ],
 "in": true
-},
-{
-"t": "Small Claw Clip Set of 4 Random colors",
-"u": "https://curlygirlaccessories.com/products/small-claw-clip-set-of-4-random-colors",
-"p": 3.45,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/small-claw-clip-set-of-4-random-colors.webp?v=1792918846&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"cat:bundles-sets",
-"cat:clips-pins",
-"Curly Girl Accessories SHOP",
-"discount-group-C",
-"Hair Accessories",
-"migrated-from-wordpress",
-"tint:#a67c52"
-],
-"in": false
 },
 {
 "t": "Cosmal Cure Professional Oh My Curls Light Touch Full Set",
@@ -12773,26 +11830,6 @@
 "tint:#a57c49"
 ],
 "in": true
-},
-{
-"t": "Eco Style Gel Olive Oil - 100% Pure Olive Oil 710 ml",
-"u": "https://curlygirlaccessories.com/products/eco-style-gel-olive-oil-100-pure-olive-oil-710-ml",
-"p": 21.85,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/eco-style-gel-olive-oil-100-pure-olive-oil-710-ml.webp?v=1792917026&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"cat:gels-custards",
-"cf:s|CKW|deb|s|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Eco Style",
-"Gel"
-],
-"in": false
 },
 {
 "t": "AC Collection Calming Foam Cleanser",
@@ -13022,25 +12059,6 @@
 "in": true
 },
 {
-"t": "Comb Set of 8",
-"u": "https://curlygirlaccessories.com/products/comb-set-of-8",
-"p": 1.96,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/comb-set-of-8.webp?v=1792916789&width=400",
-"type": "Brushes & Combs",
-"tags": [
-"All Products",
-"cat:brushes-combs",
-"cat:bundles-sets",
-"Curly Girl Accessories SHOP",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#ec7c93"
-],
-"in": false
-},
-{
 "t": "Edge-Control Brush",
 "u": "https://curlygirlaccessories.com/products/edge-control-brush",
 "p": 4.5,
@@ -13057,23 +12075,6 @@
 "Curly Tools",
 "discount-group-A",
 "discount-group-B"
-],
-"in": true
-},
-{
-"t": "Gift Hamper - Curly Kids Hair",
-"u": "https://curlygirlaccessories.com/products/gift-hamper-curly-kids-hair",
-"p": 72.0,
-"c": 103.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-curly-kids-hair.webp?v=1792917172&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"cat:kids",
-"migrated-from-wordpress",
-"tint:#c44365",
-"woo-bundle"
 ],
 "in": true
 },
@@ -13171,26 +12172,6 @@
 "in": true
 },
 {
-"t": "Eco Style Black Castor & Flaxseed Oil Professional Styling Gel 227mL",
-"u": "https://curlygirlaccessories.com/products/eco-style-black-castor-flaxseed-oil-professional-styling-gel-227ml",
-"p": 10.35,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/eco-style-black-castor-flaxseed-oil-professional-styling-gel-227ml.webp?v=1792917020&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"cat:gels-custards",
-"cf:s|CKW|b|s|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Eco Style",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "Remington Power Volume Dryer & Diffuser",
 "u": "https://curlygirlaccessories.com/products/remington-power-volume-dryer-diffuser",
 "p": 96.0,
@@ -13248,23 +12229,6 @@
 "in": false
 },
 {
-"t": "Collagen Pore-Tight Up Hydrogel Mask - Pack of 4 masks",
-"u": "https://curlygirlaccessories.com/products/collagen-pore-tight-up-hydrogel-mask-pack-of-4-masks",
-"p": 24.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/collagen-pore-tight-up-hydrogel-mask-pack-of-4-masks.webp?v=1792916801&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"cat:bundles-sets",
-"cat:exfoliants-peels",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#a54764"
-],
-"in": false
-},
-{
 "t": "Tea-Trica Mild Peeling Gel",
 "u": "https://curlygirlaccessories.com/products/tea-trica-mild-peeling-gel",
 "p": 20.0,
@@ -13280,45 +12244,6 @@
 "migrated-from-wordpress"
 ],
 "in": true
-},
-{
-"t": "Curl Smith, Hair Makeup - Rose Gold",
-"u": "https://curlygirlaccessories.com/products/curl-smith-hair-makeup-rose-gold",
-"p": 34.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-smith-hair-makeup-rose-gold.webp?v=1792916855&width=400",
-"type": "Hair Colour",
-"tags": [
-"All Products",
-"cat:hair-colour",
-"Curl Smith",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
-"t": "Curl Smith Hydro Creme Soothing Mask, 8 fl oz (237 ml)",
-"u": "https://curlygirlaccessories.com/products/curl-smith-hydro-creme-soothing-mask-8-fl-oz-237-ml",
-"p": 56.35,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curl-smith-hydro-creme-soothing-mask-8-fl-oz-237-ml.webp?v=1792916917&width=400",
-"type": "Masks & Treatments",
-"tags": [
-"All Products",
-"cat:masks-treatments",
-"cf:t|CKW|d||r|0",
-"Curl Smith",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
 },
 {
 "t": "Skala Expert Corn Starch - Amido de Milho - All Hair Treatment Cream 1000 g",
@@ -13507,7 +12432,7 @@
 "migrated-from-wordpress",
 "tint:#3274a5"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Glow Serum: Propolis + Niacinamide",
@@ -13600,7 +12525,7 @@
 "discount-group-C",
 "migrated-from-wordpress"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Super Large Rectangular Hair Claw Clips Random Color",
@@ -13660,26 +12585,6 @@
 "tint:#5c3b8c"
 ],
 "in": true
-},
-{
-"t": "Holographic Hair Claw Clips Set of 4",
-"u": "https://curlygirlaccessories.com/products/holographic-hair-claw-clips-set-of-4",
-"p": 4.49,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/holographic-hair-claw-clips-set-of-4.webp?v=1792917169&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"Accessories",
-"All Products",
-"cat:bundles-sets",
-"cat:clips-pins",
-"Clips",
-"Curly Girl Accessories SHOP",
-"discount-group-C",
-"Hair Accessories"
-],
-"in": false
 },
 {
 "t": "Urban Care Summer Glow Progressive Lightening Spray 150Ml",
@@ -14234,25 +13139,6 @@
 "in": true
 },
 {
-"t": "Hair Net",
-"u": "https://curlygirlaccessories.com/products/hair-net",
-"p": 1.15,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/hair-net.webp?v=1792917174&width=400",
-"type": "Scrunchies & Hair Ties",
-"tags": [
-"All Products",
-"cat:scrunchies-hair-ties",
-"Curly Girl Accessories SHOP",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "Vegan Blackberry Complex Cream Essence 140 ML",
 "u": "https://curlygirlaccessories.com/products/vegan-blackberry-complex-cream-essence-140-ml",
 "p": 25.0,
@@ -14472,22 +13358,6 @@
 "in": true
 },
 {
-"t": "Gift Hamper - Curly & Wavy Hair",
-"u": "https://curlygirlaccessories.com/products/gift-hamper-curly-wavy-hair",
-"p": 72.0,
-"c": 103.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-curly-wavy-hair.webp?v=1792917172&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#c97d22",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Curl Smith, Hair Makeup - Copper",
 "u": "https://curlygirlaccessories.com/products/curl-smith-hair-makeup-copper",
 "p": 34.5,
@@ -14541,25 +13411,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#b9bb57"
-],
-"in": true
-},
-{
-"t": "Skala Mais Cachos Bundle",
-"u": "https://curlygirlaccessories.com/products/skala-mais-cachos-bundle",
-"p": 44.25,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-mais-cachos-bundle.webp?v=1792918845&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#57bad4",
-"woo-bundle"
 ],
 "in": true
 },
@@ -14725,25 +13576,6 @@
 "tint:#4e81c6"
 ],
 "in": true
-},
-{
-"t": "Skala Expert Amido de Milho Conditioner 325ml",
-"u": "https://curlygirlaccessories.com/products/skala-expert-amido-de-milho-conditioner-325ml",
-"p": 12.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-expert-amido-de-milho-conditioner-325ml.webp?v=1792918033&width=400",
-"type": "Conditioner",
-"tags": [
-"cat:conditioner",
-"cf:cn|CKW|b||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#e3af10"
-],
-"in": false
 },
 {
 "t": "Skala Expert, Mais Lisos Shampoo & Conditioner KIT",
@@ -15284,26 +14116,6 @@
 "in": true
 },
 {
-"t": "Barri Dry Shampoo Bundle",
-"u": "https://curlygirlaccessories.com/products/barri-dry-shampoo-bundle",
-"p": 14.95,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/barri-dry-shampoo-bundle.webp?v=1792916567&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Barri بَرّي",
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#c5ae5c",
-"woo-bundle"
-],
-"in": false
-},
-{
 "t": "SALMA Sulfate Free Hydrating Shampoo Sweet Almond 500ML",
 "u": "https://curlygirlaccessories.com/products/salma-sulfate-free-hydrating-shampoo-sweet-almond-500ml",
 "p": 16.1,
@@ -15362,24 +14174,6 @@
 "in": true
 },
 {
-"t": "Curly Deep Hudration Full Routine Bundle OFFER",
-"u": "https://curlygirlaccessories.com/products/curly-deep-hudration-full-routine-bundle-offer",
-"p": 134.55,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curly-deep-hudration-full-routine-bundle-offer.webp?v=1792917011&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#d8b11f",
-"woo-bundle"
-],
-"in": false
-},
-{
 "t": "Silky Satin Scrunchie Original",
 "u": "https://curlygirlaccessories.com/products/silky-satin-scrunchie-original",
 "p": 7.0,
@@ -15435,7 +14229,7 @@
 "migrated-from-wordpress",
 "tint:#e7c21e"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cantu Grow Strong Strengthening Treatment",
@@ -15457,63 +14251,6 @@
 "in": true
 },
 {
-"t": "COMB SET 10 PCS",
-"u": "https://curlygirlaccessories.com/products/comb-set-10-pcs",
-"p": 5.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/comb-set-10-pcs.webp?v=1792916807&width=400",
-"type": "Brushes & Combs",
-"tags": [
-"All Products",
-"cat:brushes-combs",
-"cat:bundles-sets",
-"Curly Girl Accessories SHOP",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
-"t": "Magic Curlers Set of 6 Pcs",
-"u": "https://curlygirlaccessories.com/products/magic-curlers-set-of-6-pcs",
-"p": 11.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/magic-curlers-set-of-6-pcs.webp?v=1792917493&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"cat:bundles-sets",
-"Curly Girl Accessories SHOP",
-"Curly Tools",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#519fbc"
-],
-"in": false
-},
-{
-"t": "Giovanni Direct Leave-In Weightless Moisture Conditioner, For All Hair Types, 8.5 fl oz (250 ml)",
-"u": "https://curlygirlaccessories.com/products/giovanni-direct-leave-in-weightless-moisture-conditioner-for-all-hair-types-8-5-fl-oz-250-ml",
-"p": 28.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/giovanni-direct-leave-in-weightless-moisture-conditioner-for-all-hair-types-8-5-fl-oz-250-ml.webp?v=1792917085&width=400",
-"type": "Leave-In",
-"tags": [
-"All Products",
-"cat:leave-in",
-"cf:l|CKW|db||r|0",
-"Clarifying Shampoo",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Heat Damaged & Colored Hair High Porosity Curly Hair"
-],
-"in": false
-},
-{
 "t": "Keplex Crazy Color Foam Toner Semi-Permanent 300ml",
 "u": "https://curlygirlaccessories.com/products/keplex-crazy-color-foam-toner-semi-permanent-300ml",
 "p": 11.5,
@@ -15528,25 +14265,6 @@
 "discount-group-B",
 "discount-group-C",
 "migrated-from-wordpress"
-],
-"in": true
-},
-{
-"t": "Skala Babosa Bundle",
-"u": "https://curlygirlaccessories.com/products/skala-babosa-bundle",
-"p": 44.25,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-babosa-bundle.webp?v=1792917979&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#46afa9",
-"woo-bundle"
 ],
 "in": true
 },
@@ -15705,22 +14423,6 @@
 "tint:#5b88d9"
 ],
 "in": true
-},
-{
-"t": "Gift Hamper - Wavy Dry Hair",
-"u": "https://curlygirlaccessories.com/products/gift-hamper-wavy-dry-hair",
-"p": 72.0,
-"c": 103.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-wavy-dry-hair.webp?v=1792917170&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#a54978",
-"woo-bundle"
-],
-"in": false
 },
 {
 "t": "Glow Deep Serum Rice + Alpha Arbutin",
@@ -15906,25 +14608,6 @@
 "in": true
 },
 {
-"t": "Skala Expert Amido de Milho Shampoo 325ml",
-"u": "https://curlygirlaccessories.com/products/skala-expert-amido-de-milho-shampoo-325ml",
-"p": 12.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-expert-amido-de-milho-shampoo-325ml.webp?v=1792918033&width=400",
-"type": "Shampoo",
-"tags": [
-"cat:shampoo",
-"cf:c|CKW|b||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#deb32b"
-],
-"in": false
-},
-{
 "t": "PURESSENTIEL Anti-Lice Treatment Lotion",
 "u": "https://curlygirlaccessories.com/products/puressentiel-anti-lice-treatment-lotion",
 "p": 28.75,
@@ -16035,26 +14718,6 @@
 "cat:serums-ampoules",
 "discount-group-A",
 "discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": true
-},
-{
-"t": "Cantu Shea Butter for Natural Hair Shampoo and Conditioner Set , sulphate free",
-"u": "https://curlygirlaccessories.com/products/cantu-shea-butter-for-natural-hair-shampoo-and-conditioner-set-sulphate-free",
-"p": 38.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/cantu-shea-butter-for-natural-hair-shampoo-and-conditioner-set-sulphate-free.webp?v=1792916772&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"Cantu",
-"cat:bundles-sets",
-"cat:shampoo",
-"cf:c|CKW|du||r|0",
 "discount-group-C",
 "migrated-from-wordpress"
 ],
@@ -16210,46 +14873,6 @@
 "in": true
 },
 {
-"t": "Silky Satin Set",
-"u": "https://curlygirlaccessories.com/products/silky-satin-set",
-"p": 24.15,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/silky-satin-set.webp?v=1792917890&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"11-11-offer",
-"All Products",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"Satin Products",
-"Silky and Satin",
-"tint:#b8556f"
-],
-"in": false
-},
-{
-"t": "Small Flower Clips Set of 6",
-"u": "https://curlygirlaccessories.com/products/small-flower-clips-set-of-6",
-"p": 3.45,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/small-flower-clips-set-of-6.webp?v=1792918844&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"cat:bundles-sets",
-"cat:clips-pins",
-"Clips",
-"discount-group-C",
-"Hair Accessories",
-"migrated-from-wordpress",
-"tint:#52a098"
-],
-"in": false
-},
-{
 "t": "Matte Sun Stick: Mugwort + Camelia (SPF 50+ PA++++)",
 "u": "https://curlygirlaccessories.com/products/matte-sun-stick-mugwort-camelia-spf-50-pa",
 "p": 24.0,
@@ -16320,24 +14943,6 @@
 "tint:#087d96"
 ],
 "in": false
-},
-{
-"t": "Skala Mais Cachos Strengthen Bundle OFFER",
-"u": "https://curlygirlaccessories.com/products/skala-mais-cachos-strengthen-bundle-offer",
-"p": 65.4,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-mais-cachos-strengthen-bundle-offer.webp?v=1792918845&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#52b6cd",
-"woo-bundle"
-],
-"in": true
 },
 {
 "t": "Floral Bobby Pins Set of 3",
@@ -16579,22 +15184,6 @@
 "in": true
 },
 {
-"t": "Gift Hamper - All Hair Types",
-"u": "https://curlygirlaccessories.com/products/gift-hamper-all-hair-types",
-"p": 72.0,
-"c": 103.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-all-hair-types.webp?v=1792917167&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#9d3045",
-"woo-bundle"
-],
-"in": false
-},
-{
 "t": "PURESSENTIEL Poudoux Protecting Conditioner",
 "u": "https://curlygirlaccessories.com/products/puressentielpoudoux-protecting-conditioner",
 "p": 19.55,
@@ -16785,26 +15374,7 @@
 "discount-group-C",
 "migrated-from-wordpress"
 ],
-"in": false
-},
-{
-"t": "Skala Expert Passion Fruit and Patauá Oil Conditioner 325ml",
-"u": "https://curlygirlaccessories.com/products/skala-expert-passion-fruit-and-pataua-oil-conditioner-325ml",
-"p": 12.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-expert-passion-fruit-and-pataua-oil-conditioner-325ml.webp?v=1792918847&width=400",
-"type": "Conditioner",
-"tags": [
-"cat:conditioner",
-"cf:cn|CKW|b||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#d9af26"
-],
-"in": false
+"in": true
 },
 {
 "t": "147 Barrier Cream",
@@ -17295,25 +15865,6 @@
 "in": false
 },
 {
-"t": "Curly Men Styling Bundle OFFER",
-"u": "https://curlygirlaccessories.com/products/curly-men-styling-bundle-offer",
-"p": 101.2,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/curly-men-styling-bundle-offer.webp?v=1792917035&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"Bundles",
-"cat:bundles-sets",
-"cat:men",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#36719b",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "REMILIA - Green Shampoo",
 "u": "https://curlygirlaccessories.com/products/remilia-green-shampoo",
 "p": 33.35,
@@ -17445,7 +15996,7 @@
 "migrated-from-wordpress",
 "tint:#e09364"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Heat Protactent 100ml",
@@ -17561,26 +16112,6 @@
 "in": false
 },
 {
-"t": "STRAIGHT HAIR SKALA PACKAGE",
-"u": "https://curlygirlaccessories.com/products/straight-hair-skala-package",
-"p": 63.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/straight-hair-skala-package.webp?v=1792918845&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"Heat Damaged & Colored Hair High Porosity Curly Hair",
-"migrated-from-wordpress",
-"tint:#7b408c",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Shadow Palette #19 Candy Berry",
 "u": "https://curlygirlaccessories.com/products/shadow-palette-19-candy-berry",
 "p": 26.0,
@@ -17657,26 +16188,6 @@
 "in": false
 },
 {
-"t": "Cantu Care for Kids Dry Shampoo Foam, 5.8 oz, 172ml",
-"u": "https://curlygirlaccessories.com/products/cantu-care-for-kids-dry-shampoo-foam-5-8-oz-172ml",
-"p": 19.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/cantu-care-for-kids-dry-shampoo-foam-5-8-oz-172ml.webp?v=1792916725&width=400",
-"type": "Kids",
-"tags": [
-"All Products",
-"Cantu",
-"cat:kids",
-"cat:shampoo",
-"cf:c|CKW|dg||r|1",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C"
-],
-"in": false
-},
-{
 "t": "K18 DAMAGE SHIELD Protective Conditioner 250 ml",
 "u": "https://curlygirlaccessories.com/products/k18-damage-shield-protective-conditioner-250-ml",
 "p": 45.0,
@@ -17712,26 +16223,6 @@
 "tint:#d2c468"
 ],
 "in": true
-},
-{
-"t": "Small Wavy Clips Set of 4",
-"u": "https://curlygirlaccessories.com/products/small-wavy-clips-set-of-4",
-"p": 3.45,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/small-wavy-clips-set-of-4.webp?v=1792918844&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"cat:bundles-sets",
-"cat:clips-pins",
-"Clips",
-"discount-group-C",
-"Hair Accessories",
-"migrated-from-wordpress",
-"tint:#8c4c3c"
-],
-"in": false
 },
 {
 "t": "Cosmal Cure Professional Repair 9 Leave-In Cream 250Ml",
@@ -17859,41 +16350,6 @@
 "migrated-from-wordpress"
 ],
 "in": true
-},
-{
-"t": "Gift Hamper - Wavy Damaged Hair",
-"u": "https://curlygirlaccessories.com/products/gift-hamper-wavy-damaged-hair",
-"p": 72.0,
-"c": 103.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-wavy-damaged-hair.webp?v=1792917170&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#cd7e27",
-"woo-bundle"
-],
-"in": true
-},
-{
-"t": "Skala Expert Passion Fruit and Patauá Oil Shampoo 325ml",
-"u": "https://curlygirlaccessories.com/products/skala-expert-passion-fruit-and-pataua-oil-shampoo-325ml",
-"p": 12.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-expert-passion-fruit-and-pataua-oil-shampoo-325ml.webp?v=1792918847&width=400",
-"type": "Shampoo",
-"tags": [
-"cat:shampoo",
-"cf:c|CKW|b||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#e3b900"
-],
-"in": false
 },
 {
 "t": "Skala Expert, Kids Corn Starch , Amidinho de Milho , Shampoo & Conditioner KIT",
@@ -18285,7 +16741,7 @@
 "discount-group-C",
 "migrated-from-wordpress"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Full Fit Propolis Synergy Toner",
@@ -18302,26 +16758,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#e6cc7d"
-],
-"in": true
-},
-{
-"t": "WAVY AND CURLY DYED HAIR SKALA PACKAGE",
-"u": "https://curlygirlaccessories.com/products/wavy-and-curly-dyed-hair-skala-package-2",
-"p": 68.17,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/wavy-and-curly-dyed-hair-skala-package-2.webp?v=1792918372&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"cat:bundles-sets",
-"Deep Treament",
-"discount-group-C",
-"Heat Damaged & Colored Hair High Porosity Curly Hair",
-"migrated-from-wordpress",
-"tint:#982227"
 ],
 "in": true
 },
@@ -18363,7 +16799,7 @@
 "discount-group-A",
 "discount-group-B"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Umberto Giannini Curl Jelly Care De-Frizz Conditioner 250 ml",
@@ -18402,46 +16838,6 @@
 "tint:#537392"
 ],
 "in": true
-},
-{
-"t": "Satin Lined Hijab Bandanna",
-"u": "https://curlygirlaccessories.com/products/satin-lined-hijab-bandanna",
-"p": 13.8,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/satin-lined-hijab-bandanna.webp?v=1792917773&width=400",
-"type": "Bonnets, Caps & Towels",
-"tags": [
-"11-11-offer",
-"All Products",
-"cat:bonnets-caps-towels",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Fatima's Favorite Products",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
-"t": "Small Rectangular Clips Set of 4 Random Colors",
-"u": "https://curlygirlaccessories.com/products/small-rectangular-clips-set-of-4-random-colors",
-"p": 3.45,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/small-rectangular-clips-set-of-4-random-colors.webp?v=1792918844&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"cat:bundles-sets",
-"cat:clips-pins",
-"Clips",
-"discount-group-C",
-"Hair Accessories",
-"migrated-from-wordpress",
-"tint:#968d29"
-],
-"in": false
 },
 {
 "t": "Khan El Kaser Beard Oil",
@@ -18501,24 +16897,6 @@
 "tint:#ec227b"
 ],
 "in": false
-},
-{
-"t": "Hydration Bundle",
-"u": "https://curlygirlaccessories.com/products/hydration-bundle",
-"p": 33.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/hydration-bundle.webp?v=1792917288&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#dab02e",
-"woo-bundle"
-],
-"in": true
 },
 {
 "t": "Kundal Honey & Macadamia Water Treatment White Musk 300 ML",
@@ -18594,7 +16972,7 @@
 "migrated-from-wordpress",
 "tint:#c45d58"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Fresh Herb Origin Kit",
@@ -18626,26 +17004,6 @@
 "discount-group-B",
 "discount-group-C",
 "migrated-from-wordpress"
-],
-"in": false
-},
-{
-"t": "Aunt Jackie, Don’t Shrink – Elongating Curling Gel, 425g",
-"u": "https://curlygirlaccessories.com/products/aunt-jackie-dont-shrink-elongating-curling-gel-425g",
-"p": 18.4,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/aunt-jackie-dont-shrink-elongating-curling-gel-425g.webp?v=1792916590&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"Aunt Jackie's",
-"cat:gels-custards",
-"cf:s|C|dpg|s|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Gel"
 ],
 "in": false
 },
@@ -18855,26 +17213,6 @@
 "in": false
 },
 {
-"t": "Baby Thin Spiral Ties Pack Of 4",
-"u": "https://curlygirlaccessories.com/products/baby-thin-spiral-ties-pack-of-4",
-"p": 2.3,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/baby-thin-spiral-ties-pack-of-4.webp?v=1792916549&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"Accessories",
-"All Products",
-"cat:bundles-sets",
-"cat:kids",
-"Curly Girl Accessories SHOP",
-"Curly Kids",
-"discount-group-C",
-"Hair Accessories"
-],
-"in": false
-},
-{
 "t": "Mielle Babassu Oil Conditioning Sulfate-Free Shampoo 8oz",
 "u": "https://curlygirlaccessories.com/products/babassu-oil-conditioning-sulfate-free-shampoo-8oz",
 "p": 13.0,
@@ -18984,26 +17322,6 @@
 "in": false
 },
 {
-"t": "Powerpuff Girls Silicone Scalp Massager",
-"u": "https://curlygirlaccessories.com/products/powerpuff-girls-silicone-scalp-massager",
-"p": 9.2,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/powerpuff-girls-silicone-scalp-massager.webp?v=1792917690&width=400",
-"type": "Tools & Accessories",
-"tags": [
-"All Products",
-"cat:tools-accessories",
-"Curly Tools",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"Scalp Massager"
-],
-"in": true
-},
-{
 "t": "As I Am Curl Color Flamingo Pink 170g",
 "u": "https://curlygirlaccessories.com/products/as-i-am-curl-color-flamingo-pink-170g",
 "p": 24.15,
@@ -19018,22 +17336,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#c7283d"
-],
-"in": true
-},
-{
-"t": "Gift Hamper - Curly Damaged Hair",
-"u": "https://curlygirlaccessories.com/products/gift-hamper-curly-damaged-hair",
-"p": 72.0,
-"c": 103.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-curly-damaged-hair.webp?v=1792917167&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#ac5f4d",
-"woo-bundle"
 ],
 "in": true
 },
@@ -19286,26 +17588,6 @@
 "in": true
 },
 {
-"t": "Medium Satin Sleep Cap",
-"u": "https://curlygirlaccessories.com/products/medium-satin-sleep-cap",
-"p": 11.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/medium-satin-sleep-cap.webp?v=1792917496&width=400",
-"type": "Bonnets, Caps & Towels",
-"tags": [
-"11-11-offer",
-"All Products",
-"cat:bonnets-caps-towels",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Fatima's Favorite Products",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "The Collagen Powder S Plus 2g*30 sticks - Halal",
 "u": "https://curlygirlaccessories.com/products/the-collagen-powder-s-plus-2g30-sticks-halal",
 "p": 30.0,
@@ -19320,26 +17602,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#262a91"
-],
-"in": false
-},
-{
-"t": "Umberto Giannini Curl Jelly Shampoo & Conditioner Kit",
-"u": "https://curlygirlaccessories.com/products/umberto-giannini-curl-jelly-shampoo-conditioner-kit",
-"p": 50.6,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/umberto-giannini-curl-jelly-shampoo-conditioner-kit.webp?v=1792918417&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"cat:bundles-sets",
-"cat:shampoo",
-"cf:c|C|de|||0",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#d93063"
 ],
 "in": false
 },
@@ -19532,26 +17794,6 @@
 "tint:#8c3527"
 ],
 "in": true
-},
-{
-"t": "Camille Rose, Algae Renew Deep Conditioning Mask, Cocoa & Mango Butter, 8 oz (240 ml)",
-"u": "https://curlygirlaccessories.com/products/camille-rose-algae-renew-deep-conditioning-mask-cocoa-mango-butter-8-oz-240-ml",
-"p": 45.44,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/camille-rose-algae-renew-deep-conditioning-mask-cocoa-mango-butter-8-oz-240-ml.webp?v=1792916666&width=400",
-"type": "Masks & Treatments",
-"tags": [
-"All Products",
-"Camille Rose",
-"cat:masks-treatments",
-"cf:t|CKW|||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
 },
 {
 "t": "Artichoke Intensive Skin Barrier Ampoule 30 ML",
@@ -20038,22 +18280,6 @@
 "in": false
 },
 {
-"t": "Gift Hamper - Curly Thick Hair",
-"u": "https://curlygirlaccessories.com/products/gift-hamper-curly-thick-hair",
-"p": 72.0,
-"c": 103.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-curly-thick-hair.webp?v=1792917169&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#c97e0e",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Cream De Rose Lip Tint",
 "u": "https://curlygirlaccessories.com/products/cream-de-rose-lip-tint",
 "p": 16.0,
@@ -20087,26 +18313,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#d43477"
-],
-"in": false
-},
-{
-"t": "Transparent Rectangular Claw Clips",
-"u": "https://curlygirlaccessories.com/products/transparent-rectangular-claw-clips",
-"p": 4.6,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/transparent-rectangular-claw-clips.webp?v=1792918335&width=400",
-"type": "Clips & Pins",
-"tags": [
-"Accessories",
-"All Products",
-"cat:clips-pins",
-"Clips",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Hair Accessories"
 ],
 "in": false
 },
@@ -20409,26 +18615,6 @@
 "in": true
 },
 {
-"t": "Powerpuff Girls Makeup Clips set of 3",
-"u": "https://curlygirlaccessories.com/products/powerpuff-girls-makeup-clips-set-of-3",
-"p": 6.9,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/powerpuff-girls-makeup-clips-set-of-3.webp?v=1792917712&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"Accessories",
-"All Products",
-"cat:bundles-sets",
-"cat:clips-pins",
-"Clips",
-"Curly Girl Accessories SHOP",
-"discount-group-C",
-"Hair Accessories"
-],
-"in": true
-},
-{
 "t": "PDRN Pink Collagen Toning Gel Toner Pad",
 "u": "https://curlygirlaccessories.com/products/pdrn-pink-collagen-toning-gel-toner-pad",
 "p": 25.0,
@@ -20518,26 +18704,6 @@
 "tint:#497593"
 ],
 "in": true
-},
-{
-"t": "Umberto Giannini Grow Scrub Exfoliating Scalp Scrub 250 gm 8.8 oz",
-"u": "https://curlygirlaccessories.com/products/umberto-giannini-grow-scrub-exfoliating-scalp-scrub-250-gm-8-8-oz",
-"p": 33.35,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/umberto-giannini-grow-scrub-exfoliating-scalp-scrub-250-gm-8-8-oz.webp?v=1792918395&width=400",
-"type": "Scalp Care",
-"tags": [
-"All Products",
-"cat:scalp-care",
-"cf:p|CKW|dupg||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#778c19"
-],
-"in": false
 },
 {
 "t": "PHYTO NIACIN TONE UP CREAM",
@@ -20668,7 +18834,7 @@
 "discount-group-B",
 "discount-group-C"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Cantu Shea Butter Wave Whip Curling Mousse 248 ml",
@@ -20844,26 +19010,6 @@
 "in": true
 },
 {
-"t": "Transparent Wavy Claw Clip",
-"u": "https://curlygirlaccessories.com/products/transparent-wavy-claw-clip",
-"p": 4.6,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/transparent-wavy-claw-clip.webp?v=1792918334&width=400",
-"type": "Clips & Pins",
-"tags": [
-"Accessories",
-"All Products",
-"cat:clips-pins",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Hair Accessories",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "Not Your Mother’s Curl Talk®, Frizz Control Sculpting Gel, 6 fl oz (177 ml)",
 "u": "https://curlygirlaccessories.com/products/not-your-mothers-curl-talk-frizz-control-sculpting-gel-6-fl-oz-177-ml",
 "p": 21.85,
@@ -20938,26 +19084,6 @@
 "tint:#a76c60"
 ],
 "in": true
-},
-{
-"t": "Camille Rose, Almond Jai Twisting Butter, Sweet Almond Milk & Honey, 8 oz (240 ml)",
-"u": "https://curlygirlaccessories.com/products/camille-rose-almond-jai-twisting-butter-sweet-almond-milk-honey-8-oz-240-ml",
-"p": 45.44,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/camille-rose-almond-jai-twisting-butter-sweet-almond-milk-honey-8-oz-240-ml.webp?v=1792916670&width=400",
-"type": "Curl Creams",
-"tags": [
-"All Products",
-"Camille Rose",
-"cat:curl-creams",
-"cf:s|C|dg|l|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
 },
 {
 "t": "CENTELLA QUICK CALMING PAD",
@@ -21198,26 +19324,6 @@
 "in": false
 },
 {
-"t": "Brylcreem Hair Gel 250 ml",
-"u": "https://curlygirlaccessories.com/products/brylcreem-hair-gel-250-ml",
-"p": 3.45,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/brylcreem-hair-gel-250-ml.webp?v=1792916651&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"Brylcreem",
-"cat:gels-custards",
-"cf:s|CKW||s|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "K18 PEPTIDE PREP Detox Shampoo 250 ml",
 "u": "https://curlygirlaccessories.com/products/k18-peptide-prep-detox-shampoo-250-ml",
 "p": 45.0,
@@ -21349,25 +19455,6 @@
 "in": true
 },
 {
-"t": "Griffus - Shampoo Condtioner & mask for all hair types",
-"u": "https://curlygirlaccessories.com/products/new-item-griffus-shampoo-condtioner-mask-for-all-hair-types",
-"p": 53.7,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/new-item-griffus-shampoo-condtioner-mask-for-all-hair-types.webp?v=1792917623&width=400",
-"type": "Shampoo",
-"tags": [
-"cat:shampoo",
-"cf:c|CKW||||0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"woo-bundle"
-],
-"in": false
-},
-{
 "t": "Booster Pro Head Case (Pink)",
 "u": "https://curlygirlaccessories.com/products/booster-pro-head-case-pink",
 "p": 7.0,
@@ -21442,42 +19529,6 @@
 "tint:#a87753"
 ],
 "in": true
-},
-{
-"t": "Gift Hamper - Curly Low Porosity Hair",
-"u": "https://curlygirlaccessories.com/products/gift-hamper-curly-low-porosity-hair",
-"p": 72.0,
-"c": 103.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-curly-low-porosity-hair.webp?v=1792917167&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#9e8e17",
-"woo-bundle"
-],
-"in": true
-},
-{
-"t": "Umberto Giannini More Than Moisture Twirling and Styling Defining Cream 200ml",
-"u": "https://curlygirlaccessories.com/products/umberto-giannini-more-than-moisture-twirling-and-styling-defining-cream-200ml",
-"p": 34.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/umberto-giannini-more-than-moisture-twirling-and-styling-defining-cream-200ml.webp?v=1792918333&width=400",
-"type": "Curl Creams",
-"tags": [
-"All Products",
-"cat:curl-creams",
-"cf:s|CK|fdeb|l|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#f4649f"
-],
-"in": false
 },
 {
 "t": "Ghazal Butter 200g",
@@ -21776,26 +19827,6 @@
 "in": false
 },
 {
-"t": "Eco Style Professional Styling Gel Krystal, 236 ml",
-"u": "https://curlygirlaccessories.com/products/eco-style-professional-styling-gel-krystal-236-ml",
-"p": 9.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/eco-style-professional-styling-gel-krystal-236-ml.webp?v=1792916994&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"cat:gels-custards",
-"cf:s|CKW|p|s|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Eco Style",
-"Gel"
-],
-"in": true
-},
-{
 "t": "Yves Rocher CURLS DEFINING CREAM",
 "u": "https://curlygirlaccessories.com/products/yves-rocher-curls-defining-cream",
 "p": 17.0,
@@ -21908,26 +19939,6 @@
 "tint:#e7ba2a"
 ],
 "in": true
-},
-{
-"t": "Giovanni, Nutrafix Hair Reconstructor, For Critically Damaged Hair, 6.8 fl oz (200 ml)",
-"u": "https://curlygirlaccessories.com/products/giovanni-nutrafix-hair-reconstructor-for-critically-damaged-hair-6-8-fl-oz-200-ml",
-"p": 28.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/giovanni-nutrafix-hair-reconstructor-for-critically-damaged-hair-6-8-fl-oz-200-ml.webp?v=1792917106&width=400",
-"type": "Masks & Treatments",
-"tags": [
-"All Products",
-"cat:masks-treatments",
-"cf:t|CKW|db||r|0",
-"Clarifying Shampoo",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Heat Damaged & Colored Hair High Porosity Curly Hair"
-],
-"in": false
 },
 {
 "t": "Skala Expert Jaborandi and Camellia Hair Treatment Conditioning Cream 1000g",
@@ -22250,26 +20261,6 @@
 "in": true
 },
 {
-"t": "Transparent Large Hair Claw Clip",
-"u": "https://curlygirlaccessories.com/products/transparent-large-hair-claw-clip",
-"p": 4.6,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/transparent-large-hair-claw-clip.webp?v=1792918363&width=400",
-"type": "Clips & Pins",
-"tags": [
-"Accessories",
-"All Products",
-"cat:clips-pins",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Hair Accessories",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "THE INKEY LIST CAFFEINE STIMULATING SCALP TREATMENT",
 "u": "https://curlygirlaccessories.com/products/the-inkey-list-caffeine-stimulating-scalp-treatment",
 "p": 47.15,
@@ -22441,26 +20432,6 @@
 "in": true
 },
 {
-"t": "Umberto Giannini Curl Magic Repair Mask 210ml",
-"u": "https://curlygirlaccessories.com/products/umberto-giannini-curl-magic-repair-mask-210ml",
-"p": 26.45,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/umberto-giannini-curl-magic-repair-mask-210ml.webp?v=1792918348&width=400",
-"type": "Masks & Treatments",
-"tags": [
-"All Products",
-"cat:masks-treatments",
-"cf:t|CKW|dbg||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#f0549a"
-],
-"in": false
-},
-{
 "t": "Cantu Jamaican Castor Oil Curl Stretch Paste",
 "u": "https://curlygirlaccessories.com/products/cantu-jamaican-castor-oil-curl-stretch-paste",
 "p": 16.1,
@@ -22585,26 +20556,6 @@
 "migrated-from-wordpress"
 ],
 "in": true
-},
-{
-"t": "Camille Rose, Curl Maker, 12 oz (355 ml)",
-"u": "https://curlygirlaccessories.com/products/camille-rose-curl-maker-12-oz-355-ml",
-"p": 45.44,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/camille-rose-curl-maker-12-oz-355-ml.webp?v=1792916646&width=400",
-"type": "Curl Creams",
-"tags": [
-"All Products",
-"Camille Rose",
-"cat:curl-creams",
-"cf:s|C|deg||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
 },
 {
 "t": "Derma-roller Needle Titanium Microneedling",
@@ -22854,22 +20805,6 @@
 "in": true
 },
 {
-"t": "Gift Hamper - Curly Oily Scalp",
-"u": "https://curlygirlaccessories.com/products/gift-hamper-curly-oily-scalp",
-"p": 72.0,
-"c": 103.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-curly-oily-scalp.webp?v=1792917167&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#9f5144",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Glow Skin Balm To Go Mist",
 "u": "https://curlygirlaccessories.com/products/glow-skin-balm-to-go-mist",
 "p": 28.0,
@@ -22903,23 +20838,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#4355bd"
-],
-"in": true
-},
-{
-"t": "Divino Kids Gift Hamper",
-"u": "https://curlygirlaccessories.com/products/divino-kids-gift-hamper",
-"p": 77.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/divino-kids-gift-hamper.webp?v=1792917051&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"cat:kids",
-"migrated-from-wordpress",
-"tint:#c13251",
-"woo-bundle"
 ],
 "in": true
 },
@@ -23277,26 +21195,6 @@
 "in": true
 },
 {
-"t": "Umberto Giannini, Curl Jelly Mask, Anti-Frizz Treatment 300ml",
-"u": "https://curlygirlaccessories.com/products/umberto-giannini-curl-jelly-mask-anti-frizz-treatment-300ml",
-"p": 34.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/umberto-giannini-curl-jelly-mask-anti-frizz-treatment-300ml.webp?v=1792918391&width=400",
-"type": "Masks & Treatments",
-"tags": [
-"All Products",
-"cat:masks-treatments",
-"cf:t|CKW|fdeb||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#d8367e"
-],
-"in": false
-},
-{
 "t": "Cosmal Cure Professional Oh My Curls Moisturizing Conditioner 500Ml",
 "u": "https://curlygirlaccessories.com/products/cosmal-cure-professional-oh-my-curls-moisturizing-conditioner-500ml",
 "p": 4.55,
@@ -23432,99 +21330,6 @@
 "in": true
 },
 {
-"t": "Camille Rose Ultimate Growth Serum, Cocoa Nibs & Honey, 8 oz (240 ml)",
-"u": "https://curlygirlaccessories.com/products/camille-rose-ultimate-growth-serum-cocoa-nibs-honey-8-oz-240-ml",
-"p": 44.85,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/camille-rose-ultimate-growth-serum-cocoa-nibs-honey-8-oz-240-ml.webp?v=1792916646&width=400",
-"type": "Serums & Ampoules",
-"tags": [
-"All Products",
-"Camille Rose",
-"cat:serums-ampoules",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#ab4f35"
-],
-"in": false
-},
-{
-"t": "Volume Bundle",
-"u": "https://curlygirlaccessories.com/products/volume-bundle",
-"p": 54.95,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/volume-bundle.webp?v=1792918610&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"cat:bundles-sets",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#b1366f"
-],
-"in": false
-},
-{
-"t": "Eco Style Gel - Protein - Firm Hold -Nourishes And Fortifies Hair 473 m",
-"u": "https://curlygirlaccessories.com/products/eco-style-gel-protein-firm-hold-nourishes-and-fortifies-hair-473-m",
-"p": 21.85,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/eco-style-gel-protein-firm-hold-nourishes-and-fortifies-hair-473-m.webp?v=1792916979&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"cat:gels-custards",
-"cf:s|CKW|dbp|s||0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Eco Style",
-"Gel"
-],
-"in": false
-},
-{
-"t": "Mais Cachinhos Gift Hamper",
-"u": "https://curlygirlaccessories.com/products/mais-cachinhos-gift-hamper",
-"p": 77.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/mais-cachinhos-gift-hamper.webp?v=1792917526&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#882e94",
-"woo-bundle"
-],
-"in": true
-},
-{
-"t": "Griffus - Shampoo Condtioner & leave in for wavy hair",
-"u": "https://curlygirlaccessories.com/products/griffus-shampoo-condtioner-leave-in-for-wavy-hair",
-"p": 55.17,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/griffus-shampoo-condtioner-leave-in-for-wavy-hair.webp?v=1792917147&width=400",
-"type": "Shampoo",
-"tags": [
-"cat:shampoo",
-"cf:c|W||||0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"woo-bundle"
-],
-"in": false
-},
-{
 "t": "Skala COCONUT Hair Treatment Conditioning Cream 1KG",
 "u": "https://curlygirlaccessories.com/products/skala-oleo-de-coco-coconut-hair-treatment-conditioning-cream-1kg",
 "p": 18.75,
@@ -23583,26 +21388,6 @@
 "in": true
 },
 {
-"t": "Camille Rose, Curl Love Moisture Milk, Leave-In Conditioning Cream, Rice Milk & Macadamia Oil, 8 oz (240 ml)",
-"u": "https://curlygirlaccessories.com/products/camille-rose-curl-love-moisture-milk-leave-in-conditioning-cream-rice-milk-macadamia-oil-8-oz-240-ml",
-"p": 45.44,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/camille-rose-curl-love-moisture-milk-leave-in-conditioning-cream-rice-milk-macadamia-oil-8-oz-240-ml.webp?v=1792916621&width=400",
-"type": "Leave-In",
-"tags": [
-"All Products",
-"Camille Rose",
-"cat:leave-in",
-"cf:l|C|db||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Leave-in"
-],
-"in": false
-},
-{
 "t": "Spiral Hair Ties Pack of 4 - Medium Size",
 "u": "https://curlygirlaccessories.com/products/spiral-hair-ties-pack-of-4-medium-size",
 "p": 2.3,
@@ -23640,7 +21425,7 @@
 "discount-group-C",
 "migrated-from-wordpress"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Khan El Kaser Whitening Roll On - Lilac 60ml",
@@ -23753,22 +21538,6 @@
 "tint:#159bac"
 ],
 "in": false
-},
-{
-"t": "Gift Hamper - Kinky Damaged Hair",
-"u": "https://curlygirlaccessories.com/products/gift-hamper-kinky-damaged-hair",
-"p": 72.0,
-"c": 103.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/gift-hamper-kinky-damaged-hair.webp?v=1792917169&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#8e202d",
-"woo-bundle"
-],
-"in": true
 },
 {
 "t": "Mindify Silk Scrunchies",
@@ -24052,7 +21821,7 @@
 "migrated-from-wordpress",
 "tint:#7e348c"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mielle Rosemary Mint Strengthening Leave-In Conditioner",
@@ -24221,22 +21990,6 @@
 "in": true
 },
 {
-"t": "Mais Crespinhos Gift Hamper",
-"u": "https://curlygirlaccessories.com/products/mais-crespinhos-gift-hamper",
-"p": 77.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/mais-crespinhos-gift-hamper.webp?v=1792917527&width=400",
-"type": "Gift Hampers",
-"tags": [
-"cat:gift-hampers",
-"migrated-from-wordpress",
-"tint:#2a76b7",
-"woo-bundle"
-],
-"in": true
-},
-{
 "t": "Cosmal Cure Professional Oh My Curls Method Hair Care Set (Shampoo, Conditioner, Mask)",
 "u": "https://curlygirlaccessories.com/products/cosmal-cure-professional-oh-my-curls-method-hair-care-set-shampoo-conditioner-mask",
 "p": 13.72,
@@ -24288,25 +22041,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#cf8a5f"
-],
-"in": true
-},
-{
-"t": "SKALA EXPERT MAIS LISOS STRAIGHT Bundle",
-"u": "https://curlygirlaccessories.com/products/skala-expert-mais-lisos-straight-bundle",
-"p": 44.25,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-expert-mais-lisos-straight-bundle.webp?v=1792918845&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#b23692",
-"woo-bundle"
 ],
 "in": true
 },
