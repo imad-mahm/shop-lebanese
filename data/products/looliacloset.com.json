@@ -373,7 +373,7 @@
 "Garnier_Holidays26",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Ultra Doux Avocado Shea Butter Shampoo + Conditioner + Leave In + Serum At 20% OFF",
@@ -391,7 +391,7 @@
 "Garnier_Holidays26",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Rice Water Shampoo + Conditioner + Mask + Serum At 20% OFF",
@@ -712,7 +712,7 @@
 "Bio-Oil",
 "body oil"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Body Lotion",
@@ -1200,7 +1200,7 @@
 "OAP_Holidays",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Laque Resistance Lipstick + Blurfiller Lip Liner + Hyaluron Tint + FREE Plump Ambition + FREE Gifting Box",
@@ -1220,7 +1220,7 @@
 "OAP_Holidays",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Panorama Mascara + Blurfiller Lip Liner + Plump Ambition + FREE Lumi Blush + FREE Gifting Box",
@@ -1260,7 +1260,7 @@
 "OAP_Holidays",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "2x Plump Ambition Lip Oil + FREE Big Ambition Box At 20% OFF",
@@ -1630,7 +1630,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/INF.01.png?v=1768564682&width=400",
 "type": "GWP",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Gift From L'Oréal Paris : Plump Ambition Hyaluron Lip Oil",
@@ -1641,7 +1641,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/PA_worth_it.jpg?v=1746425045&width=400",
 "type": "GWP",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Gift From L'Oréal Paris : Lumi Le Liquid Blush",
@@ -1725,7 +1725,7 @@
 "GWP",
 "Kérastase"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gift From L'Oréal Paris : Elvive Glycolic Gloss Conditioner 200ml",
@@ -2074,20 +2074,6 @@
 "in": true
 },
 {
-"t": "Elvive Collagen Sendout",
-"u": "https://looliacloset.com/products/elvive-collagen-sendout",
-"p": 0.0,
-"c": null,
-"cur": "USD",
-"img": "",
-"type": "sendout",
-"tags": [
-"Loolia Closet",
-"sendout"
-],
-"in": true
-},
-{
 "t": "Gift From Garnier : Grape Moisture Ultra Doux Hair Clip",
 "u": "https://looliacloset.com/products/gift-from-garnier-grape-moisture-ultra-doux-hair-clip",
 "p": 0.0,
@@ -2168,7 +2154,7 @@
 "Hair Care Set",
 "Kérastase"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Chronologiste Scalp Serum 30ml",
@@ -2892,7 +2878,7 @@
 "hide_product_status",
 "SEARCHANISE_IGNORE"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gift From Kérastase: Gloss Absolu Glaze Drops",
@@ -4200,7 +4186,7 @@
 "Keep_GWP_2026",
 "KER_GNS"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gift From Maybelline: Cloudtopia Blush",
@@ -4943,6 +4929,7 @@
 "CPD_Bundle",
 "Factorybundle",
 "Garnier",
+"Garnier_Holidays26",
 "Skinactive_BF"
 ],
 "in": true
@@ -5424,7 +5411,7 @@
 "Garnier_UD_BF",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Ultra Doux Avocado Shea Butter Shampoo + Conditioner + Leave In + Serum + FREE Floral String Bag At 25% OFF",
@@ -6510,7 +6497,7 @@
 "Nyx_BF_Bundle",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lifter Serum Concealer + Lifter Liner + Lifter Stix + FREE Beauty Blender Jar At 30% OFF",
@@ -6846,7 +6833,7 @@
 "Value_Bundle",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Liftactiv Collagen 16 Eye Serum With Co Bonding Technology 15ml",
@@ -11619,7 +11606,7 @@
 "Factorybundle",
 "NYX Professional Makeup"
 ],
-"in": true
+"in": false
 },
 {
 "t": "2x Buttermelt Glow Boosting Highlighter Stix + FREE Shiny Pouch",
@@ -30227,7 +30214,7 @@
 "cpd_ex_oct26",
 "FEATURED_PRODUCTS"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Pro Fix Stick Correcting Concealer",
@@ -45654,7 +45641,7 @@
 "Gliss | Palette",
 "GLISS_IMG"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gliss Mask 4-in-1 Moisture Aqua Revive",
@@ -51526,7 +51513,7 @@
 "budget20_50",
 "CeraVe"
 ],
-"in": true
+"in": false
 },
 {
 "t": "AM Facial Moisturizing Lotion SPF30",
@@ -51606,7 +51593,7 @@
 "cerave_open",
 "check-sets"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Renewing Foot Cream for Dry, Rough, and Cracked feet",
@@ -56547,6 +56534,26 @@
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/29_2.jpg?v=1738933275&width=400",
+"type": "Spa Treatment",
+"tags": [
+"Body Massage",
+"budget60+",
+"for-her",
+"MEN BODY",
+"rmv-tag",
+"Shiseido Spa",
+"shop60+",
+"shop>100"
+],
+"in": true
+},
+{
+"t": "Japanese Scalp & Shoulders Massage",
+"u": "https://looliacloset.com/products/japanese-scalp-shoulders-massage",
+"p": 80.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/30_2.jpg?v=1738933075&width=400",
 "type": "Spa Treatment",
 "tags": [
 "Body Massage",

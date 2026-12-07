@@ -4899,21 +4899,6 @@
 "in": true
 },
 {
-"t": "Ice Watch, SMART, 22796, RU, PI, PI, Kids",
-"u": "https://www.hicart.com/products/ice-watch-smart-22796-ru-pi-pi-kids",
-"p": 52.0,
-"c": 65.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0794/3664/4572/files/Dv5rYCgRLS.jpg?v=1791980183&width=400",
-"type": "Fashion",
-"tags": [
-"Fashion",
-"Kids",
-"Watches"
-],
-"in": true
-},
-{
 "t": "Perles de Lalique Set EDP 100ML+B Lotion 150ML",
 "u": "https://www.hicart.com/products/perles-de-lalique-set-edp-100ml-b-lotion-150ml",
 "p": 84.36,
@@ -7292,23 +7277,6 @@
 "Home Supplies",
 "Other",
 "Tools & Home Improvement"
-],
-"in": true
-},
-{
-"t": "Toshiba, 4K UHD Smart LED Television 43inch, 43C350MW",
-"u": "https://www.hicart.com/products/toshiba-4k-uhd-smart-led-television-43inch-43c350mw-w781-43c350mw",
-"p": 269.0,
-"c": 340.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0794/3664/4572/files/43c350mw.jpg?v=1785416401&width=400",
-"type": "simple",
-"tags": [
-"Audio & Video",
-"Electronics",
-"Toshiba",
-"TV",
-"TVs"
 ],
 "in": true
 },
@@ -13617,19 +13585,6 @@
 "type": "Coffee Makers,Small Appliances",
 "tags": [
 "Coffee Makers"
-],
-"in": true
-},
-{
-"t": "SÉRÉNE – 5-Piece Ribbed Beige Bathroom Accessories Set | MA014",
-"u": "https://www.hicart.com/products/serene-5-piece-ribbed-beige-bathroom-accessories-set-ma014",
-"p": 16.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0794/3664/4572/files/e2Kj3yQq3G.png?v=1795855547&width=400",
-"type": "",
-"tags": [
-"Category_Bathroom Accessories"
 ],
 "in": true
 },
@@ -32442,19 +32397,6 @@
 "in": true
 },
 {
-"t": "Tefal G6 Easy Cook & Clean Frypan 20cm, TEF-B5540202",
-"u": "https://www.hicart.com/products/tefal-g6-easy-cook-clean-frypan-20cm-tef-b5540202",
-"p": 17.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0794/3664/4572/files/Ssb7iCCjlf.jpg?v=1795523744&width=400",
-"type": "Cookware,Kitchen & Dining",
-"tags": [
-"Cookware"
-],
-"in": true
-},
-{
 "t": "Camry Mini Washer 3KG, XXX-CR8052",
 "u": "https://www.hicart.com/products/camry-mini-washer-3kg-xxx-cr8052",
 "p": 135.0,
@@ -33352,6 +33294,66 @@
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0794/3664/4572/files/ten0gBn0p1.jpg?v=1795507161&width=400",
+"type": "Perfumes & Fragrances",
+"tags": [
+"Beauty",
+"Men",
+"Perfumes & Fragrances"
+],
+"in": true
+},
+{
+"t": "Cotton Club EDT 100 ML",
+"u": "https://www.hicart.com/products/cotton-club-edt-100-ml",
+"p": 24.42,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0794/3664/4572/files/CrdcNIIv6C.jpg?v=1795507161&width=400",
+"type": "Perfumes & Fragrances",
+"tags": [
+"Beauty",
+"Men",
+"Perfumes & Fragrances"
+],
+"in": true
+},
+{
+"t": "Colonial Club Ypsos EDT 100 ML",
+"u": "https://www.hicart.com/products/colonial-club-ypsos-edt-100-ml",
+"p": 24.42,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0794/3664/4572/files/vm5FG3orad.jpg?v=1795507161&width=400",
+"type": "Perfumes & Fragrances",
+"tags": [
+"Beauty",
+"Men",
+"Perfumes & Fragrances"
+],
+"in": true
+},
+{
+"t": "FUEL POWER EDT 100 ML",
+"u": "https://www.hicart.com/products/fuel-power-edt-100-ml",
+"p": 24.42,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0794/3664/4572/files/hJqRS5Hs8c.jpg?v=1795507161&width=400",
+"type": "Perfumes & Fragrances",
+"tags": [
+"Beauty",
+"Men",
+"Perfumes & Fragrances"
+],
+"in": true
+},
+{
+"t": "Private Club EDT 100 ML",
+"u": "https://www.hicart.com/products/private-club-edt-100-ml",
+"p": 24.42,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0794/3664/4572/files/liVblhWdsr.jpg?v=1795507161&width=400",
 "type": "Perfumes & Fragrances",
 "tags": [
 "Beauty",
