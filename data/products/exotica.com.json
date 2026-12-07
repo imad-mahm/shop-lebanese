@@ -79,7 +79,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": true
+"in": false
 },
 {
 "t": "The Glamorous One",
@@ -179,7 +179,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": true
+"in": false
 },
 {
 "t": "December Cheers",
@@ -558,7 +558,7 @@
 "For Her",
 "For Him"
 ],
-"in": false
+"in": true
 },
 {
 "t": "New Year Spark",
@@ -598,7 +598,7 @@
 "For Friends",
 "For Her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Holiday Pines",
@@ -618,7 +618,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mistletoe Dreams",
@@ -909,7 +909,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Falalalala",
@@ -971,7 +971,7 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Poinsettia Magic",
@@ -1160,7 +1160,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Dracaena_M.jpg?v=1791201271&width=400",
 "type": "Plants",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Small Peace Lily",
@@ -1195,7 +1195,7 @@
 "Indoor Plants",
 "Plants"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Blush Memories",
@@ -1905,7 +1905,7 @@
 "Flowers",
 "Mixed Flowers"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Sagittarius Celebrations",
@@ -1947,7 +1947,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Zen Bonsai",
@@ -2417,7 +2417,7 @@
 "Plants",
 "Succulents & Cacti"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Olea Tree",
@@ -2497,7 +2497,7 @@
 "Mixed Flowers",
 "New Born"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Little Princess",
@@ -2675,7 +2675,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/sables_mini.jpg?v=1779106320&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Mionetto Prosecco Rosé Mini",
@@ -3906,7 +3906,7 @@
 "Indoor Plants",
 "Thank You"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Tablo Pink Gin",
@@ -4690,7 +4690,7 @@
 "For Him",
 "For Kids"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Pop Up",
@@ -5080,7 +5080,7 @@
 "For Mom",
 "Gift Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Endless Bloom",
@@ -5440,7 +5440,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Blush-Crush.jpg?v=1749537215&width=400",
 "type": "Flowers",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Sablés Gourmets Small Box",
@@ -5451,7 +5451,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/SablesGourmetsChocolateBiscuitBox.png?v=1796048509&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Peace & Love",
@@ -5612,7 +5612,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Shades Of Passion",
@@ -5783,7 +5783,7 @@
 "Graduation",
 "Handheld Bouquets"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Yellow Puffs",
@@ -5803,7 +5803,7 @@
 "Get Well Soon",
 "Graduation"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Love Tenderly",
@@ -6294,7 +6294,7 @@
 "p": 22.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/chocolate_c489c3d1-202d-4d96-99ac-4b29a20cdf65.jpg?v=1735638005&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Luxury_Sables_Gourmets_Chocolate_Box.png?v=1796047226&width=400",
 "type": "Add-Ons",
 "tags": [],
 "in": true
@@ -6559,7 +6559,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/In-Loving-Memory_e8b2d619-a945-4db9-8560-90b3ddb14ae4.jpg?v=1735638105&width=400",
 "type": "Flowers",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Compassionate Thoughts",
