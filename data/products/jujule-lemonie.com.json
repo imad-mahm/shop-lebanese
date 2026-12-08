@@ -13,7 +13,7 @@
 "fall",
 "new in"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Marina Top - White",
@@ -410,7 +410,7 @@
 {
 "t": "Morai Jacket",
 "u": "https://www.jujule-lemonie.com/products/morai-jacket",
-"p": 345.0,
+"p": 295.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/library-40ADDA0E-F78F-4DA8-AC63-53F31068F55F-L0-001.jpg?v=1796135036&width=400",
@@ -443,7 +443,7 @@
 "upperwear",
 "winter"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Leon Jacket - Pixie Print",
@@ -542,7 +542,7 @@
 {
 "t": "Marcia Jacket - Checkered Brown",
 "u": "https://www.jujule-lemonie.com/products/marcia-jacket-checkered-brown",
-"p": 295.0,
+"p": 275.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/library-38B5C71F-E434-4A11-B9D4-7B57990DD1A1-L0-001.jpg?v=1796110382&width=400",
@@ -556,7 +556,7 @@
 "upperwear",
 "winter"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Marcus Pants - Checkered Brown",
@@ -596,7 +596,7 @@
 {
 "t": "Valey Coat - Dreamcatcher",
 "u": "https://www.jujule-lemonie.com/products/valey-coat-jacquard-brown",
-"p": 365.0,
+"p": 375.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/library-54CD6240-327D-4110-9E39-9338D545DB77-L0-001.jpg?v=1796118689&width=400",
@@ -651,7 +651,7 @@
 {
 "t": "Betty Boop Jacket - Pink",
 "u": "https://www.jujule-lemonie.com/products/betty-boop-jacket-pink",
-"p": 325.0,
+"p": 265.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/library-C43C15F6-097E-4FC5-8B49-B88E6ED87223-L0-001.jpg?v=1796110751&width=400",
@@ -912,7 +912,7 @@
 {
 "t": "Bomber Jacket - Brocade Brique",
 "u": "https://www.jujule-lemonie.com/products/bomber-jacket-royal-blue-print-copy",
-"p": 325.0,
+"p": 295.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/BomberJacket-BrocardBrique_3.jpg?v=1792049852&width=400",
@@ -932,7 +932,7 @@
 {
 "t": "Bomber Jacket - Snow",
 "u": "https://www.jujule-lemonie.com/products/bomber-jacket-snow",
-"p": 325.0,
+"p": 295.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/BomberJacket-Snow_1.jpg?v=1792048384&width=400",
@@ -952,7 +952,7 @@
 {
 "t": "Bomber Jacket - Royal Blue Print",
 "u": "https://www.jujule-lemonie.com/products/bomber-jacket-royal-blue-print",
-"p": 325.0,
+"p": 295.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/BomberJacket-RoyalBlue_3.jpg?v=1792047669&width=400",
@@ -1986,7 +1986,7 @@
 "outerwear",
 "upperwear"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Lynn Pants - Suiko Print",
@@ -9620,7 +9620,7 @@
 "upperwear",
 "winter"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Manal Top - Red",

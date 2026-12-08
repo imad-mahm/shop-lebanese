@@ -197,7 +197,7 @@
 "kurt geiger sneakers",
 "LOVEBYCOMO"
 ],
-"in": false
+"in": true
 },
 {
 "t": "KURT GEIGER KENSIGNTON BROWN SUEDE BAG",
@@ -467,7 +467,7 @@
 "img": "",
 "type": "",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "ASH DRAGON GREY",
@@ -527,26 +527,6 @@
 "c": 190.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-11-26T115524.673.png?v=1795686935&width=400",
-"type": "Bags",
-"tags": [
-"LOVEBYCOMO",
-"mario valentino",
-"mario valentino at love by como",
-"mario valentino lebanon",
-"mario valentino online",
-"mario valentino slides",
-"nada-hidden",
-"new mario valentino"
-],
-"in": true
-},
-{
-"t": "MARIO VALENTINO AURY BLACK BAG",
-"u": "https://comostore.me/products/mario-valentino-aury-black-bag",
-"p": 100.0,
-"c": 190.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-11-26T103453.620_a50a607d-1a90-49a4-baa7-2422c3399878.png?v=1795686199&width=400",
 "type": "Bags",
 "tags": [
 "LOVEBYCOMO",
@@ -4959,7 +4939,7 @@
 "nada-hidden",
 "shop kurt geiger"
 ],
-"in": true
+"in": false
 },
 {
 "t": "KURT GEIGER SMALL BOND TOP HANDLE BAG",
@@ -5059,7 +5039,7 @@
 "nada-hidden",
 "new mario valentino"
 ],
-"in": true
+"in": false
 },
 {
 "t": "MARIO VALENTINO FAITH RE BROWN HANDBAG",
@@ -6071,7 +6051,7 @@
 {
 "t": "VERSACE JEANS COUTURE BLACK SLINGBACK HEELS",
 "u": "https://comostore.me/products/versace-jeans-couture-black-slingback-heels",
-"p": 205.0,
+"p": 200.0,
 "c": 295.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/ACCB0ED7-4FC4-48E0-9924-F77C9019E713.png?v=1793351576&width=400",
@@ -6770,15 +6750,16 @@
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/A8399AA6-748C-421E-A9FA-266DEA8F2BC3.jpg?v=1793350832&width=400",
-"type": "BOOTS",
+"type": "Slides",
 "tags": [
 "LOVEBYCOMO",
 "nada-hidden",
 "SHOP UGG IN LEBANON",
 "SHOP UGG ONLINE",
 "UGG",
+"UGG at como store",
 "UGG AUSTRALIA",
-"UGG LEBANON"
+"UGG boots"
 ],
 "in": true
 },
@@ -6789,7 +6770,7 @@
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/51187EF0-D16B-4E2C-8BD3-20D1FE2568FC.jpg?v=1793350822&width=400",
-"type": "BOOTS",
+"type": "Slides",
 "tags": [
 "LOVEBYCOMO",
 "nada-hidden",
@@ -7699,7 +7680,7 @@
 "karl lagerfeld lebanon",
 "karl lagerfeld lovebycomo"
 ],
-"in": true
+"in": false
 },
 {
 "t": "KARL MIA PENNY LOAFERS",
@@ -7779,7 +7760,7 @@
 "shop on running online",
 "shop on running shoes"
 ],
-"in": true
+"in": false
 },
 {
 "t": "ON RUNNING CLOUDZONE WHITE SNEAKERS",
@@ -9676,7 +9657,7 @@
 "pepe jeans sneakers",
 "pepe jeans women"
 ],
-"in": false
+"in": true
 },
 {
 "t": "PEPE JEANS MIXED LEATHER SUEDE SNEAKERS",
@@ -12862,7 +12843,7 @@
 "crime London Sneakers",
 "crime London Sneakers lebanon"
 ],
-"in": false
+"in": true
 },
 {
 "t": "CRIME LONDON DISTRESSED FUR SUEDE SNEAKERS",
@@ -14953,7 +14934,7 @@
 "crime London Sneakers",
 "crime London Sneakers lebanon"
 ],
-"in": true
+"in": false
 },
 {
 "t": "CRIME LONDON DISTRESSED CHOCOLATE SUEDE SNEAKERS",
@@ -19937,7 +19918,7 @@
 "Mario Valentino collection",
 "Mario Valentino in lebanon"
 ],
-"in": true
+"in": false
 },
 {
 "t": "MARIO VALENTINO FAE RE CROSSBODY ECRU BAG",
@@ -21939,7 +21920,7 @@
 "birkenstock for women",
 "birkenstock gizeh"
 ],
-"in": false
+"in": true
 },
 {
 "t": "BIRKENSTOCK BOSTON STONE COIN SLIDES",
@@ -22230,7 +22211,7 @@
 "MELISSA slippers",
 "MELISSA spring/summer 2024 collection"
 ],
-"in": true
+"in": false
 },
 {
 "t": "MELISSA ELLA SANDALS",
@@ -22490,7 +22471,7 @@
 "MELISSA Sandals",
 "MELISSA slippers"
 ],
-"in": false
+"in": true
 },
 {
 "t": "MELISSA ULTRA GIRL BEIGE BALLERINAS",
@@ -28254,7 +28235,7 @@
 "lemon jelly lebanon",
 "lemon jelly shoes"
 ],
-"in": true
+"in": false
 },
 {
 "t": "LEMON JELLY PEACHY NAVAL",
@@ -28654,7 +28635,7 @@
 "lemon jelly from portugal",
 "lemon jelly lebanon"
 ],
-"in": true
+"in": false
 },
 {
 "t": "LEMON JELLY LILI WOODLAND",
@@ -30328,7 +30309,7 @@
 "online shopping",
 "Original UGGs"
 ],
-"in": false
+"in": true
 },
 {
 "t": "UGG ESMEE LACE-UP FUR BOOTS",
@@ -30353,8 +30334,8 @@
 {
 "t": "UGG TAZELLE CHESTNUT SLIDES",
 "u": "https://comostore.me/products/ugg-tazelle-chestnut-slides",
-"p": 225.0,
-"c": 225.0,
+"p": 235.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-14T133017.681.png?v=1763119847&width=400",
 "type": "Slides",
@@ -30688,7 +30669,7 @@
 "crime London Sneakers",
 "crime London Sneakers lebanon"
 ],
-"in": false
+"in": true
 },
 {
 "t": "CRIME LONDON SK8 DELUXE SABOT SNEAKERS",
@@ -35180,7 +35161,7 @@
 "jeffrey campbell collection",
 "jeffrey campbell como store"
 ],
-"in": false
+"in": true
 },
 {
 "t": "JEFFREY CAMPBELL REALISTIC Loafers",
