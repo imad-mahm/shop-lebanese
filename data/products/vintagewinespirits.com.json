@@ -1,6 +1,60 @@
 [
 {
-"t": "Baileys White Chocolate with Raspberry",
+"t": "Baileys Chocolate 50cl",
+"u": "https://vintagewinespirits.com/products/baileys-strawberries-cream-irish-liqueur-copy-2",
+"p": 22.5,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/BaileysChocolateBottlePackshot.png?v=1796643486&width=400",
+"type": "Liqueur",
+"tags": [
+"Liqueur",
+"spirits bundle"
+],
+"in": true
+},
+{
+"t": "Chivas Regal Whisky 18 Yo New Edition \" The Gold Signature\"",
+"u": "https://vintagewinespirits.com/products/chivas-regal-whisky-18-yo-copy",
+"p": 65.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/ChivasRegal18WhiskyPackshot.png?v=1796642854&width=400",
+"type": "Whisky",
+"tags": [
+"blended",
+"FD",
+"Pricedrop10.26",
+"reception",
+"SF",
+"SSteals",
+"wedding season",
+"Whiskey"
+],
+"in": true
+},
+{
+"t": "Johnnie Walker Gold Label Reserve New Edition",
+"u": "https://vintagewinespirits.com/products/johnnie-walker-gold-label-copy",
+"p": 55.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/johnniewalkergoldnewedition.jpg?v=1796642193&width=400",
+"type": "Whisky",
+"tags": [
+"AprilWFS",
+"August Bundles",
+"BF25",
+"blended",
+"BRIGHT DAYS",
+"C2D",
+"CDeals",
+"christmas whiskey"
+],
+"in": true
+},
+{
+"t": "Baileys White Chocolate with Raspberry 50CL",
 "u": "https://vintagewinespirits.com/products/baileys-strawberries-cream-irish-liqueur-copy-1",
 "p": 25.0,
 "c": null,
@@ -14,7 +68,7 @@
 "in": true
 },
 {
-"t": "Baileys Strawberries & Cream Irish Liqueur",
+"t": "Baileys Strawberries & Cream Irish Liqueur 70cl",
 "u": "https://vintagewinespirits.com/products/baileys-strawberries-cream-irish-liqueur-copy",
 "p": 23.0,
 "c": null,
@@ -33,7 +87,7 @@
 "p": 28.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/BaileysDubaiChocolateLimitedEdition.png?v=1796477517&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/BaileysDubaiChocolateBottle.png?v=1796657089&width=400",
 "type": "Liqueur",
 "tags": [
 "Liqueur",
@@ -364,7 +418,7 @@
 "p": 26.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/products/Chivas-75-CL_f699aa6f-731f-47ea-aa7e-4c8eedaa9006.jpg?v=1680180824&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/ChivasRegal12StudioBottle.png?v=1796657441&width=400",
 "type": "Whisky",
 "tags": [
 "<50",
@@ -2347,7 +2401,7 @@
 "p": 120.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/veuve_clicquot_rose__79316.jpg?v=1765283229&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/LMD-0605_1728x_414e6115-f55d-496c-b00e-64f4b1e7a275.jpg?v=1796657292&width=400",
 "type": "Champagne",
 "tags": [
 "BNY",
@@ -2408,10 +2462,10 @@
 "Whiskey",
 "whisky"
 ],
-"in": false
+"in": true
 },
 {
-"t": "Bailey's Original Irish Cream",
+"t": "Bailey's Original Irish Cream 70Cl",
 "u": "https://vintagewinespirits.com/products/baileys-original-irish-cream-75",
 "p": 19.0,
 "c": null,
@@ -2591,7 +2645,7 @@
 "white",
 "white wine"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Domaine des Hâtes Chablis Premier Cru 'Fourchaume' 2023",
@@ -2875,21 +2929,6 @@
 "white",
 "white wine",
 "WineS26"
-],
-"in": false
-},
-{
-"t": "Echezeaux Grand Cru, Domaine Mongeard Mugneret 2022",
-"u": "https://vintagewinespirits.com/products/echezeaux-grand-cru-domaine-mongeard-mugneret-2022",
-"p": 638.25,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/d-echezeaux-grand-cru.png?v=1761822361&width=400",
-"type": "Wine",
-"tags": [
-"Premium Picks",
-"red",
-"red wine"
 ],
 "in": false
 },
@@ -4796,7 +4835,7 @@
 "wine",
 "winefair2023"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Joseph Drouhin Nuits-Saint-Georges Damodes Premier Cru 2022",
@@ -4961,7 +5000,7 @@
 "WF25",
 "white"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Joseph Drouhin Côte De Nuit-Village 2022",
@@ -9768,26 +9807,6 @@
 "in": false
 },
 {
-"t": "Johnnie Walker Gold Label",
-"u": "https://vintagewinespirits.com/products/johnnie-walker-gold-reserve-2glasses-75-whisky",
-"p": 64.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/products/JW-Gold-Label-Reserve-no-label.jpg?v=1691401709&width=400",
-"type": "Whisky",
-"tags": [
-"AprilWFS",
-"August Bundles",
-"BF25",
-"blended",
-"BRIGHT DAYS",
-"C2D",
-"CDeals",
-"christmas whiskey"
-],
-"in": false
-},
-{
 "t": "Jack Daniel's -  1 LTR",
 "u": "https://vintagewinespirits.com/products/jack-daniels-whisky",
 "p": 31.5,
@@ -9859,26 +9878,6 @@
 "spirits"
 ],
 "in": true
-},
-{
-"t": "Chivas Regal Whisky 18 Yo",
-"u": "https://vintagewinespirits.com/products/chivas-regal-whisky-18-yo-1",
-"p": 70.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/WEBSITE-chivas_6c77e6b3-3a09-4867-8315-5e69bc5570c5.png?v=1693460088&width=400",
-"type": "Whisky",
-"tags": [
-"blended",
-"FD",
-"Pricedrop10.26",
-"reception",
-"SF",
-"SSteals",
-"wedding season",
-"Whiskey"
-],
-"in": false
 },
 {
 "t": "Gavi Di Gavi Marchesi Di Barolo 2023",
@@ -13801,7 +13800,7 @@
 "Sicily",
 "spring23"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Marie Brizard Parfait Amour",
