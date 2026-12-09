@@ -5,10 +5,10 @@
 "p": 5.5,
 "c": null,
 "cur": "USD",
-"img": "",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/IMG_4639.webp?v=1796635116&width=400",
 "type": "Leave-In",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Bounce Curl Chia Seed Clumping Gel",
@@ -526,7 +526,7 @@
 "tint:#36719b",
 "woo-bundle"
 ],
-"in": true
+"in": false
 },
 {
 "t": "SKALA Buy 2 Get 1 Free - Mais Cachos, Maracujá & Divino Potão",
@@ -686,7 +686,7 @@
 "migrated-from-wordpress",
 "tint:#d67611"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Curly Deep Hudration Full Routine Bundle OFFER",
@@ -724,7 +724,7 @@
 "tint:#52b6cd",
 "woo-bundle"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Raizes do Morro Shampoo 325ml and Conditioner 325ml Set",
@@ -1270,7 +1270,7 @@
 {
 "t": "KIT Cronogram Capilar (2A-4C) Love Curls 3P",
 "u": "https://curlygirlaccessories.com/products/kit-cronogram-capilar-2a-4c-love-curls-3p-120438",
-"p": 47.43,
+"p": 29.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/PAPT0031-KitCronograma-2.jpg?v=1792859202&width=400",
@@ -1404,7 +1404,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/51_296fe2fb-43d5-4027-81a3-0ebe35782942.avif?v=1796488044&width=400",
 "type": "Hair Care",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Cantu, Guava Cream Gel, Style & Strengthen 340g",
@@ -1751,7 +1751,7 @@
 "migrated-from-wordpress",
 "tint:#378c27"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Aussie Miracle Moist Shampoo 600 ml",
@@ -9953,7 +9953,7 @@
 "SKALA Masks",
 "tint:#c78e43"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cantu Grapeseed Strengthening Deep Treatment Masque - 340 g",
@@ -12525,7 +12525,7 @@
 "discount-group-C",
 "migrated-from-wordpress"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Super Large Rectangular Hair Claw Clips Random Color",
@@ -16034,7 +16034,7 @@
 "discount-group-B",
 "discount-group-C"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Khan El Kaser Beard Balm 100g",
@@ -16877,7 +16877,7 @@
 "migrated-from-wordpress",
 "tint:#c0a852"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Umberto Giannini Curl Jelly Scrunching Jelly",
@@ -17414,7 +17414,7 @@
 "migrated-from-wordpress",
 "tint:#a07631"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Salmon PDRN Bounce Ball Serum",
@@ -21425,7 +21425,7 @@
 "discount-group-C",
 "migrated-from-wordpress"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Khan El Kaser Whitening Roll On - Lilac 60ml",
@@ -22061,26 +22061,6 @@
 "Kundal",
 "migrated-from-wordpress",
 "tint:#de6745"
-],
-"in": true
-},
-{
-"t": "Eco Gel Argan Oil 227 g",
-"u": "https://curlygirlaccessories.com/products/eco-gel-argan-oil-227-g",
-"p": 9.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/eco-gel-argan-oil-227-g.webp?v=1792917018&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"cat:gels-custards",
-"cf:s|CKW|p|s|r|0",
-"Clarifying Shampoo",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Eco Style"
 ],
 "in": true
 },
