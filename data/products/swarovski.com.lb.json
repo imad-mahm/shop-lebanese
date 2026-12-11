@@ -8516,6 +8516,7 @@
 "Collection_Matrix",
 "Color_Gray",
 "Holiday_collection",
+"Preorder",
 "Subcategory_Tennis bracelets"
 ],
 "in": true
@@ -10689,9 +10690,8 @@
 "Color_Blue",
 "Holiday",
 "Material_Rhodium plated",
-"Material_White Rhodium Plated",
-"Preorder",
-"Subcategory_Adjustable bracelets"
+"Material_White Rhodium Plated Subcategory_Adjustable bracelets",
+"Subcategory_Tennis bracelets"
 ],
 "in": true
 },
@@ -11206,8 +11206,7 @@
 "Collection_Constella",
 "Color_White",
 "Material_Rhodium plated",
-"Material_White Rhodium Plated",
-"Preorder"
+"Material_White Rhodium Plated"
 ],
 "in": true
 },
@@ -12238,8 +12237,7 @@
 "Color_Pink",
 "New Collection",
 "Preorder",
-"Selection_Gift",
-"X"
+"Selection_Gift"
 ],
 "in": true
 },
@@ -14381,8 +14379,7 @@
 "Collection_Dextera",
 "Color_Gold tone",
 "Material_Gold Plated",
-"Material_Gold-tone plated",
-"Preorder"
+"Material_Gold-tone plated"
 ],
 "in": true
 },
@@ -15311,7 +15308,6 @@
 "Holiday_collection",
 "Material_Rhodium plated",
 "Material_White Rhodium Plated",
-"Preorder",
 "Selection_Gift"
 ],
 "in": true
@@ -15419,7 +15415,6 @@
 "Collection_Imber",
 "Color_Silver tone",
 "New Collection",
-"Preorder",
 "Selection_Gift"
 ],
 "in": true
@@ -17430,7 +17425,8 @@
 "Color_Beige",
 "Material_Rose Gold Plated",
 "Material_Rose gold-tone plated",
-"New Collection"
+"New Collection",
+"preorder"
 ],
 "in": true
 },
@@ -20233,7 +20229,7 @@
 "Color_Blue",
 "Selection_Gift"
 ],
-"in": true
+"in": false
 },
 {
 "t": "BALLERINA UNDER BELL JAR",
@@ -20697,6 +20693,7 @@
 "Material_Rhodium plated",
 "Material_White Rhodium Plated",
 "New Collection",
+"Preorder",
 "Selection_Gift"
 ],
 "in": true
@@ -24049,8 +24046,7 @@
 "Color_Silver tone",
 "Holiday",
 "Material_Rhodium plated",
-"Material_White Rhodium Plated",
-"Preorder"
+"Material_White Rhodium Plated"
 ],
 "in": true
 },
@@ -26890,8 +26886,8 @@
 "Collection_Stilla",
 "Color_White",
 "Material_Gold-tone plated",
-"Subcategory_Cocktail ring",
-"Subcategory_Cocktail rings"
+"Preorder",
+"Subcategory_Cocktail ring"
 ],
 "in": true
 },

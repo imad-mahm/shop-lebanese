@@ -1,5 +1,16 @@
 [
 {
+"t": "Bold x Benriach Chocolate Box",
+"u": "https://themaltgallery.com/products/bold-x-benriach-chocolate-box",
+"p": 22.0,
+"c": 22.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/WhatsAppImage2026-12-10at12.41.25-Copy.jpg?v=1796909621&width=400",
+"type": "FOOD",
+"tags": [],
+"in": false
+},
+{
 "t": "CASA DRAGONES JOVEN GLASS GIFT SET",
 "u": "https://themaltgallery.com/products/casa-dragones-joven-glass-gift-set",
 "p": 440.0,
@@ -1194,7 +1205,7 @@
 "p": 20.65,
 "c": 20.65,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/products/GCS-0030.jpg?v=1648806263&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/aperol.jpg?v=1796823424&width=400",
 "type": "APERITIFS & BITTERS",
 "tags": [
 "Aperitifs",
@@ -1325,7 +1336,7 @@
 "Vin De France",
 "Wine"
 ],
-"in": true
+"in": false
 },
 {
 "t": "CHATEAU DE PEZ AC SAINT ESTEPHE RED",
@@ -3945,19 +3956,6 @@
 "tags": [
 "Great Deals",
 "Wine"
-],
-"in": true
-},
-{
-"t": "LOS SIETE MISTERIOS PECHUGA",
-"u": "https://themaltgallery.com/products/los-siete-misterios-pechuga",
-"p": 414.82,
-"c": 414.82,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/MCH-0021.jpg?v=1745404255&width=400",
-"type": "TEQUILA & MEZCAL",
-"tags": [
-"Mezcal"
 ],
 "in": true
 }
