@@ -1,5 +1,1234 @@
 [
 {
+"t": "Gift From Loolia Closet: Furry Hair Clip",
+"u": "https://looliacloset.com/products/gift-from-loolia-closet-furry-hair-clip",
+"p": 0.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Screenshot2026-11-04135028.png?v=1793793084&width=400",
+"type": "GWP",
+"tags": [
+"_appmaker_disable_purchase",
+"GWP",
+"Hidden recommendation",
+"hide_product_status",
+"Loolia Closet",
+"SEARCHANISE_IGNORE"
+],
+"in": true
+},
+{
+"t": "Lady Tenderness Gift Set",
+"u": "https://looliacloset.com/products/womens-secret-lady-tenderness-gift-set",
+"p": 13.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/K-BeautyPinkBox_KerastaseBundles-Dec2026_3.png?v=1797001422&width=400",
+"type": "Fragrance Set",
+"tags": [
+"All_Set",
+"for-her",
+"Fragrance Set",
+"Women Fragrances",
+"Women's Secret",
+"women'secret"
+],
+"in": true
+},
+{
+"t": "Peach of Desire Gift Set",
+"u": "https://looliacloset.com/products/womens-secret-peach-of-desire-gift-set",
+"p": 40.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/K-BeautyPinkBox_KerastaseBundles-Dec2026_2.png?v=1797001302&width=400",
+"type": "Fragrance Set",
+"tags": [
+"All_Set",
+"for-her",
+"Fragrance Set",
+"Women Fragrances",
+"Women's Secret",
+"women'secret"
+],
+"in": true
+},
+{
+"t": "Intimate & Intimate Delight Eau de Parfum Duo Set",
+"u": "https://looliacloset.com/products/womens-secret-intimate-intimate-delight-edp-duo-set",
+"p": 23.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/5868_1-scaled.jpg?v=1797000738&width=400",
+"type": "Fragrance Set",
+"tags": [
+"All_Set",
+"for-her",
+"Fragrance Set",
+"Women Fragrances",
+"Women's Secret",
+"women'secret"
+],
+"in": true
+},
+{
+"t": "Intimate Delight Gift Set",
+"u": "https://looliacloset.com/products/womens-secret-intimate-delight-gift-set",
+"p": 38.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/PWS404_WSINTIMATEDELIGHTEDP100ML_BL200ML_a339ed86-4cc1-4c0f-9eef-202217a83c8c.jpg?v=1796729706&width=400",
+"type": "Fragrance Set",
+"tags": [
+"All_Set",
+"for-her",
+"Fragrance Set",
+"Women Fragrances",
+"Women's Secret",
+"women'secret"
+],
+"in": true
+},
+{
+"t": "Any Essie Dark Nail Color + Good To Go Top Coat At 25% OFF",
+"u": "https://looliacloset.com/products/any-essie-dark-nail-color-good-to-go-top-coat-at-25-off",
+"p": 12.15,
+"c": 16.2,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Essie-Holiday-Top-Coat-Dark.jpg?v=1796997096&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CPD_Bundle",
+"Essie",
+"Essie_Holiday",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "Any Essie Red Nail Color + Good To Go Top Coat At 25% OFF",
+"u": "https://looliacloset.com/products/any-essie-red-nail-color-good-to-go-top-coat-at-25-off",
+"p": 12.15,
+"c": 16.2,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Essie-Holiday-Red-Top-Coat.jpg?v=1796997096&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CPD_Bundle",
+"Essie",
+"Essie_Holiday",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "Any Essie Red + Any Essie Dark Nail Color At 25% OFF",
+"u": "https://looliacloset.com/products/any-essie-red-any-essie-dark-nail-color-at-25-off",
+"p": 11.52,
+"c": 15.36,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Essie-Holiday-1-Red-1-Dark.jpg?v=1796997096&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CPD_Bundle",
+"Essie",
+"Essie_Holiday",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "Any 2 Essie Dark Nail Colors At 25% OFF",
+"u": "https://looliacloset.com/products/any-2-essie-dark-nail-colors-at-25-off",
+"p": 11.52,
+"c": 15.36,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Essie-Holiday-Any-2-Darks.jpg?v=1796997096&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CPD_Bundle",
+"Essie",
+"Essie_Holiday",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "Any 2 Essie Red Nail Colors At 25% OFF",
+"u": "https://looliacloset.com/products/any-2-essie-red-nail-colors-at-25-off",
+"p": 11.52,
+"c": 15.36,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Essie-Holiday-Any-2-Reds.jpg?v=1796997096&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CPD_Bundle",
+"Essie",
+"Essie_Holiday",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "Gift From Loolia Closet : Hairclip",
+"u": "https://looliacloset.com/products/gift-from-loolia-closet-hairclip-1",
+"p": 0.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/UltraDouxGrapeShampoo_Conditioner_Leave-In_Mask_FREEPouch_4.png?v=1782718893&width=400",
+"type": "GWP",
+"tags": [
+"_appmaker_disable_purchase",
+"GWP",
+"Hidden recommendation",
+"hide_product_status",
+"Loolia Closet",
+"SEARCHANISE_IGNORE"
+],
+"in": true
+},
+{
+"t": "Lifter Serum Concealer + Hyper Easy Liquid Liner + Burgundy Bar Palette At 25% OFF",
+"u": "https://looliacloset.com/products/lifter-serum-concealer-hyper-easy-liquid-liner-burgundy-bar-palette-at-25-off",
+"p": 22.25,
+"c": 29.67,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Glam-Concealer-HyperEasy-BurgundyBar.jpg?v=1796904891&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CPD_Bundle",
+"Factorybundle",
+"Maybelline New York",
+"Taste_The_Glam"
+],
+"in": true
+},
+{
+"t": "Lifter Liner + Lifter Stix + Cloudtopia Blush At 25% OFF",
+"u": "https://looliacloset.com/products/lifter-liner-lifter-stix-cloudtopia-blush-at-25-off",
+"p": 23.17,
+"c": 30.9,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Glam-LifterLiner-Stix-Cloudtopia.jpg?v=1796904890&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CPD_Bundle",
+"Factorybundle",
+"Maybelline New York",
+"Taste_The_Glam"
+],
+"in": true
+},
+{
+"t": "Sky High Mascara + Nudes of New York Palette At 25% OFF",
+"u": "https://looliacloset.com/products/sky-high-mascara-nudes-of-new-york-palette-at-25-off",
+"p": 17.38,
+"c": 23.17,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Glam-SkyHigh-NudesOfNY.jpg?v=1796904890&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CPD_Bundle",
+"Factorybundle",
+"Maybelline New York",
+"Taste_The_Glam"
+],
+"in": true
+},
+{
+"t": "2x Vinyl Ink Lipstick At 25% OFF",
+"u": "https://looliacloset.com/products/2x-vinyl-ink-lipstick-at-25-off",
+"p": 19.39,
+"c": 25.86,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Glam-2x-VinylInk.jpg?v=1796904890&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CPD_Bundle",
+"Factorybundle",
+"Maybelline New York",
+"Taste_The_Glam"
+],
+"in": true
+},
+{
+"t": "Sky High Mascara + Vinyl Ink Lipstick + Lifter Liner At 25% OFF",
+"u": "https://looliacloset.com/products/sky-high-mascara-vinyl-ink-lipstick-lifter-liner-at-25-off",
+"p": 24.25,
+"c": 32.33,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Glam-SkyHigh-VinylInk-LifterLiner.jpg?v=1796904890&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CPD_Bundle",
+"Factorybundle",
+"Maybelline New York",
+"Taste_The_Glam"
+],
+"in": true
+},
+{
+"t": "Replenishing Body Lotion 400ml + Gentle Body Cleanser 400ml",
+"u": "https://looliacloset.com/products/replenishing-body-lotion-400ml-half-price-gentle-body-cleanser-400ml",
+"p": 51.09,
+"c": 65.47,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/A_Bepanthen-Derma-Replenishing-Body-Lotion-Gentle-Body-Cleanser-Loolia-Gift-Box_HG.jpg?v=1796985041&width=400",
+"type": "Bundle",
+"tags": [
+"All_Set",
+"Bepanthen",
+"Bundle",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "Gentle Body Cleanser 400ml + Gentle Face Cleanser 200ml",
+"u": "https://looliacloset.com/products/gentle-body-cleanser-400ml-half-price-gentle-face-cleanser-200ml",
+"p": 35.57,
+"c": 42.37,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/B_Bepanthen-Derma-Gentle-Body-Cleanser-Gentle-Face-Cleanser-Loolia-Gift-Box_HG.jpg?v=1796985041&width=400",
+"type": "Bundle",
+"tags": [
+"All_Set",
+"Bepanthen",
+"Bundle",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "Restoring Body Lotion 400ml + Regenerating Night Face Cream 50ml",
+"u": "https://looliacloset.com/products/restoring-body-lotion-400ml-half-price-regenerating-night-face-cream-50ml",
+"p": 40.53,
+"c": 50.66,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/C_Bepanthen-Derma-Restoring-Body-Lotion-Regenerating-Night-Cream-Loolia-Gift-Box_HG.jpg?v=1796985041&width=400",
+"type": "Bundle",
+"tags": [
+"All_Set",
+"Bepanthen",
+"Bundle",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "Gentle Body Cleanser 400ml + Restoring Body Lotion 400ml",
+"u": "https://looliacloset.com/products/gentle-body-cleanser-400ml-half-price-restoring-body-lotion-400ml",
+"p": 43.96,
+"c": 59.15,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/D_Bepanthen-Derma-Gentle-Body-Cleanser-Restoring-Body-Lotion-Loolia-Gift-Box_HG.jpg?v=1796985041&width=400",
+"type": "Bundle",
+"tags": [
+"All_Set",
+"Bepanthen",
+"Bundle",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "Regenerating Night Face Cream 50ml + Replenishing Body Lotion 400ml",
+"u": "https://looliacloset.com/products/regenerating-night-face-cream-50ml-half-price-replenishing-body-lotion-400ml",
+"p": 38.63,
+"c": 56.98,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/E_Bepanthen-Derma-Regenerating-Night-Cream-Replenishing-Body-Lotion-Loolia-Gift-Box_HG.jpg?v=1796985041&width=400",
+"type": "Bundle",
+"tags": [
+"All_Set",
+"Bepanthen",
+"Bundle",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "The Festive Glow Box",
+"u": "https://looliacloset.com/products/bassam-fattouh-the-festive-glow-box",
+"p": 175.0,
+"c": 227.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/K-Beauty_Pink_Box_Kerastase_Bundles_-_Dec_2026_1.png?v=1796983719&width=400",
+"type": "Makeup Set",
+"tags": [
+"All_Set",
+"Bassam Fattouh Cosmetics",
+"BP_Lebanon",
+"for-her",
+"GIFT SETS",
+"Makeup Set"
+],
+"in": true
+},
+{
+"t": "Gift From Bepanthen : Gentle Body Cleanser 400ml",
+"u": "https://looliacloset.com/products/gift-from-bepanthen-gentle-body-cleanser-400ml",
+"p": 14.38,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/bepanthen-derma-gentle-body-cleanser-400ml-008.jpg?v=1775220439&width=400",
+"type": "GWP",
+"tags": [
+"_appmaker_disable_purchase",
+"Bepanthen",
+"BP_Switzerland",
+"GWP",
+"Hidden recommendation",
+"hide_product_status",
+"SEARCHANISE_IGNORE"
+],
+"in": true
+},
+{
+"t": "Gift From Bepanthen : Gentle Face Cleanser 200ml",
+"u": "https://looliacloset.com/products/gift-from-bepanthen-gentle-face-cleanser-200ml",
+"p": 6.81,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/bepanthen-derma-gentle-face-cleanser-200ml-001.jpg?v=1775225835&width=400",
+"type": "GWP",
+"tags": [
+"_appmaker_disable_purchase",
+"Bepanthen",
+"BP_Switzerland",
+"GWP",
+"Hidden recommendation",
+"hide_product_status",
+"SEARCHANISE_IGNORE"
+],
+"in": true
+},
+{
+"t": "Gift From Bepanthen : Regenerating Night Face Cream 50ml",
+"u": "https://looliacloset.com/products/gift-from-bepanthen-regenerating-night-face-cream-50ml",
+"p": 10.14,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/bepanthen-derma-regenerating-night-face-cream-50ml-001.jpg?v=1775225087&width=400",
+"type": "GWP",
+"tags": [
+"_appmaker_disable_purchase",
+"Bepanthen",
+"BP_Switzerland",
+"GWP",
+"Hidden recommendation",
+"hide_product_status",
+"SEARCHANISE_IGNORE"
+],
+"in": true
+},
+{
+"t": "Gift From Bepanthen : Restoring Body Lotion 400ml",
+"u": "https://looliacloset.com/products/gift-from-bepanthen-restoring-body-lotion-400ml",
+"p": 15.2,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/bepanthen-derma-restoring-body-lotion-400_ml_e2bc67c1-c4b4-4911-9d6c-134772f54971.jpg?v=1796987640&width=400",
+"type": "GWP",
+"tags": [
+"_appmaker_disable_purchase",
+"Bepanthen",
+"BP_Switzerland",
+"GWP",
+"Hidden recommendation",
+"hide_product_status",
+"SEARCHANISE_IGNORE"
+],
+"in": true
+},
+{
+"t": "Gift From Bepanthen : Replenishing Body Lotion 400ml",
+"u": "https://looliacloset.com/products/gift-from-bepanthen-replenishing-body-lotion-400ml",
+"p": 18.36,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/bepanthen-derma-replenishing-body-lotion-400_ML_9710cd86-188b-4b18-bd99-305289569e25.jpg?v=1796987697&width=400",
+"type": "GWP",
+"tags": [
+"_appmaker_disable_purchase",
+"Bepanthen",
+"BP_Switzerland",
+"GWP",
+"Hidden recommendation",
+"hide_product_status",
+"SEARCHANISE_IGNORE"
+],
+"in": true
+},
+{
+"t": "2x Duck Plump Lip Plumping Lacquer + FREE Silver Pouch",
+"u": "https://looliacloset.com/products/2x-duck-plump-lip-plumping-lacquer-free-silver-pouch",
+"p": 25.0,
+"c": 30.6,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/DuckPlump_2x_SilverPouch_Bundle_v2_HG.jpg?v=1796979562&width=400",
+"type": "Bundle",
+"tags": [
+"BP_US",
+"bundle",
+"Factorybundle",
+"HG",
+"NYX Professional Makeup",
+"Valued Bundles"
+],
+"in": true
+},
+{
+"t": "The Clear Skin Routine +10%off +Gift",
+"u": "https://looliacloset.com/products/la-roche-posay-clear-skin-routine",
+"p": 56.88,
+"c": 63.2,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/The-Clear-Skin-Routine.png?v=1791456109&width=400",
+"type": "Bundle",
+"tags": [
+"All_Set",
+"bundle",
+"Factorybundle",
+"La Roche-Posay",
+"LDB",
+"LRP_B_Gift",
+"Valued Bundles"
+],
+"in": true
+},
+{
+"t": "The Hydration Routine +10%off + Gift",
+"u": "https://looliacloset.com/products/la-roche-posay-hydration-routine",
+"p": 66.43,
+"c": 73.81,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/K-Beauty_Pink_Box_Kerastase_Bundles_-_Dec_2026.png?v=1796919241&width=400",
+"type": "Bundle",
+"tags": [
+"All_Set",
+"bundle",
+"Factorybundle",
+"La Roche-Posay",
+"LDB",
+"LRP_B_Gift",
+"Valued Bundles"
+],
+"in": true
+},
+{
+"t": "The Daily Defense Routine +10%off +Gift",
+"u": "https://looliacloset.com/products/la-roche-posay-daily-defense-routine",
+"p": 62.41,
+"c": 69.35,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/The-Daily-Defense-Routine.png?v=1791456110&width=400",
+"type": "Bundle",
+"tags": [
+"All_Set",
+"bundle",
+"Factorybundle",
+"La Roche-Posay",
+"LDB",
+"LRP_B_Gift",
+"Valued Bundles"
+],
+"in": true
+},
+{
+"t": "New-Age Gold Luminizer Highlighter Stick",
+"u": "https://looliacloset.com/products/new-age-gold-luminizer-highlighter-stick",
+"p": 4.37,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Samoa_Cosmetics_-_New-Age_Gold_Luminizer_Highlighter_Stick.jpg?v=1748864862&width=400",
+"type": "Highlighter",
+"tags": [
+"After Ski Makeup",
+"BP_Lebanon",
+"budget20",
+"budget<10",
+"Casual Makeup",
+"Day13_ramadan",
+"discount-20-and-under",
+"Everything Except LID LLD"
+],
+"in": true
+},
+{
+"t": "ColorRush Burgundy Mascara",
+"u": "https://looliacloset.com/products/samoa-color-rush-burgundy-mascara",
+"p": 12.65,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Samoa_ColorRush_Burgundy_Mascara.jpg?v=1782997760&width=400",
+"type": "Mascara",
+"tags": [
+"BP_Lebanon",
+"FEATURED_PRODUCTS",
+"Mascara",
+"Samoa Cosmetics"
+],
+"in": true
+},
+{
+"t": "Elixir Ultime L'Huile Originale 75 mL + FREE Mini Brush + FREE Red Bag At 10% OFF",
+"u": "https://looliacloset.com/products/elixir-ultime-lhuile-originale-75-ml-free-mini-brush-free-red-bag-at-10-off",
+"p": 68.0,
+"c": 75.55,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/69_f0e7c639-d972-4cc9-8aa0-2aedcfd80d9d.png?v=1796908790&width=400",
+"type": "Bundle",
+"tags": [
+"All_Set",
+"Bundle",
+"Factorybundle",
+"Kérastase",
+"Valued Bundles"
+],
+"in": true
+},
+{
+"t": "Nutritive 8H Magic Night Serum + FREE Mini Brush + FREE Red Bag At 10% OFF",
+"u": "https://looliacloset.com/products/nutritive-8h-magic-night-serum-free-mini-brush-free-red-bag-at-10-off",
+"p": 72.53,
+"c": 80.59,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/70_9d5fa976-3c18-420c-8c1d-332a32c8aa34.png?v=1796908789&width=400",
+"type": "Bundle",
+"tags": [
+"All_Set",
+"Bundle",
+"Factorybundle",
+"Kérastase",
+"Valued Bundles"
+],
+"in": true
+},
+{
+"t": "Genesis Serum Anti-Chute Fortifiant + FREE Star Hair Clip + FREE Red Bag At 10% OFF",
+"u": "https://looliacloset.com/products/genesis-serum-anti-chute-fortifiant-free-star-hair-clip-free-red-bag-at-10-off",
+"p": 62.06,
+"c": 68.96,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/68_903cc05f-b779-42d2-af22-16f4a621390f.png?v=1796908790&width=400",
+"type": "Bundle",
+"tags": [
+"All_Set",
+"Bundle",
+"Factorybundle",
+"Kérastase",
+"Valued Bundles"
+],
+"in": true
+},
+{
+"t": "Any Kérastase Shampoo 250ml + FREE Star Hair Clip + FREE Red Bag At 10% OFF",
+"u": "https://looliacloset.com/products/any-kerastase-shampoo-250ml-free-star-hair-clip-free-red-bag-at-10-off",
+"p": 26.52,
+"c": 29.47,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/67_74fbc43c-a9f0-454b-ba25-0b4e5f7990cf.png?v=1796908790&width=400",
+"type": "Bundle",
+"tags": [
+"All_Set",
+"Bundle",
+"Factorybundle",
+"Kérastase",
+"Valued Bundles"
+],
+"in": true
+},
+{
+"t": "Dark Spot Correcting Glow Serum + Complete No Stress Physical Sunscreen + FREE Pink Eye Mask At 10% OFF",
+"u": "https://looliacloset.com/products/dark-spot-correcting-glow-serum-complete-no-stress-physical-sunscreen-free-pink-eye-mask-at-10-off",
+"p": 39.6,
+"c": 44.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/0005-7994414164815482964.jpg?v=1796985242&width=400",
+"type": "Bundle",
+"tags": [
+"All_Set",
+"Axis-Y",
+"Bundle",
+"COSRX_SOMEBYMI",
+"Factorybundle",
+"Valued Bundles"
+],
+"in": true
+},
+{
+"t": "Centella Probio-Cica Bakuchiol Eye Cream + Centella Ampoule + FREE Pink Eye Mask At 10% OFF",
+"u": "https://looliacloset.com/products/centella-probio-cica-bakuchiol-eye-cream-centella-ampoule-free-pink-eye-mask-at-10-off",
+"p": 32.4,
+"c": 36.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/0004-7994414164815482964.jpg?v=1796985241&width=400",
+"type": "Bundle",
+"tags": [
+"All_Set",
+"Bundle",
+"COSRX_SOMEBYMI",
+"Factorybundle",
+"Skin1004",
+"Valued Bundles"
+],
+"in": true
+},
+{
+"t": "Acne Pimple Master Patch + Advanced Snail 92 All In One Cream 50g + FREE Pink Eye Mask At 10% OFF",
+"u": "https://looliacloset.com/products/acne-pimple-master-patch-advanced-snail-92-all-in-one-cream-50g-free-pink-eye-mask-at-10-off",
+"p": 18.9,
+"c": 21.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/0003-7994414164815482964.jpg?v=1796985241&width=400",
+"type": "Bundle",
+"tags": [
+"All_Set",
+"Bundle",
+"COSRX",
+"COSRX_SOMEBYMI",
+"Factorybundle",
+"Valued Bundles"
+],
+"in": true
+},
+{
+"t": "Calcium Volume Eye Patch + S-Zink Zero-Fit Spot Patch + FREE Pink Eye Mask At 10% OFF",
+"u": "https://looliacloset.com/products/calcium-volume-eye-patch-s-zink-zero-fit-spot-patch-free-pink-eye-mask-at-10-off",
+"p": 46.8,
+"c": 52.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/0002-7994414164815482964.jpg?v=1796985241&width=400",
+"type": "Bundle",
+"tags": [
+"All_Set",
+"Bundle",
+"COSRX_SOMEBYMI",
+"Dr. Melaxin",
+"Factorybundle",
+"Valued Bundles"
+],
+"in": true
+},
+{
+"t": "Calcium Dark Spot Cover Eye Cream + Cemenrete Calcium Multi Balm + FREE Pink Eye Mask At 10% OFF",
+"u": "https://looliacloset.com/products/calcium-dark-spot-cover-eye-cream-cemenrete-calcium-multi-balm-free-pink-eye-mask-at-10-off",
+"p": 49.5,
+"c": 55.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/0001-7994414164815482964.jpg?v=1796985241&width=400",
+"type": "Bundle",
+"tags": [
+"All_Set",
+"Bundle",
+"COSRX_SOMEBYMI",
+"Dr. Melaxin",
+"Factorybundle",
+"Valued Bundles"
+],
+"in": true
+},
+{
+"t": "Duo Of Active Shampoo+Fortifying Mask",
+"u": "https://looliacloset.com/products/duo-of-active-shampoo-fortifying-mask",
+"p": 41.27,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Duo_Of_Active_Shampoo_Fortifying_Mask.jpg?v=1734958027&width=400",
+"type": "Hair Care Set",
+"tags": [
+"All_Set",
+"BF_2025",
+"BF_GIFT_SET_2025",
+"budget20_50",
+"budget40-60",
+"check-sets",
+"Christmas Sets | Haircare 2024",
+"christmas-sets-2025"
+],
+"in": true
+},
+{
+"t": "Duo K Bio Argan Oil+ Shampoo",
+"u": "https://looliacloset.com/products/duo-k-bio-argan-oil-shampoo",
+"p": 56.39,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Duo_K_Bio_Argan_Oil_Shampoo.jpg?v=1734958012&width=400",
+"type": "Hair Care Set",
+"tags": [
+"All_Set",
+"BF_2025",
+"BF_GIFT_SET_2025",
+"budget20_50",
+"budget40-60",
+"check-sets",
+"Christmas Sets | Haircare 2024",
+"christmas-sets-2025"
+],
+"in": true
+},
+{
+"t": "Duo of Frizz Control Shampoo + Cream",
+"u": "https://looliacloset.com/products/duo-of-frizzcontrol-shampoo-cream",
+"p": 43.21,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2024-12-23T140717.317.jpg?v=1734955648&width=400",
+"type": "Hair Care Set",
+"tags": [
+"All_Set",
+"BF_2025",
+"BF_GIFT_SET_2025",
+"budget20_50",
+"budget40-60",
+"check-sets",
+"Christmas Sets | Haircare 2024",
+"christmas-sets-2025"
+],
+"in": true
+},
+{
+"t": "Santa's Sweetest Surprises Advent Calendar",
+"u": "https://looliacloset.com/products/santas-sweetest-surprises-advent-calendar",
+"p": 39.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2024-11-07T113154.468.jpg?v=1730971942&width=400",
+"type": "Advent Calender",
+"tags": [
+"A8_upto30",
+"Advent Calender",
+"All_Set",
+"BP_Germany",
+"budget20_50",
+"check-sets",
+"discount-20-and-under",
+"Essence"
+],
+"in": true
+},
+{
+"t": "JUICY BERRY Tinted Lip & Cheek Balm",
+"u": "https://looliacloset.com/products/essence-juicy-berry-tinted-lip-cheek-balm",
+"p": 3.97,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Essence_JUICY_BERRY_Tinted_Lip_Cheek_Balm.jpg?v=1788879262&width=400",
+"type": "Lip Balm",
+"tags": [
+"A8_Ess_20",
+"A8_essence20",
+"Cheek & Lip Tint",
+"Essence",
+"FEATURED_PRODUCTS"
+],
+"in": true
+},
+{
+"t": "Soft Touch Bouncy Blush",
+"u": "https://looliacloset.com/products/essence-soft-touch-bouncy-blush",
+"p": 3.4,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Essence_Soft_Touch_Bouncy_Blush_30_exotic_daisy.jpg?v=1777675624&width=400",
+"type": "Blush",
+"tags": [
+"A8_Ess_20",
+"A8_essence20",
+"Blush",
+"Essence",
+"FEATURED_PRODUCTS"
+],
+"in": true
+},
+{
+"t": "Eye Calm Roll-On",
+"u": "https://looliacloset.com/products/eye-calm-roll-on",
+"p": 34.97,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Talika_-_Eye_Calm_Roll-On.jpg?v=1729062899&width=400",
+"type": "Eye Contour",
+"tags": [
+"BP_France",
+"Casual_SkinCare",
+"Eye Contour",
+"Holdal Group",
+"RGAA",
+"Skin Care",
+"Skin Glow Edit",
+"Talika"
+],
+"in": true
+},
+{
+"t": "Pink Squeeze Please Lip Oil",
+"u": "https://looliacloset.com/products/pink-squeeze-please-lip-oil-104",
+"p": 4.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/42_bcc4a969-75d3-4de2-9a08-2e969a6fb2b5.png?v=1764323759&width=400",
+"type": "Lip Oil",
+"tags": [
+"BP_Germany",
+"budget20",
+"Essence",
+"for-her",
+"Kids_Teens",
+"Lip Oil",
+"shop10_20",
+"shop20"
+],
+"in": true
+},
+{
+"t": "Gift from Kérastase: Mini Hair Brush",
+"u": "https://looliacloset.com/products/gift-from-kerastase-mini-hair-brush",
+"p": 0.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Kerastase_GWP_Brush_Packshot_1080_v2.jpg?v=1796897417&width=400",
+"type": "GWP",
+"tags": [
+"_appmaker_disable_purchase",
+"BP_France",
+"GWP",
+"Hidden recommendation",
+"hide_product_status",
+"Keep_GWP_2026",
+"Keraxlorp",
+"Kérastase"
+],
+"in": true
+},
+{
+"t": "Gift From Loolia Closet : Star Haircomb",
+"u": "https://looliacloset.com/products/gift-from-loolia-closet-different-styling-brush-copy",
+"p": 0.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/WhatsAppImage2026-10-01at9.53.42AM.jpg?v=1790859485&width=400",
+"type": "GWP",
+"tags": [
+"_appmaker_disable_purchase",
+"GWP",
+"Hidden recommendation",
+"hide_product_status",
+"Loolia Closet",
+"SEARCHANISE_IGNORE"
+],
+"in": true
+},
+{
+"t": "Cozy Edit Amore Mio",
+"u": "https://looliacloset.com/products/cozy-edit-6-amore-mio-w26-bundle-20",
+"p": 16.56,
+"c": 20.7,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/BFA35474-8D22-426D-B03F-BDAD866C5ADA_900x_398764cb-6354-438e-ba03-6bccf8c55690.jpg?v=1764336882&width=400",
+"type": "Makeup Set",
+"tags": [
+"Blue_Monday26",
+"BP_Lebanon",
+"Makeup Set",
+"Mother's_Day26",
+"Samoa Cosmetics"
+],
+"in": true
+},
+{
+"t": "Gift From Kérastase : Rattan Pouch",
+"u": "https://looliacloset.com/products/gift-from-kerastase-summer-pouch",
+"p": 0.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2026-06-03T173601.386.png?v=1780497380&width=400",
+"type": "GWP",
+"tags": [
+"_appmaker_disable_purchase",
+"BP_France",
+"GWP",
+"Hidden recommendation",
+"hide_product_status",
+"Kérastase",
+"SEARCHANISE_IGNORE"
+],
+"in": true
+},
+{
+"t": "Ghataha Socks (41-46)",
+"u": "https://looliacloset.com/products/tanjara-ghataha-socks-for-her-and-him-copy",
+"p": 13.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/products/Ghataha_Purple.png?v=1595837052&width=400",
+"type": "Long Socks",
+"tags": [
+"A8_upto40",
+"BLCK_WEK_20",
+"Collection For Him",
+"designer",
+"Everything Except LID LLD",
+"FASH_SIK_SOK",
+"Fashion",
+"Gesture_Valentine 2022"
+],
+"in": true
+},
+{
+"t": "Hyaluron Activ B3 Renewal Firming Cream",
+"u": "https://looliacloset.com/products/eau-thermale-avene-cellular-regeneration-cream-hyaluron-activ-b3",
+"p": 20.8,
+"c": 52.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_ad8e6fbb-86e2-4344-8ea7-c6a1b2676eda.png?v=1784194605&width=400",
+"type": "Face Cream",
+"tags": [
+"A8_upto60",
+"adj_hyalrun",
+"AvèneXRenée",
+"BF_NOPROMO",
+"Blue_Monday26",
+"BP_France",
+"budget20_50",
+"budget40-60"
+],
+"in": true
+},
+{
+"t": "SA Smoothing Cream 340g + FREE Mini SA Smoothing Cleanser",
+"u": "https://looliacloset.com/products/sa-smoothing-cream-340g-free-mini-sa-smoothing-cleanser",
+"p": 27.17,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/11_CeraVe-SA-Smoothing-Cream-340g-Free-Mini-Loolia-Gift-Box_HG.jpg?v=1796813990&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CeraVe",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "SA Smoothing Cleanser 236ml + FREE Mini SA Smoothing Cleanser",
+"u": "https://looliacloset.com/products/sa-smoothing-cleanser-236ml-free-mini-sa-smoothing-cleanser",
+"p": 13.72,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/10_CeraVe-SA-Smoothing-Cleanser-236ml-Free-Mini-Loolia-Gift-Box_HG.jpg?v=1796813990&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CeraVe",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "Invisible Dry Touch Fluid Sunscreen + FREE Mini Foaming Cleanser",
+"u": "https://looliacloset.com/products/invisible-dry-touch-fluid-sunscreen-free-mini-foaming-cleanser",
+"p": 22.11,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/09_CeraVe-Invisible-Dry-Touch-Fluid-Sunscreen-Free-Mini-Loolia-Gift-Box_HG.jpg?v=1796813990&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CeraVe",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "Oil Control Moisturising Gel-Cream + FREE Mini Foaming Cleanser",
+"u": "https://looliacloset.com/products/oil-control-moisturising-gel-cream-free-mini-foaming-cleanser",
+"p": 18.81,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/08_CeraVe-Oil-Control-Gel-Cream-Free-Mini-Loolia-Gift-Box_HG.jpg?v=1796813990&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CeraVe",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "Foaming Cleanser 236ml + FREE Mini Foaming Cleanser",
+"u": "https://looliacloset.com/products/foaming-cleanser-236ml-free-mini-foaming-cleanser",
+"p": 12.19,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/07_CeraVe-Foaming-Cleanser-236ml-Free-Mini-Loolia-Gift-Box_HG.jpg?v=1796813990&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CeraVe",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "Invisible Hydrating Fluid Sunscreen + FREE Mini Hydrating Cleanser",
+"u": "https://looliacloset.com/products/invisible-hydrating-fluid-sunscreen-free-mini-hydrating-cleanser",
+"p": 22.11,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/06_CeraVe-Invisible-Hydrating-Fluid-Sunscreen-Free-Mini-Loolia-Gift-Box_HG.jpg?v=1796813955&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CeraVe",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "Moisturising Cream 340g + FREE Mini Hydrating Cleanser",
+"u": "https://looliacloset.com/products/moisturising-cream-340g-free-mini-hydrating-cleanser",
+"p": 21.31,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/05_CeraVe-Moisturising-Cream-340g-Free-Mini-Loolia-Gift-Box_HG.jpg?v=1796813955&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CeraVe",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "Moisturizing Lotion 236ml + FREE Mini Hydrating Cleanser",
+"u": "https://looliacloset.com/products/moisturizing-lotion-236ml-free-mini-hydrating-cleanser",
+"p": 17.22,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/04_CeraVe-Moisturizing-Lotion-236ml-Free-Mini-Loolia-Gift-Box_HG.jpg?v=1796813955&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CeraVe",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "AM Facial Moisturizing Lotion SPF50 + FREE Mini Hydrating Cleanser",
+"u": "https://looliacloset.com/products/am-facial-moisturizing-lotion-spf50-free-mini-hydrating-cleanser",
+"p": 18.81,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/03_CeraVe-AM-Facial-Moisturizing-Lotion-SPF50-Free-Mini-Loolia-Gift-Box_HG.jpg?v=1796813955&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CeraVe",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "AM Facial Moisturizing Lotion SPF30 + FREE Mini Hydrating Cleanser",
+"u": "https://looliacloset.com/products/am-facial-moisturizing-lotion-spf30-free-mini-hydrating-cleanser",
+"p": 18.81,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/02_CeraVe-AM-Facial-Moisturizing-Lotion-SPF30-Free-Mini-Loolia-Gift-Box_HG.jpg?v=1796813955&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CeraVe",
+"Factorybundle"
+],
+"in": true
+},
+{
+"t": "Hydrating Cleanser 236ml + FREE Mini Hydrating Cleanser",
+"u": "https://looliacloset.com/products/hydrating-cleanser-236ml-free-mini-hydrating-cleanser",
+"p": 9.89,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/01_CeraVe-Hydrating-Cleanser-236ml-Free-Mini-Loolia-Gift-Box_HG.jpg?v=1796813955&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CeraVe",
+"Factorybundle"
+],
+"in": false
+},
+{
+"t": "Hyaluron Tint + Plump Ambition Lip Oil + Blurfiller Lip Liner + FREE Lip Contour Mirror Pouch",
+"u": "https://looliacloset.com/products/hyaluron-tint-plump-ambition-lip-oil-blurfiller-lip-liner-free-lip-contour-mirror-pouch",
+"p": 41.4,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/blurfiller-lip-bundle.jpg?v=1796803748&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"CPD_Bundle",
+"Factorybundle",
+"L'Oréal Paris"
+],
+"in": true
+},
+{
+"t": "Essie Color - 41 Island Hopping",
+"u": "https://looliacloset.com/products/essie-color-41-island-hopping",
+"p": 7.49,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Essie_Color_-_41_Island_Hopping_1.jpg?v=1741621679&width=400",
+"type": "Nail Color",
+"tags": [
+"BP_US",
+"budget<10",
+"CPD_ALL",
+"CPD_FS26",
+"Discount_26",
+"Essie",
+"Essie | Color",
+"essienewbundle"
+],
+"in": true
+},
+{
+"t": "Essie Color - 387 Apres-Chic",
+"u": "https://looliacloset.com/products/essie-color-387-apres-chic",
+"p": 7.68,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Essie_Color_-_387_Apres-Chic_1.jpg?v=1741622011&width=400",
+"type": "Nail Color",
+"tags": [
+"BP_US",
+"budget<10",
+"CPD_ALL",
+"CPD_FS26",
+"Discount_26",
+"Essie",
+"Essie | Color",
+"essienewbundle"
+],
+"in": true
+},
+{
 "t": "Gift from CeraVe: Salicylic Acid Cleanser 20 ML",
 "u": "https://looliacloset.com/products/gift-from-cerave-salicylic-acid-cleanser-20-ml",
 "p": 0.0,
@@ -70,7 +1299,8 @@
 "CPD_Bundle",
 "Factorybundle",
 "fastbright27",
-"Garnier"
+"Garnier",
+"Valued Bundles"
 ],
 "in": true
 },
@@ -87,7 +1317,8 @@
 "CPD_Bundle",
 "Factorybundle",
 "fastbright27",
-"Garnier"
+"Garnier",
+"Valued Bundles"
 ],
 "in": true
 },
@@ -108,7 +1339,7 @@
 "Garnier",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Any Fast & Bright Cream + Day Serum At 10%",
@@ -147,7 +1378,7 @@
 "Garnier",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Fast Bright Serum Cleanser + Day Serum + Overnight Serum At 20% OFF",
@@ -167,7 +1398,7 @@
 "TotalGarnier_8/26",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Fast Bright Serum Cleanser + Day Serum At 20% OFF",
@@ -342,26 +1573,6 @@
 "in": false
 },
 {
-"t": "Tanjara & Ghataha Socks - Green",
-"u": "https://looliacloset.com/products/tanjara-ghataha-socks",
-"p": 12.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/products/tanjara_w_ghataha.jpg?v=1582290972&width=400",
-"type": "Long Socks",
-"tags": [
-"BLCK_WEK_20",
-"Fashion",
-"Fashion_Valentine_ForHim",
-"Fashion_Valentines21",
-"FOR_HIM_2022",
-"Gesture_Valentine 2022",
-"Halloween_Offers_23",
-"Men Fashion"
-],
-"in": true
-},
-{
 "t": "Kelual kerato-reducing emulsion",
 "u": "https://looliacloset.com/products/kelual-keratoreducing-emulsion",
 "p": 11.0,
@@ -419,7 +1630,7 @@
 "Day17_Ramadan",
 "discount-20-to-30"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Blow Dry and Style 1200W Hot Air Styler",
@@ -645,7 +1856,7 @@
 "Skin1004",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "6 Peptide Skin Booster Serum + Snail Peptide Eye Cream + FREE Eye Mask At 10% OFF",
@@ -755,7 +1966,7 @@
 "Garnier_Holidays26",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Ultra Doux Avocado Shea Butter Shampoo + Conditioner + Leave In + Serum At 20% OFF",
@@ -773,7 +1984,7 @@
 "Garnier_Holidays26",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Rice Water Shampoo + Conditioner + Mask + Serum At 20% OFF",
@@ -811,42 +2022,6 @@
 "in": true
 },
 {
-"t": "2x Olia Hair Coloration + FREE Tote Bag At 20% OFF",
-"u": "https://looliacloset.com/products/2x-olia-hair-coloration-free-tote-bag-at-20-off",
-"p": 8.22,
-"c": 10.28,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/OTHERS2copy_3x-100.jpg?v=1796046973&width=400",
-"type": "Bundle",
-"tags": [
-"bundle",
-"CPD_Bundle",
-"Factorybundle",
-"Garnier",
-"Garnier_Holidays26",
-"Valued Bundles"
-],
-"in": true
-},
-{
-"t": "2x Color Naturals + FREE Tote Bag At 15% OFF",
-"u": "https://looliacloset.com/products/2x-color-naturals-free-tote-bag-at-15-off",
-"p": 6.29,
-"c": 7.4,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/OTHERS1copy_3x-100.jpg?v=1796046776&width=400",
-"type": "Bundle",
-"tags": [
-"bundle",
-"CPD_Bundle",
-"Factorybundle",
-"Garnier",
-"Garnier_Holidays26",
-"Valued Bundles"
-],
-"in": true
-},
-{
 "t": "Salicylic Acid Micellar Water + Super UV Invisible Air Mist Sunscreen + FREE Cotton Pouch At 20% OFF",
 "u": "https://looliacloset.com/products/salicylic-acid-micellar-water-super-uv-invisible-air-mist-sunscreen-free-cotton-pouch-at-20-off",
 "p": 13.86,
@@ -862,7 +2037,7 @@
 "Garnier_Holidays26",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Salicylic Acid Micellar Water + Fast Clear Booster Serum + FREE Cotton Pouch At 20% OFF",
@@ -880,7 +2055,7 @@
 "Garnier_Holidays26",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Fast Clear Invisible Pimple + Micellar Water + Exfoliating Wash + Serum + FREE Pouch At 25% OFF",
@@ -916,7 +2091,7 @@
 "Garnier_Holidays26",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Any 2 Serums + FREE Cotton Pouch At 20% OFF",
@@ -935,7 +2110,7 @@
 "Skinactive_BF",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Any Ultra Doux Shampoo + Serum At 20% OFF",
@@ -980,7 +2155,7 @@
 "p": 11.16,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/img_grape.jpg?v=1796391433&width=400",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/UD1_3x-100_1_e7bc9dd8-be7c-4fae-b48f-8733ebe10903.jpg?v=1796812648&width=400",
 "type": "Bundle",
 "tags": [
 "Bundle",
@@ -1423,7 +2598,7 @@
 "OAP_Holidays",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Revitalift Day Cream + Night Cream + FREE Gifting Box At 25% OFF",
@@ -1503,7 +2678,7 @@
 "OAP_Holidays",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Revitalift Day Cream + Laser Retinol Night Serum At 25% OFF",
@@ -1523,7 +2698,7 @@
 "OAP_Holidays",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Hyaluron Expert Serum + Day Cream + Night Cream + FREE Hyaluron Expert Cleansing Gel + FREE Gifting Box",
@@ -1543,7 +2718,7 @@
 "OAP_Holidays",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Infallible Tinted Serum + Setting Mist + FREE Top Handle Pouch At 15% OFF",
@@ -1722,7 +2897,7 @@
 "L'Oréal Paris",
 "OAP_Holidays"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Men Expert Barber Club , Wash + Deodorant Spray + Moisturizer + Beard Oil  At 30% OFF",
@@ -1741,7 +2916,7 @@
 "OAP_Holidays",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Any 2 Treatments At 20% OFF",
@@ -2092,7 +3267,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/loreal-paris-hyaluron-expert-wash-001.jpg?v=1774884005&width=400",
 "type": "GWP",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Gift From Kérastase : Premiere Conditioner",
@@ -2209,7 +3384,7 @@
 "PF_christmas_kit26",
 "Skin Care Set"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Biology Hydration & Glow Ritual Kit",
@@ -2387,7 +3562,7 @@
 "PF_christmas_kit26",
 "Skin Care Set"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Hyaluron Activ B3 Eye & Face Rejuvenation Kit",
@@ -2435,7 +3610,7 @@
 "PF_christmas_kit26",
 "René Furterer"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gift From L'Oréal Paris : Lip Contour Mirror Pouch",
@@ -2593,12 +3768,13 @@
 {
 "t": "Hair Detangling Brush",
 "u": "https://looliacloset.com/products/mely-hair-detangling-brush",
-"p": 20.0,
+"p": 19.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Mely_Hair_Detangling_Brush.png?v=1795521898&width=400",
 "type": "Hair Brush",
 "tags": [
+"All_Set",
 "Hair Brush",
 "Mely"
 ],
@@ -2641,7 +3817,7 @@
 "Kérastase",
 "SEARCHANISE_IGNORE"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gift From Avène : Travel Size",
@@ -4331,7 +5507,7 @@
 "narta",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "2x Narta Deodorant Spray For Men + FREE Towel At 30% OFF",
@@ -4388,105 +5564,112 @@
 {
 "t": "Very Sensitive Skin-Soothing Cleansing Gel",
 "u": "https://looliacloset.com/products/mustela-soothing-cleansing-gel-very-sensitive-skin-300ml",
-"p": 10.88,
-"c": 15.54,
+"p": 15.54,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_Design_-_2026-10-30T112021.289.png?v=1793352044&width=400",
 "type": "Cleansing Gel",
 "tags": [
 "cleansing gel",
 "FEATURED_PRODUCTS",
-"Mustela"
+"Mustela",
+"MUSTELA_NOPROMO"
 ],
 "in": true
 },
 {
 "t": "Organic Nursing Balm",
 "u": "https://looliacloset.com/products/mustela-organic-nursing-balm-30ml",
-"p": 10.88,
-"c": 15.54,
+"p": 15.54,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_Design_-_2026-10-30T112852.552.png?v=1793352584&width=400",
 "type": "Balm",
 "tags": [
 "balm",
 "FEATURED_PRODUCTS",
-"Mustela"
+"Mustela",
+"MUSTELA_NOPROMO"
 ],
 "in": true
 },
 {
 "t": "Maternity Essential Care",
 "u": "https://looliacloset.com/products/mustela-organic-maternity-essential-lotion-200ml",
-"p": 27.2,
-"c": 38.85,
+"p": 38.85,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_Design_-_2026-10-30T114553.368.png?v=1793353570&width=400",
 "type": "Body Lotion",
 "tags": [
 "Body Care",
 "FEATURED_PRODUCTS",
-"Mustela"
+"Mustela",
+"MUSTELA_NOPROMO"
 ],
 "in": true
 },
 {
 "t": "Cradle Cap-Foam Shampoo For Newborns",
 "u": "https://looliacloset.com/products/mustela-foam-shampoo-newborns-cradle-cap-150ml",
-"p": 7.77,
-"c": 11.1,
+"p": 11.1,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Mustela_Foam_Shampoo.jpg?v=1793308992&width=400",
 "type": "Shampoo",
 "tags": [
 "Baby Shampoo",
 "FEATURED_PRODUCTS",
-"Mustela"
+"Mustela",
+"MUSTELA_NOPROMO"
 ],
 "in": true
 },
 {
 "t": "Dry Skin-Nourishing Cream With Cold Cream",
 "u": "https://looliacloset.com/products/mustela-nourishing-face-cream-cold-cream-40ml",
-"p": 5.44,
-"c": 7.77,
+"p": 7.77,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Mustela_Nourishing_Face_Cream_with_Cold_Cream.jpg?v=1793309611&width=400",
 "type": "Cream",
 "tags": [
 "Baby Cream",
 "FEATURED_PRODUCTS",
-"Mustela"
+"Mustela",
+"MUSTELA_NOPROMO"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Dry Skin-Gentle Soap Cold Cream 100G",
 "u": "https://looliacloset.com/products/mustela-nourishing-soap-cold-cream-organic-beeswax-100g",
-"p": 5.44,
-"c": 7.77,
+"p": 7.77,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_Design_-_2026-10-30T115815.141.png?v=1793354312&width=400",
 "type": "Baby Soap",
 "tags": [
 "Baby soap",
 "FEATURED_PRODUCTS",
-"Mustela"
+"Mustela",
+"MUSTELA_NOPROMO"
 ],
 "in": true
 },
 {
 "t": "Stelatopia+ Lipid Replenishing Cream",
 "u": "https://looliacloset.com/products/mustela-stelatopia-lipid-replenishing-baby-cream-150ml",
-"p": 12.43,
-"c": 17.76,
+"p": 17.76,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_Design_-_2026-10-30T120252.599.png?v=1793354590&width=400",
 "type": "Cream",
 "tags": [
 "Baby Cream",
 "FEATURED_PRODUCTS",
-"Mustela"
+"Mustela",
+"MUSTELA_NOPROMO"
 ],
 "in": true
 },
@@ -4757,7 +5940,7 @@
 "Garnier",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Micellar Water Oil-Infused 400ml + Sky High Mascara Black + Instant Age Rewind Concealer At 25% OFF",
@@ -5096,7 +6279,7 @@
 "Keep_GWP_2026",
 "KER_GNS"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gift From Kérastase : Travel Size",
@@ -5152,7 +6335,7 @@
 "L'Oréal Professionnel",
 "SEARCHANISE_IGNORE"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gift From CeraVe: Navy Blue Pouch",
@@ -5209,7 +6392,7 @@
 "Skinactive_BF",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Pimple Patch + Salicylic Acid Micellar Water + Exfoliating Wash + Serum + FREE Pouch At 30% OFF",
@@ -5286,7 +6469,7 @@
 "Skinactive_BF",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Micellar Water Pink 700ml + Micellar Water Pink 400ml + Micellar Water Pink 100ml + FREE Cotton Pouch At 25% OFF",
@@ -5305,7 +6488,7 @@
 "Skinactive_BF",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gift From Garnier: Cotton Pouches",
@@ -5324,7 +6507,7 @@
 "hide_product_status",
 "SEARCHANISE_IGNORE"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Any 2 Fresh & Bright Creams + FREE Velvet Pouch",
@@ -5610,7 +6793,7 @@
 "Garnier_UD_BF",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Any Ultra Doux Shampoo + Conditioner + Leave In + FREE Floral String Bag At 20% OFF",
@@ -5667,7 +6850,7 @@
 "Garnier_UD_BF",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "The Worth It Glowset - Set 1",
@@ -5762,40 +6945,6 @@
 "in": true
 },
 {
-"t": "The Skin Support Duo - At 30% OFF",
-"u": "https://looliacloset.com/products/the-skin-support-duo-at-30-off",
-"p": 25.2,
-"c": 36.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/The-Ordinary-Skin-Support-Duo-30-Off-Loolia-Gift-Box-NoText_HG.jpg?v=1796640222&width=400",
-"type": "Bundle",
-"tags": [
-"All_Set",
-"bundle",
-"Factorybundle",
-"The Ordinary",
-"Valued Bundles"
-],
-"in": true
-},
-{
-"t": "The Acne Duo - At 30% OFF",
-"u": "https://looliacloset.com/products/the-acne-duo-at-30-off",
-"p": 14.0,
-"c": 20.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2026-11-04T173440.789.png?v=1793806488&width=400",
-"type": "Bundle",
-"tags": [
-"All_Set",
-"bundle",
-"Factorybundle",
-"The Ordinary",
-"Valued Bundles"
-],
-"in": false
-},
-{
 "t": "Gift from La Roche-Posay:  Anthelios UVMune 400 Invisible Sunscreen SPF50+",
 "u": "https://looliacloset.com/products/anthelios-uvmune-400-invisible-sunscreen-spf50-copy",
 "p": 0.0,
@@ -5823,7 +6972,7 @@
 "Garnier_UD_BF",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Ultra Doux Avocado Shea Butter Shampoo + Conditioner + Leave In + Serum + FREE Floral String Bag At 25% OFF",
@@ -5842,7 +6991,7 @@
 "Garnier_UD_BF",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "The Glam Set",
@@ -5952,7 +7101,7 @@
 "hide_product_status",
 "SEARCHANISE_IGNORE"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Ultra Doux Grape Moisture Shampoo + Conditioner + Mask + FREE Floral String Bag",
@@ -6100,7 +7249,7 @@
 "OAP_Elvive_BF",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Elvive Hyaluron Moisture Shampoo + Conditioner + Serum + FREE Travel Bottles Set At 25% OFF",
@@ -6351,7 +7500,7 @@
 "OAP_Skin_BF",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revitalift Laser Night Serum + X3 Triple Action Anti-Aging Day Cream + FREE Gua Sha At 30% OFF",
@@ -6409,7 +7558,7 @@
 "OAP_Holidays",
 "OAP_Skin_BF"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gift From L'Oréal Paris : Cosmetic Organizer",
@@ -6593,7 +7742,7 @@
 "p": 28.01,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/416K-visKKL._SL1000.jpg?v=1742564324&width=400",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/51UlQfPQ2eL._SL1000.jpg?v=1742564342&width=400",
 "type": "Eau De Toilette",
 "tags": [
 "All_Set",
@@ -6664,7 +7813,7 @@
 "OAP_MU_BF",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Infaillible Setting Mist Spray 75ml + Tinted Serum + Glow Loose Powder + FREE Top Handle Pouch At 30% OFF",
@@ -6704,7 +7853,7 @@
 "OAP_MU_BF",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Plump Ambition Hyaluron Lip Oil + Hyaluron Tint Lip Stain Serum + FREE Black Heart Pouch At 25% OFF",
@@ -6909,7 +8058,7 @@
 "Nyx_BF_Bundle",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Lifter Serum Concealer + Lifter Liner + Lifter Stix + FREE Beauty Blender Jar At 30% OFF",
@@ -7025,7 +8174,7 @@
 "Mixa_BF_Bundle",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Any Body Lotion 400ml + Cream Jar + FREE Pouch At 20% OFF",
@@ -7074,6 +8223,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Bizu_Bye_Bye_Eye_Bag_under-eye_patches.png?v=1793265598&width=400",
 "type": "Eye Mask",
 "tags": [
+"All_Set",
 "Bizu",
 "Eye Mask",
 "Eye Masks"
@@ -7488,7 +8638,7 @@
 "Factorybundle",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Anaphase Creastim Reactiv Anti-Hair Loss Lotion + FREE Shampoo At 35% OFF",
@@ -7505,7 +8655,7 @@
 "Factorybundle",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cleanance Cleansing Gel 400ml + Cleanance Comedomed  + FREE Night Cream + FREE Cleansing Gel At 35% OFF",
@@ -7989,7 +9139,7 @@
 "hide_product_status",
 "SEARCHANISE_IGNORE"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gift From Avène : Cleanance Cleansing Gel",
@@ -8221,7 +9371,8 @@
 "tags": [
 "Body Mist",
 "Body Mists",
-"women'secret"
+"women'secret",
+"WS_MIST_NOPROMO"
 ],
 "in": true
 },
@@ -8236,7 +9387,8 @@
 "tags": [
 "Body Mist",
 "Body Mists",
-"women'secret"
+"women'secret",
+"WS_MIST_NOPROMO"
 ],
 "in": false
 },
@@ -8251,7 +9403,8 @@
 "tags": [
 "Body Mist",
 "Body Mists",
-"women'secret"
+"women'secret",
+"WS_MIST_NOPROMO"
 ],
 "in": true
 },
@@ -8266,7 +9419,8 @@
 "tags": [
 "Body Mist",
 "Body Mists",
-"women'secret"
+"women'secret",
+"WS_MIST_NOPROMO"
 ],
 "in": true
 },
@@ -8281,7 +9435,8 @@
 "tags": [
 "Body Mist",
 "Body Mists",
-"women'secret"
+"women'secret",
+"WS_MIST_NOPROMO"
 ],
 "in": true
 },
@@ -8296,7 +9451,8 @@
 "tags": [
 "Body Mist",
 "Body Mists",
-"women'secret"
+"women'secret",
+"WS_MIST_NOPROMO"
 ],
 "in": true
 },
@@ -8312,7 +9468,8 @@
 "Body Milk",
 "Body Mist",
 "women's secret",
-"Women'Secret"
+"Women'Secret",
+"WS_MIST_NOPROMO"
 ],
 "in": true
 },
@@ -8564,7 +9721,7 @@
 "Eau De Parfum",
 "LATTAFA"
 ],
-"in": false
+"in": true
 },
 {
 "t": "L’Oréal Paris Elvive Collagen Lifter – Choose Any 3 + Free Brush",
@@ -8832,7 +9989,8 @@
 "FEATURED_PRODUCTS",
 "Hair Shampoo",
 "Kérastase",
-"PPD_BF26"
+"PPD_BF26",
+"Readytobundle"
 ],
 "in": true
 },
@@ -9454,7 +10612,7 @@
 "L'Oréal Professionnel",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Blondifier Gloss Shampoo + Blondifier Mask At 15% OFF",
@@ -9526,7 +10684,7 @@
 "Revitalift_bundles",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revitalift Triple Power Serum + Laser Retinol Deep Wrinkle Night Serum At 10% OFF",
@@ -9544,7 +10702,7 @@
 "Revitalift_bundles",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Revitalift Triple Power Serum + Eye Corrector + Day Cream At 15% OFF",
@@ -9562,7 +10720,7 @@
 "Revitalift_bundles",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revitalift Triple Power Age-Correcting™ Serum + Day Cream At 10% OFF",
@@ -9580,7 +10738,7 @@
 "Revitalift_bundles",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gift From Maybelline : Surprise Treat",
@@ -9700,6 +10858,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/k1_d41a4ee3-daa5-4a2d-8d80-4c207922103c.png?v=1791374369&width=400",
 "type": "Set",
 "tags": [
+"All_Set",
 "Factory Sync Transfer",
 "Klorane",
 "Set"
@@ -10093,7 +11252,7 @@
 "Eidloolia2024",
 "frizz_unruly_hair"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Lip Comfort Oil Shimmer",
@@ -10419,7 +11578,7 @@
 "PPD_BF26",
 "shop20-40"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gift from Estée Lauder: Turbo Mascara",
@@ -10598,12 +11757,12 @@
 "Eau De Parfum",
 "LATTAFA"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Quinine Intense Growth Accelerator Serum with Adenosine, 100ml",
 "u": "https://looliacloset.com/products/klorane-quinine-intense-growth-accelerator-serum-100ml",
-"p": 28.01,
+"p": 28.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_Quinine_Intense_Growth_Accelerator_Serum_100ml.png?v=1790330516&width=400",
@@ -10986,7 +12145,7 @@
 "L'Oréal Paris",
 "OAP_Holidays"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gift From L'Oréal Paris : Gem Stickers Mask",
@@ -11087,40 +12246,6 @@
 "SEARCHANISE_IGNORE"
 ],
 "in": false
-},
-{
-"t": "The Ordinary Most-Loved Trio",
-"u": "https://looliacloset.com/products/the-ordinary-most-loved-trio",
-"p": 25.5,
-"c": 34.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/The-Ordinary-Most-Loved-Trio-Loolia-Gift-Box_HG.jpg?v=1796721510&width=400",
-"type": "Bundle",
-"tags": [
-"All_Set",
-"bundle",
-"Factorybundle",
-"The Ordinary",
-"Valued Bundles"
-],
-"in": true
-},
-{
-"t": "Hydrate & Brighten Duo - At 30% OFF",
-"u": "https://looliacloset.com/products/hydrate-brighten-duo",
-"p": 21.0,
-"c": 29.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/The-Ordinary-Hydrate-Brighten-Duo-30-Off-Loolia-Gift-Box_HG.jpg?v=1796721510&width=400",
-"type": "Bundle",
-"tags": [
-"All_Set",
-"bundle",
-"Factorybundle",
-"The Ordinary",
-"Valued Bundles"
-],
-"in": true
 },
 {
 "t": "Double Wear Stay-in-Place Longwear Matte Foundation + Foundation Pump At 20% OFF",
@@ -11632,7 +12757,7 @@
 "L'Oréal Paris",
 "OAP_Holidays"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Elvive Collagen Lifter Fiber Thickening Serum, 100ml",
@@ -11983,7 +13108,7 @@
 "Factorybundle",
 "NYX Professional Makeup"
 ],
-"in": false
+"in": true
 },
 {
 "t": "2x Buttermelt Glow Boosting Highlighter Stix + FREE Shiny Pouch",
@@ -12200,6 +13325,7 @@
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"All_Set",
 "COSRX",
 "COSRX_SOMEBYMI",
 "face mask",
@@ -12272,7 +13398,7 @@
 "Factorybundle",
 "NYX Professional Makeup"
 ],
-"in": false
+"in": true
 },
 {
 "t": "2x Fat Oil Slick Click Shiny Lip Balm + FREE Line Gloss Holder",
@@ -12393,6 +13519,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_64_900d6890-e3a5-41e8-b1b8-8e56111f7077.png?v=1785929490&width=400",
 "type": "Lipstick",
 "tags": [
+"All_Set",
 "Bizu",
 "FEATURED_PRODUCTS",
 "lipstick"
@@ -13072,7 +14199,7 @@
 "Lip Balm",
 "Vaseline"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Intensive Care Body Lotion Ice Cool Hydration 200ml",
@@ -13476,12 +14603,12 @@
 "Fall_Into_Hydra",
 "Sunscreen"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Hydrance SPF 30 Moisturizing Cream,40ml",
 "u": "https://looliacloset.com/products/avene-hydrance-spf-30-moisturizing-cream-40ml",
-"p": 25.0,
+"p": 29.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/669348_39.png?v=1784644562&width=400",
@@ -13493,7 +14620,7 @@
 "Fall_Into_Hydra",
 "Moisturizing Cream"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Kelual DS Anti-dandruff cleansing gel 200ml",
@@ -13545,7 +14672,7 @@
 "Lip Balm",
 "Viral_26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Feelin' Comfy Lash Without Limits Brown",
@@ -13644,7 +14771,7 @@
 "Skin Care Set",
 "The Ordinary"
 ],
-"in": true
+"in": false
 },
 {
 "t": "The Bright Set",
@@ -13675,7 +14802,7 @@
 "Skin Care Set",
 "The Ordinary"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Rice Lipids + Ectoin Microemulsion",
@@ -13725,7 +14852,7 @@
 "NYX Professional Makeup",
 "Nyx_Summer26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Epic Wear Liner Stick + Buttermelt Blush + Fat Oil Lip Drip + FREE Pouch",
@@ -13777,7 +14904,7 @@
 "NYX Professional Makeup",
 "Nyx_Summer26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Match Point Eau de Parfum",
@@ -13944,7 +15071,7 @@
 "LFA_Frag",
 "New In Fragrances"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gift From Garnier : Kiwi Tote Bag",
@@ -14001,7 +15128,7 @@
 "Glass_Skin",
 "L'Oréal Paris"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Liftactiv Collagen Specialist Day Cream + 2x FREE Serum",
@@ -14136,7 +15263,7 @@
 "GarnierSummer26",
 "Skin Glow Edit"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Precision Brow R206",
@@ -14305,7 +15432,7 @@
 "New In Loolia Closet2025",
 "Phyto"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Head Spa Stimulating Concentrate Strength & Vitality Permanent",
@@ -14345,7 +15472,7 @@
 "L'Oréal Paris",
 "OAP_BeautyScienceLab"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Infaillible Setting Mist Spray + Tinted Serum + FREE Pouch At 15% OFF",
@@ -14440,7 +15567,7 @@
 "Essence",
 "Highlighter"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Blue Routine Set Hyaluronic Moisture Normal + K-Ox Eyes + FREE Minis And Pouch",
@@ -14650,9 +15777,9 @@
 "in": false
 },
 {
-"t": "Cards Socks (White)",
+"t": "Card Masters Short Socks (36-40)",
 "u": "https://looliacloset.com/products/cards-white-short",
-"p": 9.75,
+"p": 13.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/products/Cards_White_Short.png?v=1579716458&width=400",
@@ -14670,9 +15797,9 @@
 "in": true
 },
 {
-"t": "Cards Socks",
+"t": "Mini Card Masters Socks (2-9Y)",
 "u": "https://looliacloset.com/products/cards-kids",
-"p": 7.75,
+"p": 8.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/products/Cards_Kids.png?v=1579719905&width=400",
@@ -14690,9 +15817,9 @@
 "in": true
 },
 {
-"t": "Booza Socks (Blue)",
+"t": "Booza Socks (36-40)",
 "u": "https://looliacloset.com/products/booza-long-blue",
-"p": 12.75,
+"p": 13.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/products/Booza_Long_Blue.png?v=1579712417&width=400",
@@ -14710,9 +15837,9 @@
 "in": true
 },
 {
-"t": "Back To School Socks",
+"t": "Back To School Socks  - for Kids & Older Kids",
 "u": "https://looliacloset.com/products/back-to-school-socks",
-"p": 12.75,
+"p": 8.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/products/back_to_school.jpg?v=1579712416&width=400",
@@ -14945,6 +16072,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/IMG_8059.webp?v=1785135905&width=400",
 "type": "Tanning Essentials",
 "tags": [
+"All_Set",
 "BP_Lebanon",
 "FEATURED_PRODUCTS",
 "Ifran",
@@ -14987,7 +16115,7 @@
 "FEATURED_PRODUCTS",
 "kerastase"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gloss Absolu Frizz-Glaze Cream",
@@ -15017,7 +16145,8 @@
 "BP_France",
 "FEATURED_PRODUCTS",
 "Hair Shampoo",
-"kerastase"
+"kerastase",
+"Readytobundle"
 ],
 "in": true
 },
@@ -15438,7 +16567,7 @@
 "Factorybundle",
 "NYX Professional Makeup"
 ],
-"in": false
+"in": true
 },
 {
 "t": "The Brow Glue + Buttermelt Blush + Wonder Snatch Concealer + FREE Vanity Pouch",
@@ -15508,8 +16637,8 @@
 {
 "t": "Cleansing Water With Avocado 500 mL",
 "u": "https://looliacloset.com/products/mustela-cleansing-water-avocado-500ml",
-"p": 10.88,
-"c": 15.54,
+"p": 15.54,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2026-06-16T143507.742.png?v=1781611036&width=400",
 "type": "Cleanser",
@@ -15521,7 +16650,7 @@
 "Fall_Into_Hydra",
 "FEATURED_PRODUCTS",
 "Mustela",
-"Skin Care"
+"MUSTELA_NOPROMO"
 ],
 "in": false
 },
@@ -15623,7 +16752,7 @@
 "Factorybundle",
 "NYX Professional Makeup"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Lingerie Lip Liner  + Jelly Job Gloss + FREE Pouch",
@@ -16545,7 +17674,7 @@
 {
 "t": "Exomega Emollient sunscreen SPF50+, for dry to atopic skin, 150ml",
 "u": "https://looliacloset.com/products/a-derma-exomega-spf50-emollient-sunscreen-150ml",
-"p": 28.01,
+"p": 28.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2026-06-11T162931.987.png?v=1781184585&width=400",
@@ -16588,6 +17717,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2026-06-11T154344.971.png?v=1781181836&width=400",
 "type": "Eyeshadow Palette",
 "tags": [
+"All_Set",
 "Bassam Fattouh Cosmetics",
 "BF_Palette",
 "BP_Lebanon",
@@ -16694,7 +17824,7 @@
 "hair mask",
 "Kiwi-July-Bundle"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Buy One Get One Avène Hydrance aqua-gel 50ml",
@@ -16725,6 +17855,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/53_1.png?v=1780923320&width=400",
 "type": "Lip Gloss",
 "tags": [
+"All_Set",
 "BP_Germany",
 "Essence",
 "FEATURED_PRODUCTS",
@@ -16732,7 +17863,7 @@
 "SM_Lips",
 "Summer_Essentials_2026"
 ],
-"in": false
+"in": true
 },
 {
 "t": "La Vie Est Belle Gift Set",
@@ -17234,7 +18365,7 @@
 "Summer_2026",
 "Summer_Essentials_2026"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Soft Baked Blush",
@@ -17894,7 +19025,7 @@
 "CPD_EXC_17March",
 "CPD_EXMay26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Blueberry Sorbet",
@@ -17910,7 +19041,7 @@
 "FEATURED_PRODUCTS",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Cherry Luxe Gift Box",
@@ -17921,13 +19052,14 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Tubbees_36.png?v=1779457339&width=400",
 "type": "Fragrance Set",
 "tags": [
+"All_Set",
 "BP_UAE",
 "FEATURED_PRODUCTS",
 "Fragrance Set",
 "fragrances must",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Pink Sugar Gift Box",
@@ -17938,12 +19070,13 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Tubbees_35.png?v=1779457166&width=400",
 "type": "Fragrance Set",
 "tags": [
+"All_Set",
 "BP_UAE",
 "FEATURED_PRODUCTS",
 "Fragrance Set",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Bubble Gum Gift Box",
@@ -17954,12 +19087,13 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Tubbees_34.png?v=1779457059&width=400",
 "type": "Fragrance Set",
 "tags": [
+"All_Set",
 "BP_UAE",
 "FEATURED_PRODUCTS",
 "Fragrance Set",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Unicorn Vanilla Gift Box",
@@ -17976,7 +19110,7 @@
 "Fragrance Set",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Cookies & Cream Gift Box",
@@ -17993,7 +19127,7 @@
 "Fragrance Set",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Blueberry Sorbet Body Mist",
@@ -18186,7 +19320,7 @@
 "FEATURED_PRODUCTS",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Matcha Made In Heaven",
@@ -18202,7 +19336,7 @@
 "FEATURED_PRODUCTS",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Passion Fruit Mojito",
@@ -18250,7 +19384,7 @@
 "FEATURED_PRODUCTS",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Berry Explosion",
@@ -18282,7 +19416,7 @@
 "FEATURED_PRODUCTS",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Tres Leches",
@@ -18330,7 +19464,7 @@
 "FEATURED_PRODUCTS",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Pistachio Kunafa",
@@ -18346,7 +19480,7 @@
 "FEATURED_PRODUCTS",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Pink Sugar",
@@ -18378,7 +19512,7 @@
 "FEATURED_PRODUCTS",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Cotton Candy",
@@ -18394,7 +19528,7 @@
 "FEATURED_PRODUCTS",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Dreamy Treats",
@@ -18442,7 +19576,7 @@
 "FEATURED_PRODUCTS",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Cherry Luxe",
@@ -18458,7 +19592,7 @@
 "FEATURED_PRODUCTS",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Candy Pop",
@@ -18490,7 +19624,7 @@
 "FEATURED_PRODUCTS",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Berry Blast",
@@ -18505,7 +19639,7 @@
 "Eau De Parfum",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Sweet Caramel",
@@ -18521,7 +19655,7 @@
 "FEATURED_PRODUCTS",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Unicorn Vanilla",
@@ -18537,7 +19671,7 @@
 "FEATURED_PRODUCTS",
 "Tubbees"
 ],
-"in": false
+"in": true
 },
 {
 "t": "* Smart Clinical Repair™ Set: Smooth & Renew Lab",
@@ -19304,7 +20438,7 @@
 {
 "t": "Hyaluron Activ Procedure Firming Serum",
 "u": "https://looliacloset.com/products/avene-hexapeptide-firming-serum-18ml",
-"p": 93.99,
+"p": 95.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-05-14T124232.813.png?v=1778751761&width=400",
@@ -19321,7 +20455,7 @@
 {
 "t": "Hyaluron Activ Procedure Micro-Lift Eye & Lip Cream - 0.05% Retinal",
 "u": "https://looliacloset.com/products/hyaluron-activ-procedure-micro-lift-eye-lip-cream-0-05-retinal",
-"p": 71.99,
+"p": 72.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-05-14T122006.288.png?v=1778750416&width=400",
@@ -19338,7 +20472,7 @@
 {
 "t": "Hyaluron Activ Procedure Lifting Cream - 0.1% Retinal",
 "u": "https://looliacloset.com/products/avene-hyaluron-activ-b3-lifting-cream-30ml",
-"p": 65.0,
+"p": 66.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_503aa9a2-8f13-4257-bc45-0683fcd2f4f7.png?v=1784195675&width=400",
@@ -19499,9 +20633,10 @@
 "p": 22.97,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-05-12T120615.725.png?v=1778576787&width=400",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Trop_Winged_Eyeliner_Stamp_in_Intense_Black_7.jpg?v=1778185669&width=400",
 "type": "Eyeliner",
 "tags": [
+"All_Set",
 "BP_Lebanon",
 "Eyeliner",
 "FEATURED_PRODUCTS",
@@ -19974,7 +21109,7 @@
 "FEATURED_PRODUCTS",
 "Gem_It_Up"
 ],
-"in": false
+"in": true
 },
 {
 "t": "2x L’Oréal Revitalift Glass Skin Mask + FREE Hair Pins",
@@ -20532,7 +21667,7 @@
 "first_in_collection",
 "Kiehl Sampling Campaign"
 ],
-"in": true
+"in": false
 },
 {
 "t": "NYX Makeup Bundle: Brow Pencil + Concealer + Foundation + Powder Blush + FREE Pouch",
@@ -20602,7 +21737,7 @@
 "NYX Professional Makeup",
 "Shop All"
 ],
-"in": false
+"in": true
 },
 {
 "t": "NYX Makeup Bundle: Brow Pencil + Lip Oil  + Face Glue Primer + FREE Pouch",
@@ -20641,7 +21776,7 @@
 {
 "t": "Avène 24H Sensitive Skin Deodorant Roll-On 50ml",
 "u": "https://looliacloset.com/products/avene-24h-sensitive-skin-deodorant-roll-on-50ml",
-"p": 16.0,
+"p": 17.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Av_ne_24H_sensitive_skin_deodorant.png?v=1777548962&width=400",
@@ -21050,7 +22185,7 @@
 "CPD_FS26",
 "cream"
 ],
-"in": false
+"in": true
 },
 {
 "t": "L’Oréal Glycolic-Bright Bundle: Cleanser, Serum, Night Cream + FREE Pouch At 15% OFF",
@@ -21070,7 +22205,7 @@
 "Glycolic_Bright",
 "L'Oréal Paris"
 ],
-"in": false
+"in": true
 },
 {
 "t": "L’Oréal Revitalift Retinol Serum & Day Cream SPF25 Bundle + FREE Pouch At 15% OFF",
@@ -21833,7 +22968,7 @@
 "Eyelash Curler",
 "Makeup Tools"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Bizu Silky Matt Blush",
@@ -22063,7 +23198,7 @@
 "for-her",
 "highlighter"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revitalift Laser X3 Triple Action Anti-Aging Day Cream, firm skin, and Brighten Complexion, SPF 25, 50ml",
@@ -22300,7 +23435,7 @@
 "NYX Professional Makeup",
 "nyx_Faceglue"
 ],
-"in": false
+"in": true
 },
 {
 "t": "NYX Face Glue & Eye Bundle – Primer, Brow Pencil & Eyeliner + Free Pouch",
@@ -22775,7 +23910,7 @@
 {
 "t": "Hyaluron Activ B3 Renewal Firming Aqua Cream-in-gel",
 "u": "https://looliacloset.com/products/hyaluron-activ-b3-renewal-firming-aqua-cream-in-gel",
-"p": 52.0,
+"p": 53.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_60e3f930-77b1-466f-8eff-27d643ee1396.png?v=1784196150&width=400",
@@ -23100,7 +24235,7 @@
 "Kérastase",
 "PPD_BF26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Ultra Doux Grape Moisture , Hydration Regenerative Conditioner For Dehydrated Hair",
@@ -23140,7 +24275,7 @@
 "CPD_EXMay26",
 "CPD_FS26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Ultra Doux Grape Moisture , Hydrating Regenerative Mask For Dehydrated Hair -340ml",
@@ -24283,13 +25418,13 @@
 "type": "Face Mask",
 "tags": [
 "After Ski Care",
+"All_Set",
 "BP_SouthKorea",
 "budget<10",
 "COSRX",
 "COSRX_SOMEBYMI",
 "discount-20-and-under",
-"Everything Except LID LLD",
-"face mask"
+"Everything Except LID LLD"
 ],
 "in": true
 },
@@ -24374,7 +25509,7 @@
 "in": true
 },
 {
-"t": "Mains Hair Trimmer E695E",
+"t": "Men's  Hair Trimmer E695E",
 "u": "https://looliacloset.com/products/hair-clipper-e695e",
 "p": 39.0,
 "c": null,
@@ -24892,7 +26027,7 @@
 "CPD_ex_april26",
 "CPD_EXC_17March"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Panthenol Comfort Body Lotion 400ml",
@@ -25608,8 +26743,8 @@
 {
 "t": "Soothing Moisturising Cream",
 "u": "https://looliacloset.com/products/soothing-moisturising-cream-40ml",
-"p": 6.22,
-"c": 8.88,
+"p": 8.88,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-01-22T160117.105.png?v=1769090491&width=400",
 "type": "Soothing Cream",
@@ -25618,6 +26753,7 @@
 "Discount_26",
 "Fall_Into_Hydra",
 "Mustela",
+"MUSTELA_NOPROMO",
 "Skin Glow Edit",
 "Soothing Cream"
 ],
@@ -25626,8 +26762,8 @@
 {
 "t": "STELATOPIA® Cleansing Gel",
 "u": "https://looliacloset.com/products/stelatopia®-cleansing-gel-200ml",
-"p": 9.72,
-"c": 13.88,
+"p": 13.88,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-01-22T162011.426.png?v=1769091627&width=400",
 "type": "Shower Gel",
@@ -25637,6 +26773,7 @@
 "Discount_26",
 "Fall_Into_Hydra",
 "Mustela",
+"MUSTELA_NOPROMO",
 "Skin Glow Edit"
 ],
 "in": true
@@ -25644,8 +26781,8 @@
 {
 "t": "Soothing Moisturizing Lotion",
 "u": "https://looliacloset.com/products/soothing-moisturizing-lotion-200ml",
-"p": 9.72,
-"c": 13.88,
+"p": 13.88,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-01-22T163020.185.png?v=1769092235&width=400",
 "type": "Lotion",
@@ -25655,6 +26792,7 @@
 "Fall_Into_Hydra",
 "Lotion",
 "Mustela",
+"MUSTELA_NOPROMO",
 "rmv_frm_clc",
 "Skin Glow Edit"
 ],
@@ -25663,8 +26801,8 @@
 {
 "t": "Nourishing Cleansing Gel with Cold Cream and Beeswax",
 "u": "https://looliacloset.com/products/nourishing-cleansing-gel-with-cold-cream-300ml",
-"p": 7.39,
-"c": 10.55,
+"p": 10.55,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-01-22T165744.990.png?v=1769093876&width=400",
 "type": "Cleansing Gel",
@@ -25675,6 +26813,7 @@
 "Discount_26",
 "Fall_Into_Hydra",
 "Mustela",
+"MUSTELA_NOPROMO",
 "Skin Glow Edit"
 ],
 "in": true
@@ -25682,8 +26821,8 @@
 {
 "t": "Baby Intimate Cleansing Gel",
 "u": "https://looliacloset.com/products/intimate-hygiene-gel-200ml",
-"p": 10.49,
-"c": 14.99,
+"p": 14.99,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2026-01-22T170408.890.png?v=1769094260&width=400",
 "type": "Cleansing Gel",
@@ -25694,6 +26833,7 @@
 "Discount_26",
 "Fall_Into_Hydra",
 "Mustela",
+"MUSTELA_NOPROMO",
 "Skin Glow Edit"
 ],
 "in": false
@@ -25701,8 +26841,8 @@
 {
 "t": "Cradle Cap Cream",
 "u": "https://looliacloset.com/products/cradle-cap-cream-40ml",
-"p": 7.77,
-"c": 11.1,
+"p": 11.1,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-01-22T171158.121.png?v=1769094728&width=400",
 "type": "Cradle Cap Cream",
@@ -25712,6 +26852,7 @@
 "Discount_26",
 "Fall_Into_Hydra",
 "Mustela",
+"MUSTELA_NOPROMO",
 "Skin Glow Edit"
 ],
 "in": true
@@ -25719,8 +26860,8 @@
 {
 "t": "Nourishing Lotion with Cold Cream and Beeswax",
 "u": "https://looliacloset.com/products/nourishing-lotion-with-cold-cream-200ml",
-"p": 9.72,
-"c": 13.88,
+"p": 13.88,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-01-22T172140.785.png?v=1769095312&width=400",
 "type": "Lotion",
@@ -25731,6 +26872,7 @@
 "Fall_Into_Hydra",
 "Lotion",
 "Mustela",
+"MUSTELA_NOPROMO",
 "Skin Glow Edit"
 ],
 "in": false
@@ -27417,7 +28559,7 @@
 {
 "t": "Cicalfate Lips Repair Balm For Dry Chapped Lips",
 "u": "https://looliacloset.com/products/cicalfate-lip-balm-10ml",
-"p": 11.0,
+"p": 12.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/6_1_75b3aafa-5c7b-4506-bfb9-476109d40f46.png?v=1766405108&width=400",
@@ -28449,7 +29591,7 @@
 "LFA_Frag",
 "shop20-40"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Mallow Madness",
@@ -28700,14 +29842,14 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/K-Beauty.png?v=1770195310&width=400",
 "type": "Face Mask",
 "tags": [
+"All_Set",
 "Biodance",
 "BP_SouthKorea",
 "budget20",
 "COSRX_SOMEBYMI",
 "face mask",
 "for-her",
-"glow-shine",
-"shop10_20"
+"glow-shine"
 ],
 "in": true
 },
@@ -28794,8 +29936,8 @@
 {
 "t": "Musti Coffrets Terracota 2025",
 "u": "https://looliacloset.com/products/musti-coffrets-terracota-2025",
-"p": 11.27,
-"c": 16.1,
+"p": 16.1,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Tarracota.png?v=1765289134&width=400",
 "type": "Fragrance Set",
@@ -28814,8 +29956,8 @@
 {
 "t": "Musti Coffret Pastel 2025",
 "u": "https://looliacloset.com/products/musti-coffret-pastel-2025",
-"p": 11.27,
-"c": 16.1,
+"p": 16.1,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Pastel_1.png?v=1765289018&width=400",
 "type": "Fragrance Set",
@@ -29124,7 +30266,7 @@
 "Men Fragrances",
 "New In Fragrances"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Giftset Al Qiam Gold -3pc",
@@ -29955,14 +31097,14 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_1_b3ff75d0-f6a8-4d7e-a776-d746c5b241ed.png?v=1763632368&width=400",
 "type": "Skin Care Set",
 "tags": [
+"All_Set",
 "BF_GIFT_SET_2025",
 "Blue_Monday26",
 "BP_France",
 "Brown spots",
 "budget60+",
 "christmas-sets-2025",
-"dark circles",
-"Day21_Ramadan"
+"dark circles"
 ],
 "in": true
 },
@@ -30203,7 +31345,7 @@
 "Essence",
 "FEATURED_PRODUCTS"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Elvive Extraordinary Hair Oil Treatment, Non-Sticky Serum For Dry Hair 100 mL",
@@ -30403,7 +31545,7 @@
 "FEATURED_PRODUCTS",
 "for-her"
 ],
-"in": false
+"in": true
 },
 {
 "t": "The Face Glue Setting Spray",
@@ -30443,7 +31585,7 @@
 "lipstick",
 "New In Makeup"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Smooth Whip Matte Lip Cream, Vegan Liquid Lipstick",
@@ -30523,7 +31665,7 @@
 "NYX Professional Makeup",
 "NYX2609"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Buttermelt Bronzer, Powder Bronzer, 12 HR Wear, Fade Resistant & Transfer Resistant",
@@ -30543,7 +31685,7 @@
 "cpd_ex_oct26",
 "FEATURED_PRODUCTS"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Pro Fix Stick Correcting Concealer",
@@ -30683,7 +31825,7 @@
 "NYX Professional Makeup",
 "NYX2609"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Fat Oil Lip Drip, Moisturizing, Shiny, Vegan Tinted Lip Gloss, Non-Sticky Finish, 12H Hydration",
@@ -30823,7 +31965,7 @@
 "NYX",
 "NYX2609"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Plump Right Back Serum And Primer",
@@ -31423,7 +32565,7 @@
 "FEATURED_PRODUCTS",
 "for-her"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Lattafa Pure Oudi Eau de Parfum Gift Set + Deodorant Spray",
@@ -31522,7 +32664,7 @@
 "New In Fragrances",
 "Unisex"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Musk Mood",
@@ -31542,7 +32684,7 @@
 "FEATURED_PRODUCTS",
 "for-her"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Haya All Over Spray",
@@ -31642,7 +32784,7 @@
 "FEATURED_PRODUCTS",
 "for-her"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Fakhar Lattafa Extrait",
@@ -31662,7 +32804,7 @@
 "FEATURED_PRODUCTS",
 "for-her"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Hayaati Al Maleky",
@@ -31780,7 +32922,7 @@
 "lattafa_CS",
 "LFA_Frag"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Yara 5ml Collection",
@@ -31800,7 +32942,7 @@
 "Fragrances Set",
 "LATTAFA"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Afeef",
@@ -31856,7 +32998,7 @@
 "lattafa_CS",
 "LFA_Frag"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Habik Men",
@@ -31876,7 +33018,7 @@
 "LFA_Frag",
 "New In Fragrances"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Fire On Ice",
@@ -31916,7 +33058,7 @@
 "LFA_Frag",
 "New In Fragrances"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Eclaire Banoffi",
@@ -31936,7 +33078,7 @@
 "LFA_Frag",
 "New In Fragrances"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Angham",
@@ -31956,7 +33098,7 @@
 "FEATURED_PRODUCTS",
 "for-her"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Dynasty",
@@ -32221,7 +33363,7 @@
 {
 "t": "Radiance Sublimating Shampoo with Pomegranate",
 "u": "https://looliacloset.com/products/klorane-sublimating-shampoo-with-pomegranate",
-"p": 10.0,
+"p": 11.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_2.png?v=1761131488&width=400",
@@ -32241,7 +33383,7 @@
 {
 "t": "Dry Shampoo with Oat",
 "u": "https://looliacloset.com/products/klorane-tinted-dry-shampoo-with-oat-and-ceramide",
-"p": 21.0,
+"p": 22.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-10-23T120636.744.png?v=1761210467&width=400",
@@ -32481,7 +33623,7 @@
 {
 "t": "Radiance Conditioner with Pomegranate",
 "u": "https://looliacloset.com/products/klorane-conditioner-with-pomegranate",
-"p": 13.0,
+"p": 14.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_1.png?v=1761131094&width=400",
@@ -32576,7 +33718,7 @@
 "Essence",
 "Essence New"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Juicy Bomb Party Jelly Blush",
@@ -32747,12 +33889,12 @@
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"All_Set",
 "BF_2025",
 "Blue_Monday26",
 "BP_SouthKorea",
 "budget20-40",
-"budget20_50",
-"Centella"
+"budget20_50"
 ],
 "in": false
 },
@@ -34110,8 +35252,8 @@
 {
 "t": "Newborn Essentials Pastel Gift Set",
 "u": "https://looliacloset.com/products/newborn-essentials-pastel-gift-set",
-"p": 40.02,
-"c": 57.17,
+"p": 57.17,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Mustela__3_-removebg-preview.png?v=1760450841&width=400",
 "type": "Skin Care Set",
@@ -34130,8 +35272,8 @@
 {
 "t": "Newborn Essentials Terracota Gift Set",
 "u": "https://looliacloset.com/products/newborn-essentials-terracota-gift-set",
-"p": 40.02,
-"c": 57.17,
+"p": 57.17,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Mustela__2_-removebg-preview.png?v=1760450823&width=400",
 "type": "Skin Care Set",
@@ -36234,7 +37376,7 @@
 "Essence",
 "Eyeshadow Brush"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Brush It Like It's Art Eyeliner Brush",
@@ -36334,7 +37476,7 @@
 "Essence",
 "Essence_Choco"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Love It A Choco' Lot! lash Without Limits Brown",
@@ -36434,7 +37576,7 @@
 "Essence_Choco",
 "FEATURED_PRODUCTS"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Love It A Choco' Lot highlighter glaze",
@@ -36613,7 +37755,7 @@
 "The_Ordinary",
 "TREAT"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Peeling Solution AHA 30% + BHA 2%",
@@ -36633,7 +37775,7 @@
 "Skin Glow Edit",
 "Textural Irregularities"
 ],
-"in": false
+"in": true
 },
 {
 "t": "100% Plant-Derived Squalane",
@@ -36893,7 +38035,7 @@
 "Mother's_Day26",
 "SET"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Salicylic Acid 0.5% Body Serum",
@@ -37013,7 +38155,7 @@
 "Skin Glow Edit",
 "The Ordinary"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Soothing & Barrier Support Serum",
@@ -37033,7 +38175,7 @@
 "Redness",
 "rmv_dsc"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Multi-Peptide + Copper Peptides 1% Serum",
@@ -37093,7 +38235,7 @@
 "The Ordinary",
 "The_Ordinary"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Glycolipid Cream Cleanser",
@@ -37113,7 +38255,7 @@
 "The Ordinary",
 "The_Ordinary"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Aloe 2% + NAG 2% Solution",
@@ -37173,7 +38315,7 @@
 "shop20_50",
 "shop40-60"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Glucoside Foaming Cleanser",
@@ -37333,7 +38475,7 @@
 "Skin Glow Edit",
 "The Ordinary"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Natural Moisturizing Factors + HA",
@@ -37372,7 +38514,7 @@
 "The_Ordinary",
 "TREAT"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Lactic Acid 10% + HA",
@@ -37451,7 +38593,7 @@
 "The_Ordinary",
 "TREAT"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Multi-Peptide Serum for Hair Density",
@@ -37615,7 +38757,7 @@
 {
 "t": "Kelual Squanorm Anti-Dandruff Treatment Shampoo - Oily Dandruff",
 "u": "https://looliacloset.com/products/squanorm-anti-dandruff-shampoo-oily-dandruff",
-"p": 17.01,
+"p": 17.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_4.png?v=1766400558&width=400",
@@ -37635,7 +38777,7 @@
 {
 "t": "Kelual Squanorm Anti-Dandruff Treatment Shampoo - Dry Dandruff",
 "u": "https://looliacloset.com/products/squanorm-anti-dandruff-treatment-shampoo",
-"p": 17.01,
+"p": 17.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/6_04801e52-fb84-4913-904e-d8a7f7d45917.png?v=1766399664&width=400",
@@ -37815,7 +38957,7 @@
 {
 "t": "Color Glow Thermal-protecting glow cream",
 "u": "https://looliacloset.com/products/color-glow-thermal-protecting-glow-cream",
-"p": 24.0,
+"p": 25.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_4_461a3e25-377e-4488-8f94-7eee542921d7.png?v=1757926042&width=400",
@@ -37875,7 +39017,7 @@
 {
 "t": "Sublime Karite Moisturizing Smoothing Shampoo 200ML",
 "u": "https://looliacloset.com/products/sublime-karite-moisturizing-smoothing-shampoo",
-"p": 26.0,
+"p": 27.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_2_1c887cbc-734a-464f-83e5-06d99711e7c5.png?v=1757920379&width=400",
@@ -37955,7 +39097,7 @@
 {
 "t": "Absolue Keratine Shampooing-soin réparateur",
 "u": "https://looliacloset.com/products/absolue-keratine-shampooing-soin-reparateur",
-"p": 30.0,
+"p": 31.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/AbsolueKeratineShampooing-soinreparateur.png?v=1757501578&width=400",
@@ -38070,7 +39212,7 @@
 "Discount_26",
 "Fall_Into_Hydra"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Resixyl Women's Roll-On Detranspirant",
@@ -38130,7 +39272,7 @@
 "CPD_ALL",
 "CPD_ex_626"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Resixyl Men's Detranspirant Compressed Spray",
@@ -38768,7 +39910,7 @@
 "CPD_ex_april26",
 "CPD_EXC_17March"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Fast Clear Invisible Pimple Patch 8 Hours Hydrocolloid",
@@ -38928,7 +40070,7 @@
 "FEATURED_PRODUCTS",
 "for-her"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Pisa",
@@ -39028,7 +40170,7 @@
 "for-her",
 "Halloween 2025"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Kingdom Women",
@@ -39088,7 +40230,7 @@
 "fragrances must",
 "Halloween 2025"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Sheikh Al Shuyukh Luxe Edtion",
@@ -39168,7 +40310,7 @@
 "Halloween 2025",
 "LATTAFA"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Raed Oud",
@@ -39208,7 +40350,7 @@
 "for-him",
 "Halloween 2025"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Najdia",
@@ -39268,7 +40410,7 @@
 "fragrances must",
 "Halloween 2025"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Badee Al Oud Noble Blush 100ml",
@@ -39308,7 +40450,7 @@
 "for-her",
 "for-him"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Badee Al Oud for Glory",
@@ -39328,7 +40470,7 @@
 "for-him",
 "Halloween 2025"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Badee Al Oud Amethyst",
@@ -39348,7 +40490,7 @@
 "for-her",
 "for-him"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Asad",
@@ -39368,7 +40510,7 @@
 "Eau De Parfum",
 "for-her"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Ana Abiyedh Rouge",
@@ -39887,7 +41029,7 @@
 "Disney Pixar Up",
 "Eid_offer26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Disney Pixar Up Eyeshadow Brush",
@@ -40923,8 +42065,8 @@
 {
 "t": "High Protection Sun Spray SPF50",
 "u": "https://looliacloset.com/products/high-protection-sun-spray-spf50",
-"p": 29.53,
-"c": 42.18,
+"p": 42.18,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Beesline_6_4c62af9a-02c9-4fda-8364-256dc25566cd.jpg?v=1754986150&width=400",
 "type": "Body Sunscreen",
@@ -41012,7 +42154,7 @@
 "CPD_EXC_17March",
 "CPD_Exclude"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Essie Color - Charm To Stable 5",
@@ -41072,7 +42214,7 @@
 "CPD_Exclude",
 "CPD_FS26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Essie Color - Boho Rodeo 1012",
@@ -41243,14 +42385,14 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Andrea_-_Strip_False_Lashes_-_28_Black.png?v=1753865565&width=400",
 "type": "False Lashes",
 "tags": [
+"All_Set",
 "Andrea",
 "BF_2025",
 "budget20",
 "budget<10",
 "check-sets",
 "Day1_Ramadan",
-"discount-20-and-under",
-"eid-offers-1"
+"discount-20-and-under"
 ],
 "in": true
 },
@@ -43162,7 +44304,7 @@
 "discount-20-and-under",
 "Essence"
 ],
-"in": false
+"in": true
 },
 {
 "t": "* Pucker Up Lip Trio",
@@ -43253,14 +44395,14 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/6_d1246001-4856-4538-8d2b-ae7ef2b4027a.jpg?v=1752677658&width=400",
 "type": "Eyeshadow Palette",
 "tags": [
+"All_Set",
 "Bassam Fattouh Cosmetics",
 "BF_Palette",
 "BP_Lebanon",
 "budget50_100",
 "budget60+",
 "check-sets",
-"discount-20-and-under",
-"eyeshadow palette"
+"discount-20-and-under"
 ],
 "in": false
 },
@@ -43522,7 +44664,7 @@
 "Fast_Bright_Day_Routine",
 "Garnier"
 ],
-"in": false
+"in": true
 },
 {
 "t": "La Vie Est Belle Elixir 50ML + Lotion + Mini Mascara Set",
@@ -44846,17 +45988,17 @@
 "p": 20.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ifran_-_Peachy_Kiss_Hair_Mist.png?v=1751610152&width=400",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/5_10_8c709bf0-4b9f-4fb8-b798-8c3df0cc55f3.png?v=1796903058&width=400",
 "type": "Hair Mist",
 "tags": [
+"All_Set",
 "BP_Lebanon",
 "budget10_20",
 "budget20",
 "budget20-40",
 "discount-20-to-30",
 "FEATURED_PRODUCTS",
-"for-her",
-"Hair Mist"
+"for-her"
 ],
 "in": true
 },
@@ -45443,8 +46585,8 @@
 {
 "t": "Very High Protection Facial Sun Lotion SPF50+",
 "u": "https://looliacloset.com/products/mustela-very-high-protection-facial-sun-lotion-spf50",
-"p": 13.21,
-"c": 18.87,
+"p": 18.87,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Mustela_1.jpg?v=1750686971&width=400",
 "type": "Sunscreen",
@@ -45638,7 +46780,7 @@
 "cpd-exc-0426",
 "CPD_ALL"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Inner Highlighter",
@@ -45718,7 +46860,7 @@
 "Essie",
 "Essie | Color"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Essie Color - Riviera Rush 1000",
@@ -45758,7 +46900,7 @@
 "Essie | Color",
 "EX_CPD"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Essie Color - Identity Illusion 7",
@@ -46443,8 +47585,8 @@
 {
 "t": "Stelatopia Emollient Cream for Face",
 "u": "https://looliacloset.com/products/stela-face-cream",
-"p": 8.16,
-"c": 11.66,
+"p": 11.66,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_1_71e940c3-b2a4-4ab8-821d-011b6bc2a285.png?v=1747655899&width=400",
 "type": "Face Cream",
@@ -46463,8 +47605,8 @@
 {
 "t": "Cicastela Repairing Cream",
 "u": "https://looliacloset.com/products/cicastela-repairing-cream",
-"p": 10.88,
-"c": 15.54,
+"p": 15.54,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Mustela_-Cicastela_Repairing_Cream.jpg?v=1759235663&width=400",
 "type": "",
@@ -46483,8 +47625,8 @@
 {
 "t": "Certified Organic Micellar Water",
 "u": "https://looliacloset.com/products/certified-organic-micellar-water",
-"p": 12.05,
-"c": 17.21,
+"p": 17.21,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3504105037963.jpg?v=1747656386&width=400",
 "type": "Makeup Remover",
@@ -46503,8 +47645,8 @@
 {
 "t": "Nourishing Stick with Cold Cream",
 "u": "https://looliacloset.com/products/nourishing-stick-cold-cream",
-"p": 10.1,
-"c": 14.43,
+"p": 14.43,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3504105036157_1200x_2377e4d9-0dcc-4d28-ac82-e72927a61a71.jpg?v=1747312950&width=400",
 "type": "Cream",
@@ -46523,8 +47665,8 @@
 {
 "t": "Stelatopia Foam Shampoo",
 "u": "https://looliacloset.com/products/stelatopia-foam-shampoo",
-"p": 10.88,
-"c": 15.54,
+"p": 15.54,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3504105030544_1200x_20b172c3-6631-4489-9d1c-47b24848a1a2.jpg?v=1747314960&width=400",
 "type": "Baby Shampoo",
@@ -46543,8 +47685,8 @@
 {
 "t": "Detangling & Nourishing Cream Shampoo",
 "u": "https://looliacloset.com/products/detangling-cream-shampoo",
-"p": 11.65,
-"c": 16.65,
+"p": 16.65,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/CustomShopifySize-106_1920x_3850df55-e6f1-475e-8a0c-c94c2c71fafa.jpg?v=1747317864&width=400",
 "type": "Baby Shampoo",
@@ -48071,7 +49213,7 @@
 "shampoo",
 "Skin Glow Edit"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Scalp Solution Sebum Control Oil-Reducing Shampoo",
@@ -50571,7 +51713,7 @@
 "cpd-exc-0426",
 "CPD_ALL"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Men Expert Barber Club 3 in 1 Wash",
@@ -51730,7 +52872,7 @@
 "L'Oréal Paris",
 "Micellar Water"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Color Protect Hair Mask",
@@ -51970,7 +53112,7 @@
 "check-sets",
 "dermo must"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Foaming Cleanser for Normal to Oily Skin with Hyaluronic Acid",
@@ -52050,7 +53192,7 @@
 "Discount_26",
 "EX_CPD"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Color Trip Lipgloss Effect Nail Polish",
@@ -54140,22 +55282,22 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Bassam_Fattouh_Cosmetics_-_The_Nudetral_Eye_Shadow_Palette.jpg?v=1745570440&width=400",
 "type": "Eyeshadow Palette",
 "tags": [
+"All_Set",
 "Bassam Fattouh Cosmetics",
 "BF_Palette",
 "BP_Lebanon",
 "budget50_100",
 "budget60+",
 "check-sets",
-"discount-20-and-under",
-"FEATURED_PRODUCTS"
+"discount-20-and-under"
 ],
 "in": false
 },
 {
 "t": "Vitamin Barrier Cream",
 "u": "https://looliacloset.com/products/vitamin-barrier-cream-1-94oz-50ml-55g",
-"p": 4.08,
-"c": 5.83,
+"p": 5.83,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Mustela_Vitamin_Barrier_Cream.jpg?v=1758546208&width=400",
 "type": "Cream",
@@ -55410,1250 +56552,5 @@
 "Moisturizer"
 ],
 "in": false
-},
-{
-"t": "Crème Fraîche De Beauté 3-In-1 Cream",
-"u": "https://looliacloset.com/products/creme-fraiche-3-in-1-100-ml",
-"p": 58.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Cr_me_Fra_che_De_Beaut_3-In-1_Cream.jpg?v=1738685700&width=400",
-"type": "Face Cream",
-"tags": [
-"A8_upto70",
-"BF_2025",
-"BP_France",
-"budget20_50",
-"budget40-60",
-"check-sets",
-"CPA_adj",
-"Cream"
-],
-"in": false
-},
-{
-"t": "Moisturising Cream Crème Fraîche De Beauté",
-"u": "https://looliacloset.com/products/creme-fraiche-rich-ds-50-ml",
-"p": 58.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Nuxe_-_Moisturising_Cream_Cr_me_Fra_che_De_Beaut.png?v=1759735537&width=400",
-"type": "Face Cream",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"Cream",
-"discount-20-to-30",
-"Kiehl Sampling Campaign",
-"LCANIV_SMALL"
-],
-"in": false
-},
-{
-"t": "Crème Fraiche De Beaute Moisturising Plumping Cream",
-"u": "https://looliacloset.com/products/creme-fraiche-plumping-ns-50-ml",
-"p": 58.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Nuxe_Cr_me_Fraiche_De_Beaute_Moisturising_Plumping_Cream.png?v=1739731536&width=400",
-"type": "Face Cream",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"budget40-60",
-"check-sets",
-"Cream",
-"discount-20-to-30",
-"for-her"
-],
-"in": false
-},
-{
-"t": "Moisturizing Mattifying Fluid Cream",
-"u": "https://looliacloset.com/products/creme-fraiche-mattifying-fl-cs-50-ml",
-"p": 58.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T114602.247.jpg?v=1739188695&width=400",
-"type": "Face Cream",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"budget40-60",
-"check-sets",
-"Cream",
-"discount-20-to-30",
-"face&body"
-],
-"in": true
-},
-{
-"t": "Crème Prodigieuse Boost  Night Recovery Oil Balm",
-"u": "https://looliacloset.com/products/creme-prodigieuse®-boost-night-recovery-oil-balm-50ml",
-"p": 64.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Cr_me_Prodigieuse_Boost_Night_Recovery_Oil_Balm.png?v=1739731835&width=400",
-"type": "Night Cream",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"budget60+",
-"check-sets",
-"Cream",
-"discount-20-to-30",
-"eid-offers-1"
-],
-"in": false
-},
-{
-"t": "Crème Prodigieuse Boost  Multi-Correction Silky Cream",
-"u": "https://looliacloset.com/products/creme-prodigieuse®-boost-multi-correction-silky-cream-40ml",
-"p": 64.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T115147.021.jpg?v=1738749112&width=400",
-"type": "Face Cream",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"budget60+",
-"check-sets",
-"Cream",
-"discount-20-to-30",
-"eid-offers-1"
-],
-"in": true
-},
-{
-"t": "Crème Prodigieuse Boost - Energizing Priming Concentrate",
-"u": "https://looliacloset.com/products/creme-prodigieuse®-boost-energising-priming-concentrate-100ml",
-"p": 67.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T115416.183.jpg?v=1738749260&width=400",
-"type": "Face Serum",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"Cream",
-"discount-20-to-30",
-"Kiehl Sampling Campaign",
-"New In Loolia Closet2025"
-],
-"in": false
-},
-{
-"t": "Creamy Make-up Remover Milk",
-"u": "https://looliacloset.com/products/very-rose-creamy-make-up-remover-milk-200ml",
-"p": 34.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T115628.143.jpg?v=1738749393&width=400",
-"type": "Make-Up Remover",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"Kiehl Sampling Campaign",
-"MAKE-UP REMOVER",
-"New In Loolia Closet2025"
-],
-"in": false
-},
-{
-"t": "Very Rose Refreshing Toning Mist",
-"u": "https://looliacloset.com/products/very-rose-refreshing-toning-mist-200ml",
-"p": 34.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Nuxe_-_Very_Rose_Refreshing_Toning_Mist.jpg?v=1758545335&width=400",
-"type": "Toner",
-"tags": [
-"Beach Day Essentials",
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"Kiehl Sampling Campaign",
-"Mist"
-],
-"in": false
-},
-{
-"t": "The Global Anti-Aging Rich Cream",
-"u": "https://looliacloset.com/products/nuxuriance-ultra-rich-cream-50ml",
-"p": 58.71,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Nuxe_-_The_Global_Anti-Aging_Rich_Cream.jpg?v=1758535314&width=400",
-"type": "Face Cream",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"cream",
-"discount-20-to-30",
-"Kiehl Sampling Campaign",
-"New In Loolia Closet2025"
-],
-"in": false
-},
-{
-"t": "Nuxuriance Ultra Night Cream",
-"u": "https://looliacloset.com/products/nuxuriance-ultra-night-cream-50ml",
-"p": 107.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Nuxe_Nuxuriance_Ultra_Night_Cream.png?v=1739732134&width=400",
-"type": "Night Cream",
-"tags": [
-"A8_upto70",
-"BF_2025",
-"BP_France",
-"budget50_100",
-"budget60+",
-"check-sets",
-"discount-20-to-30",
-"face&body"
-],
-"in": false
-},
-{
-"t": "Nuxuriance Ultra Fluid Cream",
-"u": "https://looliacloset.com/products/nuxuriance-ultra-fluid-cream-50ml",
-"p": 90.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T120932.179.jpg?v=1738750196&width=400",
-"type": "Face Cream",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget50_100",
-"budget60+",
-"check-sets",
-"cream",
-"discount-20-to-30",
-"eid-offers-1"
-],
-"in": false
-},
-{
-"t": "Sun Milky Spray for Face & Body Medium Protection SPF20",
-"u": "https://looliacloset.com/products/sun-milky-spray-medium-protection-spf20-150ml",
-"p": 36.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Nuxe_-_Sun_Milky_Spray_for_Face_Body_Medium_Protection_SPF20.jpg?v=1758288308&width=400",
-"type": "Body Sunscreen",
-"tags": [
-"Beach Day Essentials",
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"Kiehl Sampling Campaign",
-"New In Loolia Closet2025"
-],
-"in": false
-},
-{
-"t": "Sun Moisturising Protective Milky Oil For Hair",
-"u": "https://looliacloset.com/products/sun-moisturising-protective-milky-oil-for-hair-100ml",
-"p": 32.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T121938.174.jpg?v=1738750784&width=400",
-"type": "Hair Oil",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"hair oil",
-"Kiehl Sampling Campaign",
-"New In Loolia Closet2025"
-],
-"in": false
-},
-{
-"t": "Sun Refreshing After-Sun Milk",
-"u": "https://looliacloset.com/products/sun-refreshing-after-sun-milk-200ml",
-"p": 44.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Nuxe_-_Sun_Refreshing_After-Sun_Milk.jpg?v=1758292169&width=400",
-"type": "After Sun",
-"tags": [
-"AFTER SUN",
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"eid-offers-1",
-"Kiehl Sampling Campaign"
-],
-"in": false
-},
-{
-"t": "After-Sun Hair & Body Shampoo",
-"u": "https://looliacloset.com/products/sun-after-sun-hair-body-shampoo-200ml",
-"p": 30.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T122529.166.jpg?v=1738751134&width=400",
-"type": "Shampoo",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"Kiehl Sampling Campaign",
-"New In Loolia Closet2025",
-"new nuxe"
-],
-"in": false
-},
-{
-"t": "Men Anti Irritations Shaving Gel",
-"u": "https://looliacloset.com/products/men-shaving-gel-150ml",
-"p": 21.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T122856.817.jpg?v=1738751345&width=400",
-"type": "Shaving Gel",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget10_20",
-"check-sets",
-"discount-20-to-30",
-"Kiehl Sampling Campaign",
-"LCANIV_SMALL",
-"New In Loolia Closet2025"
-],
-"in": false
-},
-{
-"t": "Men Multi-use Shower Gel",
-"u": "https://looliacloset.com/products/men-shower-gel-200ml",
-"p": 20.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T123201.504.jpg?v=1738751529&width=400",
-"type": "Shower Gel",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget10_20",
-"budget20",
-"budget20-40",
-"check-sets",
-"discount-20-to-30",
-"eid-offers-1"
-],
-"in": false
-},
-{
-"t": "Revitalising Granular Scrub",
-"u": "https://looliacloset.com/products/rdt-revitalizing-granular-scrub-150ml",
-"p": 42.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T125735.232.jpg?v=1738753060&width=400",
-"type": "Exfoliator",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"budget40-60",
-"check-sets",
-"discount-20-to-30",
-"eid-offers-1",
-"Eid_offer26"
-],
-"in": false
-},
-{
-"t": "Revitalising Shower Gel",
-"u": "https://looliacloset.com/products/rdt-revitalizing-shower-gel-200ml",
-"p": 20.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T125916.500.jpg?v=1738753213&width=400",
-"type": "Shower Gel",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget10_20",
-"budget20",
-"check-sets",
-"discount-20-to-30",
-"for-her",
-"for-him"
-],
-"in": false
-},
-{
-"t": "Merveillance Firming Velvet Cream",
-"u": "https://looliacloset.com/products/merveillance-lift-firming-velvet-cream-50ml",
-"p": 80.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Nuxe_1.png?v=1739732636&width=400",
-"type": "Face Cream",
-"tags": [
-"A8_upto60",
-"BF_2025",
-"BP_France",
-"budget50_100",
-"budget60+",
-"check-sets",
-"cream",
-"discount-20-to-30"
-],
-"in": false
-},
-{
-"t": "Merveillance Lift Powdery Cream",
-"u": "https://looliacloset.com/products/merveillance-lift-firming-powdery-cream-50ml",
-"p": 80.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Nuxe_3.png?v=1739732756&width=400",
-"type": "Face Cream",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget50_100",
-"budget60+",
-"check-sets",
-"cream",
-"discount-20-to-30",
-"eid-offers-1"
-],
-"in": false
-},
-{
-"t": "Merveillance Lift Firming Activating Oil-Serum",
-"u": "https://looliacloset.com/products/merveillance-lift-firming-activating-oil-serum-30ml",
-"p": 83.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T130614.134.jpg?v=1738753586&width=400",
-"type": "Face Serum",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget50_100",
-"budget60+",
-"check-sets",
-"discount-20-to-30",
-"eid-offers-1",
-"for-her"
-],
-"in": false
-},
-{
-"t": "Merveillance Lift Concentrated Night Cream",
-"u": "https://looliacloset.com/products/merveillance-lift-concentrated-night-cream-50ml",
-"p": 80.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Nuxe_4.png?v=1739732862&width=400",
-"type": "Night Cream",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget50_100",
-"budget60+",
-"check-sets",
-"discount-20-to-30",
-"eid-offers-1",
-"Eid_offer26"
-],
-"in": false
-},
-{
-"t": "Insta-Masque Detoxifying Mask",
-"u": "https://looliacloset.com/products/insta-masque-purifying-mask-50ml",
-"p": 41.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T131327.489.jpg?v=1738754016&width=400",
-"type": "Face Mask",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"eid-offers-1",
-"Eid_offer26",
-"glow-shine"
-],
-"in": false
-},
-{
-"t": "Insta-Masque Exfoliating Mask",
-"u": "https://looliacloset.com/products/insta-masque-exfoliating-mask-50ml",
-"p": 41.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Nuxe_5.png?v=1739732985&width=400",
-"type": "Face Mask",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"eid-offers-1",
-"Kiehl Sampling Campaign",
-"LCANIV_SMALL"
-],
-"in": false
-},
-{
-"t": "Insta-Masque Purifying Mask",
-"u": "https://looliacloset.com/products/insta-masque-detoxifying-mask-50ml",
-"p": 41.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T131434.166.jpg?v=1738754086&width=400",
-"type": "Face Mask",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"eid-offers-1",
-"Eid_offer26",
-"glow-shine"
-],
-"in": false
-},
-{
-"t": "Crème Prodigieuse Boost Multi-Correction Silky Cream",
-"u": "https://looliacloset.com/products/creme-prodigieuse-boost-multi-correction-silky-cream-40ml",
-"p": 64.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Nuxe_6.png?v=1739733092&width=400",
-"type": "Face Cream",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"budget60+",
-"check-sets",
-"cream",
-"discount-20-to-30",
-"eid-offers-1"
-],
-"in": true
-},
-{
-"t": "Crème Prodigieuse Boost Night Recovery Oil Balm",
-"u": "https://looliacloset.com/products/creme-prodigieuse-boost-night-recovery-oil-balm-50ml",
-"p": 38.43,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T131953.169.jpg?v=1738754406&width=400",
-"type": "Balm",
-"tags": [
-"balm",
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"New In Loolia Closet2025",
-"new nuxe"
-],
-"in": false
-},
-{
-"t": "Crème Fraiche De Beauté 48h Moisture Sos Rescue Mask",
-"u": "https://looliacloset.com/products/creme-fraiche-de-beaute-48h-moisture-sos-rescue-mask-50ml",
-"p": 27.11,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T132221.245.jpg?v=1738754560&width=400",
-"type": "Face Mask",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget10_20",
-"check-sets",
-"discount-20-to-30",
-"Kiehl Sampling Campaign",
-"mask",
-"New In Loolia Closet2025"
-],
-"in": false
-},
-{
-"t": "Crème Fraiche De Beauté 48h Moisturising Rich Cream",
-"u": "https://looliacloset.com/products/creme-fraiche-de-beaute-48h-moisturising-rich-cream-50ml",
-"p": 30.77,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T132429.302.jpg?v=1738754677&width=400",
-"type": "Moisturiser",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"Kiehl Sampling Campaign",
-"Moisturizer",
-"New In Loolia Closet2025"
-],
-"in": false
-},
-{
-"t": "Aquabella Micro-Exfoliating Purifying Gel",
-"u": "https://looliacloset.com/products/aquabella-micro-exfoliating-purifying-gel-150ml",
-"p": 21.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T132754.444.jpg?v=1738754880&width=400",
-"type": "Exfoliator",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget10_20",
-"check-sets",
-"discount-20-to-30",
-"gel",
-"Kiehl Sampling Campaign",
-"New In Loolia Closet2025"
-],
-"in": false
-},
-{
-"t": "Aquabella Beauty-Revealing Moisturising Emulsion",
-"u": "https://looliacloset.com/products/aquabella-beauty-revealing-moisturising-emulsion",
-"p": 50.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T133018.310.jpg?v=1738755072&width=400",
-"type": "Moisturiser",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"budget40-60",
-"check-sets",
-"discount-20-to-30",
-"for-her",
-"HAPPY_HAUL"
-],
-"in": true
-},
-{
-"t": "Aquabella Beauty-Revealing Essence-Lotion",
-"u": "https://looliacloset.com/products/aquabella-beauty-revealing-essence-lotion-200ml",
-"p": 26.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T133344.217.jpg?v=1738755230&width=400",
-"type": "Lotion",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget10_20",
-"check-sets",
-"discount-20-to-30",
-"Kiehl Sampling Campaign",
-"Lotion",
-"New In Loolia Closet2025"
-],
-"in": false
-},
-{
-"t": "Organic Radiance Detox Mask",
-"u": "https://looliacloset.com/products/organic-radiance-detox-mask-50ml",
-"p": 40.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Nuxe_7.png?v=1739733170&width=400",
-"type": "Face Mask",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"glow-shine",
-"Kiehl Sampling Campaign",
-"LCANIV_SMALL"
-],
-"in": false
-},
-{
-"t": "Body Relaxing Fragrant Water",
-"u": "https://looliacloset.com/products/body-relaxing-fragrant-water-100ml",
-"p": 50.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T133817.201.jpg?v=1738755502&width=400",
-"type": "Fragrance Water",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"Fragrance Water",
-"Fragrances",
-"Kiehl Sampling Campaign"
-],
-"in": false
-},
-{
-"t": "Rêve De Miel Delectable Fragrant Water",
-"u": "https://looliacloset.com/products/reve-de-miel-delectable-fragrant-water-100ml",
-"p": 50.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T134013.133.jpg?v=1738755618&width=400",
-"type": "Fragrance Water",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"Fragrance Water",
-"Kiehl Sampling Campaign",
-"New In Loolia Closet2025"
-],
-"in": false
-},
-{
-"t": "Super Serum [10] The Universal Age-Defying Eye Concentrate",
-"u": "https://looliacloset.com/products/super-serum-10-the-universal-age-defying-eye-concentrate-15ml",
-"p": 76.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Nuxe_-_Super_Serum_10_The_Universal_Age-Defying_Eye_Concentrate.jpg?v=1758294135&width=400",
-"type": "Eye Serum",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget50_100",
-"check-sets",
-"discount-20-to-30",
-"glow-night",
-"Kiehl Sampling Campaign",
-"LCANIV_SMALL"
-],
-"in": false
-},
-{
-"t": "Prodigieuse Boost Glow-Boosting Serum",
-"u": "https://looliacloset.com/products/prodigieuse-boost-glow-boosting-serum-30ml",
-"p": 69.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T134825.222.jpg?v=1738756110&width=400",
-"type": "Face Serum",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"glow-night",
-"Kiehl Sampling Campaign",
-"LCANIV_SMALL"
-],
-"in": false
-},
-{
-"t": "Crème Fraiche De Beauté Moisturizing Pumping Cream",
-"u": "https://looliacloset.com/products/creme-fraiche-de-beaute-moisturizing-pumping-cream-30ml",
-"p": 34.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T135024.241.jpg?v=1738756277&width=400",
-"type": "Moisturiser",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"Kiehl Sampling Campaign",
-"LCANIV_SMALL",
-"Moisturiser"
-],
-"in": false
-},
-{
-"t": "Crème Fraiche De Beauté Glow Rich Moisturizing Cream",
-"u": "https://looliacloset.com/products/creme-fraiche-de-beaute-glow-rich-moisturizing-cream-50ml",
-"p": 34.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Nuxe_8.png?v=1739733338&width=400",
-"type": "Moisturiser",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"Kiehl Sampling Campaign",
-"Moisturiser",
-"New In Loolia Closet2025"
-],
-"in": false
-},
-{
-"t": "Crème Fraiche De Beauté Reviving Moisturizing Eye Cream",
-"u": "https://looliacloset.com/products/creme-fraiche-de-beaute-reviving-moisturizing-eye-cream-15ml",
-"p": 35.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-02-05T135922.547.jpg?v=1738756777&width=400",
-"type": "Eye Cream",
-"tags": [
-"BF_2025",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"eye cream",
-"Kiehl Sampling Campaign",
-"LCANIV_SMALL"
-],
-"in": false
-},
-{
-"t": "Essie Color - No To Do 897",
-"u": "https://looliacloset.com/products/essie-color-no-to-do-897",
-"p": 7.68,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Essie_Color_-_No_To_Do_897_1.jpg?v=1741621542&width=400",
-"type": "Nail Color",
-"tags": [
-"BP_US",
-"budget20",
-"budget<10",
-"CPD_ALL",
-"CPD_FS26",
-"Discount_26",
-"Essie",
-"Essie | Color"
-],
-"in": false
-},
-{
-"t": "Essie Color - Bachelorette Bash 30",
-"u": "https://looliacloset.com/products/essie-color-bacherlorette-bash-30",
-"p": 7.68,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Essie_Color_-_Bacherlorette_Bash_702_2.jpg?v=1741353423&width=400",
-"type": "Nail Color",
-"tags": [
-"BP_US",
-"budget20",
-"budget<10",
-"CPD_ALL",
-"CPD_FS26",
-"Discount_26",
-"Eid_offer26",
-"Essie"
-],
-"in": true
-},
-{
-"t": "Essie Color - Demure 40",
-"u": "https://looliacloset.com/products/essie-color-demure-40",
-"p": 7.68,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Essie_Color_-_Demure_40_2.jpg?v=1741353472&width=400",
-"type": "Nail Color",
-"tags": [
-"BP_US",
-"budget20",
-"budget<10",
-"CPD_ALL",
-"CPD_FS26",
-"Discount_26",
-"Essie",
-"Essie | Color"
-],
-"in": true
-},
-{
-"t": "Drainage Treatment for Legs & Arms",
-"u": "https://looliacloset.com/products/drainage-treatment-for-legs-arms",
-"p": 60.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/15_1c381335-3130-4065-a8ec-00f318788ff5.jpg?v=1738749706&width=400",
-"type": "Spa Treatment",
-"tags": [
-"Body Massage",
-"budget40-60",
-"for-her",
-"Shiseido Spa",
-"shop40-60",
-"shop50_100",
-"Spa Treatment",
-"Women_Body"
-],
-"in": true
-},
-{
-"t": "Kuroho Body Exfoliating",
-"u": "https://looliacloset.com/products/kuroho-body-exfoliating",
-"p": 60.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/14_f9563b0b-e080-488c-8583-6a893729c320.jpg?v=1738749605&width=400",
-"type": "Spa Treatment",
-"tags": [
-"Body Massage",
-"budget40-60",
-"for-her",
-"MET_MSG",
-"Shiseido Spa",
-"shop40-60",
-"shop50_100",
-"Skin Glow Edit"
-],
-"in": true
-},
-{
-"t": "Kuroho Body Relaxing / Draining",
-"u": "https://looliacloset.com/products/kuroho-body-relaxing-draining",
-"p": 100.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/13_9fff9934-7ef4-47ce-8586-27be6cabaa00.jpg?v=1738749432&width=400",
-"type": "Spa Treatment",
-"tags": [
-"Body Massage",
-"budget60+",
-"for-her",
-"MET_MSG",
-"Shiseido Spa",
-"shop60+",
-"shop>100",
-"Skin Glow Edit"
-],
-"in": true
-},
-{
-"t": "Kuroho Body Bliss",
-"u": "https://looliacloset.com/products/kuroho-body-bliss",
-"p": 150.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/12_f6b8e70b-e9a5-46fc-90e3-013a2b7a116c.jpg?v=1738749069&width=400",
-"type": "Spa Treatment",
-"tags": [
-"Body Massage",
-"budget60+",
-"for-her",
-"MET_MSG",
-"Shiseido Spa",
-"shop60+",
-"shop>100",
-"Skin Glow Edit"
-],
-"in": true
-},
-{
-"t": "Onjaku Hot Stones - Back",
-"u": "https://looliacloset.com/products/onjaku-hot-stones-back-1",
-"p": 45.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/37.jpg?v=1738931313&width=400",
-"type": "Spa Treatment",
-"tags": [
-"budget40-60",
-"for-her",
-"Onjaru",
-"Shiseido Spa",
-"shop40-60",
-"shop50_100",
-"Spa Treatment"
-],
-"in": true
-},
-{
-"t": "Onjaku Hot Stones - Facial",
-"u": "https://looliacloset.com/products/onjaku-hot-stones-facial",
-"p": 135.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/36_77a3d26a-dc3e-4114-97ee-18ddb800d0a9.jpg?v=1738931485&width=400",
-"type": "Spa Treatment",
-"tags": [
-"budget60+",
-"for-her",
-"Onjaru",
-"Shiseido Spa",
-"shop60+",
-"shop>100",
-"Spa Treatment"
-],
-"in": true
-},
-{
-"t": "Onjaku Hot Stones - Face & Body",
-"u": "https://looliacloset.com/products/onjaku-hot-stones-face-body",
-"p": 180.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/35_455a95c6-aa32-4fe4-8b64-3f5cd4f731a9.jpg?v=1738931579&width=400",
-"type": "Spa Treatment",
-"tags": [
-"budget60+",
-"for-her",
-"Onjaru",
-"rmv-tag",
-"Shiseido Spa",
-"shop60+",
-"shop>100",
-"Spa Treatment"
-],
-"in": true
-},
-{
-"t": "VPN Uplifting and firming facial treatment",
-"u": "https://looliacloset.com/products/vpn-uplifting-and-firming-facial-treatment",
-"p": 130.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/10_67da6557-5450-4f8a-8415-f189b2d246f9.jpg?v=1738747800&width=400",
-"type": "Spa Treatment",
-"tags": [
-"budget60+",
-"for-her",
-"Shiseido Spa",
-"shop60+",
-"shop>100",
-"Spa Treatment"
-],
-"in": true
-},
-{
-"t": "Waso glow-on shot facial treatment",
-"u": "https://looliacloset.com/products/waso-glow-on-shot-facial-treatment",
-"p": 70.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/9_21354aa9-5be8-4b4a-b1cb-ce5fce45becd.jpg?v=1738747649&width=400",
-"type": "Spa Treatment",
-"tags": [
-"budget60+",
-"Facial Massage",
-"for-her",
-"Shiseido Spa",
-"shop60+",
-"shop>100",
-"Spa Treatment",
-"Women_Facial"
-],
-"in": true
-},
-{
-"t": "Express Facial",
-"u": "https://looliacloset.com/products/express-facial",
-"p": 60.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/8_7d65323f-818f-48fb-bd81-75cd1dc78c59.jpg?v=1738746751&width=400",
-"type": "Spa Treatment",
-"tags": [
-"budget40-60",
-"Facial Massage",
-"for-her",
-"Shiseido Spa",
-"shop40-60",
-"shop50_100",
-"Spa Treatment",
-"Women_Facial"
-],
-"in": true
-},
-{
-"t": "Wrinkle Resist Facial",
-"u": "https://looliacloset.com/products/wrinkle-resist-facial",
-"p": 150.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/7_738b2de9-10a4-462c-b0d8-e9b82e5211dc.jpg?v=1738746562&width=400",
-"type": "Spa Treatment",
-"tags": [
-"budget60+",
-"Facial Massage",
-"for-her",
-"MET_MSG",
-"Shiseido Spa",
-"shop60+",
-"shop>100",
-"Skin Glow Edit"
-],
-"in": true
-},
-{
-"t": "Anticellulite Body Treatment",
-"u": "https://looliacloset.com/products/anticellulite-body-treatment",
-"p": 90.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/17_2c3ab29e-1887-470c-8c49-1eb0ac1be3b5.jpg?v=1738746518&width=400",
-"type": "Spa Treatment",
-"tags": [
-"budget60+",
-"for-her",
-"Shiseido Spa",
-"shop60+",
-"shop>100",
-"Spa Treatment",
-"WOMEN BODY"
-],
-"in": true
-},
-{
-"t": "Japanese Jet Lag Therapy",
-"u": "https://looliacloset.com/products/japanese-jet-lag-therapy",
-"p": 100.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/18_1.jpg?v=1738934395&width=400",
-"type": "Spa Treatment",
-"tags": [
-"budget60+",
-"for-her",
-"rmv-tag",
-"Shiseido Spa",
-"shop60+",
-"shop>100",
-"Spa Treatment",
-"WOMEN BODY"
-],
-"in": true
-},
-{
-"t": "Facial Massage",
-"u": "https://looliacloset.com/products/facial-massage",
-"p": 60.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/6_bcf6ea88-5808-433a-b659-b77571dda852.jpg?v=1738746184&width=400",
-"type": "Spa Treatment",
-"tags": [
-"budget40-60",
-"Facial Massage",
-"for-her",
-"MET_MSG",
-"Shiseido Spa",
-"shop40-60",
-"shop50_100",
-"Skin Glow Edit"
-],
-"in": true
-},
-{
-"t": "Deep Back Massage",
-"u": "https://looliacloset.com/products/deep-back-massage-1",
-"p": 40.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/20_1.jpg?v=1738934214&width=400",
-"type": "Spa Treatment",
-"tags": [
-"Shiseido Spa",
-"Spa Treatment",
-"WOMEN BODY"
-],
-"in": true
-},
-{
-"t": "Advanced Firming Facial",
-"u": "https://looliacloset.com/products/advanced-firming-facial",
-"p": 100.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/5_a67ae672-92ef-4a79-a008-619c9c5a3924.jpg?v=1738745986&width=400",
-"type": "Spa Treatment",
-"tags": [
-"budget60+",
-"Facial Massage",
-"for-her",
-"Shiseido Spa",
-"shop60+",
-"shop>100",
-"Spa Treatment",
-"Women_Facial"
-],
-"in": true
-},
-{
-"t": "Ultimate Radiance Facial",
-"u": "https://looliacloset.com/products/ultimate-radiance-facial",
-"p": 80.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/4_8a13eb7b-71c8-45cf-bc13-86fe0b07ec83.jpg?v=1738745834&width=400",
-"type": "Spa Treatment",
-"tags": [
-"budget60+",
-"Facial Massage",
-"for-her",
-"MET_MSG",
-"Shiseido Spa",
-"shop60+",
-"shop>100",
-"Skin Glow Edit"
-],
-"in": true
-},
-{
-"t": "Back & Scalp Relaxing Treatment",
-"u": "https://looliacloset.com/products/back-scalp-relaxing-treatment-1",
-"p": 100.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/19_1.jpg?v=1738934337&width=400",
-"type": "Spa Treatment",
-"tags": [
-"Shiseido Spa",
-"Spa Treatment",
-"WOMEN BODY"
-],
-"in": true
 }
 ]
