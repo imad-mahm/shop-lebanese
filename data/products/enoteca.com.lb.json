@@ -506,7 +506,7 @@
 "tags": [
 "Back in Stock"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Le C des Carmes Haut-Brion 2nd Wine AOC Pessac-Léognan Bordeaux France 2022",
@@ -1328,7 +1328,7 @@
 "tags": [
 "New Arrival"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Crozes-Hermitage Domaine E. Guigal Rhône France 2022",
@@ -2164,7 +2164,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/Tequila_G4_Blanco.png?v=1762850629&width=400",
 "type": "DIVERS VINAIGRE",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Dominus Estate Christian Moueix Napa Valley California USA 2012",
@@ -2312,7 +2312,7 @@
 {
 "t": "Latourba Chardonnay Bekaa Valley Lebanon 2022",
 "u": "https://www.enoteca.com.lb/products/latourba-chardonnay-lebanon",
-"p": 16.01,
+"p": 18.99,
 "c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/Lebanese_Wine_Latourba_Chardonnay.webp?v=1761311236&width=400",
@@ -2323,18 +2323,18 @@
 {
 "t": "Latourba Litaj Bekaa Valley Lebanon 2016",
 "u": "https://www.enoteca.com.lb/products/latourba-litaj-lebanon",
-"p": 20.8,
+"p": 23.99,
 "c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/Lebanese_Wine_Latourba_Litaj.webp?v=1761311235&width=400",
 "type": "LEBANESE WINES",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Latourba Petit Verdot Bekaa Valley Lebanon 2018",
 "u": "https://www.enoteca.com.lb/products/latourba-petit-verdot-lebanon",
-"p": 16.32,
+"p": 18.99,
 "c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/Lebanese_Wine_Latourba_Petit_Verdot.webp?v=1761311236&width=400",
@@ -2345,7 +2345,7 @@
 {
 "t": "Kristina de Latourba Sparkling Brut Rosé Wine",
 "u": "https://www.enoteca.com.lb/products/latourba-kristina-sparkling-rose",
-"p": 22.6,
+"p": 26.48,
 "c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/Lebanese_Wine_Latourba_Kristina.webp?v=1761311235&width=400",
@@ -9295,7 +9295,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/FrenchWine_SeptChenesRed.webp?v=1755705413&width=400",
 "type": "",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Haras de Pirque Reserva de Propiedad Maipo Valley Chile 2019",
@@ -9946,7 +9946,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/FrenchWine_MichelReddeLaMoneyrie.webp?v=1755591939&width=400",
 "type": "",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Le Petit Baal Domaine de Baal Bekaa Valley Lebanon 2019",

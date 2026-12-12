@@ -27,7 +27,7 @@
 "p": 135.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/RoseElegance.jpg?v=1796737086&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/ChristmasElegance1.png?v=1796980376&width=400",
 "type": "Plants",
 "tags": [
 "Birthdays",
@@ -67,7 +67,7 @@
 "p": 88.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/ElegantBurgundy-TippedHandandExoticaBouquet.png?v=1796717347&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/The_festive_Glow.png?v=1796979844&width=400",
 "type": "Plants",
 "tags": [
 "Birthdays",
@@ -87,7 +87,7 @@
 "p": 108.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/ShorterGoldenTreeCentrepiece.png?v=1796717193&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Golden_Woodland.png?v=1796979879&width=400",
 "type": "Flowers",
 "tags": [
 "Birthdays",
@@ -261,7 +261,7 @@
 "For Her",
 "For Him"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Evergreen Forest Box",
@@ -341,7 +341,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Candlelight Dreams",
@@ -1053,7 +1053,7 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Poinsettia Magic",
@@ -1267,7 +1267,7 @@
 {
 "t": "Medium Peace Lily",
 "u": "https://exotica.com/products/medium-peace-lily",
-"p": 99.0,
+"p": 110.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Peace_Lily_-_M.png?v=1791202056&width=400",
@@ -1277,7 +1277,7 @@
 "Indoor Plants",
 "Plants"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Blush Memories",
@@ -1376,7 +1376,7 @@
 "Flower Boxes",
 "WHITE"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Classic Red",
@@ -1524,7 +1524,7 @@
 "Indoor Plants",
 "Plants"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Small Dracaena Fragrans",
@@ -1997,7 +1997,10 @@
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Sagittarius_Celebrations1.jpg?v=1796138446&width=400",
 "type": "Flowers",
-"tags": [],
+"tags": [
+"Handheld Bouquets",
+"mixedflowers-bouquet"
+],
 "in": false
 },
 {
@@ -2353,7 +2356,10 @@
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Berry_Blush1.jpg?v=1795784697&width=400",
 "type": "Flowers",
-"tags": [],
+"tags": [
+"Handheld Bouquets",
+"mixedflowers-bouquet"
+],
 "in": true
 },
 {
@@ -2604,7 +2610,7 @@
 "Mixed Flowers",
 "preorder"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Little Miracle",
@@ -2803,7 +2809,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Untitled_design.jpg?v=1779106820&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Pick Love Red",
@@ -2908,7 +2914,7 @@
 "p": 100.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/FestiveGlow.png?v=1795600683&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Poinsettia_charm.png?v=1797059482&width=400",
 "type": "Plants",
 "tags": [
 "Birthdays",
@@ -2945,7 +2951,7 @@
 {
 "t": "Oh Christmas Tree!",
 "u": "https://exotica.com/products/oh-christmas-tree",
-"p": 110.0,
+"p": 115.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/OhChristmasTree_eb3bf56d-b040-4e81-8d6f-f034c8e56567.png?v=1795593562&width=400",
@@ -2960,7 +2966,7 @@
 "Gift Bundles",
 "Gold"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Leafy Charm",
@@ -3018,7 +3024,7 @@
 "For Mom",
 "Fuschia",
 "Handheld Bouquets",
-"Pink"
+"mixedflowers-bouquet"
 ],
 "in": true
 },
@@ -3079,14 +3085,14 @@
 "p": 127.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/SpringSymphony.jpg?v=1791459517&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Spring_Symphony1.jpg?v=1796986505&width=400",
 "type": "Flowers",
 "tags": [
 "Flower Boxes",
 "Flowers",
 "Mixed Flowers"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Warm Honey",
@@ -3094,7 +3100,7 @@
 "p": 83.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/10_c092bd0f-75c5-4345-8322-deb4c17f536a.jpg?v=1772441872&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Warm_Honey1.jpg?v=1796994415&width=400",
 "type": "Flowers",
 "tags": [
 "Birthdays",
@@ -3139,12 +3145,12 @@
 "tags": [
 "Birthdays",
 "Congratulations",
+"contains-roses",
 "Flowers",
 "For Friends",
 "For Her",
 "For Mom",
-"For Teta",
-"Fuschia"
+"For Teta"
 ],
 "in": true
 },
@@ -3229,7 +3235,7 @@
 "Red",
 "tulips"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lilac Lullaby",
@@ -3595,7 +3601,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": true
+"in": false
 },
 {
 "t": "The Spiky Plant",
@@ -3779,7 +3785,7 @@
 "For Him",
 "For Kids"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Vibrant Rose Box",
@@ -5012,9 +5018,10 @@
 "For Dad",
 "For Her",
 "For Mom",
-"Mixed Colors"
+"Mixed Colors",
+"mixedflowers-bouquet"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Rush of Feelings",
@@ -5102,7 +5109,7 @@
 "p": 89.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Happy_Moments_White_Box.jpg?v=1791457018&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Happy_Moments_White1.jpg?v=1796986293&width=400",
 "type": "Flowers",
 "tags": [
 "Birthdays",
@@ -5166,7 +5173,7 @@
 "Thank You",
 "tulips"
 ],
-"in": true
+"in": false
 },
 {
 "t": "12 Mixed Peonies",
@@ -5299,7 +5306,7 @@
 "For Teta",
 "Get Well Soon"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Picture in Frame (10x15cm)",
@@ -5433,7 +5440,10 @@
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Blush_Crush.png?v=1796739824&width=400",
 "type": "Flowers",
-"tags": [],
+"tags": [
+"Handheld Bouquets",
+"poly-rose-bouquet"
+],
 "in": true
 },
 {
@@ -5606,7 +5616,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Shades Of Passion",
@@ -5817,7 +5827,7 @@
 "Graduation",
 "Handheld Bouquets"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Rainbow Feels",
@@ -5920,7 +5930,7 @@
 "For Him",
 "For Kids"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Champagne Drappier Brut Magnum",
@@ -6165,7 +6175,7 @@
 "Indoor Plants",
 "Plants"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gentle Ficus",
@@ -6564,7 +6574,7 @@
 "Love & Romance",
 "Red"
 ],
-"in": false
+"in": true
 },
 {
 "t": "12 Red Roses",
