@@ -1,5 +1,115 @@
 [
 {
+"t": "G-jeans",
+"u": "https://www.hashtag-lb.com/products/g-jeans-2",
+"p": 45.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/b74ce767-b6d0-47a7-84d8-ff6759a21702.jpg?v=1796991463&width=400",
+"type": "jeans",
+"tags": [],
+"in": true
+},
+{
+"t": "G-fur jacket 895",
+"u": "https://www.hashtag-lb.com/products/g-fur-jacket-895",
+"p": 45.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/17bdf6d7-a473-4829-85b6-15ced2cda7f1.jpg?v=1796990680&width=400",
+"type": "jacket",
+"tags": [],
+"in": true
+},
+{
+"t": "G-fur jacket 815",
+"u": "https://www.hashtag-lb.com/products/g-fur-jacket-815",
+"p": 45.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/9472405f-fb06-46e2-ba1c-0ee84c5f8281.jpg?v=1796989937&width=400",
+"type": "jacket",
+"tags": [],
+"in": true
+},
+{
+"t": "G-wool top",
+"u": "https://www.hashtag-lb.com/products/g-wool-top",
+"p": 29.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/dc847956-c3d8-4401-a7f4-8c3017ef1be1.jpg?v=1796909193&width=400",
+"type": "top",
+"tags": [],
+"in": true
+},
+{
+"t": "G-blazer",
+"u": "https://www.hashtag-lb.com/products/g-blazer-1",
+"p": 55.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/ca7783b3-e149-42bb-93ee-696ab1045a36.jpg?v=1796903768&width=400",
+"type": "BLAZERS",
+"tags": [],
+"in": true
+},
+{
+"t": "G-hoodie 22828",
+"u": "https://www.hashtag-lb.com/products/g-hoodie-22828",
+"p": 29.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/31fd030b-2f49-4bb8-b717-ead0790e8880.jpg?v=1796897472&width=400",
+"type": "TOP",
+"tags": [],
+"in": false
+},
+{
+"t": "G-hoodie jacket 22865",
+"u": "https://www.hashtag-lb.com/products/g-hoodie-jacket-22865",
+"p": 29.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/6c6b5580-5468-4325-996b-ffa815227075.jpg?v=1796897172&width=400",
+"type": "jacket",
+"tags": [],
+"in": false
+},
+{
+"t": "G-hoodie jacket 23320",
+"u": "https://www.hashtag-lb.com/products/g-hoodie-jacket-23320",
+"p": 29.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/f49e2fee-0b7b-45b6-84b7-516fe3d0c318.jpg?v=1795430753&width=400",
+"type": "jacket",
+"tags": [],
+"in": true
+},
+{
+"t": "G-hoodie 22859",
+"u": "https://www.hashtag-lb.com/products/g-hoodie-22859-copy",
+"p": 29.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/a0a628cf-818c-4d7c-ab88-f615743c125f.jpg?v=1795338674&width=400",
+"type": "jacket",
+"tags": [],
+"in": false
+},
+{
+"t": "G- hoodie 22867",
+"u": "https://www.hashtag-lb.com/products/g-hoodie-22868",
+"p": 29.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/c8f45dcb-204b-47c5-9703-a82af8f37f00.jpg?v=1795338894&width=400",
+"type": "jacket",
+"tags": [],
+"in": false
+},
+{
 "t": "G-top  05",
 "u": "https://www.hashtag-lb.com/products/g-top-05",
 "p": 17.0,
@@ -327,7 +437,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/1001501741.jpg?v=1796212430&width=400",
 "type": "TOP",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "G-pants",
@@ -374,17 +484,6 @@
 "in": true
 },
 {
-"t": "G- hoodie jacket",
-"u": "https://www.hashtag-lb.com/products/g-hoodie-jacket",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/fd26d062-2840-471a-95a5-2a582c23c6da.jpg?v=1795959354&width=400",
-"type": "jacket",
-"tags": [],
-"in": false
-},
-{
 "t": "G-set",
 "u": "https://www.hashtag-lb.com/products/g-set",
 "p": 79.0,
@@ -426,7 +525,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/1001496255.jpg?v=1795596063&width=400",
 "type": "jacket",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "G-wide leg jeans 5612",
@@ -594,17 +693,6 @@
 "in": true
 },
 {
-"t": "G-hoodie jacket 23320",
-"u": "https://www.hashtag-lb.com/products/g-jacket-23320",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/f49e2fee-0b7b-45b6-84b7-516fe3d0c318.jpg?v=1795430753&width=400",
-"type": "jacket",
-"tags": [],
-"in": false
-},
-{
 "t": "G-top 261123",
 "u": "https://www.hashtag-lb.com/products/g-top-261123",
 "p": 45.0,
@@ -638,50 +726,6 @@
 "in": true
 },
 {
-"t": "G- hoodie 22867",
-"u": "https://www.hashtag-lb.com/products/g-hoodie-22867",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/c8f45dcb-204b-47c5-9703-a82af8f37f00.jpg?v=1795338894&width=400",
-"type": "jacket",
-"tags": [],
-"in": false
-},
-{
-"t": "G-hoodie 22859",
-"u": "https://www.hashtag-lb.com/products/g-hoodie-22859",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/a0a628cf-818c-4d7c-ab88-f615743c125f.jpg?v=1795338674&width=400",
-"type": "jacket",
-"tags": [],
-"in": false
-},
-{
-"t": "G-hoodie 4219",
-"u": "https://www.hashtag-lb.com/products/g-hoodie-4",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/ca31e8ec-e709-454a-95a9-656b7fc21bc3_1.jpg?v=1795338554&width=400",
-"type": "jacket",
-"tags": [],
-"in": false
-},
-{
-"t": "G-hoodie 22887",
-"u": "https://www.hashtag-lb.com/products/g-hoodie-22887",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/0a8721f2-f0a5-41f8-9ff3-1e4ad320475e.jpg?v=1795338398&width=400",
-"type": "jacket",
-"tags": [],
-"in": false
-},
-{
 "t": "G-hoodie 23297",
 "u": "https://www.hashtag-lb.com/products/g-hoodie-23297",
 "p": 29.0,
@@ -689,28 +733,6 @@
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/f04e5735-6f62-4a7b-a018-d0b722f60a80.jpg?v=1795337906&width=400",
 "type": "jacket",
-"tags": [],
-"in": false
-},
-{
-"t": "G-hoodie 22873",
-"u": "https://www.hashtag-lb.com/products/g-hoodie-3",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/29eeda73-4a85-40a8-8084-36ce5ae3a7f1.jpg?v=1795337585&width=400",
-"type": "TOP",
-"tags": [],
-"in": false
-},
-{
-"t": "G-hoodie 22869",
-"u": "https://www.hashtag-lb.com/products/g-hoodie-22869",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/3efde3ff-61ec-40bb-a37d-e611c7196632.jpg?v=1795337461&width=400",
-"type": "TOP",
 "tags": [],
 "in": false
 },
@@ -899,7 +921,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/84e6b6cc-26e5-480e-9dd7-a2a8ca77902e.jpg?v=1794833004&width=400",
 "type": "jacket",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "G-jacket with scarf 28282",
@@ -1010,39 +1032,6 @@
 "type": "TOP",
 "tags": [],
 "in": true
-},
-{
-"t": "G-hoodie",
-"u": "https://www.hashtag-lb.com/products/g-hoodie-5",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/1001486571.png?v=1794657999&width=400",
-"type": "TOP",
-"tags": [],
-"in": false
-},
-{
-"t": "G-hoodie",
-"u": "https://www.hashtag-lb.com/products/g-hoodie-2",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/1001486573.png?v=1794657502&width=400",
-"type": "TOP",
-"tags": [],
-"in": false
-},
-{
-"t": "G-hoodie",
-"u": "https://www.hashtag-lb.com/products/g-hoodie-1",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/1001486572.png?v=1794656882&width=400",
-"type": "TOP",
-"tags": [],
-"in": false
 },
 {
 "t": "G- straight jeans",
@@ -1317,7 +1306,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/69d01fd7-4fd8-41ac-a6e2-a088de7272d1.jpg?v=1793974889&width=400",
 "type": "BLAZERS",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "G-legging k88",
@@ -1911,7 +1900,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/1001448087.jpg?v=1791288052&width=400",
 "type": "Set",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "G-leather legging 2416",
