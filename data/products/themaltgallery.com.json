@@ -1,5 +1,27 @@
 [
 {
+"t": "Amai x TMG Tequila Chocolate Box",
+"u": "https://themaltgallery.com/products/amai-x-tmg-tequila-chocolate-box",
+"p": 50.0,
+"c": 50.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/IMG_9776.png?v=1797335305&width=400",
+"type": "FOOD",
+"tags": [],
+"in": false
+},
+{
+"t": "Amai x TMG Whisky Chocolate Box",
+"u": "https://themaltgallery.com/products/amai-x-tmg-whisky-chocolate-box",
+"p": 50.0,
+"c": 50.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/IMG_9776_70ecf091-562e-464b-b548-cc820390e6cb.png?v=1797335357&width=400",
+"type": "FOOD",
+"tags": [],
+"in": false
+},
+{
 "t": "Bold x Benriach Chocolate Box",
 "u": "https://themaltgallery.com/products/bold-x-benriach-chocolate-box",
 "p": 22.0,
@@ -1528,7 +1550,7 @@
 "valentine",
 "Wine"
 ],
-"in": true
+"in": false
 },
 {
 "t": "NINO SIN AMOR TEPEZTATE",
@@ -1752,32 +1774,6 @@
 "New at the Malt Gallery",
 "Scotland",
 "WHISKY"
-],
-"in": true
-},
-{
-"t": "L EXCESSIVE ROSE 0%",
-"u": "https://themaltgallery.com/products/l-excessive-rose-0",
-"p": 36.41,
-"c": 36.41,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/excessiveRose.jpg?v=1759409687&width=400",
-"type": "NON ALCOHOLIC",
-"tags": [
-"zero"
-],
-"in": true
-},
-{
-"t": "L EXCESSIVE WHITE 0%",
-"u": "https://themaltgallery.com/products/l-excessive-white-0",
-"p": 36.41,
-"c": 36.41,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0551/7695/4062/files/excessiveWhite.jpg?v=1759409723&width=400",
-"type": "NON ALCOHOLIC",
-"tags": [
-"zero"
 ],
 "in": true
 },
@@ -3514,7 +3510,7 @@
 "Italy",
 "White"
 ],
-"in": true
+"in": false
 },
 {
 "t": "VERMENTINO MAREMMA TOSCANA 2024 WHITE 75 CL",
@@ -3606,7 +3602,7 @@
 "White",
 "Wine"
 ],
-"in": false
+"in": true
 },
 {
 "t": "JOHNNIE WALKER BLACK LABEL 1L",
