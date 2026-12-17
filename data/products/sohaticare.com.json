@@ -1,5 +1,55 @@
 [
 {
+"t": "A-derma Ultra-rich Cleansing Bar 100g",
+"u": "https://sohaticare.com/products/ultra-rich-cleansing-bar",
+"p": 10.2,
+"c": 12.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/products/ultra-rich-cleansing-bar-100gadermasohati-care-14524571.png?v=1581596537&width=400",
+"type": "Cleansing bar",
+"tags": [
+"10-increase-ne",
+"10.10OCT25",
+"5BDAY_15%",
+"AD_PFGAME",
+"ADERMANNIV6_25%",
+"ADHA23",
+"ADHA23_20%",
+"ADHA23MAIN"
+],
+"in": true
+},
+{
+"t": "Mustela Musti New Adventures Parakeet Gift Set",
+"u": "https://sohaticare.com/products/mustela-musti-set-musti-perfume-parakeet-doudou",
+"p": 16.09,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Mustela_New_Adventures_Gift_Set_PARAKEET.png?v=1797238486&width=400",
+"type": "Set",
+"tags": [
+"Coffret",
+"COMPENSATION_DEC26",
+"mustela_dec26"
+],
+"in": true
+},
+{
+"t": "Mustela Musti New Adventures Clay Gift Set",
+"u": "https://sohaticare.com/products/mustela-musti-set-musti-perfume-clay-doudou",
+"p": 16.09,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/MustelaNewAdventuresGiftSetCLAY.png?v=1797238438&width=400",
+"type": "Set",
+"tags": [
+"Coffret",
+"COMPENSATION_DEC26",
+"mustela_dec26"
+],
+"in": true
+},
+{
 "t": "Buy 2 Get 1 Free: Soo-Mi Glow & Hydration Routine",
 "u": "https://sohaticare.com/products/buy-2-get-1-free-soo-mi-glow-hydration-routine",
 "p": 52.0,
@@ -2527,8 +2577,8 @@
 {
 "t": "La Roche Posay Effaclar Supramolecular Oil & Pores Correct Mattifying Moisturizer For Oily & Combination Skin 40ml",
 "u": "https://sohaticare.com/products/la-roche-posay-effaclar-supramolecular-oil-pores-correct-mattifying-moisturizer-for-oily-combination-skin-40ml",
-"p": 15.98,
-"c": 19.97,
+"p": 19.97,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3337875950336_1.png?v=1794927219&width=400",
 "type": "Moisturizer",
@@ -2986,7 +3036,7 @@
 "Bundle",
 "Giftset"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Matriskin Eye Perimeter 360 Serum",
@@ -4303,8 +4353,8 @@
 {
 "t": "Vichy Liftactiv Collagen 16 Eye Serum to Boost and Bond All Collagen Families with Co Bonding Technology For Men and Women, 15ml",
 "u": "https://sohaticare.com/products/vichy-liftactiv-collagen-16-eye-serum-to-boost-and-bond-all-collagen-families-with-co-bonding-technology-for-men-and-women-15ml",
-"p": 30.38,
-"c": 37.98,
+"p": 37.98,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3337875943932_1.jpg?v=1793002902&width=400",
 "type": "Eye Serum",
@@ -4571,8 +4621,8 @@
 {
 "t": "La Roche-Posay Mela B3 Double Dose 40ml",
 "u": "https://sohaticare.com/products/la-roche-posay-mela-b3-double-dose-40ml",
-"p": 40.74,
-"c": 50.92,
+"p": 50.92,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3337875944618_1.jpg?v=1792397474&width=400",
 "type": "Serum",
@@ -4678,7 +4728,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/images_b345d387-3113-4274-8ef4-38f611910790.jpg?v=1792570809&width=400",
 "type": "Blood Pressure Monitor",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Braun ExactFit 3 Blood Pressure Monitor BUA6150",
@@ -6489,14 +6539,15 @@
 {
 "t": "Neutrogena Collagen Bank Day Cream SPF 50ml",
 "u": "https://sohaticare.com/products/neutrogena-collagen-bank-day-cream-spf-50ml",
-"p": 35.05,
-"c": null,
+"p": 29.79,
+"c": 35.05,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3574661840505.jpg?v=1782718725&width=400",
 "type": "Day Cream",
 "tags": [
 "giveaway-collection",
-"NO-DISCOUNT"
+"NO-DISCOUNT",
+"tamina_15_dec26"
 ],
 "in": true
 },
@@ -6514,8 +6565,8 @@
 {
 "t": "CeraVe Invisible Hydrating Fluid Sunscreen SPF50 50ml",
 "u": "https://sohaticare.com/products/cerave-invisible-hydrating-fluid-sunscreen-spf50-50ml",
-"p": 17.69,
-"c": 22.11,
+"p": 22.11,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3337875945660-01_d8438335-8602-4fa5-b935-8cb1453b927c.jpg?v=1785497029&width=400",
 "type": "Sunscreen",
@@ -6529,8 +6580,8 @@
 {
 "t": "CeraVe Invisible Dry Touch Fluid Sunscreen SPF 50+ 50 ml",
 "u": "https://sohaticare.com/products/cerave-invisible-dry-touch-fluid-sunscreen-spf-50-50-ml",
-"p": 17.69,
-"c": 22.11,
+"p": 22.11,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3337875945622-01_8ef7a198-b6e4-4549-ae0e-0d4ea20d70f8.jpg?v=1785497020&width=400",
 "type": "Sunscreen",
@@ -6544,8 +6595,8 @@
 {
 "t": "La Roche-Posay LIPIKAR Balm AP+Max Triple-Action Balm with Neurobioma for Ultra-Dry to Atopic Eczema-Prone Skin 75ML",
 "u": "https://sohaticare.com/products/la-roche-posay-lipikar-balm-ap-max-triple-action-balm-with-neurobioma-for-ultra-dry-to-atopic-eczema-prone-skin-75ml",
-"p": 14.14,
-"c": 17.68,
+"p": 17.68,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3337875930116_1_3e33fd3c-b1ec-4c40-949a-54acca3f0b96.jpg?v=1787559047&width=400",
 "type": "Balm",
@@ -6624,8 +6675,8 @@
 {
 "t": "SA Smoothing Cream 340g",
 "u": "https://sohaticare.com/products/sa-smoothing-cream-340g",
-"p": 21.74,
-"c": 27.17,
+"p": 27.17,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/337875782357-01_55a2588e-42dc-4e81-80fc-a1b8f13dd046.jpg?v=1785497773&width=400",
 "type": "Cream",
@@ -6639,8 +6690,8 @@
 {
 "t": "CeraVe Intensive Moisturising Lotion for Very Dry, Itchy Skin 236ml",
 "u": "https://sohaticare.com/products/cerave-intensive-moisturising-lotion-for-very-dry-itchy-skin-236ml",
-"p": 17.55,
-"c": 21.94,
+"p": 21.94,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3337875904285-01_31f67662-da21-482d-9de0-f1b9a73d1ea3.jpg?v=1785497012&width=400",
 "type": "Lotion",
@@ -6901,14 +6952,15 @@
 {
 "t": "Neutrogena Collagen Night Cream 50 ml",
 "u": "https://sohaticare.com/products/neutrogena-collagen-night-cream-50-ml",
-"p": 35.05,
-"c": null,
+"p": 29.79,
+"c": 35.05,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3574661840352_1.jpg?v=1782718401&width=400",
 "type": "Night Cream",
 "tags": [
 "giveaway-collection",
-"NO-DISCOUNT"
+"NO-DISCOUNT",
+"tamina_15_dec26"
 ],
 "in": true
 },
@@ -7320,7 +7372,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3661434008139.webp?v=1786021690&width=400",
 "type": "baby soother",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Ultra Doux Almond Milk and Agave Nectar Conditioner",
@@ -7345,8 +7397,8 @@
 {
 "t": "CeraVe Salicylic Acid Smoothing Cleanser For Normal, Dry And Rough Skin 236ml",
 "u": "https://sohaticare.com/products/cerave-sa-smoothing-cleanser-for-normal-dry-and-rough-skin-236ml",
-"p": 10.98,
-"c": 13.72,
+"p": 13.72,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3337875684118_1.jpg?v=1705501665&width=400",
 "type": "Face Care",
@@ -7681,8 +7733,8 @@
 {
 "t": "SkinCeuticals A.G.E Interrupter Ultra Skin Lifting & Tightening Serum 30ml",
 "u": "https://sohaticare.com/products/skinceuticals-a-g-e-interrupter-ultra-skin-lifting-tightening-serum-30ml",
-"p": 131.68,
-"c": 154.92,
+"p": 154.92,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3337875917919_1.png?v=1785237853&width=400",
 "type": "Serum",
@@ -7831,8 +7883,8 @@
 {
 "t": "Neutrogena, Hydro Boost,  Night Cream, alcohol-free, and non-comedogenic, 50ml",
 "u": "https://sohaticare.com/products/hydro-boost-night-cream-50-ml",
-"p": 10.87,
-"c": null,
+"p": 9.24,
+"c": 10.87,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_3574661401089_EMEA_HydroBoost_Night_Cream_50ml_000_TIF.jpg?v=1784027451&width=400",
 "type": "Night Cream",
@@ -7840,15 +7892,16 @@
 "DAYNIGHTCREAMS",
 "fattal_20%_may25",
 "n_jan26",
-"neutrogena_20_oct25"
+"neutrogena_20_oct25",
+"tamina_15_dec26"
 ],
 "in": false
 },
 {
 "t": "Neutrogena Hydro Boost Eye Refreshing Gel Cream, 15ml, Complete Eye Area Skin Care Hydration Regime with Hyaluronic Acid, Lightweight, Non-Comedogenic, and Suitable for Sensitive Skin.",
 "u": "https://sohaticare.com/products/hydro-boost-eye-gel-cream-15ml",
-"p": 5.88,
-"c": null,
+"p": 5.0,
+"c": 5.88,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3574661352541_NeutrogenaHydroBoostEyeRefreshingGel-Cream15ml_9ed81dcd-743e-4467-8b5e-9b7d296d3bc7.jpg?v=1784027596&width=400",
 "type": "Eye Cream",
@@ -7867,8 +7920,8 @@
 {
 "t": "Neutrogena Fresh & Clear Grapefruit Daily Exfoliator 150ml",
 "u": "https://sohaticare.com/products/neutrogena-grapefruit-foaming-scrub-150ml",
-"p": 7.12,
-"c": null,
+"p": 6.05,
+"c": 7.12,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_3574660644173_7188909_Fresh_Clear_Face_Scrub_VitC_150ml_000_TIF.jpg?v=1784027899&width=400",
 "type": "Face Scrub",
@@ -8002,15 +8055,16 @@
 {
 "t": "Neutrogena Ultra Sheer Invisible Fluid Sunscreen SPF 50+ Face 50ml, for Face Oil Control, With Niacinamide, Lightweight Non-Greasy Hydrating for Normal to Oily Skin, Hypoallergenic Sunscreen",
 "u": "https://sohaticare.com/products/neutrogena-ultra-sheer-oil-control-sp50-fluid-50-ml",
-"p": 22.0,
-"c": null,
+"p": 18.7,
+"c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/8a519551-c9cf-4588-9969-f4da7a747815-1000x1000-FIUkR3awV10MYjl8i7mWXWdGYbVWfwJCUWHIGuR0.webp?v=1784201826&width=400",
 "type": "Sunscreen",
 "tags": [
 "giveaway-collection",
 "NO-DISCOUNT",
-"spf-collection"
+"spf-collection",
+"tamina_15_dec26"
 ],
 "in": true
 },
@@ -8572,8 +8626,8 @@
 {
 "t": "CeraVe Moisturising Lotion for Normal to Dry Skin with 3 Essential Ceramides",
 "u": "https://sohaticare.com/products/cerave-moisturizing-lotion-24h-body-and-face-moisturizer-for-normal-to-dry-skin-with-hyaluronic-acid-and-ceramides-non-comedogenic-oil-free-fragrance-free",
-"p": 21.55,
-"c": 26.94,
+"p": 26.94,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/ML-473-6-LG-new.webp?v=1792492802&width=400",
 "type": "Moisturizer",
@@ -8592,8 +8646,8 @@
 {
 "t": "CeraVe Hydrating Cleanser - Normal to Dry skin",
 "u": "https://sohaticare.com/products/cerave-hydrating-cleanser-face-and-body-wash-for-normal-to-dry-skin-with-hyaluronic-acid-and-ceramides-fragrance-free-paraben-free",
-"p": 11.54,
-"c": 14.42,
+"p": 14.42,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/cerave-hydrating-face-wash-front_a8ddf80a-6b98-4309-b950-e92af5c9e393.png?v=1784207458&width=400",
 "type": "Cleanser",
@@ -8688,8 +8742,8 @@
 {
 "t": "La Roche-Posay Hyalu B5 Suractivated Anti-wrinkle Replumping Serum with a new technology: 4 Hyaluronic Acid System combining 4 forms of Hyaluronic Acid and Vitamin B5 30ml",
 "u": "https://sohaticare.com/products/hyalu-b5-serum",
-"p": 37.53,
-"c": 46.91,
+"p": 46.91,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Copyof3337875920582_1.jpg?v=1784100205&width=400",
 "type": "Serum",
@@ -11370,8 +11424,8 @@
 {
 "t": "Dercos Densi-Solutions - Thickening Shampoo 250ML",
 "u": "https://sohaticare.com/products/vichy-densi-solutions-thickening-shampoo",
-"p": 15.55,
-"c": 19.44,
+"p": 19.44,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/3337875574358_1.jpg?v=1678708369&width=400",
 "type": "Shampoo",
@@ -11880,8 +11934,8 @@
 {
 "t": "Anthelios UV Air Daily Ultra Light SPF50+",
 "u": "https://sohaticare.com/products/anthelios-serum-sunscreen-spf50",
-"p": 21.52,
-"c": 26.9,
+"p": 26.9,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/r1_2da9b07a-348c-4f52-9922-7c149f05c012.webp?v=1779366435&width=400",
 "type": "Sunscreen",
@@ -12528,8 +12582,8 @@
 {
 "t": "SkinCeuticals Simply Clean Gel Cleanser for All Skin Types 195ml",
 "u": "https://sohaticare.com/products/skinceuticals-simply-clean-gel-cleanser-for-all-skin-types-195ml",
-"p": 51.99,
-"c": 61.17,
+"p": 61.17,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/s1_69d2eccc-63d2-4107-a674-33644fa791fb.png?v=1777881481&width=400",
 "type": "Gel Wash",
@@ -12613,8 +12667,8 @@
 {
 "t": "Neutrogena Ultra Sheer Invisible Body Lotion Sunscreen SPF50",
 "u": "https://sohaticare.com/products/neutrogena-ultra-sheer-body-sunscreen-spf50",
-"p": 25.0,
-"c": null,
+"p": 21.25,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_AE_3574661875482_Sheer_Lotion_Sunscreen_SPF50_200ml_000.png?v=1775223020&width=400",
 "type": "Sunscreen",
@@ -12623,15 +12677,16 @@
 "giveaway-collection",
 "NO-DISCOUNT",
 "spf-collection",
-"sun_june26"
+"sun_june26",
+"tamina_15_dec26"
 ],
 "in": true
 },
 {
 "t": "Neutrogena Ultra Sheer Invisible Body Lotion Sunscreen SPF30",
 "u": "https://sohaticare.com/products/neutrogena-ultra-sheer-body-sunscreen-spf30",
-"p": 25.0,
-"c": null,
+"p": 21.25,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_AE_3574661875408_90821200_666201_Sheer_Lotion_Snscrn_SPF30_200ml_000.png?v=1775222725&width=400",
 "type": "Sunscreen",
@@ -12640,15 +12695,16 @@
 "giveaway-collection",
 "NO-DISCOUNT",
 "spf-collection",
-"sun_june26"
+"sun_june26",
+"tamina_15_dec26"
 ],
 "in": true
 },
 {
 "t": "Neutrogena Ultra Sheer Invisible Cream Sunscreen SPF50",
 "u": "https://sohaticare.com/products/neutrogena-ultrasheer-hydration-cream-spf50",
-"p": 22.0,
-"c": null,
+"p": 18.7,
+"c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_AE_3574661875125_90818500_601303_Invisible_Cream_Sunscreen_SPF50_50ml_010.png?v=1775221885&width=400",
 "type": "Sunscreen Cream",
@@ -12657,15 +12713,16 @@
 "giveaway-collection",
 "NO-DISCOUNT",
 "spf-collection",
-"sun_june26"
+"sun_june26",
+"tamina_15_dec26"
 ],
 "in": true
 },
 {
 "t": "Neutrogena Ultra Sheer Invisible Fluid Sunscreen SPF50",
 "u": "https://sohaticare.com/products/neutrogena-ultrasheer-hydration-fluid-spf50",
-"p": 22.0,
-"c": null,
+"p": 18.7,
+"c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_AE_3574661875156_90818800_601103_Invis_Sunscreen_Hydr_SPF50_50ml_OBWB.png?v=1775221052&width=400",
 "type": "Sunscreen Fluid",
@@ -12674,15 +12731,16 @@
 "giveaway-collection",
 "NO-DISCOUNT",
 "spf-collection",
-"sun_june26"
+"sun_june26",
+"tamina_15_dec26"
 ],
 "in": true
 },
 {
 "t": "Neutrogena Ultrasheer Age Shield Fluid Sunscreen SPF 50",
 "u": "https://sohaticare.com/products/neutrogena-ultrasheer-age-shield-fluid-sunscreen-spf-50",
-"p": 25.0,
-"c": null,
+"p": 21.25,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_AE_3574661874876__Invisible_Fluid_Sunscreen_AS_SPF50_50ml_010.png?v=1775220125&width=400",
 "type": "Sunscreen Fluid",
@@ -12691,7 +12749,8 @@
 "giveaway-collection",
 "NO-DISCOUNT",
 "spf-collection",
-"sun_june26"
+"sun_june26",
+"tamina_15_dec26"
 ],
 "in": false
 },
@@ -13577,8 +13636,8 @@
 {
 "t": "Cicaplast Gel Accel B5 40ML",
 "u": "https://sohaticare.com/products/cicaplast-gel-accel-b5-40ml",
-"p": 15.26,
-"c": 19.08,
+"p": 19.08,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/01_Cicaplast-Gel-front-shadow.webp?v=1766596781&width=400",
 "type": "Gel",
@@ -16503,92 +16562,107 @@
 {
 "t": "Anti Transpirant Men 48h Spray 150ml",
 "u": "https://sohaticare.com/products/anti-transpirant-men-48h-aerosol-150ml",
-"p": 11.7,
+"p": 11.05,
 "c": 13.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3614819997030-Etiaxil-AT-MEN-AERO_d7ac457c-0d51-4f18-be48-528cda3da8d4.webp?v=1770301774&width=400",
 "type": "Deo Spray",
-"tags": [],
+"tags": [
+"tamina_15_dec26"
+],
 "in": true
 },
 {
 "t": "Anti Transpirant Men 48h Roll On 50ml",
 "u": "https://sohaticare.com/products/anti-transpirant-men-48h-roll-on-50ml",
-"p": 12.6,
+"p": 11.9,
 "c": 14.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3614819997009-ROLLON-HOM-48H-50ML-HERO-P00-removebg-preview-1.webp?v=1770295297&width=400",
 "type": "Roll On",
-"tags": [],
+"tags": [
+"tamina_15_dec26"
+],
 "in": true
 },
 {
 "t": "Detranspirant Tolerance Armpits Roll On",
 "u": "https://sohaticare.com/products/detranspirant-tolerance-armpits-roll-on",
-"p": 18.9,
+"p": 17.85,
 "c": 21.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3614819997115-ETIAXIL-DT-TOLERANCE-ECOM-OPT-12-24-25_8a1e5b41-cd4f-4b99-9c34-1992c6bf5fb6.webp?v=1770300680&width=400",
 "type": "Roll On",
-"tags": [],
+"tags": [
+"tamina_15_dec26"
+],
 "in": true
 },
 {
 "t": "Detranspirant Extreme Armpits Roll On",
 "u": "https://sohaticare.com/products/detranspirant-extreme-armpits-roll-on-1",
-"p": 15.31,
+"p": 14.46,
 "c": 17.01,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3614819998532-ETIAXILEXTREMEROLLON48h.webp?v=1770294555&width=400",
 "type": "Roll On",
-"tags": [],
+"tags": [
+"tamina_15_dec26"
+],
 "in": false
 },
 {
 "t": "Anti-Transpirant Protection 48h Spray 150ml",
 "u": "https://sohaticare.com/products/anti-transpirant-protection-48h-aerosol-150ml",
-"p": 14.4,
+"p": 13.6,
 "c": 16.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3401360114890-removebg-preview.webp?v=1770302285&width=400",
 "type": "Deo Spray",
-"tags": [],
+"tags": [
+"tamina_15_dec26"
+],
 "in": true
 },
 {
 "t": "Anti Transpirant Tolerance 48h Spray 150ml",
 "u": "https://sohaticare.com/products/anti-transpirant-tolerance-48h-aerosol-150ml",
-"p": 15.0,
-"c": null,
+"p": 12.75,
+"c": 15.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3614810003228-ETIAXIL-AT-TOLE-AERO-48H-ECOM-OPT-01-25-23.webp?v=1770301146&width=400",
 "type": "Deo Spray",
 "tags": [
 "BF-NE-BOGO-26",
-"near-expiry-july27"
+"near-expiry-july27",
+"tamina_15_dec26"
 ],
 "in": true
 },
 {
 "t": "Anti Transpirant Tolerance 48h Roll On",
 "u": "https://sohaticare.com/products/anti-transpirant-tolerance-48h-roll-on",
-"p": 13.5,
+"p": 12.75,
 "c": 15.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3614810003211-ETIAXIL-AT-TOLE-RO-48H-ECOM-OPT-01-25-23.webp?v=1770294985&width=400",
 "type": "Roll On",
-"tags": [],
+"tags": [
+"tamina_15_dec26"
+],
 "in": false
 },
 {
 "t": "Detranspirant Sensitive Armpits Roll On",
 "u": "https://sohaticare.com/products/detranspirant-sensitive-armpits-roll-on",
-"p": 15.31,
+"p": 14.46,
 "c": 17.01,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1767973634_3614819998518-ETIAXIL-DETRANS-SENSITIVE-MPP-ETUI-FLA-P00_e0235a54-ee55-45ad-960a-84c870d25a84.webp?v=1770294399&width=400",
 "type": "",
-"tags": [],
+"tags": [
+"tamina_15_dec26"
+],
 "in": true
 },
 {
@@ -18905,7 +18979,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/8436591920120_e783bd22-6231-4ea0-92e4-5156369ce970.webp?v=1769175660&width=400",
 "type": "",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Hyaluronic Acid Eye Patches",
@@ -19477,7 +19551,7 @@
 "cpd_20_dec26",
 "exclude_flash26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Colgate Tooth Brush Max White Charcoal Polishing Star X2 family Pack",
@@ -21464,8 +21538,8 @@
 {
 "t": "Neutrogena | Sérum de Nuit Intense Anti-Âge Retinol Boost+ (flacon de 30 ml avec pipette) – Sérum anti-âge nourrissant au rétinol – Soin du visage pour aider à réduire l'apparence des rides même profondes",
 "u": "https://sohaticare.com/products/ng-rb-serum-intense-nuit-30ml",
-"p": 36.33,
-"c": null,
+"p": 30.88,
+"c": 36.33,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/x6.jpg?v=1768486647&width=400",
 "type": "serum",
@@ -21484,37 +21558,39 @@
 {
 "t": "Neutrogena Sérum Hydro Boost 10% Niacinamide (flacon de 30 ml avec pipette) – Sérum hydratant à l'acide hyaluronique et niacinamide – Soin visage pour uniformiser et raviver le teint",
 "u": "https://sohaticare.com/products/ng-hydro-boost-10-niacinamide-serum-30m",
-"p": 27.06,
-"c": null,
+"p": 23.0,
+"c": 27.06,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1_8a1a7f60-d9a5-4c6c-ae1f-c842839f117e.jpg?v=1768486398&width=400",
 "type": "Serum",
 "tags": [
 "n_jan26",
-"NO-DISCOUNT"
+"NO-DISCOUNT",
+"tamina_15_dec26"
 ],
 "in": true
 },
 {
 "t": "Neutrogena – Gel-Crème Yeux Revitalisant Collagen Bank (pot de 15 g) – Crème yeux anti-cernes pour aider à préserver le collagène – Soin contour des yeux pour réduire visiblement cernes & poches",
 "u": "https://sohaticare.com/products/ng-collag-bank-rev-eyegel-cream-15g",
-"p": 19.98,
-"c": null,
+"p": 16.98,
+"c": 19.98,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/k1.jpg?v=1768486204&width=400",
 "type": "Eye Cream",
 "tags": [
 "giveaway-collection",
 "n_jan26",
-"NO-DISCOUNT"
+"NO-DISCOUNT",
+"tamina_15_dec26"
 ],
 "in": true
 },
 {
 "t": "Neutrogena Crème de Nuit Anti-Âge Intense Retinol Boost+ 50 ml",
 "u": "https://sohaticare.com/products/ng-rb-intense-pot-50ml",
-"p": 32.7,
-"c": null,
+"p": 27.8,
+"c": 32.7,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/l1.jpg?v=1768485812&width=400",
 "type": "Night Cream",
@@ -21524,7 +21600,8 @@
 "giveaway-collection",
 "n_jan26",
 "NeutrogenaRetinol",
-"NO-DISCOUNT"
+"NO-DISCOUNT",
+"tamina_15_dec26"
 ],
 "in": false
 },
@@ -21597,8 +21674,8 @@
 {
 "t": "Deep Clean Invigorating Daily Scrub 150ML",
 "u": "https://sohaticare.com/products/ng-dc-invig-scrub-150ml",
-"p": 5.55,
-"c": null,
+"p": 4.72,
+"c": 5.55,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_EG_3574660372526_5127909_Deep_Clean_Invig_Face_Scrub_150ML_000_TIF.jpg?v=1784027985&width=400",
 "type": "Cleanser",
@@ -21617,23 +21694,24 @@
 {
 "t": "Neutrogena Spot Controlling+ Serum , Boosts Skin Radiance, powerful combination of Salicylic acid - a purifying agent and glycolic acid, 30ml",
 "u": "https://sohaticare.com/products/ng-anti-boutons-serum-30ml",
-"p": 17.21,
-"c": null,
+"p": 14.63,
+"c": 17.21,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/d1_ed530578-cb3e-4443-920b-7ad0e39b4894.jpg?v=1768479138&width=400",
 "type": "Serum",
 "tags": [
 "giveaway-collection",
 "n_jan26",
-"NO-DISCOUNT"
+"NO-DISCOUNT",
+"tamina_15_dec26"
 ],
 "in": true
 },
 {
 "t": "Neutrogena, Retinol Boost Eye Cream,  developed with dermatologists to fight visible signs of ageing by improving skin tone and texture and reducing the appearance of fine lines, 15ml",
 "u": "https://sohaticare.com/products/ng-rb-eye-cream-15ml-ne-uk-ie",
-"p": 19.89,
-"c": null,
+"p": 16.91,
+"c": 19.89,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/m1.jpg?v=1768478696&width=400",
 "type": "Eye Cream",
@@ -21643,73 +21721,78 @@
 "giveaway-collection",
 "n_jan26",
 "NeutrogenaRetinol",
-"NO-DISCOUNT"
+"NO-DISCOUNT",
+"tamina_15_dec26"
 ],
 "in": true
 },
 {
 "t": "Neutrogena, Anti Boutons + Facial Wash - Gel Netttoyant, combination of Salicylic acid - a purifying agent and glycolic acid, Clearer Skin In 1 Week, 200ml",
 "u": "https://sohaticare.com/products/ng-anti-boutons-gel-nettoyant-200ml",
-"p": 14.0,
-"c": null,
+"p": 11.9,
+"c": 14.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Medium_NTG_EMEA_FR_3574661797663_Spot_Controlling_Wash_200ml_MOBILE.webp?v=1785226427&width=400",
 "type": "Facial Wash",
 "tags": [
 "giveaway-collection",
 "n_jan26",
-"NO-DISCOUNT"
+"NO-DISCOUNT",
+"tamina_15_dec26"
 ],
 "in": true
 },
 {
 "t": "Neutrogena Spot Controlling Facial Wash, Oil Free, for Stubborn Spots,  Helps Prevents Future Breakouts, Dermatologist Tested, 200ml",
 "u": "https://sohaticare.com/products/ng-spot-controlling-facial-wash-200ml",
-"p": 8.95,
-"c": null,
+"p": 7.61,
+"c": 8.95,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3574660245844_1300x1300_b79ce463-e1b4-46f6-ba8d-d46fce50f9fd.webp?v=1783322298&width=400",
 "type": "Facial Wash",
 "tags": [
-"n_jan26"
+"n_jan26",
+"tamina_15_dec26"
 ],
 "in": true
 },
 {
 "t": "Neutrogena Spot Control+ Liquid Exfoliant, with 7% AHA + Panthenol, 5% Glycolic Acid and 2% Citric Acid, diminish marks and refine skin texture, 125ml",
 "u": "https://sohaticare.com/products/ng-anti-boutons-exfoliant-liquide-125ml",
-"p": 17.21,
-"c": null,
+"p": 14.63,
+"c": 17.21,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/a1.jpg?v=1768475654&width=400",
 "type": "Spot Treatment",
 "tags": [
 "giveaway-collection",
 "n_jan26",
-"NO-DISCOUNT"
+"NO-DISCOUNT",
+"tamina_15_dec26"
 ],
 "in": true
 },
 {
 "t": "Neutrogena Spot Control+ Gel Hydrator, with 4% Niacinamide + Panthenol, provides immediate hydration to fortify and protect skin barrier, 50ml",
 "u": "https://sohaticare.com/products/ng-anti-boutons-gel-hydratant-50ml",
-"p": 14.0,
-"c": null,
+"p": 11.9,
+"c": 14.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/p1_c4eda70f-ca48-4a4d-ba08-93f457b24b43.jpg?v=1768475382&width=400",
 "type": "Spot Treatment",
 "tags": [
 "giveaway-collection",
 "n_jan26",
-"NO-DISCOUNT"
+"NO-DISCOUNT",
+"tamina_15_dec26"
 ],
 "in": false
 },
 {
 "t": "Neutrogena Retinol Boost Serum, Fights visible signs of ageing and reduces the appearance of wrinkles, dryness, and age spots, 30ml",
 "u": "https://sohaticare.com/products/ng-retinol-boost-serum-30ml",
-"p": 22.57,
-"c": null,
+"p": 19.18,
+"c": 22.57,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/r1_816762ad-dec1-4e12-b60c-4c28269f6f4e.jpg?v=1768475109&width=400",
 "type": "Serum",
@@ -21719,15 +21802,16 @@
 "giveaway-collection",
 "n_jan26",
 "NeutrogenaRetinol",
-"NO-DISCOUNT"
+"NO-DISCOUNT",
+"tamina_15_dec26"
 ],
 "in": false
 },
 {
 "t": "Neutrogena Retinol Boost Night Cream, Fights visible signs of ageing and reduces the appearance of wrinkles, dryness, and age spots, 50ml",
 "u": "https://sohaticare.com/products/ng-rb-cream-sef-50-ml",
-"p": 26.01,
-"c": null,
+"p": 22.11,
+"c": 26.01,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/neutrogena-retinol-boost-creme-50ml.png?v=1775641335&width=400",
 "type": "",
@@ -21737,7 +21821,8 @@
 "giveaway-collection",
 "n_jan26",
 "NeutrogenaRetinol",
-"NO-DISCOUNT"
+"NO-DISCOUNT",
+"tamina_15_dec26"
 ],
 "in": false
 },
@@ -22489,7 +22574,7 @@
 "CLEAR30",
 "exclusivedeals_may26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "NOVACLEAR REDLESS SOOTHING FACIAL CLEANSER",
@@ -23108,8 +23193,8 @@
 {
 "t": "Vichy liftactiv collagen specialist 16 bonding anti aging serum for men & women 30ml",
 "u": "https://sohaticare.com/products/liftactiv-collagen-specialist-16-eye-care-15ml",
-"p": 46.5,
-"c": 58.13,
+"p": 58.13,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/images_5.avif?v=1766820731&width=400",
 "type": "Lifting serum",
@@ -23513,8 +23598,8 @@
 {
 "t": "La Roche-Posay Effaclar Duo+M Acne Treatment Cream For Oily, Sensitive and Acne-Prone Skin; Corrects Blackheads, Blemishes, and Post-Acne Marks Skincare Spot Treatment 40ML",
 "u": "https://sohaticare.com/products/effaclar-duo-m-40ml-for-acne-prone-skin",
-"p": 20.38,
-"c": 25.47,
+"p": 25.47,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3337875863377_1.jpg?v=1701355756&width=400",
 "type": "Moisturizer",
@@ -23906,8 +23991,8 @@
 {
 "t": "Facial Moisturizing Lotion Spf50 52ML",
 "u": "https://sohaticare.com/products/facial-moisturizing-lotion-spf50",
-"p": 15.05,
-"c": 18.81,
+"p": 18.81,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/22256222_01.jpg?v=1764837853&width=400",
 "type": "Moisturising",
@@ -24421,8 +24506,8 @@
 {
 "t": "La Roche-Posay Effaclar Effaclar Duo+M 3H Invisible Pimple Patch Spot Treatment For Acne-Prone Skin, 22 Patches per Pack",
 "u": "https://sohaticare.com/products/la-roche-posay-effaclar-duo-m-3h-spot-patches-for-acne-prone-skin",
-"p": 12.23,
-"c": 15.29,
+"p": 15.29,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3337875924887_1.jpg?v=1764336275&width=400",
 "type": "Pimple Patch",
@@ -25396,8 +25481,8 @@
 {
 "t": "NIZORAL CARE DRY SCALP SHAMPOO 200ML",
 "u": "https://sohaticare.com/products/nizoral-care-dry-scalp-shampoo-200ml",
-"p": 15.0,
-"c": null,
+"p": 12.75,
+"c": 15.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/D01.png?v=1763110967&width=400",
 "type": "shampoo",
@@ -25411,8 +25496,8 @@
 {
 "t": "NIZORAL DAILYCARE SHAMPOO For Oily Scalp 200ML",
 "u": "https://sohaticare.com/products/nizoral-dailycare-shp200ml",
-"p": 15.0,
-"c": null,
+"p": 12.75,
+"c": 15.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/B01.png?v=1763110635&width=400",
 "type": "Shampoo",
@@ -25426,8 +25511,8 @@
 {
 "t": "NIZORAL CONDITIONER BALM 200ML",
 "u": "https://sohaticare.com/products/nizoral-conditioner-balm-200ml",
-"p": 15.0,
-"c": null,
+"p": 12.75,
+"c": 15.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/E01.png?v=1763108861&width=400",
 "type": "Conditioner",
@@ -25439,8 +25524,8 @@
 {
 "t": "NIZORAL CARE TONIC 100ML",
 "u": "https://sohaticare.com/products/nizoral-care-tonic-100ml",
-"p": 12.0,
-"c": null,
+"p": 10.2,
+"c": 12.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/C01.png?v=1763108480&width=400",
 "type": "Hair Care",
@@ -28165,8 +28250,8 @@
 {
 "t": "Vitadea baby shower gel",
 "u": "https://sohaticare.com/products/vitadea-baby-shower-gel-700ml",
-"p": 5.97,
-"c": null,
+"p": 5.07,
+"c": 5.97,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Screenshot2023-06-22132606.png?v=1687429584&width=400",
 "type": "Shampoo",
@@ -28227,8 +28312,8 @@
 {
 "t": "Vichy Dercos Anti Dandruff Shampoo for Dry hair 400ml",
 "u": "https://sohaticare.com/products/vichy-dercos-anti-dandruff-shampoo-for-dry-hair-400ml",
-"p": 25.3,
-"c": 31.62,
+"p": 31.62,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3337875492799_1_0abaafa8-3322-4fe1-8a65-acce498525c2.jpg?v=1760620505&width=400",
 "type": "",
@@ -28816,8 +28901,8 @@
 {
 "t": "La Roche-Posay Anthelios UVMune 400 Anti-Dark Spots Fluid SPF 50+ for Men/Women; Dermatologically-Tested With Melasyl, Corrects and Protects Un-Even Skin Tone 50ML",
 "u": "https://sohaticare.com/products/la-roche-posay-anthelios-uvmune-400-spf-50-invisible-fluid-for-dark-spots-50ml-1",
-"p": 22.84,
-"c": 28.55,
+"p": 28.55,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3337875917407_1.jpg?v=1758030575&width=400",
 "type": "Sunscreen",
@@ -29076,8 +29161,8 @@
 {
 "t": "La Roche-Posay Anthelios UVMune 400 Oil Control Fluid Sunscreen SPF 50+ for Men/Women; Dermatologically-Tested Sunblock for Sensitive Oily Skin 50ML",
 "u": "https://sohaticare.com/products/la-roche-posay-anthelios-uvmune-400-oil-control-invisible-fluid-sunscreen-spf-50-for-oily-skin-50ml",
-"p": 21.61,
-"c": 27.01,
+"p": 27.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3337875847292_1.jpg?v=1758030451&width=400",
 "type": "",
@@ -29331,8 +29416,8 @@
 {
 "t": "CeraVe Oil Control Moisturising Gel-Cream for Oily Skin 52ml",
 "u": "https://sohaticare.com/products/cerave-oil-control-moisturising-gel-cream-for-oily-skin-52ml",
-"p": 15.05,
-"c": 18.81,
+"p": 18.81,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3337875904513_01-min.jpg?v=1758872659&width=400",
 "type": "",
@@ -29364,8 +29449,8 @@
 {
 "t": "Cerave Hydrating Hyaluronic Acid Serum for Dry Skin 30ml",
 "u": "https://sohaticare.com/products/cerave-hydrating-hyaluronic-acid-serum-for-dry-skin-30ml",
-"p": 17.74,
-"c": 22.18,
+"p": 22.18,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3606000560833_1.jpg?v=1758872106&width=400",
 "type": "",
@@ -29383,8 +29468,8 @@
 {
 "t": "CERAVE RESURFACING RETINOL SERUM",
 "u": "https://sohaticare.com/products/cerave-resurfacing-retinol-serum",
-"p": 20.01,
-"c": 25.01,
+"p": 25.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3337875829007_01.jpg?v=1758871984&width=400",
 "type": "",
@@ -32513,8 +32598,8 @@
 {
 "t": "Liftactiv Pure Retinol Deep Wrinkles Serum Night 30ML",
 "u": "https://sohaticare.com/products/liftactiv-pure-retinol-deep-wrinkles-serum-night-30ml",
-"p": 40.79,
-"c": 50.99,
+"p": 50.99,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Vichy_-_Liftactiv_Retinol_Specialist_A_Night_Serum_30_ml.webp?v=1790678217&width=400",
 "type": "Serum",
@@ -33731,7 +33816,7 @@
 "tags": [
 "os_june26_2"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Bio-Sunprotect Ultramate Fluid Fps 30 Anti-oiliness",
@@ -34798,13 +34883,14 @@
 {
 "t": "VITADEA  Head to Toe shampoo & shower gel 250ML",
 "u": "https://sohaticare.com/products/vitadea-head-to-toe-shampoo-shower-gel-250ml",
-"p": 4.5,
-"c": null,
+"p": 3.83,
+"c": 4.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/vitadea.png?v=1753090781&width=400",
 "type": "Baby Cleanser",
 "tags": [
-"20%offfrenchweek"
+"20%offfrenchweek",
+"tamina_15_dec26"
 ],
 "in": false
 },
@@ -35027,8 +35113,8 @@
 {
 "t": "La Roche-Posay Effaclar MAT Mattifying Face Moisturizer; Face Moisturizing Cream Combating Shine & Reducing Pore Size for Acne-Prone Dry and Oily Skin 40ML",
 "u": "https://sohaticare.com/products/effaclar-mat",
-"p": 10.61,
-"c": 13.26,
+"p": 13.26,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/3337872413025_1.jpg?v=1678441331&width=400",
 "type": "Cream",
@@ -35047,8 +35133,8 @@
 {
 "t": "Retinol 1.0 30ML",
 "u": "https://sohaticare.com/products/retinol-1-0-30ml",
-"p": 103.14,
-"c": 121.34,
+"p": 121.34,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Retinol-1.webp?v=1752226729&width=400",
 "type": "Anti Aging",
@@ -35988,8 +36074,8 @@
 {
 "t": "Vichy Liftactiv Vitamin C 16% Serum for Anti Aging & Brightening 20ml",
 "u": "https://sohaticare.com/products/vichy-liftactiv-vitamin-c-16-serum-for-anti-aging-brightening-20ml",
-"p": 50.39,
-"c": 62.99,
+"p": 62.99,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/vichy1_ddf7977d-9ac3-4123-bf52-56b0de1ef0ac.jpg?v=1750766445&width=400",
 "type": "Vitamin C Serum",
@@ -36457,8 +36543,8 @@
 {
 "t": "Glycolic 10 Renew Overnight",
 "u": "https://sohaticare.com/products/glycolic-10-renew-overnight",
-"p": 90.13,
-"c": 106.04,
+"p": 106.04,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3606000480964_1.jpg?v=1705911636&width=400",
 "type": "Night Cream",
@@ -36778,7 +36864,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/163_101956.jpg?v=1749625688&width=400",
 "type": "Tools",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "HAIR BRUSH WITH RUBBER COATING",
@@ -38395,7 +38481,7 @@
 "tags": [
 "lipcarecollec"
 ],
-"in": true
+"in": false
 },
 {
 "t": "CUTICLE AND NAIL CLEANER",
@@ -38674,7 +38760,7 @@
 "CLRNC_24",
 "ELECTRONICS_ACTIVE25"
 ],
-"in": true
+"in": false
 },
 {
 "t": "BaByliss T811E Beard Trimmer",
@@ -39457,8 +39543,8 @@
 {
 "t": "Neutrogena, Fresh & Clear Facial Wash, Pink Grapefruit & Vitamin C, suitable for blemish prone skin for a brighter complexion, 200ml",
 "u": "https://sohaticare.com/products/copy-of-neutrogena-oil-free-spot-controlling-wash-200-ml",
-"p": 6.5,
-"c": null,
+"p": 5.53,
+"c": 6.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/i1.jpg?v=1768478392&width=400",
 "type": "Facial Wash",
@@ -39497,8 +39583,8 @@
 {
 "t": "Neutrogena Deep Clean Makeup Remover, 25 Wipes,  Oil-Free Formula Infused with a Light Cleansing Lotion for Extra Skin Care, Removes all types makeup, even waterproof mascara",
 "u": "https://sohaticare.com/products/ng-dc-m-up-remover-wipes-25s",
-"p": 3.16,
-"c": null,
+"p": 2.69,
+"c": 3.16,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/17_3574661560489_NeutrogenaDeepCleanMakeupRemoverFacialWipes25Count_01.jpg?v=1682589309&width=400",
 "type": "Facial Wipes",
@@ -39537,8 +39623,8 @@
 {
 "t": "Neutrogena, Spot Controlling Oil-Free Facial Scrub, clinically-proven oil-free formula with Salicylic Acid that helps tackle stubborn spots and helps prevent future breakouts, 150ml",
 "u": "https://sohaticare.com/products/visibly-clear-scrub-oil-free-protect-smoothing-150ml",
-"p": 5.11,
-"c": null,
+"p": 4.34,
+"c": 5.11,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_ME_3574661332529_1188508_Spot_Control_Face_Scrub_2perc_Salicylic_Acid_150ML_000_TIF.jpg?v=1784027947&width=400",
 "type": "Face Scrub",
@@ -39807,15 +39893,16 @@
 {
 "t": "Neutrogena Hydro Boost Hydrating Sun Fluid SPF 50, Lightweight, Non-Sticky, with Hyaluronic Acid, Pro-Vitamin B5 and 2% Niacinamide, 50ml",
 "u": "https://sohaticare.com/products/hydro-boost-fluid-spf50-50ml",
-"p": 19.0,
-"c": null,
+"p": 16.15,
+"c": 19.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/f1_3ef10ff2-4d7d-4093-8495-654b989ae603.jpg?v=1768473494&width=400",
 "type": "",
 "tags": [
 "fattal_20%_may25",
 "n_jan26",
-"neutrogena_20_oct25"
+"neutrogena_20_oct25",
+"tamina_15_dec26"
 ],
 "in": false
 },
@@ -39942,8 +40029,8 @@
 {
 "t": "Hydro Boost Wipes 25's",
 "u": "https://sohaticare.com/products/ng-hydro-boost-wipes-25s",
-"p": 3.72,
-"c": null,
+"p": 3.16,
+"c": 3.72,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/NGHydroBoostWipes25_s.jpg?v=1612350592&width=400",
 "type": "Cleanser",
@@ -40002,8 +40089,8 @@
 {
 "t": "Neutrogena Hydro Boost Serum, 30ml Fragrance- Free",
 "u": "https://sohaticare.com/products/neutrogena-hydro-boost-serum-frangrance-free-30ml",
-"p": 15.0,
-"c": null,
+"p": 12.75,
+"c": 15.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_IT_3574661781211_HBUltraHydratingserum30ml_MOB.jpg?v=1784027509&width=400",
 "type": "Serum",
@@ -40013,7 +40100,8 @@
 "n_jan26",
 "Neutrogena",
 "neutrogena_20_oct25",
-"Neutrogena_HydroBoost"
+"Neutrogena_HydroBoost",
+"tamina_15_dec26"
 ],
 "in": false
 },
@@ -40040,8 +40128,8 @@
 {
 "t": "Neutrogena, Deep Clean, Face Wash, suitable for all skin types, including oily, clogged and acne-prone skin, removes dead skin cells, 200ml",
 "u": "https://sohaticare.com/products/neutrogena-deep-clean-gel-wash-normal-oily-skin-200ml",
-"p": 6.83,
-"c": null,
+"p": 5.81,
+"c": 6.83,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_SA_3574660245844_4452008_Deep_Clean_Face_Wash_200ML_000_TIF.jpg?v=1784027365&width=400",
 "type": "Facial Cleanser",
@@ -40100,8 +40188,8 @@
 {
 "t": "Neutrogena Hydro Boost Water Gel Clean Normal To Dry Skin, activates with water to remove impurities while providing the skin with a boost of hydration, 200ml",
 "u": "https://sohaticare.com/products/neutrogena-hydro-boost-gel-clean-200ml",
-"p": 8.4,
-"c": null,
+"p": 7.14,
+"c": 8.4,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_AMET_3574661288376_11902_HB_Water_Gel_Cleanser_200ml_000_TIF.jpg?v=1784027643&width=400",
 "type": "Cream",
@@ -40258,8 +40346,8 @@
 {
 "t": "Neutrogena, Blackhead Eliminating Facial Scrub With Purifying Salicylic Acid, helps eliminate and prevent blackheads from day 1, for a refined complexion, 150ml",
 "u": "https://sohaticare.com/products/visibly-clear-blackhead-scrub-150ml",
-"p": 7.07,
-"c": null,
+"p": 6.01,
+"c": 7.07,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_3574660428889_5752009_Blackhead_Eliminating_SA_150ml_000_TIF.jpg?v=1784027784&width=400",
 "type": "Face Scrub",
@@ -40478,8 +40566,8 @@
 {
 "t": "Hydra Boost Triple Micellar Water 400ml",
 "u": "https://sohaticare.com/products/hydra-boost-triple-micellar-water-400ml",
-"p": 6.87,
-"c": null,
+"p": 5.84,
+"c": 6.87,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_AMET_3574661450926_9305802_HB_Triple_Micellar_Water_400ml_000_TIF.jpg?v=1784027544&width=400",
 "type": "Micellar Water",
@@ -40690,8 +40778,8 @@
 {
 "t": "Neutrogena Hydroboost Water Gel Face Moisturizer  Normal to Combination Skin. For dehydrated, dull and tired-looking skin. Instantly delivers intense hydration, 50ml",
 "u": "https://sohaticare.com/products/neutrogena-water-gel-50ml",
-"p": 11.05,
-"c": null,
+"p": 9.39,
+"c": 11.05,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_3574661287263_EMEA_HydroBoost_Water_Gel_50ml_000_TIF.jpg?v=1784027694&width=400",
 "type": "Gel",
@@ -40942,8 +41030,8 @@
 {
 "t": "Neutrogena Hydro Boost  Gel Cream 50 ml",
 "u": "https://sohaticare.com/products/ng-hydro-boost-gel-cream-50ml",
-"p": 11.84,
-"c": null,
+"p": 10.06,
+"c": 11.84,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/g3_1e36630d-187d-4a06-b2bd-129e9d64e3ae.jpg?v=1768474000&width=400",
 "type": "Face Care",
@@ -40962,8 +41050,8 @@
 {
 "t": "Neutrogena,  Visibly Clear,Facial Wash, Pore & Shine, With natural cleanser lime & soothing aloe vera for a long lasting mattifying effect, suitable for oily skin, 200ml",
 "u": "https://sohaticare.com/products/neutrogena-visibly-clear-pore-shiny-daily-wash-200ml",
-"p": 7.52,
-"c": null,
+"p": 6.39,
+"c": 7.52,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/NTG_EMEA_ME_3574661073224_8130005_Oil_Balancing_Face_Wash_200ML_000_TIF.jpg?v=1784027856&width=400",
 "type": "Facial Wash",
@@ -43060,63 +43148,5 @@
 "tommee tippee"
 ],
 "in": true
-},
-{
-"t": "Tommee Tippee Heat Sensing Baby Spoons",
-"u": "https://sohaticare.com/products/tommee-tippee-heat-sensing-baby-spoons",
-"p": 14.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/25fb0361c8564a239671502e555dbf50-Original.jpg?v=1746526056&width=400",
-"type": "Feeding",
-"tags": [
-"10% on first order",
-"cuterly set",
-"fork",
-"OPENSTOCK",
-"spoon",
-"spoons",
-"tommee tippee"
-],
-"in": true
-},
-{
-"t": "Tommee Tippee Easi Grip Baby Spoons",
-"u": "https://sohaticare.com/products/tommee-tippee-easi-grip-baby-spoons",
-"p": 14.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/e75c4f6906d04bcc8020b95b45504d51-Original.jpg?v=1746526054&width=400",
-"type": "Feeding",
-"tags": [
-"10% on first order",
-"cuterly set",
-"fork",
-"OPENSTOCK",
-"spoon",
-"spoons",
-"tommee tippee"
-],
-"in": true
-},
-{
-"t": "Tommee Tippee Insulated Sportee Straw Cup",
-"u": "https://sohaticare.com/products/tommee-tippee-insulated-sportee-straw-cup",
-"p": 18.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/5e36cb3d88b14f5aa14ce7933951e066-Original.jpg?v=1746526052&width=400",
-"type": "Feeding",
-"tags": [
-"10% on first order",
-"bottle",
-"bottles",
-"cup",
-"cups",
-"feeding bottles",
-"OPENSTOCK",
-"tommee tippee"
-],
-"in": false
 }
 ]

@@ -1,5 +1,31 @@
 [
 {
+"t": "Philips, 3000 Series Airfryer 6.2L",
+"u": "https://youneselectric.com/products/philips-3000-series-airfryer-6-2l",
+"p": 199.0,
+"c": 299.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/vrs_5c00fac29783b152e36e403bee19d24235cef0e1_1ed98523-fc8d-432b-8ef6-25eba0f3ca22.webp?v=1766944504&width=400",
+"type": "Small Appliances",
+"tags": [
+"Philips"
+],
+"in": true
+},
+{
+"t": "Philips, Multigroom 3000 Multipurpose Trimmer",
+"u": "https://youneselectric.com/products/philips-multigroom-3000-multipurpose-trimmer",
+"p": 65.0,
+"c": 82.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/2236a909229e4f2090efb000009721be.webp?v=1727784529&width=400",
+"type": "Health And Beauty",
+"tags": [
+"Philips"
+],
+"in": true
+},
+{
 "t": "Sharp SJ-FH560-BK3 Refrigerator, 560L Net Capacity, Black",
 "u": "https://youneselectric.com/products/sharp-sj-fh560-bk3-refrigerator-560l-net-capacity-black",
 "p": 850.0,
@@ -2923,357 +2949,6 @@
 "in": true
 },
 {
-"t": "Xiaomi Smart Camera C500 Dual",
-"u": "https://youneselectric.com/products/xiaomi-smart-camera-c500-dual",
-"p": 95.0,
-"c": 120.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/1-182_2fc334ee-7bbd-44e8-a502-047e0bce8c1d.webp?v=1795973214&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Smart Camera C701 Pro",
-"u": "https://youneselectric.com/products/xiaomi-smart-camera-c701-pro",
-"p": 120.0,
-"c": 150.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/9bcc2cca67ddffabbd80a14cb55a422f.webp?v=1795972809&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi TV A PRO 43″ 2026",
-"u": "https://youneselectric.com/products/xiaomi-tv-a-pro-43-2026",
-"p": 319.0,
-"c": 399.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/xiaomi-tv-a-pro-65-2026-1_07ba29c5-ef06-439e-928e-28ff2bcf1a61.webp?v=1787115796&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi TV A PRO 65″ 2026",
-"u": "https://youneselectric.com/products/xiaomi-tv-a-pro-65-2026",
-"p": 610.0,
-"c": 765.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/xiaomi-tv-a-pro-65-2026-1.webp?v=1787114989&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi TV S Pro Mini LED 55 2026",
-"u": "https://youneselectric.com/products/xiaomi-tv-s-pro-mini-led-55-2026",
-"p": 600.0,
-"c": 750.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Xiaomi-TV-S-Pro-Mini-LED-55-2026.webp?v=1787116326&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi TV S Pro Mini LED 65 2026",
-"u": "https://youneselectric.com/products/xiaomi-tv-s-pro-mini-led-65-2026",
-"p": 845.0,
-"c": 1057.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/xiaomi-tv-s-pro-mini-led-65-inch-2026.webp?v=1787140531&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi TV S Pro Mini LED 75 2026",
-"u": "https://youneselectric.com/products/xiaomi-tv-s-pro-mini-led-75-2026",
-"p": 1094.0,
-"c": 1340.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Xiaomi-TV-S-Pro-Mini-LED-55-2026_e8cd3087-19b3-4ebe-b8ac-8148c4846c33.webp?v=1787140240&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi TV S Mini LED 85 2026",
-"u": "https://youneselectric.com/products/xiaomi-tv-s-mini-led-85-2026",
-"p": 1599.0,
-"c": 1999.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/e51e156b3bcc15c9da4bcf877c8d2dd8.webp?v=1795971964&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi TV S Mini LED 98 2026",
-"u": "https://youneselectric.com/products/xiaomi-tv-s-mini-led-98-2026",
-"p": 2499.0,
-"c": 3124.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/6e964a62d3d518529edd6eabab829869.webp?v=1795971741&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "REDMI Headphones Neo Sand",
-"u": "https://youneselectric.com/products/redmi-headphones-neo-sand",
-"p": 75.0,
-"c": 95.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/6176b5e094df8169d3f54d178750a5e9.webp?v=1795971649&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Redmi Watch 6 Lite",
-"u": "https://youneselectric.com/products/xiaomi-redmi-watch-6-lite",
-"p": 90.0,
-"c": 115.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/xiaomi-redmi-watch-6-lite-3-20260916-153547_1789562405422568945871.jpg?v=1795971432&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Redmi Watch 6",
-"u": "https://youneselectric.com/products/redmi-watch-6",
-"p": 120.0,
-"c": 150.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Redmi-Watch-6-20260722-163826_11zon_1784727824589086614520.jpg?v=1795971244&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Redmi Watch 5 Active",
-"u": "https://youneselectric.com/products/redmi-watch-5-active",
-"p": 45.0,
-"c": 60.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/760389241c5ed7ce6e675850b6e4835f.webp?v=1795971073&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Redmi Watch 5",
-"u": "https://youneselectric.com/products/redmi-watch-5",
-"p": 105.0,
-"c": 135.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/3e4be7077265268b396dbf717dbcedbf.webp?v=1795970949&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Vacuum Cleaner P30",
-"u": "https://youneselectric.com/products/xiaomi-vacuum-cleaner-p30",
-"p": 115.0,
-"c": 144.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/f2f069984e88485903149dc8bffcd822.webp?v=1795970473&width=400",
-"type": "Cleaning Tools And Laundry",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Mijia Vacuum Cleaner 4 C",
-"u": "https://youneselectric.com/products/mijia-vacuum-cleaner-4-c",
-"p": 170.0,
-"c": 215.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/PUR6899MaDUHbnAHoMAqG5641jX0YAmLXUge2jqr.jpg?v=1795970315&width=400",
-"type": "Cleaning Tools And Laundry",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Robot Vacuum S40Pro EU",
-"u": "https://youneselectric.com/products/xiaomi-robot-vacuum-s40pro-eu",
-"p": 340.0,
-"c": 369.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/main_a87a1eb6-daed-4c1e-a4fb-2c2dc1ec045c.webp?v=1795967641&width=400",
-"type": "Cleaning Tools And Laundry",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Robot Vacuum H40",
-"u": "https://youneselectric.com/products/xiaomi-robot-vacuum-h40",
-"p": 340.0,
-"c": 425.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Jk6rk0mLzguTNsLbnl8TUhmbi8LvBifMM6BMOWZo.webp?v=1795967472&width=400",
-"type": "Cleaning Tools And Laundry",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Robot Vacuum H50 Pro EU",
-"u": "https://youneselectric.com/products/xiaomi-robot-vacuum-h50-pro-eu",
-"p": 625.0,
-"c": 785.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/udeIaSNcfUhVJubOMelnziDoMnQzL1v5gjNRvGE7.webp?v=1795967318&width=400",
-"type": "Cleaning Tools And Laundry",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Robot Vacuum X20 Max",
-"u": "https://youneselectric.com/products/xiaomi-robot-vacuum-x20-max",
-"p": 680.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/main_bee26fa6-5f45-4e90-967f-9e5be2a1f462.webp?v=1795967211&width=400",
-"type": "Cleaning Tools And Laundry",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Mijia Vacuum Cleaner 4 Pro",
-"u": "https://youneselectric.com/products/mijia-vacuum-cleaner-4-pro",
-"p": 450.0,
-"c": 565.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/8kCNejKokt4Ppie6owzvWkPcgmDYIbBD6zAYmYvA.webp?v=1795876578&width=400",
-"type": "Cleaning Tools And Laundry",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi, Dust Mite Vacuum Cleaner 2 Pro EU",
-"u": "https://youneselectric.com/products/xiaomi-dust-mite-vacuum-cleaner-2-pro-eu",
-"p": 125.0,
-"c": 160.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/zNXdl2umdDH1lAQvImaeCNMzVk6iSzqubeKsFBJw.png?v=1795876452&width=400",
-"type": "Cleaning Tools And Laundry",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Desktop Speaker",
-"u": "https://youneselectric.com/products/xiaomi-desktop-speaker",
-"p": 60.0,
-"c": 75.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/main_1e1e27ae-8853-4374-a1de-18820255bbb9.webp?v=1795876088&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Bluetooth Speaker",
-"u": "https://youneselectric.com/products/xiaomi-bluetooth-speaker",
-"p": 45.0,
-"c": 57.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/main_7de32270-a5ea-4d64-b354-17c2e564e887.webp?v=1795875974&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Soundbar 2.0 EU S22E",
-"u": "https://youneselectric.com/products/xiaomi-soundbar-2-0-eu-s22e",
-"p": 80.0,
-"c": 100.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/main.webp?v=1795875876&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi, Soundbar Pro 2.0 ch",
-"u": "https://youneselectric.com/products/xiaomi-soundbar-pro-2-0-ch",
-"p": 144.0,
-"c": 180.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/color-Black.webp?v=1795875771&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Portable Electric Air Compressor 2 Pro",
-"u": "https://youneselectric.com/products/xiaomi-portable-electric-air-compressor-2-pro",
-"p": 82.0,
-"c": 105.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/wnwPzu4Tzky6K6otmAWKNfbfx2MKvs8PVWVQuafx.webp?v=1795875653&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
 "t": "Samsung, WIFI One Door Freezer Full-Flex Convertible 323 L",
 "u": "https://youneselectric.com/products/samsung-wifi-one-door-freezer-full-flex-convertible-323-l",
 "p": 939.0,
@@ -3788,19 +3463,6 @@
 "type": "Cleaning Tools And Laundry",
 "tags": [
 "Hitachi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Smart Air Purifier 4 Compact",
-"u": "https://youneselectric.com/products/xiaomi-smart-air-purifier-4-compact",
-"p": 135.0,
-"c": 169.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/xiaomi-smart-air-purifier-4-compact-24529416061026.webp?v=1787565011&width=400",
-"type": "Air Treatment",
-"tags": [
-"Xiaomi"
 ],
 "in": true
 },
@@ -5638,8 +5300,8 @@
 {
 "t": "TCL, 75 inch QLED 4K Smart TV (2026)",
 "u": "https://youneselectric.com/products/tcl-75-inch-qled-4k-smart-tv-2026",
-"p": 999.0,
-"c": null,
+"p": 849.0,
+"c": 999.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Untitled-design-3_b59346f6-2c36-4920-9191-3ece050e2bd7.png?v=1794047504&width=400",
 "type": "Electronics",
@@ -6204,32 +5866,6 @@
 "type": "Small Appliances",
 "tags": [
 "kenwood"
-],
-"in": true
-},
-{
-"t": "Xiaomi Massage Gun Mini 2",
-"u": "https://youneselectric.com/products/xiaomi-massage-gun-mini-2",
-"p": 69.0,
-"c": 87.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/library-0A672B71-24D8-46CC-BE23-5D2017660A13-L0-001.png?v=1793634506&width=400",
-"type": "Health And Beauty",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Massage Gun 2 – Deep Tissue Massage Gun",
-"u": "https://youneselectric.com/products/xiaomi-massage-gun-2-deep-tissue-massage-gun",
-"p": 105.0,
-"c": 132.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/IMG_4042.webp?v=1793634162&width=400",
-"type": "Health And Beauty",
-"tags": [
-"Xiaomi"
 ],
 "in": true
 },
@@ -7283,136 +6919,6 @@
 "type": "Cleaning Tools And Laundry",
 "tags": [
 "Samsung"
-],
-"in": true
-},
-{
-"t": "Xiaomi, Electric Scooter 5 Max",
-"u": "https://youneselectric.com/products/xiaomi-electric-scooter-5-max",
-"p": 630.0,
-"c": 788.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/xiaomi-electric-scooter-5-max-25032145305698.webp?v=1792750484&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi, Electric Scooter 4 Lite 2nd Gen",
-"u": "https://youneselectric.com/products/xiaomi-electric-scooter-4-lite-2nd-gen",
-"p": 390.0,
-"c": 488.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/LD0006145723.jpg?v=1792750200&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi, Electric Scooter 5 Pro",
-"u": "https://youneselectric.com/products/xiaomi-electric-scooter-5-pro",
-"p": 570.0,
-"c": 713.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/xiaomi-60555-electric-scooter-5-pro-a-reliable-and-efficient-scooter-that-offers-smooth-rides-and-convenient-urban-mobility-for-everyday-travel.jpg?v=1792750043&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi, Electric Scooter 5 Plus GL Portable Urban Commuter",
-"u": "https://youneselectric.com/products/xiaomi-electric-scooter-5-plus-gl-portable-urban-commuter",
-"p": 750.0,
-"c": 940.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/6932554437107.jpg?v=1792749830&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi, Electric Scooter 6 Essential GL Range: 25 km",
-"u": "https://youneselectric.com/products/xiaomi-electric-scooter-6-essential-gl-range-25-km",
-"p": 455.0,
-"c": 570.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/1-Left_1.webp?v=1792749598&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi, Electric Scooter 6 Lite GL Range: 25 km",
-"u": "https://youneselectric.com/products/xiaomi-electric-scooter-6-lite-gl-range-25-km",
-"p": 480.0,
-"c": 600.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/6_451c6371-685f-43a5-b6c4-84e9b33f546b.webp?v=1792749436&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi, Electric Scooter 6 GL Range: 45 km",
-"u": "https://youneselectric.com/products/xiaomi-electric-scooter-6-gl-range-45-km",
-"p": 620.0,
-"c": 775.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Xiaomi_Electric_Scooter_6_GL_25km-h.webp?v=1792749008&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi, Electric Scooter 6 Pro GL Range: 70 km",
-"u": "https://youneselectric.com/products/xiaomi-electric-scooter-6-pro-gl-range-70-km",
-"p": 840.0,
-"c": 1050.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/6_9c0b6e6e-243d-456f-804e-db3201715294.webp?v=1792748802&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi, Electric Scooter 6 Max GL Range: 70 km",
-"u": "https://youneselectric.com/products/xiaomi-electric-scooter-6-max-gl-range-70-km",
-"p": 899.0,
-"c": 1124.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/72298_9d4fb691-d4f5-4b29-981b-63c79de2186c.webp?v=1792748571&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi, Electric Scooter 6 Ultra GL Range: 75 km",
-"u": "https://youneselectric.com/products/xiaomi-electric-scooter-6-ultra-gl-range-75-km",
-"p": 1099.0,
-"c": 1375.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/70775_966f18b2-cb16-44d7-b2cd-08c1049bb5f5.webp?v=1792748285&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
 ],
 "in": true
 },
@@ -11967,19 +11473,6 @@
 "in": true
 },
 {
-"t": "Xiaomi, Smart Air Purifier Elite Filter",
-"u": "https://youneselectric.com/products/xiaomi-smart-air-purifier-elite-filter",
-"p": 85.0,
-"c": 107.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/711iVhkPPdL.jpg_BO30_255_255_255_UF750_750_SR1910_1000_0_C_QL100.jpg?v=1788165847&width=400",
-"type": "Air Treatment",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
 "t": "Sony, BRAVIA 2 II 75″ Class 4K HDR LED Google TV",
 "u": "https://youneselectric.com/products/sony-bravia-2-ii-75-class-4k-hdr-led-google-tv",
 "p": 1199.0,
@@ -12643,149 +12136,6 @@
 "in": true
 },
 {
-"t": "Xiaomi Double Wall Electric Kettle",
-"u": "https://youneselectric.com/products/xiaomi-double-wall-electric-kettle",
-"p": 32.0,
-"c": 40.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Xiaomi-Double-Wall-Electric-Kettle.webp?v=1787562985&width=400",
-"type": "Small Appliances",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Smart Dehumidifier Lite",
-"u": "https://youneselectric.com/products/xiaomi-smart-dehumidifier-lite",
-"p": 265.0,
-"c": 332.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Xiaomi-Smart-Dehumidifier-Lite.webp?v=1787564903&width=400",
-"type": "Air Treatment",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Redmi Buds 6",
-"u": "https://youneselectric.com/products/xiaomi-redmi-buds-6",
-"p": 45.0,
-"c": 57.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Redmi-Buds-6.jpg?v=1787723479&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Redmi Buds 8 Lite",
-"u": "https://youneselectric.com/products/xiaomi-redmi-buds-8-lite",
-"p": 30.0,
-"c": 38.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/xiaomi-audio-redmi-buds-8-lite-wireless-earbuds-42db-hybrid-active-noise-cancellation-8h-36h-battery-12-4mm-dynamic-driver-fast-charging-dual-mic-clear-calls-google-fast-pair-12393696.webp?v=1787723236&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Redmi Buds 8 Pro",
-"u": "https://youneselectric.com/products/redmi-buds-8-pro",
-"p": 85.0,
-"c": 107.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Redmi-Buds-8-Pro-2.jpg?v=1787722979&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Redmi Buds 6 Play",
-"u": "https://youneselectric.com/products/redmi-buds-6-play",
-"p": 20.0,
-"c": 25.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Redmi-Buds-6-Play-5.jpg?v=1787686156&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi OpenWear Stereo Pro",
-"u": "https://youneselectric.com/products/xiaomi-openwear-stereo-pro",
-"p": 160.0,
-"c": 200.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/images_b6d752da-1ce0-493f-bb5f-d78ae206876a.jpg?v=1787685579&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Robot Vacuum 5 Pro",
-"u": "https://youneselectric.com/products/xiaomi-robot-vacuum-5-pro",
-"p": 1050.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Xiaomi-Robot-Vacuum-5-Pro.webp?v=1787566676&width=400",
-"type": "Cleaning Tools And Laundry",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Smart Air Purifier Elite",
-"u": "https://youneselectric.com/products/xiaomi-smart-air-purifier-elite",
-"p": 595.0,
-"c": 744.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Xiaomi-Smart-Air-Purifier-Elite-111.jpg?v=1787564628&width=400",
-"type": "Air Treatment",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi Robot Vacuum 5 – 20000Pa Powerful Suction, Lifting LDS for Low Furniture",
-"u": "https://youneselectric.com/products/xiaomi-robot-vacuum-5-20000pa-powerful-suction-lifting-lds-for-low-furniture",
-"p": 929.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/1-12.webp?v=1787566857&width=400",
-"type": "Cleaning Tools And Laundry",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
-"t": "Xiaomi TV A PRO 75 2026",
-"u": "https://youneselectric.com/products/xiaomi-tv-a-pro-75-2026",
-"p": 849.0,
-"c": 1062.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/61SPek6s63L._AC_SL1000.webp?v=1787139371&width=400",
-"type": "Electronics",
-"tags": [
-"Xiaomi"
-],
-"in": true
-},
-{
 "t": "Hoover Platinum SmartWash Automatic Carpet Cleaner CDCW-SWME",
 "u": "https://youneselectric.com/products/hoover-platinum-smartwash-automatic-carpet-cleaner-cdcw-swme",
 "p": 449.0,
@@ -13112,7 +12462,7 @@
 {
 "t": "LG, 55\" NU85 Series NanoCell 4K UHD Smart TV",
 "u": "https://youneselectric.com/products/lg-55-nu85-series-nanocell-4k-uhd-smart-tv",
-"p": 409.0,
+"p": 439.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/55NU840-1.png?v=1786689568&width=400",
@@ -38808,6 +38158,654 @@
 "type": "Cleaning Tools And Laundry",
 "tags": [
 "Jata"
+],
+"in": true
+},
+{
+"t": "Jata, PL221C Steam Iron",
+"u": "https://youneselectric.com/products/jata-pl221c-steam-iron",
+"p": 34.0,
+"c": 37.4,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/jata-pl221c-steam-iron.jpg?v=1718545411&width=400",
+"type": "Cleaning Tools And Laundry",
+"tags": [
+"Jata"
+],
+"in": true
+},
+{
+"t": "Pyrex, Cook & Go Glass Rectangular Dish With Lid, 1.7L, 282PG00",
+"u": "https://youneselectric.com/products/pyrex-cook-go-glass-rectangular-dish-with-lid-1-7l-282pg00",
+"p": 22.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/62212_6630b669402515b57d2a6126ef81bd42.jpg?v=1717936005&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, Cook & Go Glass Rectangular Dish With Lid 0.8L",
+"u": "https://youneselectric.com/products/pyrex-cook-go-glass-rectangular-dish-with-lid-0-8l",
+"p": 16.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/200422.jpg?v=1717935898&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, Cook & Go Square Dish 0.9L",
+"u": "https://youneselectric.com/products/pyrex-cook-go-square-dish-0-9l",
+"p": 16.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Cook_Go_Glass_Square_dish_with_lid_285PG00_PYREX_Magnet_Shop_1_93ca8725-7731-43cb-915f-ac801ea19dd6.jpg?v=1717935242&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, Rec Roast+Lid Pglass Capacity: 1.5L",
+"u": "https://youneselectric.com/products/pyrex-rec-roast-lid-pglass-capacity-1-5l",
+"p": 23.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/243A000_REC_ROAST_PX_2L6_LID_PGLASS_PYREX_Magnet_Shop_1_1_1686adf1-cabf-4de2-92d0-90768a3b2e05.webp?v=1717934971&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, Classic Kitchen Lab Measuring Glass 500Ml",
+"u": "https://youneselectric.com/products/pyrex-classic-kitchen-lab-measuring-glass-500ml",
+"p": 11.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/pyrex-LABBK50-1.jpg?v=1717934540&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, Cook & Heat Rectangular Glass Food Container With Patented Microwave Safe Lid, 17X10X5Cm",
+"u": "https://youneselectric.com/products/pyrex-cook-heat-rectangular-glass-food-container-with-patented-microwave-safe-lid-17x10x5cm",
+"p": 14.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/3426470279628_00.default.jpg?v=1717934021&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, Cook & Heat Glass Square Dish With Lid 212Ph00",
+"u": "https://youneselectric.com/products/pyrex-cook-heat-glass-square-dish-with-lid-212ph00",
+"p": 22.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Cook_Heat_Glass_Square_Dish_With_Lid_210PH00_PYREX_Magnet_Shop_1_434f3e09-6a57-433d-821e-53b980850288.jpg?v=1717933797&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, 2 Liter Bowl With Lid From Borosilicate Glass Stain Resistant",
+"u": "https://youneselectric.com/products/pyrex-2-liter-bowl-with-lid-from-borosilicate-glass-stain-resistant",
+"p": 15.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/141483.png?v=1717931442&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, Irresistible Oval Roaster With Rack, 39X27Cm, 4L",
+"u": "https://youneselectric.com/products/pyrex-irresistible-oval-roaster-with-rack-39x27cm-4l",
+"p": 27.0,
+"c": 39.6,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/3426470271578-1.jpg?v=1717930817&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, Ovenware Set 3 Pcs Glass Rectangular",
+"u": "https://youneselectric.com/products/pyrex-ovenware-set-3-pcs-glass-rectangular",
+"p": 33.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/199152-6.jpg?v=1717927907&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, Cook & Store Glass Rectangular Roaster Dish With Lid, 4.5L",
+"u": "https://youneselectric.com/products/pyrex-cook-store-glass-rectangular-roaster-dish-with-lid-4-5l",
+"p": 18.0,
+"c": 20.9,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/s-l640_c84c5822-6359-4b64-a26d-dc3656e441dc.png?v=1717927696&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, 3 Piece Glass Bowl Set",
+"u": "https://youneselectric.com/products/pyrex-3-piece-glass-bowl-set",
+"p": 20.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/pyrex-3-piece-glass-bowl-set-clear_5010762002285_01c_MP.jpg?v=1717927519&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, Baking Dishes, Set Of 3, Round, Clear Glass",
+"u": "https://youneselectric.com/products/pyrex-baking-dishes-set-of-3-round-clear-glass",
+"p": 35.0,
+"c": 49.5,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/s-l600.png?v=1717926064&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, Roaster Dish 913S342 – Set Of 3 + Lids Green",
+"u": "https://youneselectric.com/products/pyrex-roaster-dish-913s342-set-of-3-lids-green",
+"p": 24.0,
+"c": 24.2,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/pyrex-913S342.jpg?v=1717925671&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, Cook & Heat Glass Square Dish With Lid 1 L",
+"u": "https://youneselectric.com/products/pyrex-cook-heat-glass-square-dish-with-lid-211ph00",
+"p": 16.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/fvoIkry1PkSxXEunlbh9.jpg?v=1717925437&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, Cook & Heat Glass Round Dish With Lid 1.1 L",
+"u": "https://youneselectric.com/products/pyrex-cook-heat-glass-round-dish-with-lid-1-1-l",
+"p": 16.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Cook_Heat_Glass_Round_Dish_With_Lid_206PH00_PYREX_Magnet_Shop_1_364b374f-1f6c-4a40-a97d-68f483796e52.webp?v=1717925036&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, Baking Tray 291B",
+"u": "https://youneselectric.com/products/pyrex-baking-tray-291b",
+"p": 16.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/291B_BAKING_TRAY_PYREX_Magnet_Shop_1_690b6f02-786a-43b8-95cf-0a136759f2fd.jpg?v=1717924576&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, Irrestistible Glass Oval Roaster High Resistance Easy Grip, 30X21Cm",
+"u": "https://youneselectric.com/products/pyrex-irrestistible-glass-oval-roaster-high-resistance-easy-grip-30x21cm",
+"p": 10.0,
+"c": 15.07,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/03426470268622-c0r1-s01.webp?v=1717437346&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, Optimum Rectangular Roaster 35 X 23 Cm",
+"u": "https://youneselectric.com/products/pyrex-optimum-rectangular-roaster-35-x-23-cm-1",
+"p": 12.0,
+"c": 19.14,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/185902.webp?v=1717437002&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Ariete, Vacuum Cleaner 2738 2200w",
+"u": "https://youneselectric.com/products/ariete-vacuum-cleaner-2738-2200w",
+"p": 110.0,
+"c": 160.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/IryTWh4LSOtiRsboST6L.jpg?v=1700028489&width=400",
+"type": "Cleaning Tools And Laundry",
+"tags": [
+"Ariete"
+],
+"in": true
+},
+{
+"t": "Ariete, 4623 Dual Basket Airfryer 8L",
+"u": "https://youneselectric.com/products/ariete-double-basket-air-fryer-8l-1700w-4623",
+"p": 149.0,
+"c": 320.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/4623-Ariete-princ-su-bianco-98a65617f2a31a043daa4ae83281e41b.jpg?v=1700074707&width=400",
+"type": "Small Appliances",
+"tags": [
+"Ariete"
+],
+"in": true
+},
+{
+"t": "Ariete, 1394/00 Drip Coffee Night Grey,12 Cups,Auto Shut-off,900W",
+"u": "https://youneselectric.com/products/ariete-1394-00-drip-coffee-night-grey-12-cups-auto-shut-off-900w",
+"p": 56.0,
+"c": 70.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/ariete-drip-coffee-caffe-americano-823a835d91832ff948e9e896945a5980.jpg?v=1699777085&width=400",
+"type": "Small Appliances",
+"tags": [
+"Ariete"
+],
+"in": true
+},
+{
+"t": "Pyrex, Optimum Rectangular Roaster 31 X 20 Cm",
+"u": "https://youneselectric.com/products/pyrex-optimum-rectangular-roaster-31-x-20-cm",
+"p": 10.0,
+"c": 15.62,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/185902.png?v=1717226772&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Pyrex, Irresistible Glass Rectangular Roaster High Resistance Easy Grip, 27X17Cm",
+"u": "https://youneselectric.com/products/pyrex-irresistible-glass-rectangular-roaster-high-resistance-easy-grip-27x17cm",
+"p": 8.0,
+"c": 11.55,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/3426470268592_00.default.jpg?v=1717226597&width=400",
+"type": "Home & Kitchen",
+"tags": [
+"Pyrex"
+],
+"in": true
+},
+{
+"t": "Braun, Food Processor FP3233SI",
+"u": "https://youneselectric.com/products/braun-purease-food-processor-fp301bi-fp3233si",
+"p": 155.0,
+"c": 174.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Food_Processor_FP3233SI-BRAUN-HOUSEHOLD-Magnet_-Shop_cad47ad3-3ead-47ac-8ddc-f50daa863dc0.webp?v=1745239310&width=400",
+"type": "Small Appliances",
+"tags": [
+"Braun"
+],
+"in": true
+},
+{
+"t": "Sharp, Double Basket Air Fryer 8 L KF-DF80RT",
+"u": "https://youneselectric.com/products/sharp-double-basket-air-fryer-8-l-kf-df80rt",
+"p": 179.0,
+"c": 220.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/KF-DF80RT-K3-B.webp?v=1716717880&width=400",
+"type": "Small Appliances",
+"tags": [
+"Sharp"
+],
+"in": true
+},
+{
+"t": "Braun, PowerBlend 3 Jug Blender JB 3100 Black",
+"u": "https://youneselectric.com/products/braun-powerblend-3-jug-blender-jb-3100-black",
+"p": 79.0,
+"c": 119.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/258531.webp?v=1716663349&width=400",
+"type": "Small Appliances",
+"tags": [
+"Braun"
+],
+"in": true
+},
+{
+"t": "Braun, Jug Blender JB3100WH",
+"u": "https://youneselectric.com/products/braun-jug-blender-jb3100wh",
+"p": 79.0,
+"c": 114.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/Jug_Blender_JB3100WH-BRAUN-HOUSEHOLD-Magnet_-Shop.2_2a453865-3ad0-4a29-b6c1-f63328a09b9e.webp?v=1716663210&width=400",
+"type": "Small Appliances",
+"tags": [
+"Braun"
+],
+"in": true
+},
+{
+"t": "Braun, PowerBlend 3 Jug Blender JB 3150 White",
+"u": "https://youneselectric.com/products/braun-powerblend-3-jug-blender-jb-3150-white",
+"p": 99.0,
+"c": 138.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/BR_JB3150WH_Blender_INT_Braun-Magnet-shop-lebanon_27c3ffc9-e950-4656-b6e0-86326344d6c8.webp?v=1716658771&width=400",
+"type": "Small Appliances",
+"tags": [
+"Braun"
+],
+"in": true
+},
+{
+"t": "Braun, PowerBlend 1 Jug Blender JB 1000",
+"u": "https://youneselectric.com/products/braun-powerblend-1-jug-blender-jb-1000",
+"p": 50.0,
+"c": 64.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/JB1000.webp?v=1716658284&width=400",
+"type": "Small Appliances",
+"tags": [
+"Braun"
+],
+"in": true
+},
+{
+"t": "Braun, PurEase Coffee Maker Kf 3100",
+"u": "https://youneselectric.com/products/braun-purease-coffee-maker-kf-3100",
+"p": 75.0,
+"c": 113.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/240059.webp?v=1716626877&width=400",
+"type": "Small Appliances",
+"tags": [
+"Braun"
+],
+"in": true
+},
+{
+"t": "Braun, Hand Blender MQ9195XLI",
+"u": "https://youneselectric.com/products/braun-hand-blender-mq9195xli",
+"p": 249.0,
+"c": 347.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/GICvgLUdp2xRvOS4RN1t.png?v=1716576099&width=400",
+"type": "Small Appliances",
+"tags": [
+"Braun"
+],
+"in": true
+},
+{
+"t": "Midea, YL1638S-W Top Load Water Dispenser",
+"u": "https://youneselectric.com/products/midea-top-load-water-dispenser-stainless-black",
+"p": 153.0,
+"c": 221.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/MIDWTYL1638S-W.jpg?v=1700911418&width=400",
+"type": "Large Appliances",
+"tags": [],
+"in": true
+},
+{
+"t": "Bellissima, GT15 200 Ceramic Coated Conical Curling Iron",
+"u": "https://youneselectric.com/products/bellissima-gt15-200-ceramic-coated-conical-curling-iron",
+"p": 55.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/arricciacapelli-conico-rivestito-in-ceramica-gt15-200-11424x-gallery_1.webp?v=1716111044&width=400",
+"type": "Health And Beauty",
+"tags": [
+"Bellissima"
+],
+"in": true
+},
+{
+"t": "Bellissima, Magic Straight Brush Electric Straightening Heated Brush PB5 100",
+"u": "https://youneselectric.com/products/bellissima-magic-straight-brush-electric-straightening-heated-brush-pb5-100",
+"p": 80.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/spazzola-elettrica-lisciante-magic-straight-brush-pb5-100-11508x-gallery_1.webp?v=1716110468&width=400",
+"type": "Health And Beauty",
+"tags": [
+"Bellissima"
+],
+"in": true
+},
+{
+"t": "Bellissima, Magic Straight Brush Professional Straightening Heated Brush PB11 100",
+"u": "https://youneselectric.com/products/bellissima-magic-straight-brush-professional-straightening-heated-brush-pb11-100",
+"p": 110.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/spazzola-lisciante-professionale-magic-straight-pb11-100-11539-gallery_1.webp?v=1716110325&width=400",
+"type": "Health And Beauty",
+"tags": [
+"Bellissima"
+],
+"in": true
+},
+{
+"t": "Bellissima, Automatic Curling Wand for Curls and Waves",
+"u": "https://youneselectric.com/products/bellissima-automatic-curling-wand-for-curls-and-waves",
+"p": 140.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/BW-11307-1.jpg?v=1716110064&width=400",
+"type": "Health And Beauty",
+"tags": [
+"Bellissima"
+],
+"in": true
+},
+{
+"t": "Bellisima, L-shaped hair curler to create soft and defined curls Sublime Curls",
+"u": "https://youneselectric.com/products/bellisima-l-shaped-hair-curler-to-create-soft-and-defined-curls-sublime-curls",
+"p": 95.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/arricciacapelli-a-l_-per-ricci-morbidi-e-definiti-sublime-curls-11855-galler_1.webp?v=1716109892&width=400",
+"type": "Health And Beauty",
+"tags": [
+"Bellissima"
+],
+"in": true
+},
+{
+"t": "Bellissima, Automatic Rotation Hot Styler, My Pro, 1000W, Ion Tech",
+"u": "https://youneselectric.com/products/bellissima-automatic-rotation-hot-styler-my-pro-1000w-ion-tech",
+"p": 145.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/11739-Bellissima-Hot-Styler-1.jpg?v=1716108179&width=400",
+"type": "Health And Beauty",
+"tags": [
+"Bellissima"
+],
+"in": true
+},
+{
+"t": "Bellissima, Automatic Rotating Styler Revolution, Lcd,210°c",
+"u": "https://youneselectric.com/products/bellissima-automatic-rotating-styler-revolution-lcd-210-c",
+"p": 130.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/piastra-rotante-automatic-rotating-styling-bhs1-100-10761g-gallery_1.webp?v=1716107974&width=400",
+"type": "Health And Beauty",
+"tags": [
+"Bellissima"
+],
+"in": true
+},
+{
+"t": "Bellissima, Nano-ceramic and jade crystal coated straightener B15 50",
+"u": "https://youneselectric.com/products/bellissima-nano-ceramic-and-jade-crystal-coated-straightener-b15-50",
+"p": 60.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/11811X.png?v=1716107702&width=400",
+"type": "Health And Beauty",
+"tags": [
+"Bellissima"
+],
+"in": true
+},
+{
+"t": "Bellissima, Straightener Creativity, Led, Round Heating System, 230°C",
+"u": "https://youneselectric.com/products/bellissima-straightener-creativity-led-round-heating-system-230-c",
+"p": 70.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/11504X-Strightener-1_jpg.webp?v=1716107072&width=400",
+"type": "Health And Beauty",
+"tags": [
+"Bellissima"
+],
+"in": true
+},
+{
+"t": "Bellissima, Creativity Infrared B8 200 Straight and Wavy Infrared Straightener",
+"u": "https://youneselectric.com/products/bellissima-creativity-infrared-b8-200-straight-and-wavy-infrared-straightener",
+"p": 105.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/piastra-lisci-e-mossi-a-infrarossi-creativity-infrared-b8-200-11725-gallery_1.webp?v=1716106498&width=400",
+"type": "Health And Beauty",
+"tags": [
+"Bellissima"
+],
+"in": true
+},
+{
+"t": "Bellissima, Straightener Ceramic Coating Protection",
+"u": "https://youneselectric.com/products/bellissima-hair-straightener-ceramic-coating-protection-styler",
+"p": 36.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/11140X-bellissima-Straightener-1.jpg?v=1716101923&width=400",
+"type": "Health And Beauty",
+"tags": [
+"Bellissima"
+],
+"in": true
+},
+{
+"t": "Bellissima, Straightener Ion Technology, Ceramic Diamond & Keratin Coating",
+"u": "https://youneselectric.com/products/bellissima-straightener-ion-technology-ceramic-diamond-keratin-coating",
+"p": 85.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/BW-11875-1.jpg?v=1716031806&width=400",
+"type": "Health And Beauty",
+"tags": [
+"Bellissima"
+],
+"in": true
+},
+{
+"t": "Bellissima, 11876 Straight & Curl Creativity Multistyle",
+"u": "https://youneselectric.com/products/bellissima-11876-hair-straight-curl-creativity-multistyle",
+"p": 120.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/j91BzQjloB1uPcNaEccK.png?v=1716031434&width=400",
+"type": "Health And Beauty",
+"tags": [
+"Bellissima"
+],
+"in": true
+},
+{
+"t": "Bellissima, Extra Large Plate For Long Hair and XL Ioniser",
+"u": "https://youneselectric.com/products/bellissima-extra-large-plate-hair-straightener",
+"p": 110.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/BW-11878-1.jpg?v=1716027647&width=400",
+"type": "Health And Beauty",
+"tags": [
+"Bellissima"
+],
+"in": true
+},
+{
+"t": "Bellissima, Smart Hair Straightener Intellisense Technology",
+"u": "https://youneselectric.com/products/bellissima-smart-straightener-intellisense-technology",
+"p": 99.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/11493X_imetec_straightener_3.png?v=1716022711&width=400",
+"type": "Health And Beauty",
+"tags": [
+"Bellissima"
+],
+"in": true
+},
+{
+"t": "Bellissima, My Pro Steam B28 100 Hair Straightener with Steam & Ceramic Plates 64W",
+"u": "https://youneselectric.com/products/bellissima-my-pro-steam-b28-100-hair-straightener-with-steam-ceramic-plates-64w",
+"p": 125.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0663/6113/1235/files/20200209210653_245299a2.jpg?v=1716022093&width=400",
+"type": "Health And Beauty",
+"tags": [
+"Bellissima"
 ],
 "in": true
 }
