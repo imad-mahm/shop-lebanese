@@ -1,5 +1,82 @@
 [
 {
+"t": "Skala Cacau 2-in-1 Treatment Cream 1Kg",
+"u": "https://curlygirlaccessories.com/products/skala-cacau-2-in-1-treatment-cream-1kg",
+"p": 18.75,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/Packshotstemp-Lynn_1_77df00a2-8a75-431f-afc2-3519a62a782d.avif?v=1797412795&width=400",
+"type": "Hair Care",
+"tags": [],
+"in": false
+},
+{
+"t": "Amido De Milho 3-in-1 Cream 250g",
+"u": "https://curlygirlaccessories.com/products/amido-de-milho-3-in-1-cream-250g",
+"p": 11.25,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/Untitled_Design_2.png?v=1797320766&width=400",
+"type": "Hair Care",
+"tags": [],
+"in": true
+},
+{
+"t": "Dyed Hair Duo - pH Reducer",
+"u": "https://curlygirlaccessories.com/products/dyed-hair-duo",
+"p": 40.3,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/Untitled_Design_21.png?v=1797272772&width=400",
+"type": "",
+"tags": [],
+"in": true
+},
+{
+"t": "Curly hair Hydration Duo",
+"u": "https://curlygirlaccessories.com/products/curly-hair-hydration-duo",
+"p": 40.65,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/7.png?v=1797271910&width=400",
+"type": "",
+"tags": [],
+"in": true
+},
+{
+"t": "Dyed Hair Duo",
+"u": "https://curlygirlaccessories.com/products/dyed-hair-duo-1",
+"p": 40.3,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/10.png?v=1797271908&width=400",
+"type": "",
+"tags": [],
+"in": true
+},
+{
+"t": "Wavy Hair Styling Duo",
+"u": "https://curlygirlaccessories.com/products/wavy-hair-styling-duo",
+"p": 40.65,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/11_db02ae16-1843-4d44-a427-a511a0916022.png?v=1797271910&width=400",
+"type": "",
+"tags": [],
+"in": true
+},
+{
+"t": "Curly Duo",
+"u": "https://curlygirlaccessories.com/products/curly-duo-1",
+"p": 40.65,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/Untitled_Design_13.png?v=1797269582&width=400",
+"type": "",
+"tags": [],
+"in": true
+},
+{
 "t": "OLAPLEX No.5P Blonde Enhancer Toning Lotion 1000Ml",
 "u": "https://curlygirlaccessories.com/products/olaplex-no-5p-blonde-enhancer-toning-lotion-1000ml",
 "p": 101.2,
@@ -600,7 +677,7 @@
 "migrated-from-wordpress",
 "tint:#8c6e48"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Curly Men Styling Bundle OFFER",
@@ -653,7 +730,7 @@
 "migrated-from-wordpress",
 "woo-bundle"
 ],
-"in": true
+"in": false
 },
 {
 "t": "SKALA Amor Poderoso Kit + Potao do Amor 1Kg",
@@ -667,6 +744,7 @@
 "All Products",
 "Bundles",
 "bundles-app",
+"cat:skala-gift-bundles",
 "migrated-from-wordpress",
 "woo-bundle"
 ],
@@ -828,9 +906,9 @@
 "bundles-app",
 "cat:bundles-sets",
 "cat:kids",
+"cat:skala-gift-bundles",
 "Curly Kids",
-"discount-group-C",
-"migrated-from-wordpress"
+"discount-group-C"
 ],
 "in": true
 },
@@ -866,10 +944,10 @@
 "Bundles",
 "bundles-app",
 "cat:bundles-sets",
+"cat:skala-gift-bundles",
 "discount-group-C",
 "migrated-from-wordpress",
-"tint:#ddb83d",
-"woo-bundle"
+"tint:#ddb83d"
 ],
 "in": true
 },
@@ -886,10 +964,10 @@
 "Bundles",
 "bundles-app",
 "cat:bundles-sets",
+"cat:skala-gift-bundles",
 "discount-group-C",
 "migrated-from-wordpress",
-"tint:#8e5345",
-"woo-bundle"
+"tint:#8e5345"
 ],
 "in": true
 },
@@ -906,10 +984,10 @@
 "Bundles",
 "bundles-app",
 "cat:bundles-sets",
+"cat:skala-gift-bundles",
 "discount-group-C",
 "migrated-from-wordpress",
-"tint:#dcb42f",
-"woo-bundle"
+"tint:#dcb42f"
 ],
 "in": true
 },
@@ -966,10 +1044,10 @@
 "Bundles",
 "bundles-app",
 "cat:bundles-sets",
+"cat:skala-gift-bundles",
 "discount-group-C",
 "migrated-from-wordpress",
-"tint:#57bad4",
-"woo-bundle"
+"tint:#57bad4"
 ],
 "in": true
 },
@@ -986,10 +1064,10 @@
 "Bundles",
 "bundles-app",
 "cat:bundles-sets",
+"cat:skala-gift-bundles",
 "discount-group-C",
 "migrated-from-wordpress",
-"tint:#46afa9",
-"woo-bundle"
+"tint:#46afa9"
 ],
 "in": false
 },
@@ -1160,10 +1238,10 @@
 "Bundles",
 "bundles-app",
 "cat:bundles-sets",
+"cat:skala-gift-bundles",
 "discount-group-C",
 "migrated-from-wordpress",
-"tint:#b23692",
-"woo-bundle"
+"tint:#b23692"
 ],
 "in": true
 },
@@ -1180,10 +1258,10 @@
 "Bundles",
 "bundles-app",
 "cat:bundles-sets",
+"cat:skala-gift-bundles",
 "discount-group-C",
 "Heat Damaged & Colored Hair High Porosity Curly Hair",
-"migrated-from-wordpress",
-"tint:#dcaf0e"
+"migrated-from-wordpress"
 ],
 "in": false
 },
@@ -1238,10 +1316,10 @@
 "Bundles",
 "bundles-app",
 "cat:bundles-sets",
+"cat:skala-gift-bundles",
 "discount-group-C",
 "For Him",
-"migrated-from-wordpress",
-"tint:#487da5"
+"migrated-from-wordpress"
 ],
 "in": true
 },
@@ -1307,8 +1385,8 @@
 {
 "t": "Hydration Bundle",
 "u": "https://curlygirlaccessories.com/products/hydration-bundle",
-"p": 33.75,
-"c": null,
+"p": 30.0,
+"c": 37.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/hydration-bundle.webp?v=1792917288&width=400",
 "type": "Bundles & Sets",
@@ -1335,6 +1413,7 @@
 "Bundles",
 "bundles-app",
 "cat:bundles-sets",
+"cat:skala-gift-bundles",
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#929c37",
@@ -2607,7 +2686,7 @@
 "discount-group-C",
 "migrated-from-wordpress"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Reversible Satin Hair Bonnet",
@@ -3416,7 +3495,7 @@
 "Hair Accessories",
 "Maria Zoughaib"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mielle Deep Conditioner, For All Hair Types, Babassu & Mint, 8 oz (227 g)",
@@ -3453,26 +3532,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#d18d66"
-],
-"in": true
-},
-{
-"t": "Glowy Girl Hair And Body Mist Cocovanille 100ml",
-"u": "https://curlygirlaccessories.com/products/glowy-girl-hair-and-body-mist-cocovanille-100ml",
-"p": 13.8,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/glowy-girl-hair-and-body-mist-cocovanille-100ml.webp?v=1792917127&width=400",
-"type": "Refresher Sprays & Mists",
-"tags": [
-"All Products",
-"cat:refresher-sprays-mists",
-"cf:r|CKW|||t|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#8c5944"
 ],
 "in": true
 },
@@ -3655,26 +3714,6 @@
 "discount-group-B",
 "discount-group-C",
 "migrated-from-wordpress"
-],
-"in": true
-},
-{
-"t": "Glowy Girl Hair And Body Mist Golden Girl 100ml",
-"u": "https://curlygirlaccessories.com/products/glowy-girl-hair-and-body-mist-golden-girl-100ml",
-"p": 13.8,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/glowy-girl-hair-and-body-mist-golden-girl-100ml.webp?v=1792917127&width=400",
-"type": "Refresher Sprays & Mists",
-"tags": [
-"All Products",
-"cat:refresher-sprays-mists",
-"cf:r|CKW|||t|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#8c0911"
 ],
 "in": true
 },
@@ -3932,26 +3971,6 @@
 "in": true
 },
 {
-"t": "Small Hair Claw Clips set of 12",
-"u": "https://curlygirlaccessories.com/products/small-hair-claw-clips-set-of-12",
-"p": 1.15,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/small-hair-claw-clips-set-of-12.webp?v=1792918845&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"All Products",
-"cat:bundles-sets",
-"cat:clips-pins",
-"Clips",
-"Curly Girl Accessories SHOP",
-"discount-group-C",
-"Hair Accessories",
-"migrated-from-wordpress"
-],
-"in": true
-},
-{
 "t": "Skala Expert Mais Cachinhos treatment cream",
 "u": "https://curlygirlaccessories.com/products/skala-expert-mais-cachinhos-treatment-cream",
 "p": 18.75,
@@ -4005,26 +4024,6 @@
 "discount-group-C",
 "migrated-from-wordpress",
 "tint:#a67a53"
-],
-"in": true
-},
-{
-"t": "Glowy Girl Hair And Body Mist Lavender 100ml",
-"u": "https://curlygirlaccessories.com/products/glowy-girl-hair-and-body-mist-lavender-100ml",
-"p": 13.8,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/glowy-girl-hair-and-body-mist-lavender-100ml.webp?v=1792917152&width=400",
-"type": "Refresher Sprays & Mists",
-"tags": [
-"All Products",
-"cat:refresher-sprays-mists",
-"cf:r|CKW|||t|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#793e8c"
 ],
 "in": true
 },
@@ -4396,26 +4395,6 @@
 "discount-group-B",
 "discount-group-C",
 "migrated-from-wordpress"
-],
-"in": true
-},
-{
-"t": "Glowy Girl 7 Magic Hair Oil 150ml",
-"u": "https://curlygirlaccessories.com/products/glowy-girl-7-magic-hair-oil-150ml",
-"p": 34.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/glowy-girl-7-magic-hair-oil-150ml.webp?v=1792917167&width=400",
-"type": "Oils & Serums",
-"tags": [
-"All Products",
-"cat:oils-serums",
-"cf:l|CKW|||r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#8c5a26"
 ],
 "in": true
 },
@@ -4970,7 +4949,7 @@
 {
 "t": "Microfiber Twister Towel",
 "u": "https://curlygirlaccessories.com/products/microfiber-twister-towel",
-"p": 8.05,
+"p": 8.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/microfiber-twister-towel.webp?v=1792917483&width=400",
@@ -4985,7 +4964,7 @@
 "discount-group-A",
 "discount-group-B"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Khan El Kaser Body Butter - Lily 200g",
@@ -5771,7 +5750,7 @@
 "migrated-from-wordpress",
 "tint:#7e3a93"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Khan El Kaser Body Scrub - Shea and Cocoa 500g",
@@ -9173,7 +9152,7 @@
 "migrated-from-wordpress",
 "tint:#8f385d"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Yves Rocher Shine Shampoo With Raspberry Vinegar-Sulfate Free",
@@ -10081,26 +10060,6 @@
 "in": true
 },
 {
-"t": "Divine Cashmere Hair Mist",
-"u": "https://curlygirlaccessories.com/products/divine-cashmere-hair-mist",
-"p": 17.25,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/divine-cashmere-hair-mist.webp?v=1792916971&width=400",
-"type": "Refresher Sprays & Mists",
-"tags": [
-"All Products",
-"cat:refresher-sprays-mists",
-"cf:r|CKW|d|||0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Divine",
-"migrated-from-wordpress"
-],
-"in": true
-},
-{
 "t": "Skala Expert Mais Cachos Shampoo and conditioner kit",
 "u": "https://curlygirlaccessories.com/products/skala-expert-mais-cachos-shampoo-and-conditioner-kit",
 "p": 25.5,
@@ -10118,7 +10077,7 @@
 "migrated-from-wordpress",
 "tint:#9f4b80"
 ],
-"in": true
+"in": false
 },
 {
 "t": "SALMA Shampoo Green Tea & Lemongrass 500ML",
@@ -10738,7 +10697,7 @@
 "Hair Accessories",
 "migrated-from-wordpress"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Oils Of Nature Botanical Hair Mask 240ml",
@@ -12957,7 +12916,7 @@
 "Cynthia Guzelian's Favorites",
 "discount-group-C"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Pink AHA BHA Cream 50ML",
@@ -17522,23 +17481,6 @@
 "in": true
 },
 {
-"t": "Skala Mud Mask & Gel Combo OFFER",
-"u": "https://curlygirlaccessories.com/products/skala-mud-mask-gel-combo-offer",
-"p": 30.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-mud-mask-gel-combo-offer.webp?v=1792918845&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#c58851"
-],
-"in": false
-},
-{
 "t": "Bioderma Node Shampooing Fluide",
 "u": "https://curlygirlaccessories.com/products/bioderma-node-shampooing-fluide",
 "p": 25.0,
@@ -18398,23 +18340,6 @@
 "tint:#daa500"
 ],
 "in": true
-},
-{
-"t": "Skala Amido De Milho & Gel Combo OFFER",
-"u": "https://curlygirlaccessories.com/products/skala-amido-de-milho-gel-combo-offer",
-"p": 30.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-amido-de-milho-gel-combo-offer.webp?v=1792918025&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#dbb02c"
-],
-"in": false
 },
 {
 "t": "Bloom in Amor Hydrating Hair & Body Mist",
@@ -20348,23 +20273,6 @@
 "in": false
 },
 {
-"t": "Skala Mango & Gel Combo OFFER",
-"u": "https://curlygirlaccessories.com/products/skala-mango-gel-combo-offer",
-"p": 30.75,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/skala-mango-gel-combo-offer.webp?v=1792918845&width=400",
-"type": "Bundles & Sets",
-"tags": [
-"Bundles",
-"cat:bundles-sets",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#d9770f"
-],
-"in": true
-},
-{
 "t": "AHA BHA Vitamin C Booster Serum",
 "u": "https://curlygirlaccessories.com/products/aha-bha-vitamin-c-booster-serum",
 "p": 25.0,
@@ -20987,7 +20895,7 @@
 "p": 19.0,
 "c": null,
 "cur": "USD",
-"img": "",
+"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/1000303814.jpg?v=1797250538&width=400",
 "type": "Conditioner",
 "tags": [
 "All Products",
@@ -21301,7 +21209,7 @@
 "Hair Accessories",
 "migrated-from-wordpress"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cantu - Guava and Ginger - Anti-dandruff Shampoo, 400ml",
