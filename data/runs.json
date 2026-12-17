@@ -1,25 +1,5 @@
 [
  {
-  "at": "2026-10-08T20:57:05+00:00",
-  "new_candidates": 71,
-  "probed": 30,
-  "new_stores": [
-   "unique-vintage.com"
-  ],
-  "synced": 8,
-  "sources": {
-   "seeds": 0,
-   "submissions": 0,
-   "removals": 0,
-   "hubs": 0,
-   "search": 0,
-   "commoncrawl": 0,
-   "links": 71
-  },
-  "seconds": 181,
-  "total_stores": 45
- },
- {
   "at": "2026-10-09T00:57:45+00:00",
   "new_candidates": 40,
   "probed": 30,
@@ -3607,6 +3587,24 @@
    "links": 5
   },
   "seconds": 158,
+  "total_stores": 41
+ },
+ {
+  "at": "2026-12-17T17:36:22+00:00",
+  "new_candidates": 3,
+  "probed": 30,
+  "new_stores": [],
+  "synced": 5,
+  "sources": {
+   "seeds": 0,
+   "submissions": 0,
+   "removals": 0,
+   "hubs": 0,
+   "search": 0,
+   "commoncrawl": 0,
+   "links": 3
+  },
+  "seconds": 91,
   "total_stores": 41
  }
 ]
