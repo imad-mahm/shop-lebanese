@@ -1,5 +1,25 @@
 [
 {
+"t": "Panettone Celebrations",
+"u": "https://exotica.com/products/panettone-celebrations",
+"p": 150.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Exotica_x_Rami_Kadi_x_Maison_M.png?v=1797590366&width=400",
+"type": "Plants",
+"tags": [
+"Birthdays",
+"Flowers",
+"For Colleagues",
+"For Dad",
+"For Friends",
+"For Her",
+"For Him",
+"For Mom"
+],
+"in": false
+},
+{
 "t": "24 Red Tulips",
 "u": "https://exotica.com/products/24-red-tulips",
 "p": 96.0,
@@ -32,13 +52,13 @@
 {
 "t": "Custom Order",
 "u": "https://exotica.com/products/custom-order-2",
-"p": 975.0,
+"p": 694.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/0000_produced_at_exotica.jpg?v=1744022321&width=400",
 "type": "",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Christmas Elegance",
@@ -58,7 +78,7 @@
 "For Him",
 "For Mom"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Épices d’Hiver",
@@ -145,7 +165,7 @@
 {
 "t": "Pink Poinsettias Box",
 "u": "https://exotica.com/products/pink-poinsettias-box",
-"p": 80.0,
+"p": 90.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Pink_Poinsettias_Box_-_e_FIXED.png?v=1796813811&width=400",
@@ -165,7 +185,7 @@
 {
 "t": "White Poinsettias Box",
 "u": "https://exotica.com/products/white-poinsettias-box",
-"p": 80.0,
+"p": 90.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/White_Poinsettias_Box_-_E_Fixed.png?v=1796813838&width=400",
@@ -185,7 +205,7 @@
 {
 "t": "Red Poinsettias Box",
 "u": "https://exotica.com/products/red-poinsettias-box",
-"p": 80.0,
+"p": 90.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Red_Poinsettias_Box_-_E_FIXED.png?v=1796813881&width=400",
@@ -300,7 +320,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": false
+"in": true
 },
 {
 "t": "December Cheers",
@@ -420,7 +440,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Sip & Be Merry",
@@ -1250,7 +1270,7 @@
 "tags": [
 "preorder"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Medium Dracaena Fragrans",
@@ -2598,7 +2618,7 @@
 "p": 145.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/little_miracle.png?v=1797432473&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Blush_Rose_Bouquet_on_Wooden_Table.png?v=1797518092&width=400",
 "type": "Flowers",
 "tags": [
 "Congratulations",
@@ -3006,7 +3026,7 @@
 "Handheld Bouquets",
 "mixedflowers-bouquet"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Vanilla Roses",
@@ -3164,7 +3184,7 @@
 "Red",
 "tulips"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Lilac Lullaby",
@@ -3458,7 +3478,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Catch My Heart",
@@ -3674,7 +3694,7 @@
 "Get Well Soon",
 "Graduation"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Birthday Bundle",
@@ -3903,7 +3923,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/LuxurySablesGourmetsChocolateBox.png?v=1796048579&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "White Nobile",
@@ -4622,25 +4642,6 @@
 "in": true
 },
 {
-"t": "Pop Up",
-"u": "https://exotica.com/products/pop-up",
-"p": 139.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/pop_up.png?v=1797434567&width=400",
-"type": "Flowers",
-"tags": [
-"Birthdays",
-"Flower Boxes",
-"For Her",
-"For Him",
-"For Kids",
-"For Mom",
-"Gift Bundles"
-],
-"in": true
-},
-{
 "t": "Love, Actually",
 "u": "https://exotica.com/products/love-actually",
 "p": 156.0,
@@ -4795,7 +4796,7 @@
 "For Teta",
 "Get Well Soon"
 ],
-"in": false
+"in": true
 },
 {
 "t": "12 Fuchsia Roses",
@@ -5066,7 +5067,7 @@
 "Thank You",
 "tulips"
 ],
-"in": false
+"in": true
 },
 {
 "t": "12 Mixed Peonies",
@@ -5440,7 +5441,7 @@
 "p": 105.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Golden_Rays.jpg?v=1749639033&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/golden_rays_a576d233-fd77-4c29-97e1-690f851df45a.jpg?v=1797584401&width=400",
 "type": "Flowers",
 "tags": [
 "Birthdays",
@@ -5745,7 +5746,7 @@
 "For Him",
 "For Kids"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Champagne Drappier Brut Magnum",
@@ -6288,7 +6289,7 @@
 "Red",
 "Roses"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Tender Feeling",
@@ -6321,7 +6322,7 @@
 "Roses",
 "White"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Serene Blessings",
