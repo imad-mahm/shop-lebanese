@@ -122,8 +122,8 @@
 {
 "t": "KURT GEIGER KENSINGTON SUEDE LEATHER BAG",
 "u": "https://comostore.me/products/kurt-geiger-kensington-suede-leather-bag",
-"p": 280.0,
-"c": 280.0,
+"p": 380.0,
+"c": 380.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-12-17T142202.090.png?v=1797510450&width=400",
 "type": "Bags",
@@ -222,8 +222,8 @@
 {
 "t": "KURT GEIGER KENSINGTON PATENT RED BAG",
 "u": "https://comostore.me/products/kurt-geiger-kensington-patent-red-bag",
-"p": 125.04,
-"c": 125.04,
+"p": 275.0,
+"c": 275.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-12-17T135529.591.png?v=1797508675&width=400",
 "type": "Bags",
@@ -414,26 +414,6 @@
 "shop zadig & voltaire in lebanon",
 "shop zadig online",
 "zadig & voltaire"
-],
-"in": true
-},
-{
-"t": "MARC JACOBS SNAPSHOT BLACK BAG",
-"u": "https://comostore.me/products/marc-jacobs-snapshot-black-bag",
-"p": 345.0,
-"c": 345.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-12-17T125003.770.png?v=1797504630&width=400",
-"type": "Bags",
-"tags": [
-"marc jacobs",
-"marc jacobs bags",
-"marc jacobs bags in lebanon",
-"marc jacobs in beirut",
-"marc jacobs sandals",
-"marc jacobs shoes",
-"marc jacobs tote bag",
-"marc jacobs tote bags"
 ],
 "in": true
 },
@@ -1759,8 +1739,8 @@
 {
 "t": "ASH DRAGON BROWN",
 "u": "https://comostore.me/products/ash-dragon-brown",
-"p": 325.0,
-"c": 230.0,
+"p": 230.0,
+"c": 325.0,
 "cur": "USD",
 "img": "",
 "type": "",
@@ -1770,8 +1750,8 @@
 {
 "t": "ASH DRAGON GREY",
 "u": "https://comostore.me/products/ash-dragon-grey",
-"p": 325.0,
-"c": 230.0,
+"p": 230.0,
+"c": 325.0,
 "cur": "USD",
 "img": "",
 "type": "",
@@ -2016,7 +1996,7 @@
 "LUISA WANG bags",
 "LUISA WANG in lebanon"
 ],
-"in": true
+"in": false
 },
 {
 "t": "LUISA WANG SMALL COCOA HANDLE BAG",
@@ -2081,8 +2061,8 @@
 {
 "t": "MARC JACOBS THE PUFFY BLACK TOTE BAG",
 "u": "https://comostore.me/products/marc-jacobs-the-puffy-black-tote-bag",
-"p": 300.0,
-"c": 355.0,
+"p": 345.0,
+"c": 345.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-11-25T092339.913.png?v=1795591432&width=400",
 "type": "Bags",
@@ -3317,7 +3297,7 @@
 "mario valentino bags",
 "mario valentino bags in lebanon"
 ],
-"in": true
+"in": false
 },
 {
 "t": "BIRKENSTOCK PAPILLIO BOSTON TAUPE SLIDES",
@@ -3852,7 +3832,7 @@
 {
 "t": "MARC JACOBS THE CARGO CANVAS BEIGE CROSSBODY BAG",
 "u": "https://comostore.me/products/marc-jacobs-the-cargo-canvas-beige-crossbody-bag",
-"p": 294.0,
+"p": 345.0,
 "c": 345.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/C25A6605-F69C-4723-BC0B-71654337340A.png?v=1793352916&width=400",
@@ -3872,7 +3852,7 @@
 {
 "t": "MARC JACOBS THE CROSSBODY NUDE WHITE CROSSBODY LEATHER BAG",
 "u": "https://comostore.me/products/marc-jacobs-the-crossbody-nude-white-crossbody-leather-bag",
-"p": 294.0,
+"p": 345.0,
 "c": 345.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/1D6DB7DD-EA42-4840-9197-5283EBABD432.png?v=1793352911&width=400",
@@ -3892,7 +3872,7 @@
 {
 "t": "MARC JACOBS THE CROSSBODY RED CROSSBODY LEATHER BAG",
 "u": "https://comostore.me/products/marc-jacobs-the-crossbody-red-crossbody-leather-bag",
-"p": 294.0,
+"p": 345.0,
 "c": 345.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/FA1E3136-1D55-4915-A093-F83236BBD141.png?v=1793352905&width=400",
@@ -3912,7 +3892,7 @@
 {
 "t": "MARC JACOBS THE SNAPSHOT DENIM CROSSBODY CAMERA BAG",
 "u": "https://comostore.me/products/marc-jacobs-the-snapshot-denim-crossbody-camera-bag",
-"p": 315.0,
+"p": 370.0,
 "c": 370.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/9ECEA63C-5374-47A4-AF22-6F49808EA1E4.png?v=1793352899&width=400",
@@ -3932,7 +3912,7 @@
 {
 "t": "MARC JACOBS THE SNAPSHOT CROSSBODY CAMERA BAG",
 "u": "https://comostore.me/products/marc-jacobs-the-snapshot-crossbody-camera-bag",
-"p": 315.0,
+"p": 370.0,
 "c": 370.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/0E584905-B5F2-4A77-B63A-B3A725EA412F.png?v=1793352894&width=400",
@@ -3952,7 +3932,7 @@
 {
 "t": "MARC JACOBS THE BLACK LEATHER CROSSBODY BAG",
 "u": "https://comostore.me/products/marc-jacobs-the-black-leather-crossbody-bag",
-"p": 232.0,
+"p": 290.0,
 "c": 290.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/E267468E-B1AF-449F-B90D-B8A6CE375906.png?v=1793352887&width=400",
@@ -3972,7 +3952,7 @@
 {
 "t": "MARC JACOBS THE QUILTED LEATHER CROSSBODY BAG",
 "u": "https://comostore.me/products/marc-jacobs-the-quilted-leather-crossbody-bag",
-"p": 294.0,
+"p": 345.0,
 "c": 345.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/C0D674AF-61D7-42CE-A944-3BDD3CB8E2E2.png?v=1793352881&width=400",
@@ -4874,7 +4854,7 @@
 "c": 310.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/2D2DAC2B-666F-4E90-B040-A61DD35D4DF1.png?v=1793352566&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -4894,7 +4874,7 @@
 "c": 355.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/C2E32DC2-8450-4625-A95D-4343B6EE5381.png?v=1793352560&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -4974,7 +4954,7 @@
 "c": 120.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/625C21D6-A218-4E46-8764-049512F466C4.png?v=1793352533&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "bags",
 "bags & accessories",
@@ -4994,7 +4974,7 @@
 "c": 130.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/F8DD1235-8640-463A-B6A2-00991880F0DD.png?v=1793352527&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "bags",
 "bags & accessories",
@@ -5014,7 +4994,7 @@
 "c": 220.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/525FA372-574A-4A05-95DB-F83CEB725FBC.png?v=1793352522&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy karl lagerfeld in lebanon",
 "KARL LAGERFELD in Lebanon available at Love by Como",
@@ -5374,7 +5354,7 @@
 "c": 235.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/B882E65C-3FD6-404D-B17D-9E36E6E92DE7.png?v=1793352411&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -5394,7 +5374,7 @@
 "c": 330.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/78C2DB43-0231-4042-9077-79C66C1C06DB.png?v=1793352404&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -5414,7 +5394,7 @@
 "c": 370.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/00F741FB-C72B-46C0-84E7-6C9581C8A064.png?v=1793352398&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -5793,8 +5773,8 @@
 "p": 302.0,
 "c": 355.0,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/1367/5161/files/D21FF84C-5927-4CD6-978D-52014B486C2B.png?v=1793352282&width=400",
-"type": "BAGS",
+"img": "https://cdn.shopify.com/s/files/1/1367/5161/files/D21FF84C-5927-4CD6-978D-52014B486C2B.png?v=1797591771&width=400",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -6071,7 +6051,7 @@
 "c": 445.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/EAAFD6F2-B431-4319-8B77-F331F6D4D5C6.png?v=1793352145&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "LOVEBYCOMO",
 "mc2 saint barth",
@@ -6089,8 +6069,8 @@
 "p": 72.0,
 "c": 90.0,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/1367/5161/files/3F8F94BA-1CD3-4205-8DA3-30D9AC0F8A23.png?v=1793352126&width=400",
-"type": "BAGS",
+"img": "https://cdn.shopify.com/s/files/1/1367/5161/files/3F8F94BA-1CD3-4205-8DA3-30D9AC0F8A23.png?v=1797592037&width=400",
+"type": "Bags",
 "tags": [
 "LOVEBYCOMO",
 "mc2 saint barth",
@@ -6109,7 +6089,7 @@
 "c": 90.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/21823887-2E56-4969-A0C1-245291B35080.png?v=1793352120&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "LOVEBYCOMO",
 "mc2 saint barth",
@@ -6128,7 +6108,7 @@
 "c": 90.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/8FC78634-1D9D-4F3C-AD96-0B8E06E84C86.png?v=1793352113&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "LOVEBYCOMO",
 "mc2 saint barth",
@@ -6834,7 +6814,7 @@
 "c": 310.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/IMG-1309.png?v=1793351749&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -6874,7 +6854,7 @@
 "c": 295.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/D85C1DF3-74B8-46A0-8FF4-955638CC2C1C.png?v=1793351736&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy love moschino",
 "BUY LOVE MOSCHINO IN LEBANON",
@@ -6994,7 +6974,7 @@
 "c": 210.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/F9AEBBC0-82F7-4776-B20F-F15CFA793360.png?v=1793351698&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -7014,7 +6994,7 @@
 "c": 250.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/FB1FA333-B0D7-4C5D-BC14-A187552F6881.png?v=1793351676&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -7054,7 +7034,7 @@
 "c": 265.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/409B2C08-6A57-4059-9ED9-10037A17082D.png?v=1793351665&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -7074,7 +7054,7 @@
 "c": 115.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/737C18CE-644B-424D-934D-26F81ED73B77.png?v=1793351659&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -7094,7 +7074,7 @@
 "c": 365.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/18E31958-B69C-4B51-B6E5-09605A5EA947.png?v=1793351653&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -7114,7 +7094,7 @@
 "c": 310.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/12E5D366-C9FA-4409-9BE7-7F480B2152F9.png?v=1793351645&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -7134,7 +7114,7 @@
 "c": 255.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/F331FC78-E3CA-4E51-B1A7-A5EFAC454608.png?v=1793351633&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -7154,7 +7134,7 @@
 "c": 370.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/DD1C9DBF-EFB6-45D9-946C-F735224C222A.png?v=1793351626&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -7174,7 +7154,7 @@
 "c": 335.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/F11420FE-57D3-443E-AF42-159F5A636C00.png?v=1793351618&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -7193,8 +7173,8 @@
 "p": 235.0,
 "c": 335.0,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/1367/5161/files/DD950625-9327-4A11-B72B-1C8CB88BB2F0.png?v=1793351609&width=400",
-"type": "BAGS",
+"img": "https://cdn.shopify.com/s/files/1/1367/5161/files/DD950625-9327-4A11-B72B-1C8CB88BB2F0.png?v=1797594110&width=400",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -7214,7 +7194,7 @@
 "c": 415.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/BF679127-3CD7-4BA4-9827-F32B51EB6310.png?v=1793351603&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -7234,7 +7214,7 @@
 "c": 370.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/09BFF57F-46D9-477D-813F-48274164E000.png?v=1793351597&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -7253,8 +7233,8 @@
 "p": 259.0,
 "c": 370.0,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/1367/5161/files/52FADFF3-6488-4186-84F8-537731DD9232.png?v=1793351588&width=400",
-"type": "BAGS",
+"img": "https://cdn.shopify.com/s/files/1/1367/5161/files/52FADFF3-6488-4186-84F8-537731DD9232.png?v=1797594362&width=400",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -7539,7 +7519,7 @@
 "c": 505.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/4B06987E-ECDC-41B3-BC9C-20CC1EE42DAB.png?v=1793351014&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -7559,7 +7539,7 @@
 "c": 365.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/3ABD94CF-C67A-49C1-8479-4285B33EBA39.png?v=1793351008&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -7603,7 +7583,7 @@
 "golden goose lebanon",
 "Golden Goose love by como"
 ],
-"in": true
+"in": false
 },
 {
 "t": "GOLDEN GOOSE HERITAGE WHITE JOGGERS UNISEX",
@@ -8227,8 +8207,8 @@
 "p": 130.0,
 "c": 215.0,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/1367/5161/files/1_aa16b637-52ec-48c4-8b57-0595d3ecd184.png?v=1793350741&width=400",
-"type": "BAGS",
+"img": "https://cdn.shopify.com/s/files/1/1367/5161/files/1_aa16b637-52ec-48c4-8b57-0595d3ecd184.png?v=1797594644&width=400",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -8408,7 +8388,7 @@
 "c": 275.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/BLACKKEATH1.jpg?v=1793350684&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy karl lagerfeld in lebanon",
 "KARL LAGERFELD in Lebanon available at Love by Como",
@@ -9084,7 +9064,7 @@
 {
 "t": "KURT GEIGER MINI KENSINGTON DRENCH BAG",
 "u": "https://comostore.me/products/kurt-geiger-mini-kensington-drench-bag",
-"p": 232.0,
+"p": 290.0,
 "c": 290.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-11-04T151332.050.png?v=1793798141&width=400",
@@ -9099,7 +9079,7 @@
 "nada-hidden",
 "shop kurt geiger"
 ],
-"in": false
+"in": true
 },
 {
 "t": "KURT GEIGER MICRO HANDLE KENSINGTON BAG",
@@ -14733,7 +14713,7 @@
 "karl lagerfeld boots",
 "KARL LAGERFELD IKONIC"
 ],
-"in": true
+"in": false
 },
 {
 "t": "KARL LAGERFELD K/SIGNATURE GOLD/BLACK BAG",
@@ -15293,7 +15273,7 @@
 "karl lagerfeld in lebanon",
 "karl lagerfeld lebanon"
 ],
-"in": true
+"in": false
 },
 {
 "t": "KARL LAGERFELD K/PERFORATED GREY BAG",
@@ -25362,7 +25342,7 @@
 {
 "t": "ON RUNNING CLOUD FULL BLACK MEN SNEAKERS",
 "u": "https://comostore.me/products/on-running-cloud-full-black-men-sneakers",
-"p": 143.0,
+"p": 179.0,
 "c": 179.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-02-23T134057.792_960f68cc-bb35-4931-94f8-dc4750399032.png?v=1771848371&width=400",
@@ -26541,7 +26521,7 @@
 "moon boot in beirut",
 "moon boot in lebanon"
 ],
-"in": false
+"in": true
 },
 {
 "t": "MOON BOOT ICON LOW SHEARLING BOOTS",
@@ -26869,7 +26849,7 @@
 "moon boot in beirut",
 "moon boot in lebanon"
 ],
-"in": true
+"in": false
 },
 {
 "t": "UGG TASMAN PURPLE SLIPPERS",
@@ -37995,7 +37975,7 @@
 "Kurt Geiger bags in lebanon",
 "Kurt Geiger lebanon"
 ],
-"in": false
+"in": true
 },
 {
 "t": "KURT GEIGER XXL KENSIGNTON DRENCH BAG",
