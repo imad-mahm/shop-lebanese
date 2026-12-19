@@ -2,7 +2,7 @@
 {
 "t": "Panettone Celebrations",
 "u": "https://exotica.com/products/panettone-celebrations",
-"p": 150.0,
+"p": 147.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Exotica_x_Rami_Kadi_x_Maison_M.png?v=1797590366&width=400",
@@ -320,7 +320,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": true
+"in": false
 },
 {
 "t": "December Cheers",
@@ -699,7 +699,7 @@
 "For Her",
 "For Him"
 ],
-"in": true
+"in": false
 },
 {
 "t": "New Year Spark",
@@ -740,26 +740,6 @@
 "For Her"
 ],
 "in": true
-},
-{
-"t": "Holiday Pines",
-"u": "https://exotica.com/products/holiday-pines",
-"p": 154.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/holiday_pines.png?v=1795597324&width=400",
-"type": "Flowers",
-"tags": [
-"Flowers",
-"For Colleagues",
-"For Dad",
-"For Friends",
-"For Her",
-"For Him",
-"For Mom",
-"For Teta"
-],
-"in": false
 },
 {
 "t": "Mistletoe Dreams",
@@ -1316,7 +1296,7 @@
 "Indoor Plants",
 "Plants"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Blush Memories",
@@ -1699,7 +1679,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Bear_in_Pink_Pyjamas_with_Cushion.jpg?v=1790315106&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Bear in Blue Pyjamas with Cushion",
@@ -2023,7 +2003,7 @@
 "Handheld Bouquets",
 "mixedflowers-bouquet"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Cozy Box",
@@ -2135,7 +2115,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/SunlitSmiles.jpg?v=1791461742&width=400",
 "type": "Flowers",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Think Pink",
@@ -2594,7 +2574,7 @@
 "New Born",
 "Pink"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Soon to Be Mrs.",
@@ -2966,7 +2946,7 @@
 "Gift Bundles",
 "Gold"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Leafy Charm",
@@ -3288,7 +3268,7 @@
 "Mixed Colors",
 "Mixed Flowers"
 ],
-"in": true
+"in": false
 },
 {
 "t": "S-Shape Elm Bonsai",
@@ -3912,7 +3892,7 @@
 "Get Well Soon",
 "Graduation"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sablés Gourmets Large Box",
@@ -3923,7 +3903,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/LuxurySablesGourmetsChocolateBox.png?v=1796048579&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "White Nobile",
@@ -4129,7 +4109,7 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Phalaenopsis Boquetto",
@@ -5011,7 +4991,7 @@
 "Flower Boxes",
 "Mixed Colors"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Purple Fluff",
@@ -5036,7 +5016,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/gardening-tools-trio-2.jpg?v=1750408181&width=400",
 "type": "",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Pruning Sheers",
@@ -5200,7 +5180,7 @@
 "For Teta",
 "Get Well Soon"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Picture in Frame (10x15cm)",
@@ -5338,7 +5318,7 @@
 "Handheld Bouquets",
 "poly-rose-bouquet"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Sablés Gourmets Small Box",
@@ -5349,7 +5329,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/SablesGourmetsChocolateBiscuitBox.png?v=1796048509&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Peace & Love",
@@ -5389,7 +5369,7 @@
 "Fuschia",
 "Graduation"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Bonsai Essence",
@@ -5643,7 +5623,7 @@
 "Graduation",
 "Handheld Bouquets"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Rainbow Feels",
@@ -5746,7 +5726,7 @@
 "For Him",
 "For Kids"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Champagne Drappier Brut Magnum",
@@ -5803,7 +5783,7 @@
 "For Him",
 "For Kids"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Blush Elegance",
@@ -6343,7 +6323,7 @@
 "p": 715.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Healing-Tears_f4810f72-49b0-443d-91e1-d930643628cb.jpg?v=1735638103&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Healing_Tears1.jpg?v=1797598895&width=400",
 "type": "Flowers",
 "tags": [
 "White"
@@ -6356,7 +6336,7 @@
 "p": 564.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/In-Loving-Memory_e8b2d619-a945-4db9-8560-90b3ddb14ae4.jpg?v=1735638105&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/In_Loving_Memory1.jpg?v=1797598676&width=400",
 "type": "Flowers",
 "tags": [],
 "in": true
@@ -6367,7 +6347,7 @@
 "p": 315.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Compassionate-Thoughts_8e472d9b-0cee-44da-9bda-6b04c84faf5b.jpg?v=1735638107&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Compassionate_Thoughts1.jpg?v=1797599018&width=400",
 "type": "Flowers",
 "tags": [
 "Flowers",
