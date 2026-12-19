@@ -1,5 +1,77 @@
 [
 {
+"t": "Etiaxil Men Antiperspirant 48h Roll On 50ml + Etiaxil Men Antiperspirant 48h Spray 150ml -20% OFF",
+"u": "https://sohaticare.com/products/etiaxil-men-antiperspirant-48h-roll-on-50ml-etiaxil-men-antiperspirant-48h-spray-150ml",
+"p": 21.6,
+"c": 27.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/EtiaxilDecemberPackshot1.jpg?v=1797589905&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"COMPENSATION_DEC26",
+"etiaxil_dec26",
+"Factorybundle",
+"Giftset",
+"tamina_bundles_dec26"
+],
+"in": true
+},
+{
+"t": "Cicabiafine Repair Lotion 200ml + Cicabiafine Multi Repair Balm 50ml -20% OFF",
+"u": "https://sohaticare.com/products/cicabiafine-repair-lotion-200ml-cicabiafine-multi-repair-balm-50ml",
+"p": 22.4,
+"c": 28.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/CicabiafineDecemberPackshot.jpg?v=1797588987&width=400",
+"type": "Bundle",
+"tags": [
+"Bundle",
+"cicabiafine_dec26",
+"COMPENSATION_DEC26",
+"Factorybundle",
+"Giftset",
+"tamina_bundles_dec26"
+],
+"in": true
+},
+{
+"t": "Bio-Oil Dry Skin Gel 200ml + Bio-Oil Skin Care Oil 60ml -20% OFF",
+"u": "https://sohaticare.com/products/bio-oil-dry-skin-gel-200ml-bio-oil-skin-care-oil-60ml",
+"p": 20.8,
+"c": 26.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Bio-OilDecemberPackshot1.jpg?v=1797425240&width=400",
+"type": "Bundle",
+"tags": [
+"biooil_dec26",
+"Bundle",
+"COMPENSATION_DEC26",
+"Factorybundle",
+"Giftset",
+"tamina_bundles_dec26"
+],
+"in": true
+},
+{
+"t": "Bio-Oil Body Lotion 250ml + Bio-Oil Skin Care Oil Natural 60ml -20% OFF",
+"u": "https://sohaticare.com/products/bio-oil-body-lotion-250ml-bio-oil-skin-care-oil-natural-60ml",
+"p": 21.6,
+"c": 27.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Bio-OilDecemberPackshot2.jpg?v=1797425205&width=400",
+"type": "Bundle",
+"tags": [
+"biooil_dec26",
+"Bundle",
+"COMPENSATION_DEC26",
+"Factorybundle",
+"Giftset",
+"tamina_bundles_dec26"
+],
+"in": true
+},
+{
 "t": "A-derma Ultra-rich Cleansing Bar 100g",
 "u": "https://sohaticare.com/products/ultra-rich-cleansing-bar",
 "p": 10.2,
@@ -496,7 +568,10 @@
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Remington_Keratin_Protect_Rotating_Air_Styler.jpg?v=1764344694&width=400",
 "type": "Hair Air Styler",
-"tags": [],
+"tags": [
+"COMPENSATION_DEC26",
+"remington_dec26"
+],
 "in": true
 },
 {
@@ -581,7 +656,7 @@
 "SEARCHANISE_IGNORE",
 "wizzy-ignore"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L’Oréal Paris Blurfiller Lip Liner Pencil Blurred Effect",
@@ -2513,8 +2588,8 @@
 {
 "t": "Maybelline New York Sensational Liquid Matte",
 "u": "https://sohaticare.com/products/maybelline-new-york-sensational-liquid-matte",
-"p": 4.99,
-"c": 6.24,
+"p": 6.24,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/177c7b45-3ebe-4bc6-ad85-52b40948ccbd.jpg?v=1645529689&width=400",
 "type": "Lipstick",
@@ -3036,7 +3111,7 @@
 "Bundle",
 "Giftset"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Matriskin Eye Perimeter 360 Serum",
@@ -5162,8 +5237,8 @@
 {
 "t": "L’Oréal Paris, Revitalift Filler [HA] Night Moisturiser 50ml",
 "u": "https://sohaticare.com/products/hyaluronic-acid-night-cream",
-"p": 7.92,
-"c": 9.9,
+"p": 9.9,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/image_8a5a5403-86ca-47f5-8a11-d8b277b09b7d.webp?v=1790949973&width=400",
 "type": "Anti-Aging Creams",
@@ -5177,13 +5252,13 @@
 "22.2.22-DG",
 "5BDAY_15%"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L’Oréal Paris Revitalift Filler [HA] Day Cream 50ml",
 "u": "https://sohaticare.com/products/hyaluronic-acid-day-cream",
-"p": 7.92,
-"c": 9.9,
+"p": 9.9,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/ChatGPT_Image_Oct_2_2026_04_50_37_PM_1.png?v=1790949213&width=400",
 "type": "Anti-Aging Creams",
@@ -5235,8 +5310,8 @@
 {
 "t": "L'Oréal Paris Infallible 24H-MATTE Cover",
 "u": "https://sohaticare.com/products/loreal-paris-infallible-24h-matte-cover",
-"p": 13.52,
-"c": 16.9,
+"p": 16.9,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3600523784400.webp?v=1721809373&width=400",
 "type": "",
@@ -5255,8 +5330,8 @@
 {
 "t": "L'Oréal Paris Matte Signature Liquid Eyeliner",
 "u": "https://sohaticare.com/products/loreal-paris-matte-signature-liquid-eyeliner",
-"p": 9.6,
-"c": 12.0,
+"p": 12.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/965x1249_1-ink.webp?v=1674671266&width=400",
 "type": "Eyeliner",
@@ -5270,7 +5345,7 @@
 "CPD_BUY3GET25%_8/11/2023",
 "CPD_SALE_20%_6/8/2023"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L'Oréal Paris Revitalift Triple Power Eye Bag Instant Corrector with Gel-to-tape Technology To Depuff, Smooth, And Firm Eye Bags, 15ml",
@@ -5283,7 +5358,7 @@
 "tags": [
 "to-exclude-dec26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "TXA 2.5% Intensive Brightening Cream",
@@ -5955,7 +6030,7 @@
 "collagen-lifter-collection",
 "to-exclude-dec26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Elvive Collagen Lifter Spray 200ml",
@@ -7248,8 +7323,8 @@
 {
 "t": "Maybelline Lifter Gel Sugar Spritz, Lip Oil-in-Gel, Glassy, Bouncy Shine 6.6 ML / 0.22 FL OZ",
 "u": "https://sohaticare.com/products/maybelline-lifter-gel-sugar-spritz-lip-oil-in-gel-glassy-bouncy-shine-6-6-ml-0-22-fl-oz",
-"p": 8.8,
-"c": 11.0,
+"p": 11.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/2-SugarSpritz-LifterGel-3600531721008.jpg?v=1784618363&width=400",
 "type": "Lip Gloss",
@@ -7377,8 +7452,8 @@
 {
 "t": "Ultra Doux Almond Milk and Agave Nectar Conditioner",
 "u": "https://sohaticare.com/products/ultra-doux-almond-milk-and-agave-nectar-conditioner",
-"p": 2.6,
-"c": 3.25,
+"p": 3.25,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/f219ba1f-8e4c-4ed0-9e07-84be81c8d140_size3840x3840_cropCenter.webp?v=1786178141&width=400",
 "type": "Conditioner",
@@ -7392,7 +7467,7 @@
 "ADHA23DG",
 "Agave Nectar"
 ],
-"in": true
+"in": false
 },
 {
 "t": "CeraVe Salicylic Acid Smoothing Cleanser For Normal, Dry And Rough Skin 236ml",
@@ -7949,7 +8024,7 @@
 "exclude_flash26",
 "to-exclude-dec26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lip Volumizer & Booster | 4 in 1 - Entire lip",
@@ -9602,7 +9677,7 @@
 "os_june26",
 "os_june26_2"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Dr.Althea reju 5000 cream, 50g",
@@ -9695,7 +9770,7 @@
 "tags": [
 "available-korean"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Centella Poremizing Velvet Finish Sunscreen 50ml",
@@ -11080,8 +11155,8 @@
 {
 "t": "Mixa Cica Balm+ Multi-Purpose Repair Balm for Damaged & Irritated Skin 50ml – Fast Skin Recovery Care for Chapped, Burned & Sensitive Skin",
 "u": "https://sohaticare.com/products/mixa-cica-balm-multi-purpose-repair-balm-for-damaged-irritated-skin-50ml-fast-skin-recovery-care-for-chapped-burned-sensitive-skin",
-"p": 6.0,
-"c": 7.5,
+"p": 7.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/m.webp?v=1781786212&width=400",
 "type": "Balm",
@@ -11343,8 +11418,8 @@
 {
 "t": "Garnier Ultra Doux Hair Food Kiwi Hydrating Hair Mask for Oily Roots & Dry Hair – 390ml",
 "u": "https://sohaticare.com/products/ultra-doux-hair-food-kiwi-menthol-3in1-hair-mask",
-"p": 4.62,
-"c": 5.77,
+"p": 5.77,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Untitled_design_-_2026-06-01T180355.702.webp?v=1781081444&width=400",
 "type": "Hair Mask",
@@ -11352,7 +11427,7 @@
 "cpd_20_dec26",
 "exclude_flash26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Bariesun ultra-matte fluid spf50+ 50 ml",
@@ -11395,8 +11470,8 @@
 {
 "t": "Maybelline Lifter Serum Concealer, Full Coverage, Includes 2% Peptides + Caffeine to Hydrate & Brighten Under Eyes",
 "u": "https://sohaticare.com/products/maybelline-lifter-serum-concealer-full-coverage-includes-2-peptides-caffeine-to-hydrate-brighten-under-eyes",
-"p": 7.6,
-"c": 9.5,
+"p": 9.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/2-MNY-LIFTERCONCEALER15-3600531712594_1.jpg?v=1779264201&width=400",
 "type": "Concealer",
@@ -11410,8 +11485,8 @@
 {
 "t": "Maybelline New York Colossal Bubble Washable Mascara",
 "u": "https://sohaticare.com/products/maybelline-new-york-colossal-bubble-washable-mascara",
-"p": 8.4,
-"c": 10.5,
+"p": 10.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1-ColossalBubble-BlackestBlack-5283038003990.jpg?v=1773668741&width=400",
 "type": "Mascara",
@@ -11903,8 +11978,8 @@
 {
 "t": "Cloudtopia Blush for Cheeks and Lip Mousse, Ultra-Vivid, Pigmented Formula for Up to 14HR",
 "u": "https://sohaticare.com/products/cloudtopia-blush-for-cheeks-and-lip-mousse-ultra-vivid-pigmented-formula-for-up-to-14hr",
-"p": 8.0,
-"c": 10.0,
+"p": 10.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1-Cloudtopia-CoralIllusion-3600531717216-15.jpg?v=1779262774&width=400",
 "type": "Blush",
@@ -11972,8 +12047,8 @@
 {
 "t": "Essie Color Nail Polish - 894 Guilty Pleasure (UN)",
 "u": "https://sohaticare.com/products/essie-color-nail-polish-894-guilty-pleasure-un",
-"p": 6.14,
-"c": 7.68,
+"p": 7.68,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/Pouchespackshot-2022-12-01T095031.033_540x_4eb94ac5-274f-490c-b5b5-265fc79e6462.webp?v=1671183366&width=400",
 "type": "Nail polish",
@@ -12005,8 +12080,8 @@
 {
 "t": "L’Oréal Paris Hyaluron Tint Lip Stain Serum Long Lasting, Hydrating Lip Makeup Infused with Hyaluronic Acid 5ml",
 "u": "https://sohaticare.com/products/l-oreal-paris-hyaluron-tint-lip-stain-serum-long-lasting-hydrating-lip-makeup-infused-with-hyaluronic-acid-5ml",
-"p": 11.04,
-"c": 13.8,
+"p": 13.8,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3600524242763-HA_Tint-1-worth_it_601.png?v=1778793110&width=400",
 "type": "Lip Stain",
@@ -12396,8 +12471,8 @@
 {
 "t": "Garnier Super UV Cooling Watergel Sunscreen SPF 50",
 "u": "https://sohaticare.com/products/garnier-super-uv-cooling-watergel-sunscreen-spf-50",
-"p": 11.19,
-"c": 13.99,
+"p": 13.99,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1--Garnier-Cooling-Gel-8901526680573.jpg?v=1778502211&width=400",
 "type": "Sunscreen",
@@ -12407,7 +12482,7 @@
 "garniersuperuv",
 "sun_june26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Eleo Night Elixir Nourishing and Repairing Overnight Hair Oil",
@@ -12441,7 +12516,7 @@
 "exclude_flash26",
 "to-exclude-dec26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lux GWP",
@@ -12877,8 +12952,8 @@
 {
 "t": "Maybelline Serum Lipstick, Hydrating Lip Makeup with 8HRs of Lip Plumping Moisture with Hyaluronic Acid + Oil Blend",
 "u": "https://sohaticare.com/products/maybelline-serum-lipstick-hydrating-lip-makeup-with-8hrs-of-lip-plumping-moisture-with-hyaluronic-acid-oil-blend",
-"p": 8.0,
-"c": 10.0,
+"p": 10.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/oo1.webp?v=1777026433&width=400",
 "type": "Serum Lipstick",
@@ -12892,7 +12967,7 @@
 {
 "t": "Babyliss  Super-X Metal Multitrimmer 15 in 1 Special Edition",
 "u": "https://sohaticare.com/products/babyliss-super-x-metal-multitrimmer-15-in-1-special-edition",
-"p": 161.0,
+"p": 160.95,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/r1.webp?v=1777018136&width=400",
@@ -12975,12 +13050,14 @@
 {
 "t": "Babyliss  X-Metal Series Beard Trimmer",
 "u": "https://sohaticare.com/products/babyliss-x-metal-series-beard-trimmer",
-"p": 149.85,
-"c": null,
+"p": 119.0,
+"c": 149.85,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/b7_93b5342f-bd5a-44be-bf86-97f786da78c8.jpg?v=1776949955&width=400",
 "type": "Shaving & Trimming",
 "tags": [
+"babyliss_promo_dec26",
+"COMPENSATION_DEC26",
 "mencorner"
 ],
 "in": true
@@ -13123,7 +13200,7 @@
 "glassskin-collection",
 "to-exclude-dec26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L'Oréal Paris Revitalift Filler Glass Skin Liquid Cream 50 ml",
@@ -13144,8 +13221,8 @@
 {
 "t": "L’Oréal Paris Infaillible 24H Power Glow Loose Powder in Mesh, Pore Blurring, Radiant Glow, and Hydrating Formula with 2 Shades, 9.5g.",
 "u": "https://sohaticare.com/products/loreal-paris-infaillible-24h-power-glow-loose-powder",
-"p": 14.4,
-"c": 18.0,
+"p": 18.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1-loosepowder-3600524250355.jpg?v=1776085066&width=400",
 "type": "Loose Powder",
@@ -15074,7 +15151,7 @@
 "Fatal_electro_apr26_available",
 "mencorner"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Braun Shaver 310BT BLK/BLU BOX EURO",
@@ -15488,20 +15565,22 @@
 {
 "t": "Babyliss ST241E Hair Straightener smooth ceramic 230",
 "u": "https://sohaticare.com/products/babyliss-st241e-hair-straightener-smooth-ceramic-230",
-"p": 55.5,
-"c": null,
+"p": 45.0,
+"c": 55.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/s2_3f9359df-885d-4bf1-9f34-0806fda6c249.jpg?v=1773847867&width=400",
 "type": "Hair Straighneter",
 "tags": [
-"babyliss_mother26"
+"babyliss_mother26",
+"babyliss_promo_dec26",
+"COMPENSATION_DEC26"
 ],
 "in": true
 },
 {
 "t": "C325E Babyliss Curling Iron",
 "u": "https://sohaticare.com/products/c325e-babyliss-curling-iron",
-"p": 56.0,
+"p": 55.5,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/b5.webp?v=1773847641&width=400",
@@ -15535,19 +15614,20 @@
 {
 "t": "BaByliss W2447E Curling Iron",
 "u": "https://sohaticare.com/products/babyliss-w2447e-curling-iron",
-"p": 98.79,
-"c": null,
+"p": 79.0,
+"c": 98.79,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/W2447E.jpg?v=1707123869&width=400",
 "type": "Hair Curler",
 "tags": [
 "Babyliss",
 "BabyLiss_PriceUpdate_5June24",
+"babyliss_promo_dec26",
 "CLRNC_24",
+"COMPENSATION_DEC26",
 "ELECTRONICS_ACTIVE25",
 "LS_mar25",
-"NA_NOV25",
-"XMAS24"
+"NA_NOV25"
 ],
 "in": true
 },
@@ -15786,7 +15866,7 @@
 {
 "t": "Babyliss AS136E Air Style 1000",
 "u": "https://sohaticare.com/products/babyliss-as136e-air-style-1000",
-"p": 86.0,
+"p": 89.91,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/b1_c0d035fc-38a4-47d6-8b92-bcee4813f0e9.webp?v=1773133039&width=400",
@@ -16954,8 +17034,8 @@
 {
 "t": "BaByliss AS965E Air Brush Bundle",
 "u": "https://sohaticare.com/products/babyliss-as965e-air-brush-bundle",
-"p": 149.85,
-"c": null,
+"p": 89.0,
+"c": 149.85,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/AS965E.jpg?v=1707122727&width=400",
 "type": "Air Brush",
@@ -16965,16 +17045,16 @@
 "BABYLISS_NADEC24",
 "BabyLiss_OpenStock_14AUG24",
 "BabyLiss_PriceUpdate_5June24",
-"ELECTRONICS_ACTIVE25",
-"LS_mar25",
-"NA_BABYLISS_FEB25"
+"babyliss_promo_dec26",
+"COMPENSATION_DEC26",
+"ELECTRONICS_ACTIVE25"
 ],
 "in": false
 },
 {
 "t": "BaByliss AS126E Air Brush Bundle",
 "u": "https://sohaticare.com/products/babyliss-as126e-air-brush-bundle",
-"p": 79.0,
+"p": 78.81,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/AS126E.jpg?v=1707122945&width=400",
@@ -16994,7 +17074,7 @@
 {
 "t": "Babyliss ST250E Hair Straightener",
 "u": "https://sohaticare.com/products/babyliss-st250e-hair-straightener",
-"p": 77.0,
+"p": 76.59,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/st250e-zehlicka-na-vlasy-babyliss.jpg?v=1669370573&width=400",
@@ -17178,8 +17258,8 @@
 {
 "t": "Garnier Fast Bright Serum Cleanser - Dual Action Foam Cleanser, Brightens in 1 Wash - For All Skin Types, Even Sensitive Skin - 100 ml",
 "u": "https://sohaticare.com/products/garnier-fast-bright-serum-cleanser-dual-action-foam-cleanser-brightens-in-1-wash-for-all-skin-types-even-sensitive-skin-100-ml",
-"p": 5.52,
-"c": 6.9,
+"p": 6.9,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/g1_e8effb0a-cade-4bfb-84f6-bac247518d98.jpg?v=1772631256&width=400",
 "type": "Serum Cleanser",
@@ -17476,8 +17556,8 @@
 {
 "t": "L’Oréal Paris Telescopic Extensionist Lengthening and Curling Mascara",
 "u": "https://sohaticare.com/products/l-oreal-paris-panorama-extensionist-mascara",
-"p": 11.6,
-"c": 14.5,
+"p": 14.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1-ExtensionistMascara3600524229092_1.jpg?v=1770626200&width=400",
 "type": "Mascara",
@@ -17491,7 +17571,7 @@
 "extensionist_26",
 "LpPanorama_Extensionist"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Novus Intimate Wash 100 ml",
@@ -17617,7 +17697,7 @@
 "CPD",
 "to-exclude-dec26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Ice Cool Hydration Lotion",
@@ -17869,7 +17949,7 @@
 "Hair Coloring",
 "to-exclude-dec26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Celimax the vita A retinal shot Tightening Booster 15ml",
@@ -17971,8 +18051,8 @@
 {
 "t": "L’Oréal Paris, UV Defender, Aquafusion Daily Water Gel Sunscreen, SPF50+ PA++++, Defends from all UV aging signs, Absorbs in 3 Seconds, 50ml",
 "u": "https://sohaticare.com/products/uv-defender-aquafusion-daily-water-gel-sunscreen-spf50",
-"p": 11.6,
-"c": 14.5,
+"p": 14.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/a1_574a1155-bf76-4d6b-b97c-2264c55ff95e.jpg?v=1770204586&width=400",
 "type": "UV Face Creams",
@@ -17982,7 +18062,7 @@
 "cpd_20_dec26",
 "sun_june26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Dermocycling Exfoliationg Serum with 6% AHA 15ml",
@@ -19151,8 +19231,8 @@
 {
 "t": "Lifter Glaze",
 "u": "https://sohaticare.com/products/lifter-glaze",
-"p": 8.4,
-"c": 10.5,
+"p": 10.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/pink02.jpg?v=1769434939&width=400",
 "type": "Oil - Lip Balm",
@@ -19162,7 +19242,7 @@
 "exclude_flash26",
 "LIPSTICKDAY25"
 ],
-"in": true
+"in": false
 },
 {
 "t": "BIODERMA SEBIUM SERUM 30ML Get Bioderma Gel Moussant Actif 45ml (Gift)",
@@ -19429,8 +19509,8 @@
 {
 "t": "Mixa NIACINAMIDE JAR - 400ML",
 "u": "https://sohaticare.com/products/mixa-niacinamide-jar-400ml",
-"p": 6.8,
-"c": 8.5,
+"p": 8.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/y1.webp?v=1769160110&width=400",
 "type": "Body Cream",
@@ -19443,8 +19523,8 @@
 {
 "t": "Mixa Urea Cica Repair Body Lotion - For Keratosis Pilaris, Dry, Flaky, Strawberry, Rough, & Fragile Skin & Tiny Reddish Bumps - With 5% Urea and Panthenol",
 "u": "https://sohaticare.com/products/mixa-urea-cica-repair-body-lotion-for-keratosis-pilaris-dry-rough-fragile-skin-tiny-reddish-bumps",
-"p": 4.81,
-"c": 6.01,
+"p": 6.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/c250.jpg?v=1769158084&width=400",
 "type": "Body Lotion",
@@ -19452,13 +19532,13 @@
 "cpd_20_dec26",
 "exclude_flash26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mixa Panthenol Comfort Body Lotion - Anti-Scratching Cream - For Dry Skin, Atopy Prone Skin and Eczema",
 "u": "https://sohaticare.com/products/mixa-panthenol-comfort-body-lotion-anti-scratching-cream-for-dry-skin-atopy-prone-skin-and-eczema",
-"p": 4.81,
-"c": 6.01,
+"p": 6.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/p1_b02a56a0-030b-4398-89d5-71037ea5be74.jpg?v=1769156871&width=400",
 "type": "Body Lotion",
@@ -19466,13 +19546,13 @@
 "cpd_20_dec26",
 "exclude_flash26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mixa Ceramide Protect Body Lotion - For Dry, Very Dry and Sensitive Skin - With 6% Glycerin, Lipids & Ceramides - 250 ml",
 "u": "https://sohaticare.com/products/mixa-ceramide-protect-body-lotion-for-dry-very-dry-and-sensitive-skin",
-"p": 4.81,
-"c": 6.01,
+"p": 6.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/l250.jpg?v=1769158698&width=400",
 "type": "Body Lotion",
@@ -19480,13 +19560,13 @@
 "cpd_20_dec26",
 "exclude_flash26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mixa Niacinamide Bright Body Lotion - For Dry & Dull Skin in Need of Unifying - With Shea Butter, Niacinamide & Vitamin C - 250 ml",
 "u": "https://sohaticare.com/products/mixa-niacinamide-bright-body-lotion-for-dry-dull-skin-in-need-of-unifying-with-shea-butter-niacinamide-vitamin-c-250-ml",
-"p": 4.81,
-"c": 6.01,
+"p": 6.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/B1_0e19dc2e-d966-48be-818d-efa24ba0a8f8.jpg?v=1769159669&width=400",
 "type": "Body Lotion",
@@ -19494,13 +19574,13 @@
 "cpd_20_dec26",
 "exclude_flash26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mixa Anti Stretch Mark Oil - For Skin with Stretch Marks - With Omega 6 & 9 - 100 ml",
 "u": "https://sohaticare.com/products/mixa-anti-stretch-mark-oil-for-skin-with-stretch-marks-with-omega-6-9-100-ml",
-"p": 9.79,
-"c": 12.24,
+"p": 12.24,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/o1_72e67a0e-a4eb-4685-a8cf-e1967240fe68.jpg?v=1769159383&width=400",
 "type": "Body Oil",
@@ -19514,8 +19594,8 @@
 {
 "t": "Mixa Ceramide Protect Moisturizing Cream Jar - For Dry, Very Dry and Sensitive Skin - With 10% Glycerin, Squalane and Ceramides - For Face, Hands & Body - 400 ml",
 "u": "https://sohaticare.com/products/mixa-ceramide-protect-cream-jar-for-dry-very-dry-and-sensitive-skin-for-face-hands-body-400-ml",
-"p": 6.8,
-"c": 8.5,
+"p": 8.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/i1_d2f9840c-bbaa-4419-8df9-d41eccaeb51a.jpg?v=1769158400&width=400",
 "type": "Body Cream",
@@ -19523,13 +19603,13 @@
 "cpd_20_dec26",
 "exclude_flash26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mixa Panthenol Comfort Moisturizing Cream Jar - Anti-Scratching Cream - For Dry Skin, Atopy Prone Skin and Eczema - With 13% Glycerin, Omega 6 & 9, and Panthenol - For Face, Hands & Body - 400 ml",
 "u": "https://sohaticare.com/products/mixa-panthenol-comfort-cream-jar-anti-scratching-cream-for-dry-skin-atopy-prone-skin-and-eczema-for-face-hands-body-400-ml",
-"p": 6.8,
-"c": 8.5,
+"p": 8.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1-MixaPanthenolComfort-Jar3600551164298_1.webp?v=1769089369&width=400",
 "type": "Body Cream",
@@ -19542,8 +19622,8 @@
 {
 "t": "Mixa Urea Cica Repair Moisturizing Cream Jar - For Keratosis Pilaris, Dry, Flaky, Strawberry, Rough, & Fragile Skin & Tiny Reddish Bumps - With 10% Urea and Niacinamide - For Face, Hands & Body - 400 ml",
 "u": "https://sohaticare.com/products/mixa-urea-cica-repair-cream-jar-for-keratosis-pilaris-dry-rough-fragile-skin-tiny-reddish-bumps-for-face-hands-body-400-ml",
-"p": 6.8,
-"c": 8.5,
+"p": 8.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/UREA_CICA_REPAIR_CREAM_400ml_1__49974.jpg?v=1769089340&width=400",
 "type": "Body Cream",
@@ -21829,8 +21909,8 @@
 {
 "t": "Maybelline New York Lifter Stix Multi-Use Face Stick - Contour, Bronzer, Concealer and Foundation Stick, All-In-One Creamy Face Makeup",
 "u": "https://sohaticare.com/products/maybelline-new-york-lifter-stix-multi-use-face-stick-contour-bronzer-concealer-and-foundation-stick-all-in-one-creamy-face-makeup",
-"p": 10.0,
-"c": 12.5,
+"p": 12.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/main.jpg?v=1767957663&width=400",
 "type": "Contouring Stick",
@@ -21840,7 +21920,7 @@
 "exclude_flash26",
 "lifter_stix"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cosmaline Baby Cleansing Micellar Water 500ml",
@@ -22897,8 +22977,8 @@
 {
 "t": "Barber Club 3 in 1 wash Beard + face + Hair",
 "u": "https://sohaticare.com/products/barber-club-beard-face-hair-wash",
-"p": 4.0,
-"c": 5.0,
+"p": 5.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/barber_club_3_in_1.png?v=1742908776&width=400",
 "type": "Wash",
@@ -22912,7 +22992,7 @@
 "Drugstore Beauty",
 "exclude_cpd_flashsale"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Dr.althea pure grinding cleansing Balm 50ml",
@@ -22926,7 +23006,7 @@
 "available-korean",
 "os_june26_2"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Dr.althea eye serum 25ml",
@@ -23421,8 +23501,8 @@
 {
 "t": "Ultra Doux Conditioner Chamomile 250 ml",
 "u": "https://sohaticare.com/products/ultra-doux-conditioner-chamomile-250-ml",
-"p": 3.25,
-"c": 4.06,
+"p": 4.06,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/c1_a38c2e1c-caeb-4c30-b634-6a4e674a11fa.jpg?v=1768912413&width=400",
 "type": "Conditioner",
@@ -23436,7 +23516,7 @@
 "BACKTOSCHOOL_CPD_SEP24",
 "CODE25%.APRIL25"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Babyliss  Hair Styler Air Wand 3-in-1 Wet To Dry 1600W",
@@ -24015,7 +24095,9 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Untitleddesign-2025-10-21T133947.242.png?v=1764344651&width=400",
 "type": "Electric Shaver",
 "tags": [
+"COMPENSATION_DEC26",
 "remington_black25",
+"remington_dec26",
 "remington_mar26",
 "remington_promojan15"
 ],
@@ -24060,7 +24142,9 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/30_f1c4507d-5192-451d-a90a-848de115df84.png?v=1764344673&width=400",
 "type": "Hair Dryer",
 "tags": [
+"COMPENSATION_DEC26",
 "remington_black25",
+"remington_dec26",
 "remington_mar26",
 "remington_promojan15"
 ],
@@ -24119,7 +24203,9 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Remington_Hydraluxe_Volumising_Air_Styler.jpg?v=1764344701&width=400",
 "type": "Hair Air Styler",
 "tags": [
+"COMPENSATION_DEC26",
 "remington_black25",
+"remington_dec26",
 "remington_mar26",
 "remington_promojan15"
 ],
@@ -24134,7 +24220,9 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/pix_232_1.webp?v=1764344698&width=400",
 "type": "Hair Brush",
 "tags": [
+"COMPENSATION_DEC26",
 "remington_black25",
+"remington_dec26",
 "remington_mar26",
 "remington_promojan15"
 ],
@@ -24195,7 +24283,9 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Remington_Shea_Soft_Hair_Dryer.jpg?v=1764344717&width=400",
 "type": "Hair Dryer",
 "tags": [
+"COMPENSATION_DEC26",
 "remington_black25",
+"remington_dec26",
 "remington_mar26",
 "remington_promojan15"
 ],
@@ -24210,7 +24300,9 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Remington_ONE_Straight_amp_Curl_Styler.jpg?v=1764344707&width=400",
 "type": "Hair Straightener",
 "tags": [
+"COMPENSATION_DEC26",
 "remington_black25",
+"remington_dec26",
 "remington_mar26",
 "remington_promojan15"
 ],
@@ -24225,7 +24317,9 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Remington_Ceramic_Straight_230_1.jpg?v=1764344806&width=400",
 "type": "Hair Straightener",
 "tags": [
+"COMPENSATION_DEC26",
 "remington_black25",
+"remington_dec26",
 "remington_mar26",
 "remington_promojan15"
 ],
@@ -24240,7 +24334,9 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Remington_Pro_Big_Curl.jpg?v=1764344803&width=400",
 "type": "Hair Curler",
 "tags": [
+"COMPENSATION_DEC26",
 "remington_black25",
+"remington_dec26",
 "remington_mar26",
 "remington_promojan15"
 ],
@@ -24270,7 +24366,9 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/q423_s5305_rs_straightener_in_hand_ecom_1.webp?v=1764344786&width=400",
 "type": "Hair Straightener",
 "tags": [
+"COMPENSATION_DEC26",
 "remington_black25",
+"remington_dec26",
 "remington_mar26",
 "remington_promojan15"
 ],
@@ -24300,7 +24398,9 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Remington_My_Stylist_Straightener.jpg?v=1764344816&width=400",
 "type": "Hair Straightener",
 "tags": [
+"COMPENSATION_DEC26",
 "remington_black25",
+"remington_dec26",
 "remington_mar26",
 "remington_promojan15"
 ],
@@ -25573,7 +25673,7 @@
 "sun_june26",
 "to-exclude-dec26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Klorane Anti-dandruff Treatment and Rebalancing Shampoo 200ml",
@@ -28446,8 +28546,8 @@
 {
 "t": "L’Oréal Paris Elvive Glycolic Gloss, Glossing Acidifier treatment, 6% [Gloss Complex] with Glycolic Acid, 200ml",
 "u": "https://sohaticare.com/products/l-oreal-paris-elvive-glycolic-gloss-glossing-acidifier-treatment-6-gloss-complex-with-glycolic-acid-200ml",
-"p": 6.53,
-"c": 8.16,
+"p": 8.16,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/g1.jpg?v=1759152228&width=400",
 "type": "Acidifier",
@@ -30184,8 +30284,8 @@
 {
 "t": "Garnier-Skin Active- SuperUV Anti-Acne SPF50+ Sunscreen 30ml – 12H Oil Control",
 "u": "https://sohaticare.com/products/garnier-skin-active-superuv-anti-acne-spf50-sunscreen-30ml-12h-oil-control",
-"p": 9.2,
-"c": 11.5,
+"p": 11.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/super_uv.jpg?v=1758189803&width=400",
 "type": "Serum",
@@ -30199,7 +30299,7 @@
 "garnier_11.11_25",
 "garnier_new_sep25"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Tropico Mascara 5",
@@ -30319,8 +30419,8 @@
 {
 "t": "Garnier Fast Clear Gentle Cleanser Hydrating Face Wash for Acne Prone Skin 250ml",
 "u": "https://sohaticare.com/products/garnier-fast-clear-gentle-cleanser-hydrating-face-wash-for-acne-prone-skin-250ml",
-"p": 6.8,
-"c": 8.5,
+"p": 8.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/gent1.jpg?v=1757419039&width=400",
 "type": "Face Wash",
@@ -30334,7 +30434,7 @@
 "garnier_fastclear",
 "garnier_new_sep25"
 ],
-"in": true
+"in": false
 },
 {
 "t": "OPTIM-EYES MASK",
@@ -31441,8 +31541,8 @@
 {
 "t": "L’Oréal Paris, UV Defender Invisible Resist, SPF50+ Daily Sunscreen, with Long UVA Protection, For All Skin Types, 50ml",
 "u": "https://sohaticare.com/products/uv-invisible-fluid",
-"p": 11.6,
-"c": 14.5,
+"p": 14.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1-UVDefender-InvisibleResist8994993029068.jpg?v=1774979497&width=400",
 "type": "UV Face Creams",
@@ -31456,13 +31556,13 @@
 "exclude_flash_july25",
 "oap_christmas_activation25"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Garnier Skin Active  Fast Clear Invisible Pimple Patch 8 Hours Hydrocolloid 22patches",
 "u": "https://sohaticare.com/products/garnier-skin-active-fast-clear-invisible-pimple-patch-8-hours-hydrocolloid-22patches",
-"p": 5.76,
-"c": 7.2,
+"p": 7.2,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/pimp1.jpg?v=1757419470&width=400",
 "type": "Pimple Patch",
@@ -31476,7 +31576,7 @@
 "garnier_11.11_25",
 "garnier_fastclear"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Photoderm Nude Touch Mineral SPF50+ - Claire Light 40ML",
@@ -31698,7 +31798,7 @@
 "Serum",
 "Shine Serum"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Oasis Micellar Water",
@@ -32558,8 +32658,8 @@
 {
 "t": "Narta Invisible Efficacite 48H Spray",
 "u": "https://sohaticare.com/products/narta-invisible-efficacite-24h-spray",
-"p": 3.42,
-"c": 4.28,
+"p": 4.28,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/03600551145952_A1N1_s01.webp?v=1755863893&width=400",
 "type": "Deodorant",
@@ -32672,7 +32772,7 @@
 "oap_christmas_activation25",
 "tinted_settingspray"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lady Speed Stick Fresh Fusion 24/7 48H",
@@ -32792,8 +32892,8 @@
 {
 "t": "Essie Liquid Sunrise 15 , Salon-Quality Nail Polish, Vegan formula for flawless coverage, easy-glide brush",
 "u": "https://sohaticare.com/products/essie-liquid-sunrise-salon-quality-nail-polish-vegan-formula-for-flawless-coverage-easy-glide-brush",
-"p": 6.14,
-"c": 7.68,
+"p": 7.68,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/liquid.jpg?v=1755506744&width=400",
 "type": "Nail polish",
@@ -32812,8 +32912,8 @@
 {
 "t": "Essie Barn Boheme 20 , Salon-Quality Nail Polish, Vegan formula for flawless coverage, easy-glide brush",
 "u": "https://sohaticare.com/products/essie-barn-boheme-salon-quality-nail-polish-vegan-formula-for-flawless-coverage-easy-glide-brush",
-"p": 6.14,
-"c": 7.68,
+"p": 7.68,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/barn.jpg?v=1755506424&width=400",
 "type": "Nail polish",
@@ -32827,13 +32927,13 @@
 "exclude_dec25",
 "NOV25DISCOUNTS"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Essie Charm To Stable 5 , Salon-Quality Nail Polish, Vegan formula for flawless coverage, easy-glide brush",
 "u": "https://sohaticare.com/products/essie-charm-to-stable-salon-quality-nail-polish-vegan-formula-for-flawless-coverage-easy-glide-brush",
-"p": 6.14,
-"c": 7.68,
+"p": 7.68,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/cha1.jpg?v=1755189489&width=400",
 "type": "Nail polish",
@@ -32847,13 +32947,13 @@
 "exclude_dec25",
 "NOV25DISCOUNTS"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Essie Fringes & Saddles 1014, Salon-Quality Nail Polish, Vegan formula for flawless coverage, easy-glide brush",
 "u": "https://sohaticare.com/products/essie-fringes-saddles-salon-quality-nail-polish-vegan-formula-for-flawless-coverage-easy-glide-brush",
-"p": 6.14,
-"c": 7.68,
+"p": 7.68,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/f1.jpg?v=1755189489&width=400",
 "type": "Nail polish",
@@ -32872,8 +32972,8 @@
 {
 "t": "Essie Sepia Retreat 1013, Salon-Quality Nail Polish, Vegan formula for flawless coverage, easy-glide brush",
 "u": "https://sohaticare.com/products/essie-sepia-retreat-salon-quality-nail-polish-vegan-formula-for-flawless-coverage-easy-glide-brush",
-"p": 6.14,
-"c": 7.68,
+"p": 7.68,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/sepia.jpg?v=1755188612&width=400",
 "type": "Nail polish",
@@ -32887,13 +32987,13 @@
 "exclude_dec25",
 "NOV25DISCOUNTS"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Essie Save A Cowboy 1011, Salon-Quality Nail Polish, Vegan formula for flawless coverage, easy-glide brush",
 "u": "https://sohaticare.com/products/essie-save-a-cowboy-salon-quality-nail-polish-vegan-formula-for-flawless-coverage-easy-glide-brush",
-"p": 6.14,
-"c": 7.68,
+"p": 7.68,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/SaveaCowboy.jpg?v=1755188679&width=400",
 "type": "Nail polish",
@@ -32912,8 +33012,8 @@
 {
 "t": "Essie Boho Rodeo 1012, Salon-Quality Nail Polish, Vegan formula for flawless coverage, easy-glide brush",
 "u": "https://sohaticare.com/products/essie-boho-rodeo-salon-quality-nail-polish-vegan-formula-for-flawless-coverage-easy-glide-brush",
-"p": 6.14,
-"c": 7.68,
+"p": 7.68,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/boho1_64ae8bfe-d8a2-418f-b90e-623f5ec2cb49.jpg?v=1755188255&width=400",
 "type": "Nail polish",
@@ -32927,13 +33027,13 @@
 "exclude_dec25",
 "NOV25DISCOUNTS"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Essie Too Hot To Tame 1010, Salon-Quality Nail Polish, Vegan formula for flawless coverage, easy-glide brush",
 "u": "https://sohaticare.com/products/essie-too-hot-to-tame-salon-quality-nail-polish-vegan-formula-for-flawless-coverage-easy-glide-brush",
-"p": 6.14,
-"c": 7.68,
+"p": 7.68,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/TooHotToTame.jpg?v=1755187229&width=400",
 "type": "Nail polish",
@@ -32947,13 +33047,13 @@
 "exclude_dec25",
 "NOV25DISCOUNTS"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Garnier - Skin Active - Fast Bright - Vitamin C Water Gel Moisturizer - 48 Hours Hydration - Anti Dark Spots - 30 ML",
 "u": "https://sohaticare.com/products/garnier-skin-active-fast-bright-vitamin-c-water-gel-moisturizer-48-hours-hydration-anti-dark-spots-30-ml",
-"p": 6.05,
-"c": 7.56,
+"p": 7.56,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/s1_28b8f857-b0bc-4f69-9af9-3375dd1419d9.jpg?v=1755159374&width=400",
 "type": "Moisturizer",
@@ -32967,7 +33067,7 @@
 "fast-bright_day_may25",
 "garnier_11.11_25"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Essence Gel Nail Colour 80 Pink",
@@ -33601,8 +33701,8 @@
 {
 "t": "L’Oréal Paris Infallible Laque Resistance Liquid Lipstick, 16H Lacquer-Like Shine Finish Longwear & Transferresistant, 5ml",
 "u": "https://sohaticare.com/products/laque-resistance",
-"p": 11.6,
-"c": 14.5,
+"p": 14.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/220_dbc55a43-08b5-4a17-b651-29ad833cfa87.jpg?v=1754656693&width=400",
 "type": "Lipstick",
@@ -33621,8 +33721,8 @@
 {
 "t": "Babyliss DC Dryer 2200W",
 "u": "https://sohaticare.com/products/babyliss-dc-dryer-2200w",
-"p": 61.05,
-"c": null,
+"p": 49.0,
+"c": 61.05,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/572DSDE.jpg?v=1707383507&width=400",
 "type": "Hair Dryer",
@@ -33630,11 +33730,11 @@
 "Babyliss",
 "BABYLISS_NADEC24",
 "BabyLiss_PriceUpdate_5June24",
+"babyliss_promo_dec26",
 "babyliss_promo_july25",
+"COMPENSATION_DEC26",
 "ELECTRONICS_ACTIVE25",
-"NA_BABYLISS_FEB25",
-"OpenStock_8MAY24",
-"OpenStock_JUNE24"
+"NA_BABYLISS_FEB25"
 ],
 "in": false
 },
@@ -34817,8 +34917,8 @@
 {
 "t": "L’Oréal Paris Lumi Le Liquid Blush with a Glowy Radiant Natural Blush Finish, Weightless and Buildable, 11ml",
 "u": "https://sohaticare.com/products/lumi-blush",
-"p": 10.8,
-"c": 13.5,
+"p": 13.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/lumi_8.png?v=1753106724&width=400",
 "type": "Blush",
@@ -35038,8 +35138,8 @@
 {
 "t": "Maybelline New York Lifter Gloss, Lip Gloss Makeup With Hyaluronic Acid For Smooth And Hydrated Lips",
 "u": "https://sohaticare.com/products/maybelline-new-york-lifter-gloss-lip-gloss-makeup-with-hyaluronic-acid-for-smooth-and-hydrated-lips",
-"p": 8.0,
-"c": 10.0,
+"p": 10.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/honey.jpg?v=1752484131&width=400",
 "type": "Lip Gloss",
@@ -35146,8 +35246,8 @@
 {
 "t": "Garnier - Skin Active - Super UV Invisible Air Mist Face & Body Sunscreen - To Correct And Protect Your Skin With SPF 50+ - For All Skin Types - 75 ML",
 "u": "https://sohaticare.com/products/garnier-mist",
-"p": 8.88,
-"c": 11.1,
+"p": 11.1,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/garnier1_6ed449b4-1809-4082-a72d-4e3b0304d2c0.jpg?v=1751893640&width=400",
 "type": "Sunscreen Spray",
@@ -35161,7 +35261,7 @@
 "CPD_FLASH26",
 "exclude_blacknov25_cpd"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sunissime Milk SPF30 150 ml",
@@ -36094,8 +36194,8 @@
 {
 "t": "Maybelline Sunkisser 12H Longwear Multi-use Matte Liquid Blush, Bronzer, Blendable, Buildable",
 "u": "https://sohaticare.com/products/maybelline-sunkisser-12h-longwear-multi-use-matte-liquid-blush-bronzer-blendable-buildable",
-"p": 8.64,
-"c": 10.8,
+"p": 10.8,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/30p.jpg?v=1750407736&width=400",
 "type": "Blush",
@@ -36315,8 +36415,8 @@
 {
 "t": "Excellence Crème",
 "u": "https://sohaticare.com/products/excellence-creme-hair-dye",
-"p": 5.96,
-"c": 7.45,
+"p": 7.45,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/Excellence1_76f6bdd9-bb7b-410f-9138-1483e9340181.jpg?v=1606851967&width=400",
 "type": "Hair Dye",
@@ -36330,7 +36430,7 @@
 "22.2.22-DG",
 "5BDAY_15%"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Heat Protectant",
@@ -36463,8 +36563,8 @@
 {
 "t": "NARTA Invisimax Formula Ultra-Efficient 24 Spray",
 "u": "https://sohaticare.com/products/narta-invisimax-formula-ultra-efficient-24-spray",
-"p": 3.51,
-"c": 4.39,
+"p": 4.39,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/narta-packshot-3_1.jpg?v=1685610993&width=400",
 "type": "Deodorant",
@@ -37323,8 +37423,8 @@
 {
 "t": "L'Oréal Paris, Elvive, Glycolic Gloss Leave-in, Hair Combing Cream, 2% [Gloss Complex] with glycolic acid, 200ml",
 "u": "https://sohaticare.com/products/loreal-paris-elvive-glycolic-gloss-leave-in-hair-combing-cream-2-gloss-complex-with-glycolic-acid-200ml",
-"p": 3.67,
-"c": 4.59,
+"p": 4.59,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/leavein.jpg?v=1749130894&width=400",
 "type": "Leave In",
@@ -37338,13 +37438,13 @@
 "exclude_dec25",
 "exclude_flash26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L’Oréal Paris, Elvive, Glycolic Gloss Conditioner, Our 1st at home glossing treatment, 5% [Gloss Complex] with Glycolic Acid, 200ml",
 "u": "https://sohaticare.com/products/l-oreal-paris-elvive-glycolic-gloss-conditioner-our-1st-at-home-glossing-treatment-5-gloss-complex-with-glycolic-acid-200ml",
-"p": 3.01,
-"c": 3.76,
+"p": 3.76,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/conditioner.jpg?v=1749131322&width=400",
 "type": "Conditioner",
@@ -37358,13 +37458,13 @@
 "exclude_dec25",
 "exclude_flash26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L’Oréal Paris, Elvive, Glycolic Gloss Shampoo, Our First at-home glossing treatment, 3% [Gloss Complex] with Glycolic Acid",
 "u": "https://sohaticare.com/products/l-oreal-paris-elvive-glycolic-gloss-shampoo-our-first-at-home-glossing-treatment-3-gloss-complex-with-glycolic-acid",
-"p": 3.4,
-"c": 4.25,
+"p": 4.25,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/shampoo.jpg?v=1749127317&width=400",
 "type": "Shampo",
@@ -37403,8 +37503,8 @@
 {
 "t": "Garnier - Ultra Doux - Pure Avocado and Shea Butter - Hair Nourisher - For Very Dry, Frizzy Hair or Dry Scalp - 120ml",
 "u": "https://sohaticare.com/products/garnier-ultra-doux-pure-avocado-and-shea-butter-hair-nourisher-for-very-dry-frizzy-hair-or-dry-scalp-120ml",
-"p": 6.42,
-"c": 8.03,
+"p": 8.03,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/avocado.jpg?v=1748851708&width=400",
 "type": "Hair Serum",
@@ -37423,8 +37523,8 @@
 {
 "t": "Garnier - Ultra Doux - Rice Water - Hair Silk Smoothing Serum - For Smooth Hair and High Shine - 120ml",
 "u": "https://sohaticare.com/products/garnier-ultra-doux-rice-water-hair-silk-smoothing-serum-for-smooth-hair-and-high-shine-120ml",
-"p": 6.42,
-"c": 8.03,
+"p": 8.03,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/ricewaterserum.jpg?v=1748850533&width=400",
 "type": "Hair Serum",
@@ -37804,8 +37904,8 @@
 {
 "t": "Essie Slushy Sun 136, Salon-Quality Nail Polish, Vegan formula for flawless coverage, easy-glide brush",
 "u": "https://sohaticare.com/products/essie-slushy-sun-salon-quality-nail-polish-vegan-formula-for-flawless-coverage-easy-glide-brush",
-"p": 5.99,
-"c": 7.49,
+"p": 7.49,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/SlushySun1.jpg?v=1748861980&width=400",
 "type": "Nail Polish",
@@ -37824,8 +37924,8 @@
 {
 "t": "Essie Bikini Snapped 45 , Salon-Quality Nail Polish, Vegan formula for flawless coverage, easy-glide brush",
 "u": "https://sohaticare.com/products/essie-bikini-so-teeny-salon-quality-nail-polish-vegan-formula-for-flawless-coverage-easy-glide-brush",
-"p": 6.14,
-"c": 7.68,
+"p": 7.68,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/BikiniSnapped3.jpg?v=1748861294&width=400",
 "type": "Nail Polish",
@@ -37844,8 +37944,8 @@
 {
 "t": "Essie Riviera Rush 1000, Salon-Quality Nail Polish, Vegan formula for flawless coverage, easy-glide brush",
 "u": "https://sohaticare.com/products/essie-riviera-rush-salon-quality-nail-polish-vegan-formula-for-flawless-coverage-easy-glide-brush",
-"p": 5.99,
-"c": 7.49,
+"p": 7.49,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/RivieraRush1.jpg?v=1748860995&width=400",
 "type": "Nail Polish",
@@ -37864,8 +37964,8 @@
 {
 "t": "Essie Limon Cielo 999, Salon-Quality Nail Polish, Vegan formula for flawless coverage, easy-glide brush",
 "u": "https://sohaticare.com/products/essie-limon-cielo-salon-quality-nail-polish-vegan-formula-for-flawless-coverage-easy-glide-brush",
-"p": 5.99,
-"c": 7.49,
+"p": 7.49,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/LimonCielo.jpg?v=1748860710&width=400",
 "type": "Nail Polish",
@@ -37884,8 +37984,8 @@
 {
 "t": "Essie Identity Illusion 7, Salon-Quality Nail Polish, Vegan formula for flawless coverage, easy-glide brush",
 "u": "https://sohaticare.com/products/your-nails-are-a-canvas-paint-on-your-true-self-with-this-large-green-flaky-pearl-vegan-nail-polish-with-iridescence-layer-with-other-essie-polishes-for-a-nail-art-look",
-"p": 5.99,
-"c": 7.49,
+"p": 7.49,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/IdentityIllusion3.jpg?v=1748860158&width=400",
 "type": "Nail Polish",
@@ -37904,8 +38004,8 @@
 {
 "t": "Essie This And That 994 , Salon-Quality Nail Polish, Vegan formula for flawless coverage, easy-glide brush",
 "u": "https://sohaticare.com/products/essie-this-and-that-salon-quality-nail-polish-vegan-formula-for-flawless-coverage-easy-glide-brush",
-"p": 5.99,
-"c": 7.49,
+"p": 7.49,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/ThisandThat.jpg?v=1748859291&width=400",
 "type": "Nail Polish",
@@ -37924,8 +38024,8 @@
 {
 "t": "Essie Be Them All 993, Salon-Quality Nail Polish, Vegan formula for flawless coverage, easy-glide brush",
 "u": "https://sohaticare.com/products/essie-be-them-all-salon-quality-nail-polish-vegan-formula-for-flawless-coverage-easy-glide-brush",
-"p": 6.14,
-"c": 7.68,
+"p": 7.68,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/BeThemAll1.jpg?v=1748858766&width=400",
 "type": "Nail Polish",
@@ -37944,8 +38044,8 @@
 {
 "t": "Essie New Day New Me 991, Salon-Quality Nail Polish, Vegan formula for flawless coverage, easy-glide brush",
 "u": "https://sohaticare.com/products/essie-new-day-new-me-salon-quality-nail-polish-vegan-formula-for-flawless-coverage-easy-glide-brush",
-"p": 6.14,
-"c": 7.68,
+"p": 7.68,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/essienewday.jpg?v=1748858209&width=400",
 "type": "Nail Polish",
@@ -38805,7 +38905,7 @@
 {
 "t": "BaByliss 8 in 1 Trimmer - MT726E",
 "u": "https://sohaticare.com/products/babyliss-8-in-1-trimmer-mt726e",
-"p": 73.0,
+"p": 72.15,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/MT726E_76be008f-e28f-414a-8610-19cd452802d2.jpg?v=1707122578&width=400",
@@ -38905,8 +39005,8 @@
 {
 "t": "BaByliss C451E Curling Iron",
 "u": "https://sohaticare.com/products/babyliss-c451e-curling-iron",
-"p": 64.38,
-"c": null,
+"p": 55.0,
+"c": 64.38,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/BabylissC451E_2.jpg?v=1707383049&width=400",
 "type": "Hair Curler",
@@ -38916,17 +39016,17 @@
 "BabyLiss_OpenStock_14AUG24",
 "babyliss_os_may25",
 "BabyLiss_PriceUpdate_5June24",
+"babyliss_promo_dec26",
 "BLACKFRIDAY24",
-"BLACKFRIDAY24_TPS.BBLISS.OON.PK",
-"BLACKNOV24_COLLECTION"
+"BLACKFRIDAY24_TPS.BBLISS.OON.PK"
 ],
 "in": false
 },
 {
 "t": "BaByliss C450E Curling Iron",
 "u": "https://sohaticare.com/products/babyliss-c450e-curling-iron",
-"p": 62.16,
-"c": null,
+"p": 49.0,
+"c": 62.16,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/C450E.jpg?v=1707123048&width=400",
 "type": "Hair Curler",
@@ -38936,17 +39036,17 @@
 "babyliss_os_may25",
 "BabyLiss_PriceUpdate_5June24",
 "babyliss_priceupdate_mar25",
+"babyliss_promo_dec26",
 "CLRNC_24",
-"ELECTRONICS_ACTIVE25",
-"oos_babyliss_july25"
+"COMPENSATION_DEC26"
 ],
 "in": false
 },
 {
 "t": "Babyliss ST397E Hair Straightener",
 "u": "https://sohaticare.com/products/babyliss-st397e-hair-straightener",
-"p": 143.19,
-"c": null,
+"p": 119.0,
+"c": 143.19,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/ST397.jpg?v=1707123847&width=400",
 "type": "Hair Straighneter",
@@ -38957,15 +39057,15 @@
 "BabyLiss_OpenStock_14AUG24",
 "babyliss_os_may25",
 "BabyLiss_PriceUpdate_5June24",
-"babyliss_promo_july25",
-"BBLISS_CLOSESTOCK_SEP24"
+"babyliss_promo_dec26",
+"babyliss_promo_july25"
 ],
 "in": false
 },
 {
 "t": "Babyliss ST393E Hair Straightener",
 "u": "https://sohaticare.com/products/babyliss-st393e-hair-straightener",
-"p": 117.0,
+"p": 116.55,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/ST393E.jpg?v=1707123823&width=400",
@@ -38985,8 +39085,8 @@
 {
 "t": "Babyliss ST298E Hair Straightener",
 "u": "https://sohaticare.com/products/babyliss-st298e-hair-straightener",
-"p": 83.25,
-"c": null,
+"p": 69.0,
+"c": 83.25,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Layer_1_5__21624.webp?v=1772444234&width=400",
 "type": "Hair Straighneter",
@@ -38995,10 +39095,10 @@
 "babyliss_na_apr26",
 "babyliss_os_may25",
 "BabyLiss_PriceUpdate_5June24",
+"babyliss_promo_dec26",
 "BBLISS_CLOSESTOCK_SEP24",
-"ELECTRONICS_ACTIVE25",
-"OpenStock_8MAY24",
-"restock_june26"
+"COMPENSATION_DEC26",
+"ELECTRONICS_ACTIVE25"
 ],
 "in": false
 },
@@ -39025,8 +39125,8 @@
 {
 "t": "Babyliss 6714E AC Hair Dryer",
 "u": "https://sohaticare.com/products/babyliss-6714e-ac-hair-dryer",
-"p": 127.65,
-"c": null,
+"p": 89.0,
+"c": 127.65,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/6714E.jpg?v=1707122897&width=400",
 "type": "Hair Dryer",
@@ -39036,16 +39136,16 @@
 "BabyLiss_OpenStock_14AUG24",
 "babyliss_os_may25",
 "BabyLiss_PriceUpdate_5June24",
-"ELECTRONICS_ACTIVE25",
-"NA_BABYLISS_FEB25",
-"oos_babyliss_july25"
+"babyliss_promo_dec26",
+"COMPENSATION_DEC26",
+"ELECTRONICS_ACTIVE25"
 ],
 "in": false
 },
 {
 "t": "Babyliss 6709DE AC Hair Dryer",
 "u": "https://sohaticare.com/products/babyliss-6709de-ac-hair-dryer",
-"p": 79.0,
+"p": 78.81,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/6709DE.jpg?v=1707383110&width=400",
@@ -39105,8 +39205,8 @@
 {
 "t": "BaByliss 6 in 1 Trimmer - MT725SDE",
 "u": "https://sohaticare.com/products/babyliss-6-in-1-trimmer-mt725sde",
-"p": 58.0,
-"c": null,
+"p": 44.0,
+"c": 57.72,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/Mt725.jpg?v=1669616699&width=400",
 "type": "Trimmer",
@@ -39125,8 +39225,8 @@
 {
 "t": "Babyliss 6704E AC Hair Dryer",
 "u": "https://sohaticare.com/products/babyliss-6704e-ac-hair-dryer",
-"p": 61.05,
-"c": null,
+"p": 49.0,
+"c": 61.05,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/3030050154825.jpg?v=1669369787&width=400",
 "type": "Hair Dryer",
@@ -39138,7 +39238,7 @@
 "babyliss_os_may25",
 "BABYLISS_PRICEUPDATE_19JAN24",
 "BabyLiss_PriceUpdate_5June24",
-"BBL_BF_23"
+"babyliss_promo_dec26"
 ],
 "in": true
 },
@@ -39245,8 +39345,8 @@
 {
 "t": "Babyliss C319E 19 mm Hair Curler Pro 180",
 "u": "https://sohaticare.com/products/curler-c319e",
-"p": 50.0,
-"c": null,
+"p": 39.0,
+"c": 49.95,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/BABWSHAC319E-3-768x768.jpg?v=1606428328&width=400",
 "type": "Hair Curler",
@@ -39258,7 +39358,7 @@
 "babyliss_os_may25",
 "BABYLISS_PRICEUPDATE_19JAN24",
 "BabyLiss_PriceUpdate_5June24",
-"BABYLISS_VALENTINE_FEB25"
+"babyliss_promo_dec26"
 ],
 "in": true
 },
@@ -41170,7 +41270,7 @@
 {
 "t": "Babyliss DC Dryer 2000W 5344SDE Black",
 "u": "https://sohaticare.com/products/babyliss-dc-dryer-2000w-5344sde-black",
-"p": 39.0,
+"p": 38.85,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/products/5344SDE.jpg?v=1630408186&width=400",
@@ -41190,8 +41290,8 @@
 {
 "t": "Babyliss D215DE Hair Dryer",
 "u": "https://sohaticare.com/products/babyliss-d215de-hair-dryer",
-"p": 47.0,
-"c": null,
+"p": 39.0,
+"c": 46.62,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Babyliss_D215DE.jpg?v=1727421448&width=400",
 "type": "Hair Dryer",
@@ -41201,9 +41301,9 @@
 "BABYLISS_NADEC24",
 "babyliss_os_may25",
 "babyliss_priceupdate_mar25",
+"babyliss_promo_dec26",
 "BLACKFRIDAY24",
-"BLACKFRIDAY24_TPS.BBLISS.OON.PK",
-"BLACKNOV24_COLLECTION"
+"BLACKFRIDAY24_TPS.BBLISS.OON.PK"
 ],
 "in": false
 },
@@ -41290,8 +41390,8 @@
 {
 "t": "L’Oréal Paris, Glycolic Bright Anti-Dark Spot Daily UV Fluid, SPF 50+ with [Glycolic Acid + Niacinamide], 50ml",
 "u": "https://sohaticare.com/products/l-oreal-paris-glycolic-bright-anti-dark-spot-daily-uv-fluid-spf-50-with-glycolic-acid-niacinamide",
-"p": 11.42,
-"c": 14.28,
+"p": 14.28,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/1-GlycolicBright-UV8994993026876.jpg?v=1774979167&width=400",
 "type": "UV Face Creams",
@@ -41305,7 +41405,7 @@
 "exclude_blacknov25_cpd",
 "exclude_cpd_flashsale"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sensiteeth Kids Toothpaste 50ML",
@@ -41746,8 +41846,8 @@
 {
 "t": "Essie Nail Care - To The Rescue UV Gel Damage",
 "u": "https://sohaticare.com/products/essie-nail-care-to-the-rescue-uv-gel-damage",
-"p": 6.82,
-"c": 8.52,
+"p": 8.52,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/ESSIE1.jpg?v=1747381334&width=400",
 "type": "Nail Care",
@@ -41761,7 +41861,7 @@
 "CPD_FLASH26",
 "CPD_FLASH_25%"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Coconut & Vanilla Tanning Oil 250ML",
@@ -43071,82 +43171,5 @@
 "tommee tippee"
 ],
 "in": false
-},
-{
-"t": "Tommee tippee digital thermometer for Baby Bath and Room",
-"u": "https://sohaticare.com/products/tommee-tippee-digital-thermometer-for-baby-bath-and-room",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/94720fe0a0274000a6c289d442836b8d-Original.jpg?v=1746526062&width=400",
-"type": "Baby Care",
-"tags": [
-"10% on first order",
-"closer to nature",
-"digital thermometer",
-"digital thermometer refills",
-"ear thermometer",
-"ear thermometre",
-"OPENSTOCK",
-"Refills"
-],
-"in": true
-},
-{
-"t": "Tommee Tippee Food Pots",
-"u": "https://sohaticare.com/products/tommee-tippee-food-pots",
-"p": 14.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/6efc58cb246f4a83972b4ac858daa3fe-Original.jpg?v=1746526061&width=400",
-"type": "Feeding",
-"tags": [
-"10% on first order",
-"feeding kit",
-"Feeding pots",
-"OPENSTOCK",
-"pot",
-"pots",
-"tommee tippee"
-],
-"in": true
-},
-{
-"t": "Tommee Tippee Easy Scoop Bowls",
-"u": "https://sohaticare.com/products/tommee-tippee-easy-scoop-bowls",
-"p": 13.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/446714-2.jpg?v=1754313122&width=400",
-"type": "Feeding",
-"tags": [
-"10% on first order",
-"bowl",
-"bowls",
-"Feeding",
-"feeding utensils",
-"OPENSTOCK",
-"tommee tippee"
-],
-"in": true
-},
-{
-"t": "Tommee Tippee Grown Up Cutlery Set",
-"u": "https://sohaticare.com/products/tommee-tippee-grown-up-cutlery-set",
-"p": 14.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/e96d89de204140928b454524f272772f-Original.jpg?v=1746526058&width=400",
-"type": "Feeding",
-"tags": [
-"10% on first order",
-"cuterly set",
-"fork",
-"OPENSTOCK",
-"spoon",
-"spoons",
-"tommee tippee"
-],
-"in": true
 }
 ]

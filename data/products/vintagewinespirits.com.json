@@ -1,5 +1,69 @@
 [
 {
+"t": "Château Lynch-Bages 2019",
+"u": "https://vintagewinespirits.com/products/chateau-lynch-bages-2018-copy",
+"p": 330.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/products/Chateau-Lynch-Bages-2006.jpg?v=1680179017&width=400",
+"type": "Wine",
+"tags": [
+"2006",
+"appetizers",
+"Bordeaux",
+"cheese",
+"cold cuts",
+"France",
+"red",
+"red meat"
+],
+"in": true
+},
+{
+"t": "Château La Lagune 2019 Haut-Médoc",
+"u": "https://vintagewinespirits.com/products/chateau-la-lagune-2019-haut-medoc-copy",
+"p": 98.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/chateau-la-lagune_9.png?v=1742291896&width=400",
+"type": "Wine",
+"tags": [
+"red",
+"red wine"
+],
+"in": true
+},
+{
+"t": "Veuve Clicquot Rosé",
+"u": "https://vintagewinespirits.com/products/veuve-clicquot-rose",
+"p": 160.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/LMD-0605_1728x_6a487cc5-32ca-4c5f-91b8-7c1764c4b4e2.jpg?v=1726748032&width=400",
+"type": "Champagne",
+"tags": [
+"BNY",
+"Champagne",
+"Women's Day"
+],
+"in": true
+},
+{
+"t": "Laurent-Perrier La Cuvée + Coffret",
+"u": "https://vintagewinespirits.com/products/laurent-perrier-la-cuvee-coffret-75-champagne",
+"p": 80.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/products/Laurent-Perrier-La-Cuveeno2cups.png?v=1680179249&width=400",
+"type": "Champagne",
+"tags": [
+"75",
+"Champagne",
+"France"
+],
+"in": true
+},
+{
 "t": "Joseph Drouhin Gevrey-Chambertin 2023",
 "u": "https://vintagewinespirits.com/products/joseph-drouhin-gevrey-chambertin-2022-copy",
 "p": 129.0,
@@ -1238,7 +1302,7 @@
 "WF25",
 "Wine New Arrivals & Back in Stock"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Les Fiefs De Lagrange St-Julien 2019",
@@ -1278,7 +1342,7 @@
 "France",
 "light cheese"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Roseblood D’Estoublon Rosé",
@@ -1705,7 +1769,7 @@
 "Pricedrop10.26",
 "Tequiladay26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Jose Cuervo Reserva De La Familia Anejo Cristalino 75Cl",
@@ -3036,7 +3100,7 @@
 "spirits",
 "tequila"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Piccini Prosecco Ice",
@@ -4023,7 +4087,7 @@
 "white",
 "white wine"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Barbaresco Tradizione Marchesi Di Barolo 2021",
@@ -4844,7 +4908,7 @@
 "red meat",
 "SSteals"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Marquis De Mons 2016",
@@ -5016,20 +5080,6 @@
 "in": false
 },
 {
-"t": "Château La Lagune 2019 Haut-Médoc",
-"u": "https://vintagewinespirits.com/products/chateau-la-lagune-2019-haut-medoc",
-"p": 92.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/chateau-la-lagune_9.png?v=1742291896&width=400",
-"type": "Wine",
-"tags": [
-"red",
-"red wine"
-],
-"in": false
-},
-{
 "t": "Château La Fleur Montagne Saint-Émilion 2020",
 "u": "https://vintagewinespirits.com/products/chateau-la-fleur-montagne-saint-emilion-2018-copy",
 "p": 20.5,
@@ -5047,7 +5097,7 @@
 "red",
 "WF"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Kahlua Coffee Liqueur 70Cl",
@@ -5163,7 +5213,7 @@
 "Sparkling Wine",
 "The Essentials"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Bulleit Bourbon 70Cl",
@@ -5914,26 +5964,6 @@
 "in": true
 },
 {
-"t": "Château Beaumont Haut-Médoc 2016",
-"u": "https://vintagewinespirits.com/products/chateau-beaumont-2013-75-wine",
-"p": 37.5,
-"c": 46.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/products/Chateau-Beaumont-2013.jpg?v=1680178994&width=400",
-"type": "Wine",
-"tags": [
-"2013",
-"Bordeaux",
-"France",
-"lamb",
-"poultry",
-"red",
-"red meat",
-"SF"
-],
-"in": false
-},
-{
 "t": "Domaine Ott Château De Selle Magnum 2024 150Cl",
 "u": "https://vintagewinespirits.com/products/domaine-ott-chateau-de-selle-copy",
 "p": 141.0,
@@ -6521,7 +6551,7 @@
 "RDWine",
 "red"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Kefraya Myst Rosé",
@@ -7463,7 +7493,7 @@
 {
 "t": "Champagne Laurent-Perrier Rosé Brut",
 "u": "https://vintagewinespirits.com/products/champagne-laurent-perrier-rose-brut-75-champagne-2",
-"p": 142.0,
+"p": 150.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/products/Champagne_Laurent-Perrier_Rose_Brut_75_CL.png?v=1680179259&width=400",
@@ -7478,26 +7508,7 @@
 "Premium Picks",
 "wedding cake"
 ],
-"in": false
-},
-{
-"t": "Laurent-Perrier La Cuvée 75Cl",
-"u": "https://vintagewinespirits.com/products/laurent-perrier-la-cuvee-75-champagne",
-"p": 75.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/products/Laurent-Perrier_La_Cuvee.png?v=1680179249&width=400",
-"type": "Champagne",
-"tags": [
-"75",
-"BNY",
-"Champagne",
-"France",
-"wedding cake",
-"wedding season",
-"Women's Day"
-],
-"in": false
+"in": true
 },
 {
 "t": "Tanqueray Gin",
@@ -7697,7 +7708,7 @@
 "BNY",
 "Bring on the Bubbles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cenote Tequila Blanco",
@@ -8621,26 +8632,6 @@
 "in": false
 },
 {
-"t": "Jameson Irish Whiskey",
-"u": "https://vintagewinespirits.com/products/jameson-irish-whiskey-whisky",
-"p": 18.0,
-"c": 20.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/products/Jameson_Irish_Whiskey.png?v=1680179647&width=400",
-"type": "Whisky",
-"tags": [
-"BF25",
-"Fall2023",
-"irish",
-"LS",
-"Realdeal",
-"SBOS26",
-"SE",
-"SF25"
-],
-"in": true
-},
-{
 "t": "Glenmorangie Nectar D'Or",
 "u": "https://vintagewinespirits.com/products/glenmorangie-nectar-dor-1",
 "p": 73.5,
@@ -9326,7 +9317,7 @@
 "july14",
 "LightBodied"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Palais Constance Rosé 2022",
@@ -9491,7 +9482,7 @@
 "Whiskey",
 "whisky"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Kirk And Sweeney Gran Reserva Superior 23Y Rum",
