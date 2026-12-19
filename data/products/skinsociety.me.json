@@ -262,8 +262,8 @@
 {
 "t": "Club Soleil Slim Lipstick",
 "u": "https://skinsociety.me/products/club-soleil-slim-lipstick",
-"p": 3.4,
-"c": null,
+"p": 3.06,
+"c": 3.4,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_ff7536eb-0f87-44e7-9908-c21c9ef0c113.png?v=1797592881&width=400",
 "type": "Casual",
@@ -273,17 +273,17 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
+"EOY26",
 "Lips",
-"Lipstick",
-"Loyalty Program"
+"Lipstick"
 ],
 "in": true
 },
 {
 "t": "Club Soleil Mix & Match Charms",
 "u": "https://skinsociety.me/products/club-soleil-mix-match-charms",
-"p": 4.8,
-"c": null,
+"p": 4.32,
+"c": 4.8,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_9a5dd726-9877-4ffc-803e-f0a27301bef6.png?v=1797592490&width=400",
 "type": "Casual",
@@ -291,6 +291,7 @@
 "Brand_Essence",
 "Casual",
 "Category_Tools & Accessories",
+"EOY26",
 "Loyalty Program",
 "new arrivals",
 "No-Sync",
@@ -301,8 +302,8 @@
 {
 "t": "Club Soleil Lip Stain",
 "u": "https://skinsociety.me/products/club-soleil-lip-stain",
-"p": 3.13,
-"c": null,
+"p": 2.82,
+"c": 3.13,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/4059729626035.avif?v=1797592257&width=400",
 "type": "Casual",
@@ -310,19 +311,19 @@
 "Brand_Essence",
 "Casual",
 "Casual Make Up",
+"EOY26",
 "lip stain",
 "Lips",
 "Loyalty Program",
-"new arrivals",
-"No-Sync"
+"new arrivals"
 ],
 "in": true
 },
 {
 "t": "Club Soleil Gradient Highlighter",
 "u": "https://skinsociety.me/products/club-soleil-gradient-highlighter",
-"p": 5.5,
-"c": null,
+"p": 4.95,
+"c": 5.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_f25dbc0f-0e96-4572-b5c6-b246a0a96975.png?v=1797591711&width=400",
 "type": "Casual",
@@ -331,18 +332,18 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
+"EOY26",
 "Face",
 "highlighter",
-"Highlighter & Luminizer",
-"Loyalty Program"
+"Highlighter & Luminizer"
 ],
 "in": true
 },
 {
 "t": "Club Soleil Eyeshadow Palette",
 "u": "https://skinsociety.me/products/club-soleil-eyeshadow-palette",
-"p": 5.5,
-"c": null,
+"p": 4.95,
+"c": 5.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_063cbd6b-fd3b-4b33-829b-10122b789daf.png?v=1797590974&width=400",
 "type": "Casual",
@@ -351,18 +352,18 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
+"EOY26",
 "Eyes",
 "Eyeshadow",
-"Loyalty Program",
-"Make Up"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "I Love Extreme Super Black Kajal",
 "u": "https://skinsociety.me/products/i-love-extreme-super-black-kajal",
-"p": 2.65,
-"c": null,
+"p": 2.39,
+"c": 2.65,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/4059729617781.avif?v=1797590791&width=400",
 "type": "Casual",
@@ -371,36 +372,38 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
+"EOY26",
 "Eye Liner",
 "Eyes",
-"Loyalty Program",
-"Make Up"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Concealer Silky Blur Hydrating Longwear",
 "u": "https://skinsociety.me/products/concealer-silky-blur-hydrating-longwear",
-"p": 5.05,
-"c": null,
+"p": 4.55,
+"c": 5.05,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/4059729542014.avif?v=1797589876&width=400",
 "type": "Casual",
 "tags": [
 "Brand_Essence",
 "Concealer",
+"EOY26",
 "Loyalty Program",
 "new arrivals",
 "No-Sync",
-"Product Type_Concealer"
+"Product Type_Concealer",
+"Value Deals"
 ],
 "in": true
 },
 {
 "t": "Club Soleil Cream ToPowder Blush",
 "u": "https://skinsociety.me/products/club-soleil-cream-topowder-blush",
-"p": 4.5,
-"c": null,
+"p": 4.05,
+"c": 4.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_9ee7b9fa-389f-4b08-b23d-6cedc6b8ea18.png?v=1797589750&width=400",
 "type": "Casual",
@@ -411,8 +414,8 @@
 "Casual Make Up",
 "Category_Make Up",
 "cheeks",
-"Face",
-"Loyalty Program"
+"EOY26",
+"Face"
 ],
 "in": true
 },
@@ -714,7 +717,7 @@
 "Face Masks",
 "Item Type_Face Masks"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Red Rice Inositol Pore Clarifying Deep Cleanser",
@@ -2269,8 +2272,8 @@
 {
 "t": "Eyeliner Pen Extra LongLasting",
 "u": "https://skinsociety.me/products/eyeliner-pen-extra-longlasting",
-"p": 3.85,
-"c": null,
+"p": 3.47,
+"c": 3.85,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-delineador-de-ojos-extra-long-lasting-waterproof-smudge-proof-2-96267.jpg?v=1796972697&width=400",
 "type": "Casual",
@@ -2279,18 +2282,18 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
+"EOY26",
 "Eyeliners",
 "Eyes",
-"Loyalty Program",
-"Make Up"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Lash Princess Burgundy Mascara",
 "u": "https://skinsociety.me/products/lash-princess-burgundy-mascara",
-"p": 5.09,
-"c": null,
+"p": 4.58,
+"c": 5.09,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_0ae59a5d-0eb6-45cf-b362-bbb335a05cef.png?v=1796971814&width=400",
 "type": "Casual",
@@ -2299,18 +2302,18 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
+"EOY26",
 "Eyes",
 "Item Type_Mascara",
-"Loyalty Program",
-"Make Up"
+"Loyalty Program"
 ],
 "in": false
 },
 {
 "t": "Juicy Serum Moisturising Lip Treatment",
 "u": "https://skinsociety.me/products/juicy-serum-moisturising-lip-treatment",
-"p": 4.22,
-"c": null,
+"p": 3.8,
+"c": 4.22,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-aceite-labial-hidratante-juicy-serum-01-raspberry-1-96011.jpg?v=1796971619&width=400",
 "type": "Casual",
@@ -2318,19 +2321,19 @@
 "Brand_Essence",
 "Casual",
 "Casual Make Up",
+"EOY26",
 "lip oil",
 "Lips",
 "Loyalty Program",
-"new arrivals",
-"No-Sync"
+"new arrivals"
 ],
 "in": true
 },
 {
 "t": "Club Soleil Gradient Lipgloss",
 "u": "https://skinsociety.me/products/club-soleil-gradient-lipgloss",
-"p": 2.02,
-"c": null,
+"p": 1.82,
+"c": 2.02,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-club-soleil-brillo-de-labios-gradient-1-95825.jpg?v=1796971451&width=400",
 "type": "Casual",
@@ -2338,11 +2341,11 @@
 "Brand_Essence",
 "Casual",
 "Casual Make Up",
+"EOY26",
 "Lip Gloss",
 "Lips",
 "Loyalty Program",
-"new arrivals",
-"No-Sync"
+"new arrivals"
 ],
 "in": false
 },
@@ -2613,8 +2616,8 @@
 {
 "t": "Skin Illusion All-in-One Concealer",
 "u": "https://skinsociety.me/products/skin-illusion-all-in-one-concealer",
-"p": 46.0,
-"c": null,
+"p": 41.4,
+"c": 46.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_dc7abb5b-07ba-4841-983c-8f8417b003e8.png?v=1794910840&width=400",
 "type": "Luxury",
@@ -2622,11 +2625,11 @@
 "Brand_Clarins",
 "Category_Make Up",
 "Concealer",
+"EOY26",
 "Eyes",
 "Loyalty Program",
 "Luxury",
-"Luxury Make Up",
-"Make Up"
+"Luxury Make Up"
 ],
 "in": true
 },
@@ -3361,7 +3364,7 @@
 {
 "t": "Extraordinary Set - Eau de Parfum 30ml + Hand Cream 30ml",
 "u": "https://skinsociety.me/products/extraordinary-set-eau-de-parfum-30ml-hand-cream-30ml",
-"p": 18.75,
+"p": 17.5,
 "c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_fcdbe95f-3951-4b2e-9b09-aaa1e9881c81.png?v=1796641130&width=400",
@@ -3972,7 +3975,7 @@
 "Fragrances",
 "Gift Sets"
 ],
-"in": true
+"in": false
 },
 {
 "t": "I Will Eau de Parfum Coffret - Eau de Parfum 100ml & 15ml",
@@ -4217,7 +4220,7 @@
 {
 "t": "Extraordinary Set - Eau de Parfum 30ml + Shower Gel 250ml",
 "u": "https://skinsociety.me/products/extraordinary-set-eau-de-parfum-30ml-shower-gel-250ml",
-"p": 22.5,
+"p": 21.0,
 "c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_bc207203-d929-4951-abd1-71bbbd9bdbd1.png?v=1796300398&width=400",
@@ -4451,7 +4454,7 @@
 {
 "t": "Dream Set - Eau de Parfum 30ml + Shower Gel 250 ml + Body Lotion 200ml",
 "u": "https://skinsociety.me/products/dream-set-eau-de-parfum-30ml-shower-gel-250-ml-body-lotion-200ml",
-"p": 32.25,
+"p": 30.1,
 "c": 43.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_a7c6423b-0821-4a00-81af-8c044f6d1736.png?v=1796293699&width=400",
@@ -4471,7 +4474,7 @@
 {
 "t": "Night Out Set - Eau de Parfum 100ml + Shower Gel 250ml",
 "u": "https://skinsociety.me/products/night-out-set-eau-de-parfum-100ml-shower-gel-250ml",
-"p": 35.25,
+"p": 32.9,
 "c": 47.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_c312da9d-8a70-4435-b851-6654f39917e0.png?v=1796293246&width=400",
@@ -4491,7 +4494,7 @@
 {
 "t": "Rouge Envoutant Set - Eau de Parfum 30ml + Hand Cream 30ml",
 "u": "https://skinsociety.me/products/rouge-envoutant-set-eau-de-parfum-30ml-hand-cream-30ml",
-"p": 18.75,
+"p": 17.5,
 "c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_e2608ba9-f9ab-4070-82ab-86d4e28ea425.png?v=1796291788&width=400",
@@ -4531,7 +4534,7 @@
 {
 "t": "Hot One Set - Eau de Parfum 30ml + Shower Gel 250ml",
 "u": "https://skinsociety.me/products/hot-one-set-eau-de-parfum-30ml-shower-gel-250ml",
-"p": 22.5,
+"p": 21.0,
 "c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_b137d374-29a9-4251-b624-e3c8855d15f4.png?v=1796291624&width=400",
@@ -4551,8 +4554,8 @@
 {
 "t": "Travelling Perfum Pouch - Holds 5 Eau de Parfum 30ml",
 "u": "https://skinsociety.me/products/travelling-perfum-pouch-holds-5-eau-de-parfum-30ml",
-"p": 10.5,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_d9d07dba-2c44-4295-a285-409e284a52ca.png?v=1796290564&width=400",
 "type": "Casual",
@@ -4561,17 +4564,17 @@
 "Casual",
 "Casual Fragrances",
 "Gift Sets",
+"Loyalty Program",
 "Make up Cases & Pouches",
 "new arrivals",
-"No-Sync",
-"Product Type_Gift Sets"
+"No-Sync"
 ],
 "in": true
 },
 {
 "t": "Rouge Envoutant Set - Eau de Parfum 30ml + Shower Gel 250 mL",
 "u": "https://skinsociety.me/products/rouge-envoutant-set-eau-de-parfum-30ml-shower-gel-250-ml",
-"p": 22.5,
+"p": 21.0,
 "c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_39460ce5-1c50-41c0-a6e9-85f0afdd366d.png?v=1796290218&width=400",
@@ -4586,7 +4589,7 @@
 "Category_Fragrances",
 "Eau De Parfum"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Epitheliale Ultra Repair + Hand Nail Cream Duo",
@@ -6282,7 +6285,7 @@
 "Gift Sets",
 "Loyalty Program"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Scented Bath Rose Deep Sleep & Body Rituals",
@@ -6402,7 +6405,7 @@
 "Gift Sets",
 "Loyalty Program"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Scented Bath Bronze Tin Case 5pcs Set",
@@ -6523,20 +6526,20 @@
 {
 "t": "Lift Integral The Firmness And Lift Anti-Aging Cream Routine",
 "u": "https://skinsociety.me/products/lift-integral-the-firmness-and-lift-anti-aging-cream-routine-1",
-"p": 77.7,
-"c": null,
+"p": 69.93,
+"c": 77.7,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_4cc43c79-58af-457e-9603-38d3c1ab5bd1.png?v=1795522199&width=400",
 "type": "Dermocosmetics",
 "tags": [
 "Category_ Skin Care",
 "Category_Skin Care",
+"EOY26",
 "Gift Sets",
 "Loyalty Program",
 "new arrivals",
 "No-Sync",
-"Product Type_Gift Sets",
-"Skin Care"
+"Product Type_Gift Sets"
 ],
 "in": true
 },
@@ -6670,7 +6673,7 @@
 "Gift Sets",
 "Loyalty Program"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Scented Garden Perfect Duo",
@@ -6795,8 +6798,8 @@
 {
 "t": "Premium The Global Anti-Aging The Absolute Serum Routine",
 "u": "https://skinsociety.me/products/premium-the-global-anti-aging-the-absolute-serum-routine",
-"p": 144.3,
-"c": null,
+"p": 129.87,
+"c": 144.3,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_b809873c-7cec-4103-b27d-433f02381c70.png?v=1795504594&width=400",
 "type": "Dermocosmetics",
@@ -6805,10 +6808,10 @@
 "Category_ Skin Care",
 "Category_Skin Care",
 "Dermocosmetics",
+"EOY26",
 "Gift Sets",
 "Moisturizers",
-"No-Sync",
-"Product Type_Gift Sets"
+"No-Sync"
 ],
 "in": true
 },
@@ -7010,8 +7013,8 @@
 {
 "t": "Lift Integral The Firmness And Lift Anti-Aging Cream Routine",
 "u": "https://skinsociety.me/products/lift-integral-the-firmness-and-lift-anti-aging-cream-routine",
-"p": 83.25,
-"c": null,
+"p": 74.93,
+"c": 83.25,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_1e1c7f5f-c377-411b-819a-39dc7db79b02.png?v=1795277555&width=400",
 "type": "Dermocosmetics",
@@ -7021,17 +7024,17 @@
 "Category_Skin Care",
 "Day & Night Care",
 "Dermocosmetics",
+"EOY26",
 "eye creams & serums",
-"Gift Sets",
-"Item Type_Day & Night Care"
+"Gift Sets"
 ],
 "in": true
 },
 {
 "t": "Holiday Lift integral The Firmness And Lift Anti-Aging Serum Routine",
 "u": "https://skinsociety.me/products/holiday-lift-integral-the-firmness-and-lift-anti-aging-serum-routine",
-"p": 83.25,
-"c": null,
+"p": 74.93,
+"c": 83.25,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_6276be9c-558e-41f4-8582-83c4a41382ba.png?v=1795277149&width=400",
 "type": "Dermocosmetics",
@@ -7041,17 +7044,17 @@
 "Category_ Skin Care",
 "Day & Night Care",
 "Dermocosmetics",
+"EOY26",
 "eye creams & serums",
-"Gift Sets",
-"Item Type_Day & Night Care"
+"Gift Sets"
 ],
 "in": true
 },
 {
 "t": "Glow Fresh The Radiance Hydration Routine Set",
 "u": "https://skinsociety.me/products/glow-fresh-the-radiance-hydration-routine-set",
-"p": 66.6,
-"c": null,
+"p": 59.94,
+"c": 66.6,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_e7f8468b-10a2-42ae-a7b5-6f3a8770598c.png?v=1795276698&width=400",
 "type": "Dermocosmetics",
@@ -7061,9 +7064,9 @@
 "Category_Skin Care",
 "Day & Night Care",
 "Dermocosmetics",
+"EOY26",
 "Gift Sets",
-"Item Type_Day & Night Care",
-"Moisturizers"
+"Item Type_Day & Night Care"
 ],
 "in": false
 },
@@ -7090,8 +7093,8 @@
 {
 "t": "Premium The Global Anti-Aging Voluptuous Cream Routine",
 "u": "https://skinsociety.me/products/premium-the-global-anti-aging-voluptuous-cream-routine",
-"p": 133.2,
-"c": null,
+"p": 119.88,
+"c": 133.2,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/premiumtheglobalset.webp?v=1795276102&width=400",
 "type": "Dermocosmetics",
@@ -7101,9 +7104,9 @@
 "Category_Skin Care",
 "Day & Night Care",
 "Dermocosmetics",
+"EOY26",
 "Gift Sets",
-"Item Type_Day & Night Care",
-"Moisturizers"
+"Item Type_Day & Night Care"
 ],
 "in": false
 },
@@ -7370,8 +7373,8 @@
 {
 "t": "Petits Et Mamans Gift Set",
 "u": "https://skinsociety.me/products/petits-et-mamans-gift-set",
-"p": 121.0,
-"c": null,
+"p": 108.9,
+"c": 121.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/783320422744.jpg?v=1739442576&width=400",
 "type": "Luxury",
@@ -7381,17 +7384,17 @@
 "Brand_Bvlgari",
 "Category_Fragrances",
 "Eau De Toilette",
+"EOY26",
 "For Her",
-"Fragrances",
-"Gift"
+"Fragrances"
 ],
 "in": true
 },
 {
 "t": "Call me Sweetie - Eau de parfum",
 "u": "https://skinsociety.me/products/call-me-sweetie-eau-de-parfum-30-ml",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/pack_perf_callmesweetie_30ml.webp?v=1795097689&width=400",
 "type": "Casual",
@@ -7401,17 +7404,17 @@
 "Eau De Parfum",
 "For Her",
 "Fragrances",
+"Loyalty Program",
 "new arrivals",
-"No-Sync",
-"Product Type_ Product Type_For Her"
+"No-Sync"
 ],
 "in": true
 },
 {
 "t": "Girl Secret - Eau de parfum",
 "u": "https://skinsociety.me/products/girl-secret-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_1309ee0d-d922-4f72-ac3e-852140afd7cd.png?v=1795098224&width=400",
 "type": "Casual",
@@ -7421,9 +7424,9 @@
 "Casual Fragrances",
 "Eau De Parfum",
 "For Her",
+"Loyalty Program",
 "No-Sync",
-"Product Type_ Product Type_For Her",
-"Product Type_Eau De Parfum"
+"Product Type_ Product Type_For Her"
 ],
 "in": true
 },
@@ -7550,7 +7553,7 @@
 {
 "t": "Midnight For Her Set - Eau de Parfum 30ml + Shower Gel 250ml",
 "u": "https://skinsociety.me/products/midnight-for-her-set-eau-de-parfum-30ml-shower-gel-250ml",
-"p": 22.5,
+"p": 21.0,
 "c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_ce8bcfd0-41d0-42cf-bce6-5896807752c1.png?v=1795096666&width=400",
@@ -7790,8 +7793,8 @@
 {
 "t": "Brow Lifter Extreme",
 "u": "https://skinsociety.me/products/brow-lifter-extreme",
-"p": 4.1,
-"c": null,
+"p": 3.69,
+"c": 4.1,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-gel-fijador-de-cejas-brow-lifter-extreme-01-transparent-glue-2-96355.jpg?v=1794835798&width=400",
 "type": "Casual",
@@ -7801,17 +7804,17 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
+"EOY26",
 "Loyalty Program",
-"Make Up",
-"new arrivals"
+"Make Up"
 ],
 "in": false
 },
 {
 "t": "Serum Blush Water Dew",
 "u": "https://skinsociety.me/products/serum-blush-water-dew",
-"p": 4.25,
-"c": null,
+"p": 3.83,
+"c": 4.25,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-colorete-en-serum-water-dew-10-pinky-bloom-2-96209.jpg?v=1794834533&width=400",
 "type": "Casual",
@@ -7820,18 +7823,18 @@
 "Brand_Essence",
 "Casual",
 "Casual Make Up",
+"EOY26",
 "Face",
 "Loyalty Program",
-"new arrivals",
-"No-Sync"
+"new arrivals"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Flick It Precision Brush Liner",
 "u": "https://skinsociety.me/products/flick-it-precision-brush-liner",
-"p": 4.1,
-"c": null,
+"p": 3.69,
+"c": 4.1,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-delineador-de-ojos-flick-it-waterproof-1-96268.jpg?v=1794833041&width=400",
 "type": "Casual",
@@ -7840,18 +7843,18 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
+"EOY26",
 "Eyeliners",
 "Eyes",
-"Loyalty Program",
-"Make Up"
+"Loyalty Program"
 ],
 "in": false
 },
 {
 "t": "Silky Blur Flawless Setting Spray",
 "u": "https://skinsociety.me/products/silky-blur-flawless-setting-spray",
-"p": 4.9,
-"c": null,
+"p": 4.41,
+"c": 4.9,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-spray-fijador-de-maquillaje-silky-blur-1-96299.jpg?v=1794832632&width=400",
 "type": "Casual",
@@ -7860,10 +7863,10 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
+"EOY26",
 "Loyalty Program",
 "Make Up",
-"new arrivals",
-"No-Sync"
+"new arrivals"
 ],
 "in": false
 },
@@ -7910,8 +7913,8 @@
 {
 "t": "Brow Lift & Freeze Glue",
 "u": "https://skinsociety.me/products/brow-lift-freeze-glue",
-"p": 5.52,
-"c": null,
+"p": 4.97,
+"c": 5.52,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/Photoroom-20261110-203959.webp?v=1794832039&width=400",
 "type": "Casual",
@@ -7920,6 +7923,7 @@
 "Brows",
 "Casual",
 "Casual Make Up",
+"EOY26",
 "Loyalty Program",
 "new arrivals",
 "No-Sync"
@@ -8009,8 +8013,8 @@
 {
 "t": "Wonder Perfect 5D Mascara",
 "u": "https://skinsociety.me/products/wonder-perfect-5d-mascara",
-"p": 48.0,
-"c": null,
+"p": 43.2,
+"c": 48.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_6130a788-0917-483c-800f-7fd6397f0e48.png?v=1794828877&width=400",
 "type": "Luxury",
@@ -8018,11 +8022,11 @@
 "Brand_Clarins",
 "Category_Make Up",
 "Color_Black Mascara",
+"EOY26",
 "Eyes",
 "Item Type_Mascara",
 "Loyalty Program",
-"Luxury",
-"Luxury Make Up"
+"Luxury"
 ],
 "in": false
 },
@@ -8129,8 +8133,8 @@
 {
 "t": "Men After Shave Soothing Toner",
 "u": "https://skinsociety.me/products/men-after-shave-soothing-toner",
-"p": 60.1,
-"c": null,
+"p": 54.09,
+"c": 60.1,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/clarins-men-after-shave-soothing-toner-skin-society-shop-address-country.jpg?v=1686500013&width=400",
 "type": "Luxury",
@@ -8142,35 +8146,35 @@
 "Bath & Body",
 "Brand_Clarins",
 "Category_Bath & Body",
-"Loyalty Program"
+"EOY26"
 ],
 "in": false
 },
 {
 "t": "Cryo Collection Set",
 "u": "https://skinsociety.me/products/cryo-collection-set",
-"p": 64.75,
-"c": null,
+"p": 58.28,
+"c": 64.75,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3666057467783.webp?v=1794817277&width=400",
 "type": "Luxury",
 "tags": [
 "Brand_Clarins",
+"EOY26",
 "Gift Sets",
 "Lip Care",
 "Loyalty Program",
 "Luxury",
 "Luxury Skin Care",
-"new arrivals",
-"No-Sync"
+"new arrivals"
 ],
 "in": false
 },
 {
 "t": "Super Restorative Holiday Collection",
 "u": "https://skinsociety.me/products/super-restorative-holiday-collection",
-"p": 319.68,
-"c": null,
+"p": 287.71,
+"c": 319.68,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_f9a74f35-47bd-4694-8289-55bcadd184c5.png?v=1794816609&width=400",
 "type": "Luxury",
@@ -8179,18 +8183,18 @@
 "Brand_Clarins",
 "Category_Skin Care",
 "Day & Night Care",
+"EOY26",
 "Eye Care",
 "Face Serums",
-"Item Type_Day & Night Care",
-"Item Type_Face Serums"
+"Item Type_Day & Night Care"
 ],
 "in": true
 },
 {
 "t": "Total Eye Lift Collection Set",
 "u": "https://skinsociety.me/products/total-eye-lift-collection-set",
-"p": 116.21,
-"c": null,
+"p": 104.59,
+"c": 116.21,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3666057467639.webp?v=1794816041&width=400",
 "type": "Luxury",
@@ -8209,8 +8213,8 @@
 {
 "t": "Tonic Ritual Body Baume Holiday Set",
 "u": "https://skinsociety.me/products/tonic-ritual-body-baume-holiday-set",
-"p": 93.24,
-"c": null,
+"p": 83.92,
+"c": 93.24,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3666057467684_02.webp?v=1794678512&width=400",
 "type": "Luxury",
@@ -8218,19 +8222,19 @@
 "3666057467684",
 "Brand_Clarins",
 "Category_Skin Care",
+"EOY26",
 "Gift Sets",
 "Loyalty Program",
 "Luxury",
-"Luxury Skin Care",
-"mother26"
+"Luxury Skin Care"
 ],
 "in": false
 },
 {
 "t": "Super Restorative Collection Christmas Set",
 "u": "https://skinsociety.me/products/super-restorative-collection-christmas-set",
-"p": 185.0,
-"c": null,
+"p": 166.5,
+"c": 185.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/clarins-multi-intensive-3666057467554-2_1.webp?v=1794678356&width=400",
 "type": "Luxury",
@@ -8249,8 +8253,8 @@
 {
 "t": "Hydra-Essentiel Collection Set",
 "u": "https://skinsociety.me/products/hydra-essentiel-collection-set",
-"p": 71.59,
-"c": null,
+"p": 64.43,
+"c": 71.59,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3666057467677___3___L.jpg?v=1794677867&width=400",
 "type": "Luxury",
@@ -8269,8 +8273,8 @@
 {
 "t": "Extra Firming Christmas Set",
 "u": "https://skinsociety.me/products/extra-firming-christmas-set",
-"p": 145.63,
-"c": null,
+"p": 131.07,
+"c": 145.63,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3666057467516___L.jpg?v=1794677509&width=400",
 "type": "Luxury",
@@ -8280,17 +8284,17 @@
 "Category_ Skin Care",
 "Category_Skin Care",
 "Day & Night Care",
+"EOY26",
 "eye creams & serums",
-"Gift Sets",
-"Item Type_Day & Night Care"
+"Gift Sets"
 ],
 "in": true
 },
 {
 "t": "Extra-Firming Collection Christmas Set",
 "u": "https://skinsociety.me/products/extra-firming-collection-christmas-set",
-"p": 261.4,
-"c": null,
+"p": 235.26,
+"c": 261.4,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3666057467523.webp?v=1794677223&width=400",
 "type": "Luxury",
@@ -8309,8 +8313,8 @@
 {
 "t": "Eye Collection Set",
 "u": "https://skinsociety.me/products/eye-collection-set",
-"p": 92.35,
-"c": null,
+"p": 83.12,
+"c": 92.35,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3666057467622.webp?v=1794676390&width=400",
 "type": "Luxury",
@@ -8329,8 +8333,8 @@
 {
 "t": "Cryo Mask Holiday Set",
 "u": "https://skinsociety.me/products/cryo-mask-holiday-set",
-"p": 118.1,
-"c": null,
+"p": 106.29,
+"c": 118.1,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3666057467646.webp?v=1794675926&width=400",
 "type": "Luxury",
@@ -8338,19 +8342,19 @@
 "3666057467646",
 "Brand_Clarins",
 "Category_Skin Care",
+"EOY26",
 "Gift Sets",
 "Loyalty Program",
 "Luxury",
-"Luxury Skin Care",
-"mother26"
+"Luxury Skin Care"
 ],
 "in": true
 },
 {
 "t": "Beauty Flash Balm Collection",
 "u": "https://skinsociety.me/products/beauty-flash-balm-collection",
-"p": 67.38,
-"c": null,
+"p": 60.64,
+"c": 67.38,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_8fc0158b-2d0e-4920-88ac-9dd515416d2e.png?v=1794675524&width=400",
 "type": "Luxury",
@@ -8362,15 +8366,15 @@
 "Brand_Clarins",
 "Category_Skin Care",
 "Day & Night Care",
-"Gift Sets"
+"EOY26"
 ],
 "in": true
 },
 {
 "t": "XXL Mascara Christmas Set",
 "u": "https://skinsociety.me/products/xxl-mascara-christmas-set",
-"p": 48.29,
-"c": null,
+"p": 43.46,
+"c": 48.29,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/6adf4b5554483.webp?v=1794673762&width=400",
 "type": "Luxury",
@@ -8380,17 +8384,17 @@
 "Category_Make Up",
 "Category_Skin Care",
 "Color_Black Mascara",
+"EOY26",
 "Gift Sets",
-"Item Type_Mascara",
-"Loyalty Program"
+"Item Type_Mascara"
 ],
 "in": false
 },
 {
 "t": "The Holiday Tree Advent Calendar",
 "u": "https://skinsociety.me/products/the-holiday-tree-advent-calendar",
-"p": 45.0,
-"c": null,
+"p": 40.5,
+"c": 45.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_f3e1a08a-c08f-4537-8e73-fa9d9b3ceb22.png?v=1794575479&width=400",
 "type": "Casual",
@@ -8398,19 +8402,19 @@
 "Advent Calendar",
 "Casual",
 "Casual Make Up",
+"EOY26",
 "Gift Sets",
 "Loyalty Program",
 "new arrivals",
-"No-Sync",
-"Product Type_Gift Sets"
+"No-Sync"
 ],
 "in": false
 },
 {
 "t": "Baked With Love Advent Calendar",
 "u": "https://skinsociety.me/products/baked-with-love-advent-calendar",
-"p": 45.0,
-"c": null,
+"p": 40.5,
+"c": 45.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_b159a17a-7943-48b3-a21e-a61fa242bed2.png?v=1794574534&width=400",
 "type": "Casual",
@@ -8419,10 +8423,10 @@
 "Brand_Essence",
 "Casual",
 "Casual Make Up",
+"EOY26",
 "Gift Sets",
 "Loyalty Program",
-"new arrivals",
-"No-Sync"
+"new arrivals"
 ],
 "in": false
 },
@@ -9177,7 +9181,7 @@
 "Make Up",
 "new arrivals"
 ],
-"in": true
+"in": false
 },
 {
 "t": "[Collagen] Biotic Firming Bouncy Cream",
@@ -9317,7 +9321,7 @@
 "Luxury Skin Care",
 "new arrivals"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Tommy Hilfiger Impact Eau De Toilette 2-Piece Gift Set for Men",
@@ -9402,8 +9406,8 @@
 {
 "t": "Wonderful - Eau de Parfum",
 "u": "https://skinsociety.me/products/wonderful-eau-de-parfum-1",
-"p": 27.3,
-"c": 39.0,
+"p": 39.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/still_perf_wonderful_np_100ml_1.webp?v=1786517357&width=400",
 "type": "Casual",
@@ -9640,8 +9644,8 @@
 {
 "t": "Men's Devotion Eau de Parfum",
 "u": "https://skinsociety.me/products/menls-devotion-eau-de-parfum",
-"p": 130.0,
-"c": null,
+"p": 117.0,
+"c": 130.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updated_photo_e85f0019-e2e0-47d1-b265-5bbdc46a8e95.png?v=1794038858&width=400",
 "type": "Luxury",
@@ -9649,11 +9653,11 @@
 "Brand_Dolce & Gabbana",
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Him",
 "Fragrances",
 "Loyalty Program",
-"Luxury",
-"Luxury Fragrances"
+"Luxury"
 ],
 "in": true
 },
@@ -9695,7 +9699,7 @@
 "new arrivals",
 "No-Sync"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Aderma ad Protect Sunscreen SPF50+ - Gift",
@@ -9729,8 +9733,8 @@
 {
 "t": "Ladies L.12.12 Eau de Toilette Rose Eau Fraiche",
 "u": "https://skinsociety.me/products/ladies-l-12-12-eau-de-toilette-rose-eau-fraiche",
-"p": 93.99,
-"c": null,
+"p": 84.59,
+"c": 93.99,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_b6880222-5b05-4e70-897f-ccda4b3b5e44.png?v=1794037734&width=400",
 "type": "Luxury",
@@ -9738,39 +9742,39 @@
 "Brand_Lacoste",
 "Category_Fragrances",
 "Eau De Toilette",
+"EOY26",
 "For Her",
 "Fragrances",
 "Item Type_Eau de Toilette",
-"Loyalty Program",
-"Luxury"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Men's Boss The Scent - Parfum",
 "u": "https://skinsociety.me/products/mens-boss-the-scent-parfum",
-"p": 109.0,
-"c": null,
+"p": 98.1,
+"c": 109.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_89ab217b-b192-4910-b3f4-1ce4acf48838.png?v=1794042865&width=400",
 "type": "Luxury",
 "tags": [
 "Category_Fragrances",
+"EOY26",
 "For Him",
 "Fragrances",
 "Loyalty Program",
 "Luxury",
 "Luxury Fragrances",
-"new arrivals",
-"No-Sync"
+"new arrivals"
 ],
 "in": true
 },
 {
 "t": "Men's Boss The Scent Eau de Parfum Intense",
 "u": "https://skinsociety.me/products/mens-boss-the-scent-eau-de-parfum-intense",
-"p": 144.08,
-"c": null,
+"p": 129.67,
+"c": 144.08,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_9b8fb463-a2e5-4fb9-b797-a2614e952b84.png?v=1794042575&width=400",
 "type": "Luxury",
@@ -9778,11 +9782,11 @@
 "Brand_Hugo Boss",
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Him",
 "Fragrances",
 "Loyalty Program",
-"Luxury",
-"Luxury Fragrances"
+"Luxury"
 ],
 "in": true
 },
@@ -9869,20 +9873,20 @@
 {
 "t": "Chopard Black Incense Malaki Eau De Parfum Gift Set",
 "u": "https://skinsociety.me/products/chopard-black-incense-malaki-eau-de-parfum-gift-set",
-"p": 177.0,
-"c": null,
+"p": 159.3,
+"c": 177.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_497505e1-7141-413d-a72b-36449929e2f2.png?v=1794048165&width=400",
 "type": "Luxury",
 "tags": [
 "Brand_Chopard",
+"EOY26",
 "Fragrances",
 "Gift Sets",
 "Loyalty Program",
 "Luxury",
 "Luxury Fragrances",
-"new arrivals",
-"No-Sync"
+"new arrivals"
 ],
 "in": false
 },
@@ -9902,8 +9906,8 @@
 {
 "t": "K [King] For Men Coffret - Eau de Toilette, Shower Gel & Stick Deodorant",
 "u": "https://skinsociety.me/products/k-king-for-men-coffret-eau-de-toilette-shower-gel-stick-deodorant",
-"p": 150.01,
-"c": null,
+"p": 135.01,
+"c": 150.01,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_a557c18b-426e-41b8-a801-4ecc09712957.png?v=1794045769&width=400",
 "type": "Luxury",
@@ -9911,19 +9915,19 @@
 "Brand_Dolce & Gabbana",
 "Category_Fragrances",
 "Eau De Toilette",
+"EOY26",
 "For Him",
 "Fragrances",
 "Gift Sets",
-"Item Type_Eau de Toilette",
-"Loyalty Program"
+"Item Type_Eau de Toilette"
 ],
 "in": true
 },
 {
 "t": "Boss Bottled Striking Lavender - Eau de Parfum",
 "u": "https://skinsociety.me/products/boss-bottled-striking-lavender-eau-de-parfum",
-"p": 131.98,
-"c": null,
+"p": 118.78,
+"c": 131.98,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_0110baf2-5634-48ee-8e31-1abb44cd70b2.png?v=1794043467&width=400",
 "type": "Luxury",
@@ -9931,19 +9935,19 @@
 "Brand_Hugo Boss",
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Him",
 "Fragrances",
 "Loyalty Program",
-"Luxury",
-"Luxury Fragrances"
+"Luxury"
 ],
 "in": true
 },
 {
 "t": "The Super Peptide Glossy Lip Treatment",
 "u": "https://skinsociety.me/products/the-super-peptide-glossy-lip-treatment",
-"p": 4.0,
-"c": null,
+"p": 3.6,
+"c": 4.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/4059729518620.webp?v=1792057786&width=400",
 "type": "Casual",
@@ -9951,11 +9955,11 @@
 "Brand_Essence",
 "Casual",
 "Casual Make Up",
+"EOY26",
 "Lip Gloss",
 "Lips",
 "Loyalty Program",
-"Make Up",
-"new arrivals"
+"Make Up"
 ],
 "in": true
 },
@@ -10002,28 +10006,28 @@
 {
 "t": "The Magic Box Calendar",
 "u": "https://skinsociety.me/products/the-magic-box-calendar",
-"p": 152.0,
-"c": null,
+"p": 136.8,
+"c": 152.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_e2f0f70b-f915-4e34-8560-51b1a58ef37c.png?v=1794231231&width=400",
 "type": "Luxury",
 "tags": [
 "BLK77",
 "Brand_Bassam Fattouh",
+"EOY26",
 "Gift Sets",
 "Loyalty Program",
 "Luxury",
 "Luxury Make Up",
-"new arrivals",
-"No-Sync"
+"new arrivals"
 ],
 "in": false
 },
 {
 "t": "Clarins All-In-One Palette",
 "u": "https://skinsociety.me/products/clarins-all-in-one-palette",
-"p": 65.0,
-"c": null,
+"p": 58.5,
+"c": 65.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3666057333736.jpg?v=1755509307&width=400",
 "type": "Luxury",
@@ -10032,10 +10036,10 @@
 "Bronzer",
 "Category_Make Up",
 "cheeks",
+"EOY26",
 "Eyes",
 "Eyeshadow",
-"Highlighter & Luminizer",
-"Loyalty Program"
+"Highlighter & Luminizer"
 ],
 "in": true
 },
@@ -10062,8 +10066,8 @@
 {
 "t": "H24 Eau De Toilette Gift Set",
 "u": "https://skinsociety.me/products/h24-eau-de-toilette-gift-set",
-"p": 182.04,
-"c": null,
+"p": 163.84,
+"c": 182.04,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_7d0784de-de71-4331-a094-ebf5473a975a.png?v=1794048493&width=400",
 "type": "Luxury",
@@ -10074,16 +10078,16 @@
 "Brand_Hermès",
 "Category_Fragrances",
 "Eau De Toilette",
-"For Him",
-"Fragrances"
+"EOY26",
+"For Him"
 ],
 "in": true
 },
 {
 "t": "Legend Red Eau De Parfum Set",
 "u": "https://skinsociety.me/products/legend-red-eau-de-parfum-sett",
-"p": 114.0,
-"c": null,
+"p": 102.6,
+"c": 114.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/montblanc-legend-red-eau-de-parfum-set-skin-society-shop-address-country-1.jpg?v=1686499424&width=400",
 "type": "Luxury",
@@ -10094,16 +10098,16 @@
 "Brand_Montblanc",
 "Category_Fragrances",
 "Eau De Parfum",
-"Father's Day",
-"For Him"
+"EOY26",
+"Father's Day"
 ],
 "in": false
 },
 {
 "t": "Kajal Pencil",
 "u": "https://skinsociety.me/products/kajal-pencilll",
-"p": 1.5,
-"c": 0.0,
+"p": 1.35,
+"c": 1.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-kajal-pencil-skin-society-shop-address-country-1.jpg?v=1686496765&width=400",
 "type": "Casual",
@@ -10142,8 +10146,8 @@
 {
 "t": "Man In Black Gift Set",
 "u": "https://skinsociety.me/products/man-in-black-gift-set-eau-de-parfum-100ml-travel-size-eau-de-parfum-15ml-bvlgari",
-"p": 185.0,
-"c": 0.0,
+"p": 166.5,
+"c": 185.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/783320424212.jpg?v=1765976283&width=400",
 "type": "Luxury",
@@ -10155,15 +10159,15 @@
 "783320424212",
 "Brand_Bvlgari",
 "Category_Fragrances",
-"For Him"
+"EOY26"
 ],
 "in": false
 },
 {
 "t": "Bvlgari Omnia Crystalline Eau De Toilette Box Set",
 "u": "https://skinsociety.me/products/bvlgari-omnia-crystalline-eau-de-toilette-box-set",
-"p": 207.57,
-"c": null,
+"p": 186.81,
+"c": 207.57,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_77538b3a-6106-4250-9dba-de540d3d97c6.png?v=1794046616&width=400",
 "type": "Luxury",
@@ -10175,35 +10179,35 @@
 "Brand_Bvlgari",
 "Category_Fragrances",
 "Eau De Toilette",
-"For Her"
+"EOY26"
 ],
 "in": true
 },
 {
 "t": "Men's Legend Blue Gift Set",
 "u": "https://skinsociety.me/products/mens-legend-blue-gift-set",
-"p": 118.0,
-"c": null,
+"p": 106.2,
+"c": 118.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_95b00a92-493d-4f42-84bc-e49a69c03b4c.png?v=1794046096&width=400",
 "type": "Luxury",
 "tags": [
 "Brand_Montblanc",
 "Category_Fragrances",
+"EOY26",
 "For Him",
 "Fragrances",
 "Gift Sets",
 "Loyalty Program",
-"Luxury",
-"Luxury Fragrances"
+"Luxury"
 ],
 "in": true
 },
 {
 "t": "Boss Bottled Night - Eau de Toilette",
 "u": "https://skinsociety.me/products/boss-bottled-night-eau-de-toilette-hugo-boss",
-"p": 111.0,
-"c": null,
+"p": 99.9,
+"c": 111.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/hugo-boss-boss-bottled-night-eau-de-toilette-skin-society-shop-address-country-1.jpg?v=1686485717&width=400",
 "type": "Luxury",
@@ -10222,8 +10226,8 @@
 {
 "t": "Omnia Coral Eau De Toilette Gift Set",
 "u": "https://skinsociety.me/products/omnia-coral-eau-de-toilette-gift-set",
-"p": 182.99,
-"c": null,
+"p": 164.69,
+"c": 182.99,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/783320421198-1.jpg?v=1701077844&width=400",
 "type": "Luxury",
@@ -10235,7 +10239,7 @@
 "Brand_Bvlgari",
 "Category_Fragrances",
 "Eau De Toilette",
-"For Her"
+"EOY26"
 ],
 "in": true
 },
@@ -10282,8 +10286,8 @@
 {
 "t": "My Euphoria Eau De Parfum For Women",
 "u": "https://skinsociety.me/products/my-euphoria-eau-de-parfum-for-women",
-"p": 144.3,
-"c": null,
+"p": 129.87,
+"c": 144.3,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3616304478246.jpg?v=1701242106&width=400",
 "type": "Luxury",
@@ -10342,8 +10346,8 @@
 {
 "t": "CK In 2U Her - Eau de Toilette",
 "u": "https://skinsociety.me/products/ck-in-2u-her-eau-de-toilette-calvin-klein",
-"p": 77.7,
-"c": null,
+"p": 69.93,
+"c": 77.7,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/products/088300196814.jpg?v=1674494737&width=400",
 "type": "Luxury",
@@ -10354,8 +10358,8 @@
 "Brand_Calvin Klein",
 "Category_Fragrances",
 "Eau De Toilette",
-"For Her",
-"Fragrances"
+"EOY26",
+"For Her"
 ],
 "in": false
 },
@@ -10402,8 +10406,8 @@
 {
 "t": "Cool Water Woman - Eau de Toilette",
 "u": "https://skinsociety.me/products/cool-water-woman-eau-de-toilette-davidoff",
-"p": 88.8,
-"c": null,
+"p": 79.92,
+"c": 88.8,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/davidoff-cool-water-woman-eau-de-toilette-skin-society-shop-address-country-1.jpg?v=1686485768&width=400",
 "type": "Luxury",
@@ -10721,7 +10725,7 @@
 "POSM",
 "SEARCH_IGNORE"
 ],
-"in": false
+"in": true
 },
 {
 "t": "L'Oréal Paris Black Hearts Pouch",
@@ -10771,7 +10775,7 @@
 "POSM",
 "SEARCH_IGNORE"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Estee Lauder Futurist Hydra Rescue Foundation 10ml - Gift",
@@ -11637,8 +11641,8 @@
 {
 "t": "Sunissime The Velvety Sun Fluid Face SPF50+",
 "u": "https://skinsociety.me/products/sunissime-the-velvety-sun-fluid-face-spf50",
-"p": 35.52,
-"c": null,
+"p": 31.97,
+"c": 35.52,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3701436917500_1400x_d15bed3d-4e8f-4434-bf22-58ff2d84371a.webp?v=1793359264&width=400",
 "type": "Dermocosmetics",
@@ -11647,18 +11651,18 @@
 "Category_ Skin Care",
 "Category_Skin Care",
 "Dermocosmetics",
+"EOY26",
 "Item Type_Sunscreens",
 "Loyalty Program",
-"new arrivals",
-"No-Sync"
+"new arrivals"
 ],
 "in": true
 },
 {
 "t": "Sunissime The Velvety Sun Fluid Face SPF30",
 "u": "https://skinsociety.me/products/sunissime-the-velvety-sun-fluid-face-spf30",
-"p": 35.52,
-"c": null,
+"p": 31.97,
+"c": 35.52,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/Sunissime_Solar_Fluid_Spf30.webp?v=1793358530&width=400",
 "type": "Dermocosmetics",
@@ -11667,18 +11671,18 @@
 "Category_ Skin Care",
 "Category_Skin Care",
 "Dermocosmetics",
+"EOY26",
 "Item Type_Sunscreens",
 "Loyalty Program",
-"new arrivals",
-"No-Sync"
+"new arrivals"
 ],
 "in": true
 },
 {
 "t": "Sunissime The Melt-In Sun Lotion SPF30",
 "u": "https://skinsociety.me/products/sunissime-the-melt-in-sun-lotion-spf30",
-"p": 44.4,
-"c": null,
+"p": 39.96,
+"c": 44.4,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_98fd77a5-bf04-483d-bf7c-c7add499db12.png?v=1793358338&width=400",
 "type": "Dermocosmetics",
@@ -11687,10 +11691,10 @@
 "Category_ Skin Care",
 "Category_Skin Care",
 "Dermocosmetics",
+"EOY26",
 "Item Type_Sunscreens",
 "Lotion Sunscreen",
-"Loyalty Program",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": true
 },
@@ -11712,7 +11716,7 @@
 "Item Type_Face Masks",
 "korean"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Men Prostate Formula",
@@ -12177,8 +12181,8 @@
 {
 "t": "Twilly d'Hermès Eau Poivrée - Eau de Parfum",
 "u": "https://skinsociety.me/products/twilly-dhermes-eau-poivree-eau-de-parfum-hermes",
-"p": 143.3,
-"c": null,
+"p": 128.97,
+"c": 143.3,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/hermes-twilly-d-hermes-eau-poivree-eau-de-parfum-skin-society-shop-address-country-1.jpg?v=1686488814&width=400",
 "type": "Luxury",
@@ -12397,8 +12401,8 @@
 {
 "t": "Twilly d'Hermès - Eau de Parfum",
 "u": "https://skinsociety.me/products/twilly-dhermes-eau-de-parfum-hermes",
-"p": 143.0,
-"c": 0.0,
+"p": 128.7,
+"c": 143.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/hermes-twilly-d-hermes-eau-de-parfum-skin-society-shop-address-country-1.jpg?v=1686489343&width=400",
 "type": "Luxury",
@@ -12637,8 +12641,8 @@
 {
 "t": "Sebium Pore Refiner Tightening Care For Enlarged Pores",
 "u": "https://skinsociety.me/products/sebium-pore-refiner-tightening-care-for-enlarged-pores",
-"p": 22.0,
-"c": null,
+"p": 19.8,
+"c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_dc0aa3ab-4b8f-427f-aa8c-249b57b80712.png?v=1792673661&width=400",
 "type": "Dermocosmetics",
@@ -12648,9 +12652,9 @@
 "Category_Skin Care",
 "Day & Night Care",
 "Dermocosmetics",
+"EOY26",
 "Item Type_Day & Night Care",
-"Loyalty Program",
-"Moisturizers"
+"Loyalty Program"
 ],
 "in": true
 },
@@ -13069,8 +13073,8 @@
 {
 "t": "Curls Spray 2nd Day",
 "u": "https://skinsociety.me/products/curls-spray-2nd-day",
-"p": 24.42,
-"c": null,
+"p": 21.98,
+"c": 24.42,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/Screenshot2026-10-19111723.png?v=1792397859&width=400",
 "type": "Dermocosmetics",
@@ -13078,19 +13082,19 @@
 "Brand_Phyto",
 "Category_Hair Expert",
 "Dermocosmetics",
+"EOY26",
 "Hair Care",
 "Hair Expert",
 "Item Type_Leave-in Conditioner",
-"Leave-in Conditioner",
-"Leave-in Conditionner"
+"Leave-in Conditioner"
 ],
 "in": true
 },
 {
 "t": "Curls Definition Gel Cream Leave-In",
 "u": "https://skinsociety.me/products/curls-leave-in-cream",
-"p": 24.42,
-"c": null,
+"p": 21.98,
+"c": 24.42,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/Screenshot2026-10-19110131.png?v=1792396903&width=400",
 "type": "Dermocosmetics",
@@ -13098,19 +13102,19 @@
 "Brand_Phyto",
 "Category_Hair Expert",
 "Dermocosmetics",
+"EOY26",
 "Hair Care",
 "Hair Expert",
 "Item Type_Leave-in Conditioner",
-"Leave-in Conditioner",
-"Leave-in Conditionner"
+"Leave-in Conditioner"
 ],
 "in": false
 },
 {
 "t": "Curls Moisturizing Shampoo",
 "u": "https://skinsociety.me/products/curls-moisturizing-shampoo",
-"p": 19.43,
-"c": null,
+"p": 17.49,
+"c": 19.43,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/pdp_packshot_shampooing_boucles_phyto_1400x_86aa0303-20f5-413c-8c2a-fca92f3c4290.webp?v=1792131402&width=400",
 "type": "Dermocosmetics",
@@ -13118,11 +13122,11 @@
 "Brand_Phyto",
 "Category_Hair Expert",
 "Dermocosmetics",
+"EOY26",
 "Hair Care",
 "Hair Expert",
 "Item Type_Shampoo",
-"Loyalty Program",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": false
 },
@@ -13938,8 +13942,8 @@
 {
 "t": "Long-Lasting Eye Pencil",
 "u": "https://skinsociety.me/products/long-lasting-eye-pencil",
-"p": 2.36,
-"c": null,
+"p": 2.12,
+"c": 2.36,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-long-lasting-eye-pencil-skin-society-shop-address-country-1.jpg?v=1686496780&width=400",
 "type": "Casual",
@@ -13950,8 +13954,8 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
-"Eyeliners",
-"Eyes"
+"EOY26",
+"Eyeliners"
 ],
 "in": false
 },
@@ -13978,8 +13982,8 @@
 {
 "t": "Glow Fresh Serum",
 "u": "https://skinsociety.me/products/glow-fresh-serum",
-"p": 54.39,
-"c": null,
+"p": 48.95,
+"c": 54.39,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_16ee4685-b4f6-4683-b7ef-f1924d9c723c.png?v=1791896639&width=400",
 "type": "Dermocosmetics",
@@ -13989,17 +13993,17 @@
 "Category_Skin Care",
 "Day & Night Care",
 "Dermocosmetics",
+"EOY26",
 "Item Type_Day & Night Care",
-"Loyalty Program",
-"Moisturizers"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Glow Fresh Radiance Cream",
 "u": "https://skinsociety.me/products/glow-fresh-radiance-cream",
-"p": 51.06,
-"c": null,
+"p": 45.95,
+"c": 51.06,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3701436938956_1_3d2ee462-44b0-41c8-aae4-8ab46e6f8a9d.avif?v=1791801713&width=400",
 "type": "Dermocosmetics",
@@ -14009,17 +14013,17 @@
 "Category_Skin Care",
 "Day & Night Care",
 "Dermocosmetics",
+"EOY26",
 "Item Type_Day & Night Care",
-"Loyalty Program",
-"Moisturizers"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Glow Fresh Radiance Gel Creme",
 "u": "https://skinsociety.me/products/glow-fresh-radiance-gel-creme",
-"p": 51.06,
-"c": null,
+"p": 45.95,
+"c": 51.06,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_97be1537-4ac3-4e4d-b6b0-757e47be014b.png?v=1791898539&width=400",
 "type": "Dermocosmetics",
@@ -14029,17 +14033,17 @@
 "Category_Skin Care",
 "Day & Night Care",
 "Dermocosmetics",
+"EOY26",
 "Item Type_Day & Night Care",
-"Loyalty Program",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Glow Fresh Lip Treatment",
 "u": "https://skinsociety.me/products/glow-fresh-lip-treatment",
-"p": 25.53,
-"c": null,
+"p": 22.98,
+"c": 25.53,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_9da1bb65-80bd-4410-bf4a-93bd7528b942.png?v=1791898654&width=400",
 "type": "Dermocosmetics",
@@ -14048,18 +14052,18 @@
 "Category_ Skin Care",
 "Category_Skin Care",
 "Dermocosmetics",
+"EOY26",
 "Lip Balm & Treatments",
 "Lip Care",
-"Loyalty Program",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Glow Fresh The Mask",
 "u": "https://skinsociety.me/products/glow-fresh-the-mask",
-"p": 39.96,
-"c": null,
+"p": 35.96,
+"c": 39.96,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_0a4ead25-88f6-46bd-84bd-90fe0ee1e9c2.png?v=1791898393&width=400",
 "type": "Dermocosmetics",
@@ -14068,18 +14072,18 @@
 "Category_ Skin Care",
 "Category_Skin Care",
 "Dermocosmetics",
+"EOY26",
 "Face Masks",
 "Item Type_Face Masks",
-"Loyalty Program",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Phyto Phytophanere Serum Growth",
 "u": "https://skinsociety.me/products/phyto-phytophanere-serum-growth",
-"p": 51.11,
-"c": null,
+"p": 46.0,
+"c": 51.11,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3701436939069_1400x_64a21755-c247-4fcd-ace9-8cbd273cd98a.webp?v=1791799956&width=400",
 "type": "Dermocosmetics",
@@ -14087,11 +14091,11 @@
 "Brand_Phyto",
 "Category_Hair Expert",
 "Dermocosmetics",
+"EOY26",
 "Hair Care",
 "Hair Expert",
 "Hair Serums",
-"Loyalty Program",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": true
 },
@@ -14414,7 +14418,7 @@
 {
 "t": "Musc Blanc EDP 30ml + Shower Gel 250ml",
 "u": "https://skinsociety.me/products/musc-blanc-edp-30ml-shower-gel-250ml",
-"p": 22.5,
+"p": 21.0,
 "c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/7thHeavenHydrogelSoothingUnderEyeMask_e026aab8-d88e-4c05-8ebe-02e4832e5926.png?v=1791554080&width=400",
@@ -14434,7 +14438,7 @@
 {
 "t": "Coeur a Coeur EDP 30ML + Shower Gel 250ml + Body Lotion 200ml",
 "u": "https://skinsociety.me/products/coeur-a-coeur-edp-30ml-shower-gel-250ml-body-lotion-200ml",
-"p": 32.25,
+"p": 30.1,
 "c": 43.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/7thHeavenHydrogelSoothingUnderEyeMask_95a46464-3167-4430-a075-5464471ec89b.png?v=1791553386&width=400",
@@ -14474,8 +14478,8 @@
 {
 "t": "Sunny Vibes Eau De Parfum",
 "u": "https://skinsociety.me/products/sunny-vibes-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/ChatGPTImageOct9_2026_03_13_49PM.png?v=1791548186&width=400",
 "type": "Casual",
@@ -14487,7 +14491,7 @@
 "Eau De Parfum",
 "For Her",
 "Fragrances",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": false
 },
@@ -14754,8 +14758,8 @@
 {
 "t": "Bloom Eau De Parfum Intense",
 "u": "https://skinsociety.me/products/bloom-eau-de-parfum-intense",
-"p": 214.0,
-"c": null,
+"p": 192.6,
+"c": 214.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/Screenshot2026-10-09101207.png?v=1791529992&width=400",
 "type": "Luxury",
@@ -14763,11 +14767,11 @@
 "Brand_Gucci",
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Her",
 "Fragrances",
 "Loyalty Program",
-"Luxury",
-"Luxury Fragrances"
+"Luxury"
 ],
 "in": true
 },
@@ -18924,7 +18928,7 @@
 "new arrivals",
 "No-Sync"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Eau My BB Limited Edition Eau De Senteur",
@@ -18944,7 +18948,7 @@
 "Loyalty Program",
 "new arrivals"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Frozen Toiletry Bag EDT 50 ml + Shower Gel 100 ml",
@@ -20683,8 +20687,8 @@
 {
 "t": "Eye Therapy Patch Leopard",
 "u": "https://skinsociety.me/products/eye-therapy-patch-leopard",
-"p": 7.77,
-"c": null,
+"p": 6.99,
+"c": 7.77,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3_1b2a4b6b-7762-4a58-a92f-506b0c1add2e.png?v=1788251032&width=400",
 "type": "Dermocosmetics",
@@ -20693,10 +20697,10 @@
 "Category_ Skin Care",
 "Category_Skin Care",
 "Dermocosmetics",
+"EOY26",
 "Eye Masks",
 "Loyalty Program",
-"Masks & Patches",
-"new arrivals"
+"Masks & Patches"
 ],
 "in": true
 },
@@ -20859,28 +20863,28 @@
 {
 "t": "Blue L'Exclusif Parfum",
 "u": "https://skinsociety.me/products/blue-lexclusif-parfum",
-"p": 316.0,
-"c": null,
+"p": 284.4,
+"c": 316.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/bleu-de-chanel-l-exclusif-perfume.webp?v=1788166823&width=400",
 "type": "Luxury",
 "tags": [
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Him",
 "Fragrances",
 "Loyalty Program",
 "Luxury",
-"Luxury Fragrances",
-"new arrivals"
+"Luxury Fragrances"
 ],
 "in": true
 },
 {
 "t": "Explorer Platinum Eau De Parfum",
 "u": "https://skinsociety.me/products/explorer-platinum-eau-de-parfum",
-"p": 120.0,
-"c": null,
+"p": 108.0,
+"c": 120.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3386460135818.jpg?v=1707126488&width=400",
 "type": "Luxury",
@@ -20890,9 +20894,9 @@
 "Brand_Montblanc",
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Him",
-"Fragrances",
-"Luxury"
+"Fragrances"
 ],
 "in": true
 },
@@ -21239,8 +21243,8 @@
 {
 "t": "Coco Noir Eau De Parfum",
 "u": "https://skinsociety.me/products/coco-noir-eau-de-parfum",
-"p": 217.0,
-"c": null,
+"p": 195.3,
+"c": 217.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/coco-noir-eau-de-parfum-vaporisateur_e67ad70f-6963-4dfb-a90b-ac0ad3351201.webp?v=1788154903&width=400",
 "type": "Luxury",
@@ -21248,19 +21252,19 @@
 "Brand_CHANEL",
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Her",
 "Fragrances",
 "Loyalty Program",
-"Luxury",
-"Luxury Fragrances"
+"Luxury"
 ],
 "in": false
 },
 {
 "t": "Coco Eau De Toilette",
 "u": "https://skinsociety.me/products/coco-eau-de-toilette",
-"p": 187.0,
-"c": null,
+"p": 168.3,
+"c": 187.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/coco-eau-de-toilette-vaporisateur.webp?v=1788154700&width=400",
 "type": "Luxury",
@@ -21268,39 +21272,39 @@
 "Brand_CHANEL",
 "Category_Fragrances",
 "Eau De Toilette",
+"EOY26",
 "For Her",
 "Fragrances",
 "Item Type_Eau de Toilette",
-"Loyalty Program",
-"Luxury"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Versace Bright Crystal Pour Femme Eau De Toilette Gift Set",
 "u": "https://skinsociety.me/products/versace-bright-crystal-pour-femme-eau-de-toilette-gift-set",
-"p": 148.0,
-"c": null,
+"p": 133.2,
+"c": 148.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/8011003906789.jpg?v=1788007286&width=400",
 "type": "Luxury",
 "tags": [
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Her",
 "Fragrances",
 "Gift Sets",
 "Loyalty Program",
-"Luxury",
-"Luxury Fragrances"
+"Luxury"
 ],
 "in": false
 },
 {
 "t": "Versace Crystal Noir Eau De Parfum Pour Femme Gift Set",
 "u": "https://skinsociety.me/products/versace-crystal-noir-eau-de-parfum-pour-femme-gift-set",
-"p": 160.0,
-"c": null,
+"p": 144.0,
+"c": 160.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/8011003906826.jpg?v=1788006772&width=400",
 "type": "Luxury",
@@ -21308,11 +21312,11 @@
 "Brand_Versace",
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Her",
 "Fragrances",
 "Gift Sets",
-"Loyalty Program",
-"Luxury"
+"Loyalty Program"
 ],
 "in": false
 },
@@ -22799,8 +22803,8 @@
 {
 "t": "Juicy Bomb Shiny Lipgloss",
 "u": "https://skinsociety.me/products/juicy-bomb-shiny-lipgloss",
-"p": 1.8,
-"c": 0.0,
+"p": 1.62,
+"c": 1.8,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/4059729394583_38565728-6bb4-4ab6-8fc3-3a41bb073152.jpg?v=1716890158&width=400",
 "type": "Casual",
@@ -22811,8 +22815,8 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
-"Lip Gloss",
-"Lips"
+"EOY26",
+"Lip Gloss"
 ],
 "in": false
 },
@@ -22859,8 +22863,8 @@
 {
 "t": "Kind & Free Tinted Lip Balm",
 "u": "https://skinsociety.me/products/kind-free-tinted-lip-balm",
-"p": 8.66,
-"c": null,
+"p": 7.79,
+"c": 8.66,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3616302989171.jpg?v=1710769197&width=400",
 "type": "Casual",
@@ -22879,8 +22883,8 @@
 {
 "t": "Kind & Free Tinted Multi Stick",
 "u": "https://skinsociety.me/products/kind-free-tinted-multi-stick",
-"p": 14.5,
-"c": null,
+"p": 13.05,
+"c": 14.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3616303995911.jpg?v=1710766178&width=400",
 "type": "Casual",
@@ -22892,7 +22896,7 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
-"Face"
+"EOY26"
 ],
 "in": true
 },
@@ -22959,8 +22963,8 @@
 {
 "t": "Lasting Finish Kate Lipstick",
 "u": "https://skinsociety.me/products/lasting-finish-kate-lipstick",
-"p": 8.88,
-"c": null,
+"p": 7.99,
+"c": 8.88,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/products/3607342551701.jpg?v=1687267886&width=400",
 "type": "Casual",
@@ -23319,8 +23323,8 @@
 {
 "t": "Kind & Free Brow Definer",
 "u": "https://skinsociety.me/products/kind-free-brow-definer",
-"p": 8.29,
-"c": null,
+"p": 7.46,
+"c": 8.29,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/rimmel-london-kind-and-free-brow-definer-skin-society-shop-address-country-1.jpg?v=1686501562&width=400",
 "type": "Casual",
@@ -23359,8 +23363,8 @@
 {
 "t": "The Multi-Tasker Concealer",
 "u": "https://skinsociety.me/products/the-multi-tasker-concealer",
-"p": 9.99,
-"c": null,
+"p": 8.99,
+"c": 9.99,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/rimmel-london-the-multi-tasker-concealer-skin-society-shop-address-country-1.jpg?v=1686500683&width=400",
 "type": "Casual",
@@ -23372,15 +23376,15 @@
 "Casual Make Up",
 "Category_Make Up",
 "Concealer",
-"Eyes"
+"EOY26"
 ],
 "in": true
 },
 {
 "t": "Oh My Gloss! Lip Gloss",
 "u": "https://skinsociety.me/products/oh-my-gloss-lip-gloss",
-"p": 8.88,
-"c": null,
+"p": 7.99,
+"c": 8.88,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/rimmel-london-oh-my-gloss-lip-gloss-skin-society-shop-address-country-1.jpg?v=1686500647&width=400",
 "type": "Casual",
@@ -23391,16 +23395,16 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
-"Lip Gloss",
-"Lips"
+"EOY26",
+"Lip Gloss"
 ],
 "in": true
 },
 {
 "t": "Kind & Free Moisturising Skin Tint Foundation",
 "u": "https://skinsociety.me/products/kind-free-moisturising-skin-tint-foundation",
-"p": 8.88,
-"c": null,
+"p": 7.99,
+"c": 8.88,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/rimmel-london-kind-and-free-moisturising-skin-tint-foundation-skin-society-shop-address-country-1.jpg?v=1686500611&width=400",
 "type": "Casual",
@@ -23459,8 +23463,8 @@
 {
 "t": "Hi-Def Brow Pencil",
 "u": "https://skinsociety.me/products/hi-def-brow-pencil",
-"p": 33.3,
-"c": null,
+"p": 26.64,
+"c": 33.3,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/revita-lash-cosmetics-hi-def-brow-pencil-skin-society-shop-address-country-1.jpg?v=1686497991&width=400",
 "type": "Dermocosmetics",
@@ -23499,8 +23503,8 @@
 {
 "t": "Brighten Up! Banana Powder",
 "u": "https://skinsociety.me/products/brighten-up-banana-powder",
-"p": 4.0,
-"c": null,
+"p": 3.6,
+"c": 4.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/products/4251232267006.jpg?v=1674516959&width=400",
 "type": "Casual",
@@ -23559,8 +23563,8 @@
 {
 "t": "Baby & Child Very High Protection Sun Lotion SPF50+",
 "u": "https://skinsociety.me/products/baby-child-very-high-protection-sun-lotion-spf50-mustela",
-"p": 23.0,
-"c": null,
+"p": 20.7,
+"c": 23.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/mustela-baby-and-child-very-high-protection-sun-lotion-spf50-skin-society-shop-address-country-1.jpg?v=1686489068&width=400",
 "type": "Dermocosmetics",
@@ -23579,8 +23583,8 @@
 {
 "t": "Hydra Bébé Body Lotion",
 "u": "https://skinsociety.me/products/hydra-bebe-body-lotion-mustela",
-"p": 14.99,
-"c": null,
+"p": 13.49,
+"c": 14.99,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/mustela-hydra-bebe-body-lotion-500-ml.jpg?v=1751874516&width=400",
 "type": "Dermocosmetics",
@@ -23939,8 +23943,8 @@
 {
 "t": "Lasting Finish Compact Foundation",
 "u": "https://skinsociety.me/products/lasting-finish-compact-foundation",
-"p": 13.32,
-"c": null,
+"p": 11.99,
+"c": 13.32,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/rimmel-london-lasting-finish-compact-foundation-skin-society-shop-address-country-1.jpg?v=1686500683&width=400",
 "type": "Casual",
@@ -23979,8 +23983,8 @@
 {
 "t": "Camouflage + Matt Concealer",
 "u": "https://skinsociety.me/products/camouflage-matt-concealer",
-"p": 4.0,
-"c": null,
+"p": 3.6,
+"c": 4.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-camouflage-matt-concealer-skin-society-shop-address-country-1.jpg?v=1686497868&width=400",
 "type": "Casual",
@@ -23999,8 +24003,8 @@
 {
 "t": "Eyebrow Designer",
 "u": "https://skinsociety.me/products/eyebrow-designer",
-"p": 2.5,
-"c": 0.0,
+"p": 2.25,
+"c": 2.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-eyebrow-designer-skin-society-shop-address-country-1.jpg?v=1686497846&width=400",
 "type": "Casual",
@@ -24019,8 +24023,8 @@
 {
 "t": "Whitening Deodorant - Invisible Touch",
 "u": "https://skinsociety.me/products/whitening-roll-on-deodorant-invisible-touch",
-"p": 9.16,
-"c": null,
+"p": 8.24,
+"c": 9.16,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/beesline-whitening-deodorant-invisible-touch-skin-society-shop-address-country-1.jpg?v=1686493023&width=400",
 "type": "Casual",
@@ -24099,8 +24103,8 @@
 {
 "t": "PhytoVolume Volumizing Shampoo",
 "u": "https://skinsociety.me/products/phytovolume-volumizing-shampoo-phyto",
-"p": 19.43,
-"c": null,
+"p": 17.49,
+"c": 19.43,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3701436916183.jpg?v=1708351265&width=400",
 "type": "Dermocosmetics",
@@ -24179,8 +24183,8 @@
 {
 "t": "Guilty Absolute Pour Femme - Eau de Parfum",
 "u": "https://skinsociety.me/products/guilty-absolute-pour-femme-eau-de-parfum-gucci",
-"p": 142.08,
-"c": null,
+"p": 127.87,
+"c": 142.08,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/products/8005610524146.jpg?v=1674494513&width=400",
 "type": "Luxury",
@@ -24192,7 +24196,7 @@
 "Brand_Gucci",
 "Category_Fragrances",
 "Eau De Parfum",
-"For Her"
+"EOY26"
 ],
 "in": true
 },
@@ -24279,8 +24283,8 @@
 {
 "t": "Eyebrow Lipocils Ink",
 "u": "https://skinsociety.me/products/eyebrow-lipocils-ink-talika",
-"p": 25.53,
-"c": null,
+"p": 22.98,
+"c": 25.53,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/talika-eyebrow-lipocils-ink-skin-society-shop-address-country-1.jpg?v=1686485054&width=400",
 "type": "Dermocosmetics",
@@ -24299,8 +24303,8 @@
 {
 "t": "Lash Conditioning Cleanser",
 "u": "https://skinsociety.me/products/lash-conditioning-cleanser-talika",
-"p": 19.43,
-"c": null,
+"p": 17.49,
+"c": 19.43,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/products/3139435150008.jpg?v=1674493249&width=400",
 "type": "Dermocosmetics",
@@ -24311,8 +24315,8 @@
 "Category_Skin Care",
 "Cleansers",
 "Dermocosmetics",
-"Eye Wash & Cleansers",
-"Loyalty Program"
+"EOY26",
+"Eye Wash & Cleansers"
 ],
 "in": true
 },
@@ -24479,8 +24483,8 @@
 {
 "t": "Jumbo Lipstick Crayon",
 "u": "https://skinsociety.me/products/jumbo-lipstick-crayon",
-"p": 14.43,
-"c": null,
+"p": 11.54,
+"c": 14.43,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/eye-care-jumbo-lipstick-crayon-skin-society-shop-address-country-1.jpg?v=1686501593&width=400",
 "type": "Dermocosmetics",
@@ -24499,8 +24503,8 @@
 {
 "t": "Lip Liner Pencil",
 "u": "https://skinsociety.me/products/lip-liner-pencil",
-"p": 16.65,
-"c": null,
+"p": 13.32,
+"c": 16.65,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/eye-care-lip-liner-pencil-skin-society-shop-address-country-1.jpg?v=1686501614&width=400",
 "type": "Dermocosmetics",
@@ -24511,16 +24515,16 @@
 "3532663000341-41044667138141",
 "Brand_Eye Care",
 "Category_Make Up",
-"EXTRA26",
-"Lip Liners"
+"EOY26",
+"EXTRA26"
 ],
 "in": true
 },
 {
 "t": "Nail Polish Remover - High Tolerance, Acetone Free",
 "u": "https://skinsociety.me/products/nail-polish-remover-high-tolerance-acetone-free",
-"p": 19.98,
-"c": 0.0,
+"p": 15.98,
+"c": 19.98,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/eye-care-nail-polish-remover-high-tolerance-acetone-free-skin-society-shop-address-country.jpg?v=1686501623&width=400",
 "type": "Dermocosmetics",
@@ -24530,17 +24534,17 @@
 "3532663008002",
 "Brand_Eye Care",
 "Category_Make Up",
+"EOY26",
 "EXTRA26",
-"Loyalty Program",
-"Make Up"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Radiance Exfoliator",
 "u": "https://skinsociety.me/products/radiance-exfoliator",
-"p": 19.98,
-"c": null,
+"p": 15.98,
+"c": 19.98,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/eye-care-radiance-exfoliator-skin-society-shop-address-country.jpg?v=1686501614&width=400",
 "type": "Dermocosmetics",
@@ -24551,16 +24555,16 @@
 "Brand_Eye Care",
 "Category_Skin Care",
 "Cleansers",
-"EXTRA26",
-"Loyalty Program"
+"EOY26",
+"EXTRA26"
 ],
 "in": true
 },
 {
 "t": "High Tolerance Cream Eyeshadow",
 "u": "https://skinsociety.me/products/high-tolerance-cream-eyeshadow",
-"p": 13.32,
-"c": null,
+"p": 10.66,
+"c": 13.32,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/eye-care-high-tolerance-cream-eyeshadow-skin-society-shop-address-country-1.jpg?v=1686501593&width=400",
 "type": "Dermocosmetics",
@@ -24579,8 +24583,8 @@
 {
 "t": "High Tolerance Soft Compact Powder",
 "u": "https://skinsociety.me/products/high-tolerance-soft-compact-powder",
-"p": 26.64,
-"c": null,
+"p": 21.31,
+"c": 26.64,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/eye-care-high-tolerance-soft-compact-powder-skin-society-shop-address-country.jpg?v=1686501593&width=400",
 "type": "Dermocosmetics",
@@ -24590,17 +24594,17 @@
 "3532663000099",
 "Brand_Eye Care",
 "Category_Make Up",
+"EOY26",
 "EXTRA26",
-"Face",
-"Loyalty Program"
+"Face"
 ],
 "in": true
 },
 {
 "t": "Eye Makeup Remover 2 in 1 Express",
 "u": "https://skinsociety.me/products/eye-makeup-remover-2-in-1-express",
-"p": 26.64,
-"c": null,
+"p": 21.31,
+"c": 26.64,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/eye-care-eye-makeup-remover-2-in-1-express-skin-society-shop-address-country.jpg?v=1686501614&width=400",
 "type": "Dermocosmetics",
@@ -24611,16 +24615,16 @@
 "Brand_Eye Care",
 "Category_Skin Care",
 "Cleansers",
-"EXTRA26",
-"Loyalty Program"
+"EOY26",
+"EXTRA26"
 ],
 "in": true
 },
 {
 "t": "Jumbo Cosmetic Sharpener",
 "u": "https://skinsociety.me/products/jumbo-cosmetic-sharpener",
-"p": 13.32,
-"c": 0.0,
+"p": 10.66,
+"c": 13.32,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/eye-care-jumbo-cosmetic-sharpener-skin-society-shop-address-country.jpg?v=1686501593&width=400",
 "type": "Dermocosmetics",
@@ -24631,8 +24635,8 @@
 "Beauty Tools & Brushes",
 "Brand_Eye Care",
 "Category_Make Up",
-"EXTRA26",
-"Loyalty Program"
+"EOY26",
+"EXTRA26"
 ],
 "in": true
 },
@@ -24759,8 +24763,8 @@
 {
 "t": "Gucci Rush Eau De Toilette",
 "u": "https://skinsociety.me/products/gucci-rush-eau-de-toilette",
-"p": 167.0,
-"c": null,
+"p": 150.3,
+"c": 167.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/8005610328799.webp?v=1787817052&width=400",
 "type": "Luxury",
@@ -24768,11 +24772,11 @@
 "Brand_Gucci",
 "Category_Fragrances",
 "Eau De Toilette",
+"EOY26",
 "For Her",
 "Fragrances",
 "Item Type_Eau de Toilette",
-"Loyalty Program",
-"Luxury"
+"Loyalty Program"
 ],
 "in": false
 },
@@ -24879,8 +24883,8 @@
 {
 "t": "Coco Mademoiselle Eau De Toilette",
 "u": "https://skinsociety.me/products/coco-mademoiselle-eau-de-toilette",
-"p": 187.0,
-"c": null,
+"p": 168.3,
+"c": 187.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/CHN-116450.webp?v=1787818273&width=400",
 "type": "Luxury",
@@ -24888,19 +24892,19 @@
 "Brand_CHANEL",
 "Category_Fragrances",
 "Eau De Toilette",
+"EOY26",
 "For Her",
 "Fragrances",
 "Item Type_Eau de Toilette",
-"Loyalty Program",
-"Luxury"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Allure Homme Sport Eau Extreme",
 "u": "https://skinsociety.me/products/allure-homme-sport-eau-extreme",
-"p": 187.0,
-"c": null,
+"p": 168.3,
+"c": 187.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/transparent-Photoroom-2026-06-15T123224.025.webp?v=1787817386&width=400",
 "type": "Luxury",
@@ -24908,19 +24912,19 @@
 "Brand_CHANEL",
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Him",
 "Fragrances",
 "Loyalty Program",
-"Luxury",
-"Luxury Fragrances"
+"Luxury"
 ],
 "in": false
 },
 {
 "t": "Allure Homme Sport Superleggera Eau De Parfum",
 "u": "https://skinsociety.me/products/allure-homme-sport-superleggera-eau-de-parfum",
-"p": 192.0,
-"c": null,
+"p": 172.8,
+"c": 192.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/20240902114428Untitled.png?v=1787817224&width=400",
 "type": "Luxury",
@@ -24928,31 +24932,31 @@
 "Brand_CHANEL",
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Him",
 "Fragrances",
 "Loyalty Program",
-"Luxury",
-"Luxury Fragrances"
+"Luxury"
 ],
 "in": true
 },
 {
 "t": "Man In Black Parfum",
 "u": "https://skinsociety.me/products/man-in-black-parfum",
-"p": 198.0,
-"c": null,
+"p": 178.2,
+"c": 198.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/783320421532.webp?v=1787816915&width=400",
 "type": "Luxury",
 "tags": [
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Him",
 "Fragrances",
 "Loyalty Program",
 "Luxury",
-"Luxury Fragrances",
-"new arrivals"
+"Luxury Fragrances"
 ],
 "in": true
 },
@@ -24972,8 +24976,8 @@
 {
 "t": "Devotion Eau De Parfum Intense",
 "u": "https://skinsociety.me/products/devotion-eau-de-parfum-intense",
-"p": 187.0,
-"c": null,
+"p": 168.3,
+"c": 187.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/8057971188291.webp?v=1787816683&width=400",
 "type": "Luxury",
@@ -24981,39 +24985,39 @@
 "Brand_Versace",
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Her",
 "Fragrances",
 "Loyalty Program",
-"Luxury",
-"Luxury Fragrances"
+"Luxury"
 ],
 "in": false
 },
 {
 "t": "Crystal Noir Parfum",
 "u": "https://skinsociety.me/products/crystal-noir-parfum",
-"p": 186.0,
-"c": null,
+"p": 167.4,
+"c": 186.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/8011003891061.webp?v=1787816560&width=400",
 "type": "Luxury",
 "tags": [
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Her",
 "Fragrances",
 "Loyalty Program",
 "Luxury",
-"Luxury Fragrances",
-"No-Sync"
+"Luxury Fragrances"
 ],
 "in": true
 },
 {
 "t": "Eros Parfum",
 "u": "https://skinsociety.me/products/eros-parfum",
-"p": 186.0,
-"c": null,
+"p": 167.4,
+"c": 186.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/8011003872077.webp?v=1787816470&width=400",
 "type": "Luxury",
@@ -25021,11 +25025,11 @@
 "Brand_Versace",
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Him",
 "Fragrances",
 "Loyalty Program",
-"Luxury",
-"Luxury Fragrances"
+"Luxury"
 ],
 "in": true
 },
@@ -25052,8 +25056,8 @@
 {
 "t": "The Only One Eau De Parfum Intense",
 "u": "https://skinsociety.me/products/the-only-one-eau-de-parfum-intense",
-"p": 231.0,
-"c": null,
+"p": 207.9,
+"c": 231.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/8057971185689.webp?v=1787816330&width=400",
 "type": "Luxury",
@@ -25061,19 +25065,19 @@
 "Brand_Dolce & Gabbana",
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Her",
 "Fragrances",
 "Loyalty Program",
-"Luxury",
-"Luxury Fragrances"
+"Luxury"
 ],
 "in": true
 },
 {
 "t": "Terre D'Hermès Eau Givrée",
 "u": "https://skinsociety.me/products/terre-dhermes-eau-givree",
-"p": 173.0,
-"c": null,
+"p": 155.7,
+"c": 173.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3346130012245.jpg?v=1787816063&width=400",
 "type": "Luxury",
@@ -25081,19 +25085,19 @@
 "Brand_Hermes",
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Him",
 "Fragrances",
 "Loyalty Program",
-"Luxury",
-"Luxury Fragrances"
+"Luxury"
 ],
 "in": true
 },
 {
 "t": "Allure - Eau de Parfum",
 "u": "https://skinsociety.me/products/allure-eau-de-parfum-chanel",
-"p": 217.0,
-"c": null,
+"p": 195.3,
+"c": 217.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/products/3145891125306.jpg?v=1674497399&width=400",
 "type": "Luxury",
@@ -25103,17 +25107,17 @@
 "Brand_CHANEL",
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "For Her",
-"Fragrances",
-"Loyalty Program"
+"Fragrances"
 ],
 "in": false
 },
 {
 "t": "N°5 - Eau de Toilette",
 "u": "https://skinsociety.me/products/ndeg5-eau-de-toilette-chanel",
-"p": 262.0,
-"c": null,
+"p": 235.8,
+"c": 262.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/products/3145891054675.jpg?v=1674497405&width=400",
 "type": "Luxury",
@@ -25125,7 +25129,7 @@
 "Brand_CHANEL",
 "Category_Fragrances",
 "Eau De Toilette",
-"For Her"
+"EOY26"
 ],
 "in": false
 },
@@ -26044,7 +26048,7 @@
 "korean",
 "Loyalty Program"
 ],
-"in": false
+"in": true
 },
 {
 "t": "PDRN Hydrating UV SERUM",
@@ -26304,7 +26308,7 @@
 "korean",
 "Loyalty Program"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Madagascar Centella Poremizing Quick Clay Stick Mask",
@@ -27825,8 +27829,8 @@
 {
 "t": "Extra-firming Energy Cream",
 "u": "https://skinsociety.me/products/extra-firming-energy-cream",
-"p": 142.97,
-"c": null,
+"p": 128.67,
+"c": 142.97,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3666057381881.webp?v=1786443268&width=400",
 "type": "Luxury",
@@ -27835,10 +27839,10 @@
 "Brand_Clarins",
 "Category_Skin Care",
 "Day & Night Care",
+"EOY26",
 "Item Type_Day & Night Care",
 "Loyalty Program",
-"Luxury",
-"Luxury Skin Care"
+"Luxury"
 ],
 "in": true
 },
@@ -27965,8 +27969,8 @@
 {
 "t": "Anti-Wrinkle Protocol Cream",
 "u": "https://skinsociety.me/products/anti-wrinkle-protocol-cream",
-"p": 72.15,
-"c": null,
+"p": 64.94,
+"c": 72.15,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/176118.webp?v=1786440549&width=400",
 "type": "Dermocosmetics",
@@ -27975,18 +27979,18 @@
 "Brand_Lierac Paris",
 "Category_Skin Care",
 "Day & Night Care",
+"EOY26",
 "Ingredient_Retinol",
 "Item Type_Day & Night Care",
-"Loyalty Program",
-"Moisturizers"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Protocole Hyaluronic Acid Anti Wrinkle Filler",
 "u": "https://skinsociety.me/products/protocole-hyaluronic-acid-anti-wrinkle-filler",
-"p": 44.4,
-"c": null,
+"p": 39.96,
+"c": 44.4,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3701436933296-lierac-protocole-anti-rides-le-filler-15ml-boticinal.webp?v=1786440233&width=400",
 "type": "Dermocosmetics",
@@ -27996,9 +28000,9 @@
 "Category_Skin Care",
 "Day & Night Care",
 "Dermocosmetics",
+"EOY26",
 "Item Type_Day & Night Care",
-"Loyalty Program",
-"Medical Skin Care"
+"Loyalty Program"
 ],
 "in": true
 },
@@ -28218,8 +28222,8 @@
 {
 "t": "Protocol Radiance Vitamine C Serum",
 "u": "https://skinsociety.me/products/protocol-radiance-vitamine-c-serum",
-"p": 88.8,
-"c": null,
+"p": 79.92,
+"c": 88.8,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3701436926311_1.webp?v=1786357151&width=400",
 "type": "Dermocosmetics",
@@ -28227,19 +28231,19 @@
 "Brand_Lierac Paris",
 "Category_Skin Care",
 "Dermocosmetics",
+"EOY26",
 "Face Serums",
 "Ingredient_Vitamin C",
 "Item Type_Face Serums",
-"Loyalty Program",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Protocole Radiance Peeling Mask",
 "u": "https://skinsociety.me/products/protocole-radiance-peeling-mask",
-"p": 42.18,
-"c": null,
+"p": 37.96,
+"c": 42.18,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3701436926304-lierac-protocole-eclat-le-masque-peeling-75ml.webp?v=1786356296&width=400",
 "type": "Dermocosmetics",
@@ -28248,18 +28252,18 @@
 "Category_Skin Care",
 "Day & Night Care",
 "Dermocosmetics",
+"EOY26",
 "Face Masks",
 "Item Type_Day & Night Care",
-"Item Type_Face Masks",
-"Loyalty Program"
+"Item Type_Face Masks"
 ],
 "in": false
 },
 {
 "t": "Premium The Absolute Mask",
 "u": "https://skinsociety.me/products/premium-the-absolute-mask",
-"p": 88.8,
-"c": null,
+"p": 79.92,
+"c": 88.8,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/lieracpremiummask.webp?v=1786355551&width=400",
 "type": "Dermocosmetics",
@@ -28270,16 +28274,16 @@
 "Category_Skin Care",
 "Day & Night Care",
 "Dermocosmetics",
-"Item Type_Day & Night Care",
-"Loyalty Program"
+"EOY26",
+"Item Type_Day & Night Care"
 ],
 "in": true
 },
 {
 "t": "Sunissime SPF50 Protective Stick",
 "u": "https://skinsociety.me/products/sunissime-spf50-protective-stick",
-"p": 46.62,
-"c": null,
+"p": 41.96,
+"c": 46.62,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/Sunissime_Invisible_Sun_Stick_SPF50_10g.webp?v=1786354973&width=400",
 "type": "Dermocosmetics",
@@ -28287,11 +28291,11 @@
 "Brand_Lierac Paris",
 "Category_Skin Care",
 "Dermocosmetics",
+"EOY26",
 "Item Type_Sunscreens",
 "Loyalty Program",
 "new arrivals",
-"No-Sync",
-"OMG"
+"No-Sync"
 ],
 "in": true
 },
@@ -30438,20 +30442,20 @@
 {
 "t": "Bust Beauty Firm-Lift Gel",
 "u": "https://skinsociety.me/products/bust-beauty-firm-lift-gel",
-"p": 101.0,
-"c": null,
+"p": 90.9,
+"c": 101.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/298095_23899bae-b19c-4676-b646-653805731310.webp?v=1784887030&width=400",
 "type": "Luxury",
 "tags": [
 "Brand_Clarins",
 "Category_Skin Care",
+"EOY26",
 "Loyalty Program",
 "Luxury",
 "Luxury Skin Care",
 "new arrivals",
-"No-Sync",
-"OMG"
+"No-Sync"
 ],
 "in": true
 },
@@ -30598,8 +30602,8 @@
 {
 "t": "Santal Envoutant - Eau De Parfum",
 "u": "https://skinsociety.me/products/santal-envoutant-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/adopt-santal-envoutant-eau-de-parfum-skin-society-shop-address-country-1.jpg?v=1686501457&width=400",
 "type": "Casual",
@@ -31798,8 +31802,8 @@
 {
 "t": "Rose Noire - Eau de Parfum",
 "u": "https://skinsociety.me/products/rose-noire-eau-de-parfum",
-"p": 5.88,
-"c": 8.4,
+"p": 8.4,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/adopt-rose-noire-eau-de-parfum-skin-society-shop-address-country-1.jpg?v=1686501497&width=400",
 "type": "Casual",
@@ -31813,7 +31817,7 @@
 "Category_Fragrances",
 "Eau De Parfum"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Moisture Surge Intense 72H Lipid-Replenishing Hydrator",
@@ -31838,8 +31842,8 @@
 {
 "t": "Volume Flash Scandaleyes Mascara",
 "u": "https://skinsociety.me/products/volume-flash-scandaleyes-mascara",
-"p": 11.1,
-"c": null,
+"p": 9.99,
+"c": 11.1,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/rimmel-london-volume-flash-scandaleyes-mascara-skin-society-shop-address-country-1.jpg?v=1686500760&width=400",
 "type": "Casual",
@@ -32038,8 +32042,8 @@
 {
 "t": "Fairy Land - Glitter Eau de Parfum",
 "u": "https://skinsociety.me/products/fairy-land-glitter-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/adopt-fairy-land-glitter-eau-de-parfum-skin-society-shop-address-country-1.jpg?v=1686495320&width=400",
 "type": "Casual",
@@ -32058,8 +32062,8 @@
 {
 "t": "Liberty Dream - Eau de Parfum",
 "u": "https://skinsociety.me/products/liberty-dream-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/adopt-liberty-dream-eau-de-parfum-skin-society-shop-address-country-1.jpg?v=1686495320&width=400",
 "type": "Casual",
@@ -32078,8 +32082,8 @@
 {
 "t": "Wonderful Glittery - Eau de Parfum",
 "u": "https://skinsociety.me/products/wonderful-eau-de-parfum",
-"p": 27.3,
-"c": 39.0,
+"p": 39.0,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/wonderful_30ml_1_1.webp?v=1786516453&width=400",
 "type": "Casual",
@@ -32098,8 +32102,8 @@
 {
 "t": "Love Mood - Glitter Eau de Parfum",
 "u": "https://skinsociety.me/products/love-mood-glitter-eau-de-parfum",
-"p": 27.3,
-"c": 39.0,
+"p": 39.0,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/adopt-love-mood-glitter-eau-de-parfum-skin-society-shop-address-country-1.jpg?v=1686495320&width=400",
 "type": "Casual",
@@ -32118,8 +32122,8 @@
 {
 "t": "Yummy Candy - Eau de Parfum",
 "u": "https://skinsociety.me/products/yummy-candy-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/adopt-yummy-candy-eau-de-parfum-skin-society-shop-address-country-1.jpg?v=1686495302&width=400",
 "type": "Casual",
@@ -32138,8 +32142,8 @@
 {
 "t": "Lady Glitter - Glittery Eau de Parfum",
 "u": "https://skinsociety.me/products/lady-glitter-glittery-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/adopt-lady-glitter-glittery-eau-de-parfum-skin-society-shop-address-country-1.jpg?v=1686495302&width=400",
 "type": "Casual",
@@ -32158,8 +32162,8 @@
 {
 "t": "Rouge Lipstick - Eau de Parfum",
 "u": "https://skinsociety.me/products/rouge-lipstick-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/adopt-rouge-lipstick-eau-de-parfum-skin-society-shop-address-country-1.jpg?v=1686495279&width=400",
 "type": "Casual",
@@ -32178,8 +32182,8 @@
 {
 "t": "Ma Cherry - Eau de Parfum",
 "u": "https://skinsociety.me/products/ma-cherry-eau-de-parfum",
-"p": 17.65,
-"c": 25.21,
+"p": 25.21,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/adopt-ma-cherry-eau-de-parfum-skin-society-shop-address-country-1.jpg?v=1686495279&width=400",
 "type": "Casual",
@@ -32198,8 +32202,8 @@
 {
 "t": "Rose Charmeuse - Eau de Parfum",
 "u": "https://skinsociety.me/products/rose-charmeuse-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/adopt-rose-charmeuse-eau-de-parfum-skin-society-shop-address-country-1_e8e0b13c-bd88-4acb-ae2f-787034e8eece.jpg?v=1686495255&width=400",
 "type": "Casual",
@@ -32218,8 +32222,8 @@
 {
 "t": "Bouquet d'Amour - Glitter Eau de Parfum",
 "u": "https://skinsociety.me/products/bouquet-damour-glitter-eau-de-parfum",
-"p": 27.3,
-"c": 39.0,
+"p": 39.0,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/adopt-bouquet-d-amour-glitter-eau-de-parfum-skin-society-shop-address-country-1_fd751a6c-b444-4585-bbf1-ed4180d34cfc.jpg?v=1686495255&width=400",
 "type": "Casual",
@@ -32238,8 +32242,8 @@
 {
 "t": "Oui Mon Amour - Glitter Eau de Parfum",
 "u": "https://skinsociety.me/products/oui-mon-amour-glitter-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/adopt-oui-mon-amour-glitter-eau-de-parfum-skin-society-shop-address-country-1_ad52e5d9-2686-4d8b-8c8e-18670b2a327b.jpg?v=1686495236&width=400",
 "type": "Casual",
@@ -32258,8 +32262,8 @@
 {
 "t": "Cœur à Cœur - Eau de Parfum",
 "u": "https://skinsociety.me/products/coeur-a-coeur-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3701429819309.jpg?v=1687441836&width=400",
 "type": "Casual",
@@ -32278,8 +32282,8 @@
 {
 "t": "Vanille Bourbon - Eau de Parfum",
 "u": "https://skinsociety.me/products/vanille-bourbon-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/adopt-vanille-bourbon-eau-de-parfum-skin-society-shop-address-country-1.jpg?v=1686495336&width=400",
 "type": "Casual",
@@ -32298,8 +32302,8 @@
 {
 "t": "Verveine Fizz - Eau de Parfum",
 "u": "https://skinsociety.me/products/verveine-fizz-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/adopt-verveine-fizz-eau-de-parfum-skin-society-shop-address-country-1_d20da8cc-0519-427d-9028-da625130411d.jpg?v=1686495206&width=400",
 "type": "Casual",
@@ -32318,8 +32322,8 @@
 {
 "t": "Cocon Blanc - Eau de Parfum",
 "u": "https://skinsociety.me/products/cocon-blanc-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/adopt-cocon-blanc-eau-de-parfum-skin-society-shop-address-country-1_33d431d2-ef74-41af-bbd5-d5efb020272a.jpg?v=1686495207&width=400",
 "type": "Casual",
@@ -32558,8 +32562,8 @@
 {
 "t": "Musc Blanc Eau De Parfum",
 "u": "https://skinsociety.me/products/musc-blanc-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/adopt-musc-blanc-eau-de-parfum-skin-society-shop-address-country-1_22dc9d88-5cb5-4445-98b6-5960df432c8b.jpg?v=1686495191&width=400",
 "type": "Casual",
@@ -32878,8 +32882,8 @@
 {
 "t": "Noreva Trio White Méla Anti-dark spot eye contour",
 "u": "https://skinsociety.me/products/noreva-trio-white-mela-anti-dark-spot-eye-contour",
-"p": 32.2,
-"c": null,
+"p": 25.76,
+"c": 32.2,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/185605.webp?v=1784206673&width=400",
 "type": "Dermocosmetics",
@@ -32888,10 +32892,10 @@
 "Category_ Skin Care",
 "Category_Skin Care",
 "Dermocosmetics",
+"EOY26",
 "Loyalty Program",
 "Medical",
-"Medical Skin Care",
-"Moisturizers"
+"Medical Skin Care"
 ],
 "in": true
 },
@@ -32998,8 +33002,8 @@
 {
 "t": "Phyto 7 Elixir Universal Subliming Oil, 100 ml",
 "u": "https://skinsociety.me/products/phyto-7-elixir-universal-subliming-oil-100-ml",
-"p": 38.85,
-"c": null,
+"p": 34.97,
+"c": 38.85,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/Phyto7ElixirUniversalEnhancingOil.webp?v=1784021573&width=400",
 "type": "Dermocosmetics",
@@ -33007,19 +33011,19 @@
 "Brand_Phyto",
 "Category_Hair Expert",
 "Dermocosmetics",
+"EOY26",
 "Hair Care",
 "Hair Expert",
 "Hair Oils",
-"Loyalty Program",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Phyto 7 Elixir Universal Day Cream",
 "u": "https://skinsociety.me/products/phyto-7-elixir-universal-day-cream",
-"p": 24.42,
-"c": null,
+"p": 21.98,
+"c": 24.42,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3701436941321_P_1.jpg?v=1784020171&width=400",
 "type": "Dermocosmetics",
@@ -33027,11 +33031,11 @@
 "Brand_Phyto",
 "Category_Hair Expert",
 "Dermocosmetics",
+"EOY26",
 "Hair Care",
 "Hair Expert",
 "Loyalty Program",
-"new arrivals",
-"No-Sync"
+"new arrivals"
 ],
 "in": true
 },
@@ -33218,8 +33222,8 @@
 {
 "t": "Double-Brow Serum, Brow Strength & Density",
 "u": "https://skinsociety.me/products/double-brow-serum-brow-strength-density",
-"p": 27.75,
-"c": null,
+"p": 24.98,
+"c": 27.75,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/7618900930025.jpg?v=1784016533&width=400",
 "type": "Dermocosmetics",
@@ -33227,19 +33231,19 @@
 "Brand_Mavala",
 "Brows",
 "Dermocosmetics",
+"EOY26",
 "Loyalty Program",
 "new arrivals",
 "No-Sync",
-"OMG",
-"Product Type_Brows"
+"OMG"
 ],
 "in": false
 },
 {
 "t": "Multi-Intensive Day Cream SPF15",
 "u": "https://skinsociety.me/products/multi-intensive-day-cream-spf15",
-"p": 184.03,
-"c": null,
+"p": 165.63,
+"c": 184.03,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3666057265754___1___L.jpg?v=1784015917&width=400",
 "type": "Luxury",
@@ -33248,10 +33252,10 @@
 "Category_ Skin Care",
 "Category_Skin Care",
 "Day & Night Care",
+"EOY26",
 "Item Type_Day & Night Care",
 "Loyalty Program",
-"Luxury",
-"Luxury Skin Care"
+"Luxury"
 ],
 "in": true
 },
@@ -33761,8 +33765,8 @@
 {
 "t": "Radiance Shampoo With Aloe Vera",
 "u": "https://skinsociety.me/products/radiance-shampoo-with-aloe-vera",
-"p": 27.75,
-"c": null,
+"p": 22.2,
+"c": 27.75,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/54_2c57870b-4361-4f8f-95b6-273c23d5820b.png?v=1783494937&width=400",
 "type": "Dermocosmetics",
@@ -33770,11 +33774,11 @@
 "Brand_Elcea",
 "Category_Hair Expert",
 "Dermocosmetics",
+"EOY26",
 "Hair Care",
 "Hair Expert",
 "Item Type_Shampoo",
-"Loyalty Program",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": true
 },
@@ -34636,8 +34640,8 @@
 {
 "t": "Elcea Expert Coloring",
 "u": "https://skinsociety.me/products/elcea-expert-coloring",
-"p": 16.65,
-"c": null,
+"p": 13.32,
+"c": 16.65,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3571940003163.jpg?v=1741700699&width=400",
 "type": "Dermocosmetics",
@@ -34656,8 +34660,8 @@
 {
 "t": "Plage Rehydrating After-Sun Shampoo",
 "u": "https://skinsociety.me/products/plage-rehydrating-after-sun-shampoo",
-"p": 19.42,
-"c": null,
+"p": 17.48,
+"c": 19.42,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3701436923044_1366x_394ca4cb-e62e-4c11-bc45-c7b4eceb6582.webp?v=1782739451&width=400",
 "type": "Dermocosmetics",
@@ -34665,11 +34669,11 @@
 "Brand_Phyto",
 "Category_Hair Expert",
 "Dermocosmetics",
+"EOY26",
 "Hair Care",
 "Hair Expert",
 "Item Type_Shampoo",
-"Loyalty Program",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": true
 },
@@ -34776,8 +34780,8 @@
 {
 "t": "Self Tan Milky Lotion",
 "u": "https://skinsociety.me/products/self-tan-milky-lotion",
-"p": 41.0,
-"c": null,
+"p": 36.9,
+"c": 41.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3666057397103___L.jpg?v=1782725496&width=400",
 "type": "Luxury",
@@ -34785,19 +34789,19 @@
 "Brand_Clarins",
 "Category_ Skin Care",
 "Category_Skin Care",
+"EOY26",
 "Loyalty Program",
 "Luxury",
 "Luxury Skin Care",
-"new arrivals",
-"No-Sync"
+"new arrivals"
 ],
 "in": false
 },
 {
 "t": "Self Tan Express Self-Tanning Fresh Gel",
 "u": "https://skinsociety.me/products/self-tan-express-self-tanning-fresh-gel",
-"p": 41.0,
-"c": null,
+"p": 36.9,
+"c": 41.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3666057385544.jpg?v=1782725248&width=400",
 "type": "Luxury",
@@ -34805,11 +34809,11 @@
 "Brand_Clarins",
 "Category_ Skin Care",
 "Category_Skin Care",
+"EOY26",
 "Loyalty Program",
 "Luxury",
 "Luxury Skin Care",
-"new arrivals",
-"No-Sync"
+"new arrivals"
 ],
 "in": true
 },
@@ -35613,15 +35617,17 @@
 {
 "t": "The Rare Bears Blind Box Lipgloss",
 "u": "https://skinsociety.me/products/the-rare-bears-blind-box-lipgloss",
-"p": 4.7,
-"c": null,
+"p": 4.23,
+"c": 4.7,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/30_39785b2d-fb85-40c1-aaaf-ab8b2971b3a1.png?v=1781522932&width=400",
 "type": "Casual",
 "tags": [
+"EOY26",
 "OMG",
 "SAVE20",
-"SAVE22"
+"SAVE22",
+"Value Deals"
 ],
 "in": false
 },
@@ -36418,8 +36424,8 @@
 {
 "t": "Natural Whitening Roll-On Deo Super Dry Silver Power Ocean Fresh 72hr Duo",
 "u": "https://skinsociety.me/products/natural-whitening-roll-on-deo-super-dry-silver-power-ocean-fresh-72hr-duo",
-"p": 9.15,
-"c": null,
+"p": 8.24,
+"c": 9.15,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/14_3b8e1f44-4364-4e23-9650-2a561cfc24cb.png?v=1781268251&width=400",
 "type": "Casual",
@@ -36430,16 +36436,16 @@
 "Casual Skin Care",
 "Category_Bath & Body",
 "Deodorants",
-"Item Type_Underarms",
-"Loyalty Program"
+"EOY26",
+"Item Type_Underarms"
 ],
 "in": false
 },
 {
 "t": "Natural Roll-On Deo Beauty Pearl 48hr Anti-Perspirant",
 "u": "https://skinsociety.me/products/natural-roll-on-deo-beauty-pearl-48hr-anti-perspirant",
-"p": 2.69,
-"c": null,
+"p": 2.42,
+"c": 2.69,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/beesline-beauty-pearl-natural-roll-on_2589940.webp?v=1781267056&width=400",
 "type": "Casual",
@@ -36450,8 +36456,8 @@
 "Casual Skin Care",
 "Category_Bath & Body",
 "Deodorants",
-"Item Type_Underarms",
-"Loyalty Program"
+"EOY26",
+"Item Type_Underarms"
 ],
 "in": false
 },
@@ -37224,8 +37230,8 @@
 {
 "t": "Natural Whitening Roll-On Deo Super Dry Jouri Rose - Duo",
 "u": "https://skinsociety.me/products/natural-whitening-roll-on-deo-super-dry-jouri-rose-duo",
-"p": 9.15,
-"c": null,
+"p": 8.24,
+"c": 9.15,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/13_e310baab-5da6-435c-9afa-ca87caabbbfe.png?v=1780321983&width=400",
 "type": "Casual",
@@ -37235,17 +37241,17 @@
 "Casual",
 "Category_Bath & Body",
 "Deodorants",
+"EOY26",
 "Intimate Deodorants",
-"Item Type_Underarms",
-"Loyalty Program"
+"Item Type_Underarms"
 ],
 "in": false
 },
 {
 "t": "Natural Whitening Roll-On Deo Instant White + Vitamin C Duo",
 "u": "https://skinsociety.me/products/natural-whitening-roll-on-deo-instant-white-vitamin-c-duo",
-"p": 9.15,
-"c": null,
+"p": 8.24,
+"c": 9.15,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/12_adb4e791-4dfd-49b1-8677-24465ea0ae29.png?v=1780322185&width=400",
 "type": "Casual",
@@ -37255,9 +37261,9 @@
 "Casual",
 "Category_Bath & Body",
 "Deodorants",
+"EOY26",
 "Gift Sets",
-"Intimate Deodorants",
-"Item Type_Underarms"
+"Intimate Deodorants"
 ],
 "in": false
 },
@@ -37867,8 +37873,8 @@
 {
 "t": "Poutline Soft Glide Lip Pencil",
 "u": "https://skinsociety.me/products/poutline-soft-glide-lip-pencil",
-"p": 1.5,
-"c": null,
+"p": 1.35,
+"c": 1.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-perfilador-de-labios-poutline-soft-glide-03-bare-affair-1-56598.jpg?v=1779280267&width=400",
 "type": "Casual",
@@ -37877,18 +37883,18 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
+"EOY26",
 "Lip Liner",
 "Lip Liners",
-"Lips",
-"Loyalty Program"
+"Lips"
 ],
 "in": false
 },
 {
 "t": "Micro Precise Brow Pencil",
 "u": "https://skinsociety.me/products/micro-precise-brow-pencil",
-"p": 3.06,
-"c": null,
+"p": 2.75,
+"c": 3.06,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-lapiz-de-cejas-micro-precise-02-taupe-4-44301.jpg?v=1779278995&width=400",
 "type": "Casual",
@@ -37898,9 +37904,9 @@
 "Brows",
 "Casual",
 "Casual Make Up",
+"EOY26",
 "Eyes",
-"Loyalty Program",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": false
 },
@@ -38007,8 +38013,8 @@
 {
 "t": "Soft Baked Blush",
 "u": "https://skinsociety.me/products/soft-baked-blush",
-"p": 4.0,
-"c": null,
+"p": 3.6,
+"c": 4.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-colorete-soft-baked-10-soft-bloom-1-93413.jpg?v=1779181966&width=400",
 "type": "Casual",
@@ -38019,16 +38025,16 @@
 "Casual Make Up",
 "Category_Make Up",
 "cheeks",
-"Loyalty Program",
-"Make Up"
+"EOY26",
+"Loyalty Program"
 ],
 "in": false
 },
 {
 "t": "Volumizing Lip Gloss What The Fake!",
 "u": "https://skinsociety.me/products/volumizing-lip-gloss-what-the-fake",
-"p": 4.7,
-"c": null,
+"p": 4.23,
+"c": 4.7,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-brillo-de-labios-voluminizador-what-the-fake-100-sheer-genius-2-60732.jpg?v=1779180420&width=400",
 "type": "Casual",
@@ -38036,19 +38042,19 @@
 "Brand_Essence",
 "Casual",
 "Casual Make Up",
+"EOY26",
 "Lip Gloss",
 "Lips",
 "Loyalty Program",
-"Luxury Make Up",
-"Make Up"
+"Luxury Make Up"
 ],
 "in": true
 },
 {
 "t": "Juicy Bomb Plumping Lipgloss",
 "u": "https://skinsociety.me/products/juicy-bomb-plumping-lipgloss",
-"p": 4.0,
-"c": null,
+"p": 3.6,
+"c": 4.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/9d0ca453-9c5c-4b6a-93a2-6716e8f275f2-1000x1000-inPyib6LYdAiks0Enitxid0fDBqEUcuQpHUJJzPz.webp?v=1779178908&width=400",
 "type": "Casual",
@@ -38056,19 +38062,19 @@
 "Brand_Essence",
 "Casual",
 "Casual Make Up",
+"EOY26",
 "Lip Gloss",
 "Lips",
 "Lipstick",
-"Loyalty Program",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Baby Got Glow Highlighter Stick",
 "u": "https://skinsociety.me/products/baby-got-glow-highlighter-stick",
-"p": 4.45,
-"c": null,
+"p": 4.01,
+"c": 4.45,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/ce5cd6c3-79d3-41d2-bb1d-080a966d901f-1000x1000-XU2BstbBaIPwSkfdkPfuEDAGvp1AeBXWEI5KVThI.webp?v=1779178456&width=400",
 "type": "Casual",
@@ -38077,10 +38083,10 @@
 "Casual",
 "Casual Make Up",
 "cheeks",
+"EOY26",
 "highlighter",
 "Highlighter & Luminizer",
-"Loyalty Program",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": false
 },
@@ -38207,8 +38213,8 @@
 {
 "t": "Chili Bomb Shiny Lip Gloss",
 "u": "https://skinsociety.me/products/chili-bomb-shiny-lip-gloss",
-"p": 2.07,
-"c": null,
+"p": 1.86,
+"c": 2.07,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/45_409732bc-646e-4b60-9029-419b7e2c35af.png?v=1779101930&width=400",
 "type": "Casual",
@@ -38217,18 +38223,18 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
+"EOY26",
 "Lip Gloss",
 "Lips",
-"Loyalty Program",
-"Make Up"
+"Loyalty Program"
 ],
 "in": false
 },
 {
 "t": "WHAT A TINT! lip and cheek Jelly tint",
 "u": "https://skinsociety.me/products/what-a-tint-lip-and-cheek-jelly-tint",
-"p": 4.45,
-"c": null,
+"p": 4.01,
+"c": 4.45,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/4059729542540.webp?v=1779101621&width=400",
 "type": "Casual",
@@ -38239,16 +38245,16 @@
 "Casual Make Up",
 "Category_Make Up",
 "cheeks",
-"Loyalty Program",
-"Make Up"
+"EOY26",
+"Loyalty Program"
 ],
 "in": false
 },
 {
 "t": "Cheeky Love Liquid Blush",
 "u": "https://skinsociety.me/products/cheeky-love-liquid-blush",
-"p": 4.5,
-"c": null,
+"p": 4.05,
+"c": 4.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/4059729498977.webp?v=1779101305&width=400",
 "type": "Casual",
@@ -38259,8 +38265,8 @@
 "Casual Make Up",
 "Category_Make Up",
 "cheeks",
-"Loyalty Program",
-"Make Up"
+"EOY26",
+"Loyalty Program"
 ],
 "in": false
 },
@@ -38287,8 +38293,8 @@
 {
 "t": "Hydra Kiss Lip Tint",
 "u": "https://skinsociety.me/products/hydra-kiss-lip-tint",
-"p": 4.2,
-"c": null,
+"p": 3.78,
+"c": 4.2,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/4059729542861.webp?v=1778577793&width=400",
 "type": "Casual",
@@ -38297,18 +38303,18 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
+"EOY26",
 "Lip Gloss",
 "Lips",
-"Lipstick",
-"Loyalty Program"
+"Lipstick"
 ],
 "in": true
 },
 {
 "t": "Glow Like Honey Dewy Primer",
 "u": "https://skinsociety.me/products/glow-like-honey-dewy-primer",
-"p": 5.35,
-"c": null,
+"p": 4.82,
+"c": 5.35,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-prebase-en-gel-glow-like-honey-1-93341.jpg?v=1778242759&width=400",
 "type": "Casual",
@@ -38317,18 +38323,18 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
+"EOY26",
 "Face",
 "Loyalty Program",
-"Make Up",
-"new arrivals"
+"Make Up"
 ],
 "in": false
 },
 {
 "t": "Soft Touch Bouncy Glow Highlighter",
 "u": "https://skinsociety.me/products/soft-touch-bouncy-glow-highlighter",
-"p": 4.0,
-"c": null,
+"p": 3.6,
+"c": 4.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-iluminador-crema-polvo-soft-touch-20-glazed-dew-1-91067.jpg?v=1778845326&width=400",
 "type": "Casual",
@@ -38338,17 +38344,17 @@
 "Casual Make Up",
 "Category_Make Up",
 "cheeks",
+"EOY26",
 "highlighter",
-"Highlighter & Luminizer",
-"Loyalty Program"
+"Highlighter & Luminizer"
 ],
 "in": false
 },
 {
 "t": "Lash PRINCESS False Lash Effect Mascara EXTREME Waterproof",
 "u": "https://skinsociety.me/products/lash-princess-false-lash-effect-mascara-extreme-waterproof",
-"p": 5.09,
-"c": null,
+"p": 4.58,
+"c": 5.09,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/45_ac46c770-4658-42ac-9759-709648e08856.png?v=1778244388&width=400",
 "type": "Casual",
@@ -38357,18 +38363,18 @@
 "Casual Make Up",
 "Category_Make Up",
 "Color_Black Mascara",
+"EOY26",
 "Eyes",
 "Item Type_Mascara",
-"Loyalty Program",
-"Make Up"
+"Loyalty Program"
 ],
 "in": false
 },
 {
 "t": "Silky Blur Translucent Loose Powder",
 "u": "https://skinsociety.me/products/silky-blurtranslucent-loose-powder",
-"p": 5.5,
-"c": null,
+"p": 4.95,
+"c": 5.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-polvos-sueltos-fijadores-silky-blur-translucent-1-93392.jpg?v=1778244848&width=400",
 "type": "Casual",
@@ -38377,18 +38383,18 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
+"EOY26",
 "Face",
 "Loyalty Program",
-"Make Up",
-"new arrivals"
+"Make Up"
 ],
 "in": false
 },
 {
 "t": "Get BIG! LASHES Volume Boost Mascara",
 "u": "https://skinsociety.me/products/get-big-lashes-volume-boost-mascara",
-"p": 3.7,
-"c": null,
+"p": 3.33,
+"c": 3.7,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/prod-shot-mobile-black-2x_10.webp?v=1778243456&width=400",
 "type": "Casual",
@@ -38396,19 +38402,19 @@
 "Brand_Essence",
 "Casual",
 "Casual Make Up",
+"EOY26",
 "Eyes",
 "Item Type_Mascara",
 "Loyalty Program",
-"Make Up",
-"Mascara"
+"Make Up"
 ],
 "in": false
 },
 {
 "t": "Soft Touch Bouncy Blush",
 "u": "https://skinsociety.me/products/soft-touch-bouncy-blush",
-"p": 3.4,
-"c": null,
+"p": 3.06,
+"c": 3.4,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-colorete-en-polvo-en-polvo-soft-touch-20-electric-peony-1-91056.jpg?v=1778581771&width=400",
 "type": "Casual",
@@ -38419,16 +38425,16 @@
 "Casual Make Up",
 "Category_Make Up",
 "cheeks",
-"Loyalty Program",
-"Make Up"
+"EOY26",
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Kiss on Cheeks Ph-reacting Lip & Cheek Stick",
 "u": "https://skinsociety.me/products/kiss-on-cheeks-ph-reacting-lip-cheek-stick",
-"p": 4.35,
-"c": null,
+"p": 3.92,
+"c": 4.35,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/4059729519696-1.webp?v=1778844653&width=400",
 "type": "Casual",
@@ -38439,16 +38445,16 @@
 "Casual Make Up",
 "Category_Make Up",
 "cheeks",
-"Lips",
-"Lipstick"
+"EOY26",
+"Lips"
 ],
 "in": false
 },
 {
 "t": "What The Fake! GlassShine Lip Filler",
 "u": "https://skinsociety.me/products/essence-what-the-fake-glassshine-lip-filler",
-"p": 4.5,
-"c": null,
+"p": 4.05,
+"c": 4.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/images_40.jpg?v=1752321163&width=400",
 "type": "Casual",
@@ -38457,10 +38463,10 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
+"EOY26",
 "Lip Plumper",
 "Lips",
-"Loyalty Program",
-"Make Up"
+"Loyalty Program"
 ],
 "in": true
 },
@@ -38507,8 +38513,8 @@
 {
 "t": "Discomfort Dermo-Soothing Shampoo",
 "u": "https://skinsociety.me/products/phytoapaisant-soothing-treatment-shampoo-phyto",
-"p": 19.42,
-"c": null,
+"p": 17.48,
+"c": 19.42,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/314155_source_1766014855.webp?v=1778836255&width=400",
 "type": "Dermocosmetics",
@@ -38639,8 +38645,8 @@
 {
 "t": "Extreme Shine Lipgloss",
 "u": "https://skinsociety.me/products/extreme-shine-lipgloss",
-"p": 3.2,
-"c": 0.0,
+"p": 2.88,
+"c": 3.2,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/essence-extreme-shine-lipgloss-skin-society-shop-address-country-1.jpg?v=1686498893&width=400",
 "type": "Casual",
@@ -38679,15 +38685,17 @@
 {
 "t": "Get Big Lashes ! Curl Boost Mascara",
 "u": "https://skinsociety.me/products/get-big-lashes-curl-boost-mascara",
-"p": 3.7,
-"c": null,
+"p": 3.33,
+"c": 3.7,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/4059729583420___L.jpg?v=1778584125&width=400",
 "type": "Casual",
 "tags": [
+"EOY26",
 "OMG",
 "SAVE20",
-"SAVE22"
+"SAVE22",
+"Value Deals"
 ],
 "in": false
 },
@@ -38714,8 +38722,8 @@
 {
 "t": "Lip Care Shimmery Cherry Duo",
 "u": "https://skinsociety.me/products/lip-care-shimmery-cherry-duo",
-"p": 2.89,
-"c": null,
+"p": 2.6,
+"c": 2.89,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/7e28a7ba-0a4a-4d81-8ed4-6ea1c3fc6ef1-95303.jpg?v=1778580452&width=400",
 "type": "Casual",
@@ -38724,10 +38732,10 @@
 "Casual",
 "Casual Make Up",
 "Casual Skin Care",
+"EOY26",
 "Lip Balm & Treatments",
 "Lip Care",
-"Lips",
-"Loyalty Program"
+"Lips"
 ],
 "in": false
 },
@@ -38954,8 +38962,8 @@
 {
 "t": "Soft Touch Mousse Blush",
 "u": "https://skinsociety.me/products/soft-touch-mousse-blush",
-"p": 4.0,
-"c": null,
+"p": 3.6,
+"c": 4.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/4059729516893.jpg?v=1753103786&width=400",
 "type": "Casual",
@@ -38965,17 +38973,17 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
+"EOY26",
 "Loyalty Program",
-"Make Up",
-"new arrivals"
+"Make Up"
 ],
 "in": true
 },
 {
 "t": "Hydra Kiss Lip Oil",
 "u": "https://skinsociety.me/products/hydra-kiss-lip-oil",
-"p": 4.2,
-"c": null,
+"p": 3.78,
+"c": 4.2,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/4059729421937.jpg?v=1753094387&width=400",
 "type": "Casual",
@@ -38986,8 +38994,8 @@
 "Casual Skin Care",
 "Category_Make Up",
 "Category_Skin Care",
-"Lip Care",
-"Lip Gloss"
+"EOY26",
+"Lip Care"
 ],
 "in": false
 },
@@ -39705,7 +39713,7 @@
 "Item Type_Day & Night Care",
 "Item Type_Sunscreens"
 ],
-"in": true
+"in": false
 },
 {
 "t": "DermoPure Clinical Correcting Cleanser Gel",
@@ -40062,8 +40070,8 @@
 {
 "t": "Noreva Bergasol Dry Oil SPF15 150ml",
 "u": "https://skinsociety.me/products/noreva-bergasol-dry-oil-spf15-150ml",
-"p": 36.63,
-"c": null,
+"p": 29.3,
+"c": 36.63,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/45_fe666788-d7f9-4ee3-a022-674d94beea85.png?v=1778657974&width=400",
 "type": "Dermocosmetics",
@@ -40073,34 +40081,36 @@
 "Category_ Skin Care",
 "Dermocosmetics",
 "Dry Oil",
+"EOY26",
 "Item Type_Sunscreens",
-"Loyalty Program",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": false
 },
 {
 "t": "Bergasol Crème Fluide Pocket SPF50+ 30 ml",
 "u": "https://skinsociety.me/products/bergasol-creme-fluide-pocket-spf50-30-ml",
-"p": 22.2,
-"c": null,
+"p": 17.76,
+"c": 22.2,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/bergasol-creme-fluide-invisible-spf50-pocket-30ml_ca12eac9-74e7-4f22-b8af-2b29db25902a.jpg?v=1777098961&width=400",
 "type": "Dermocosmetics",
 "tags": [
+"EOY26",
 "Loyalty Program",
 "No-Sync",
 "OMG",
 "SAVE20",
-"SAVE22"
+"SAVE22",
+"Value Deals"
 ],
 "in": true
 },
 {
 "t": "Bergasol Expert Fluid Cream Invisible Finish SPF50+ 50ml",
 "u": "https://skinsociety.me/products/bergasol-expert-fluid-cream-invisible-finish-spf50-50ml",
-"p": 29.97,
-"c": null,
+"p": 23.98,
+"c": 29.97,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/bergasol-creme-fluide-invisible-spf50-50ml.jpg?v=1777097300&width=400",
 "type": "Dermocosmetics",
@@ -40109,18 +40119,18 @@
 "Category_ Skin Care",
 "Category_Skin Care",
 "Dermocosmetics",
+"EOY26",
 "Item Type_Sunscreens",
 "Loyalty Program",
-"Medical Skin Care",
-"new arrivals"
+"Medical Skin Care"
 ],
 "in": true
 },
 {
 "t": "Bergasol BB Tinted Light Cream SPF50+ 40ml",
 "u": "https://skinsociety.me/products/bergasol-bb-tinted-light-cream-spf50-40ml",
-"p": 29.97,
-"c": null,
+"p": 23.98,
+"c": 29.97,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5e86318b37349d0f839142d0c297e13c.webp?v=1777096971&width=400",
 "type": "Dermocosmetics",
@@ -40128,19 +40138,19 @@
 "Brand_Noreva",
 "Category_Skin Care",
 "Dermocosmetics",
+"EOY26",
 "Item Type_Sunscreens",
 "Loyalty Program",
 "Medical",
-"Medical Skin Care",
-"new arrivals"
+"Medical Skin Care"
 ],
 "in": true
 },
 {
 "t": "Bergasol Spray Invisible Enfant SPF50+ 200 ml",
 "u": "https://skinsociety.me/products/bergasol-spray-invisible-enfant-spf50-200-ml",
-"p": 38.85,
-"c": null,
+"p": 31.08,
+"c": 38.85,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/s-l1600_1c9a8ead-2826-4b9e-b6b0-2182dac045cf.webp?v=1777096589&width=400",
 "type": "Dermocosmetics",
@@ -40148,19 +40158,19 @@
 "Brand_Noreva",
 "Category_Skin Care",
 "Dermocosmetics",
+"EOY26",
 "Item Type_Sunscreens",
 "Loyalty Program",
 "Medical",
-"Medical Skin Care",
-"new arrivals"
+"Medical Skin Care"
 ],
 "in": true
 },
 {
 "t": "Bergasol Invisible sunscreen SPF50+ cream 50ml",
 "u": "https://skinsociety.me/products/bergasol-invisible-spf50-cream-50ml",
-"p": 30.0,
-"c": null,
+"p": 24.0,
+"c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/66c9a125850d68457f7252b7a48b.jpg?v=1777095925&width=400",
 "type": "Dermocosmetics",
@@ -40170,9 +40180,9 @@
 "Category_ Skin Care",
 "Category_Skin Care",
 "Dermocosmetics",
+"EOY26",
 "Item Type_Sunscreens",
-"Loyalty Program",
-"Medical Skin Care"
+"Loyalty Program"
 ],
 "in": true
 },
@@ -40313,8 +40323,8 @@
 {
 "t": "Face Mineral Stick Sunscreen SPF30",
 "u": "https://skinsociety.me/products/face-mineral-stick-sunscreen-spf30",
-"p": 14.0,
-"c": null,
+"p": 12.6,
+"c": 14.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/BeeslineFaceMineralSunscreenStickSPF3018ml_03952884-857e-4e14-b881-de1214c326e4.webp?v=1776245500&width=400",
 "type": "Casual",
@@ -40324,9 +40334,9 @@
 "Casual Skin Care",
 "Category_ Skin Care",
 "Category_Skin Care",
+"EOY26",
 "Item Type_Sunscreens",
-"Loyalty Program",
-"No-Sync"
+"Loyalty Program"
 ],
 "in": true
 },
@@ -42438,7 +42448,7 @@
 "Luxury Make Up",
 "Make Up"
 ],
-"in": true
+"in": false
 },
 {
 "t": "The Colossal Bubble Washable Mascara, Buildable Mascara Volume and Length Formula for Bold, Separated Lashes",
@@ -42883,8 +42893,8 @@
 {
 "t": "Fleur De Vanille Eau De Parfum",
 "u": "https://skinsociety.me/products/fleur-de-vanille-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3701429841508.jpg?v=1750246608&width=400",
 "type": "Casual",
@@ -44181,8 +44191,8 @@
 {
 "t": "Vanille Eternelle Huile Douche",
 "u": "https://skinsociety.me/products/vanille-eternelle-huile-douche",
-"p": 14.7,
-"c": 21.0,
+"p": 21.0,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/vanille_eternelle_huile_douche_400ml_alpha.webp?v=1773481057&width=400",
 "type": "Casual",
@@ -44194,15 +44204,15 @@
 "Casual",
 "Casual Skin Care",
 "Category_Bath & Body",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Vanille Eternelle Shower Gel",
 "u": "https://skinsociety.me/products/vanille-eternelle-shower-gel",
-"p": 14.7,
-"c": 21.0,
+"p": 21.0,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/vanille_eternelle_gd_400ml_alpha.webp?v=1773480784&width=400",
 "type": "Casual",
@@ -44221,8 +44231,8 @@
 {
 "t": "Jardin Des Roses Shower Gel",
 "u": "https://skinsociety.me/products/jardin-des-roses-shower-gel",
-"p": 14.7,
-"c": 21.0,
+"p": 21.0,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/still_care_jardindesroses_showergel_1_1.webp?v=1773480439&width=400",
 "type": "Casual",
@@ -44241,8 +44251,8 @@
 {
 "t": "Vanille Bourbon -  Eau De Pafum",
 "u": "https://skinsociety.me/products/vanille-bourbon-eau-de-pafum",
-"p": 27.3,
-"c": 39.0,
+"p": 39.0,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/pack_perf_vanillebourbon_100ml_3701429828882_1.webp?v=1773479709&width=400",
 "type": "Casual",
@@ -44254,15 +44264,15 @@
 "Eau De Parfum",
 "For Her",
 "Fragrances",
-"Natural Fragrances"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Hot One -  Eau De Parfum",
 "u": "https://skinsociety.me/products/hot-one-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/pack_perf_hotone_30ml_3701429850326.webp?v=1773478821&width=400",
 "type": "Casual",
@@ -44274,15 +44284,15 @@
 "Eau De Parfum",
 "For Him",
 "Fragrances",
-"Natural Fragrances"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Beaute Dorient - Eau De Parfum",
 "u": "https://skinsociety.me/products/beaute-dorient-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/pack_perf_belle_dorient_30ml_new_alpha_1.webp?v=1773477848&width=400",
 "type": "Casual",
@@ -44294,15 +44304,15 @@
 "Eau De Parfum",
 "For Her",
 "Fragrances",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Dream -  Eau De Parfum",
 "u": "https://skinsociety.me/products/dream-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/pack_perf_dream_30ml.webp?v=1773320389&width=400",
 "type": "Casual",
@@ -44314,15 +44324,15 @@
 "Eau De Parfum",
 "For Her",
 "Fragrances",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Night Felina -  Eau De Parfum",
 "u": "https://skinsociety.me/products/night-felina-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/pack_perf_night_felina_30ml_new_alpha.webp?v=1773320179&width=400",
 "type": "Casual",
@@ -44334,7 +44344,7 @@
 "Eau De Parfum",
 "For Her",
 "Fragrances",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": true
 },
@@ -44361,8 +44371,8 @@
 {
 "t": "Lova Lova -  Eau De Parfum",
 "u": "https://skinsociety.me/products/lova-lova-eau-de-parfum",
-"p": 12.25,
-"c": 17.5,
+"p": 17.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/pack_perf_lovalova_30ml_3701429850289.webp?v=1773478074&width=400",
 "type": "Casual",
@@ -44374,7 +44384,7 @@
 "Eau De Parfum",
 "For Her",
 "Fragrances",
-"Natural Fragrances"
+"Loyalty Program"
 ],
 "in": true
 },
@@ -44898,8 +44908,8 @@
 {
 "t": "Detangling Cream Shampoo",
 "u": "https://skinsociety.me/products/detangling-cream-shampoo",
-"p": 16.65,
-"c": null,
+"p": 14.99,
+"c": 16.65,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/DetanglingandnourishingcreamshampooPNGsansombre.jpg?v=1747639478&width=400",
 "type": "Dermocosmetics",
@@ -44910,8 +44920,8 @@
 "Baby Bath",
 "Category_Baby & Mom",
 "Dermocosmetics",
-"Loyalty Program",
-"Medical"
+"EOY26",
+"Loyalty Program"
 ],
 "in": true
 },
@@ -47840,8 +47850,8 @@
 {
 "t": "Natural Whitening Roll-On Deo Hair Delaying Duo",
 "u": "https://skinsociety.me/products/natural-whitening-roll-on-deo-hair-delaying-duo",
-"p": 9.15,
-"c": null,
+"p": 8.24,
+"c": 9.15,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/1Beesline_Whitening_Hair_Delay_Deo_Roll_On_5_in1_Formula_48H_50ml.webp?v=1771424335&width=400",
 "type": "Casual",
@@ -47851,9 +47861,9 @@
 "Casual",
 "Category_Bath & Body",
 "Deodorants",
+"EOY26",
 "Item Type_Underarms",
-"Loyalty Program",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": false
 },
@@ -50960,8 +50970,8 @@
 {
 "t": "Premium Absolute Serum Set",
 "u": "https://skinsociety.me/products/premium-serum-set",
-"p": 122.1,
-"c": null,
+"p": 109.89,
+"c": 122.1,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/lierac-premium-absolute-serum-30ml-eye-contour-20ml_1.jpg?v=1770020242&width=400",
 "type": "Dermocosmetics",
@@ -50972,16 +50982,16 @@
 "Category_ Skin Care",
 "Category_Skin Care",
 "Dermocosmetics",
-"eye creams & serums",
-"Face Serums"
+"EOY26",
+"eye creams & serums"
 ],
 "in": false
 },
 {
 "t": "Premium Voluptuous Cream Set",
 "u": "https://skinsociety.me/products/premium-voluptuous-cream-set",
-"p": 122.1,
-"c": null,
+"p": 109.89,
+"c": 122.1,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/lierac-premium-voluptuous-cream-50ml-eye-contour-20ml.jpg?v=1770018688&width=400",
 "type": "Dermocosmetics",
@@ -50993,7 +51003,7 @@
 "Category_Skin Care",
 "Day & Night Care",
 "Dermocosmetics",
-"eye creams & serums"
+"EOY26"
 ],
 "in": false
 },
@@ -52960,8 +52970,8 @@
 {
 "t": "Fairyland Moisturizing Hand And Nail Cream",
 "u": "https://skinsociety.me/products/fairyland-moisturizing-hand-and-nail-cream",
-"p": 6.65,
-"c": 9.5,
+"p": 9.5,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/adopt-fairyland-moisturizing-hand-and-nail-cream-skin-society-shop-address-country.jpg?v=1686496438&width=400",
 "type": "Casual",
@@ -53095,7 +53105,7 @@
 "Face Serums",
 "Item Type_Day & Night Care"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Biotic Resurfacing Activator",
@@ -53360,8 +53370,8 @@
 {
 "t": "Aqua Cocoon Rich Hydra-Revitalising Cream",
 "u": "https://skinsociety.me/products/aqua-cocoon-rich-hydra-revitalising-cream",
-"p": 29.97,
-"c": null,
+"p": 23.98,
+"c": 29.97,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/onagrine-aqua-cocoon-creme-riche-3701426300220.jpg?v=1768981163&width=400",
 "type": "Dermocosmetics",
@@ -53372,8 +53382,8 @@
 "Day & Night Care",
 "Dermocosmetics",
 "Dry Skin",
-"Item Type_Day & Night Care",
-"Loyalty Program"
+"EOY26",
+"Item Type_Day & Night Care"
 ],
 "in": false
 },
@@ -53712,8 +53722,8 @@
 {
 "t": "Muti Tasker Turbo Charged Glow",
 "u": "https://skinsociety.me/products/muti-tasker-turbo-charged-glow",
-"p": 12.51,
-"c": null,
+"p": 11.26,
+"c": 12.51,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3616306831506.jpg?v=1764062157&width=400",
 "type": "Casual",
@@ -53722,10 +53732,10 @@
 "Casual",
 "Casual Make Up",
 "Category_Make Up",
+"EOY26",
 "Eyes",
 "Loyalty Program",
-"Make Up",
-"new arrivals"
+"Make Up"
 ],
 "in": true
 },
@@ -54172,8 +54182,8 @@
 {
 "t": "Pimple Clear Patches",
 "u": "https://skinsociety.me/products/pimple-clear-patches",
-"p": 18.35,
-"c": null,
+"p": 16.52,
+"c": 18.35,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/cetaphil-pimple-patch.jpg?v=1767604130&width=400",
 "type": "Dermocosmetics",
@@ -54182,10 +54192,10 @@
 "Category_ Skin Care",
 "Category_Skin Care",
 "Dermocosmetics",
+"EOY26",
 "Loyalty Program",
 "Medical Skin Care",
-"new arrivals",
-"No-Sync"
+"new arrivals"
 ],
 "in": false
 },
@@ -54212,8 +54222,8 @@
 {
 "t": "New Life New Adventures Musti Coffret Blue",
 "u": "https://skinsociety.me/products/new-life-new-adventures-musti-coffret-blue",
-"p": 16.1,
-"c": null,
+"p": 14.49,
+"c": 16.1,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5283004335339.jpg?v=1765970068&width=400",
 "type": "Dermocosmetics",
@@ -54223,17 +54233,17 @@
 "Brand_Mustela",
 "Category_Baby & Mom",
 "Dermocosmetics",
+"EOY26",
 "Gift Sets",
-"Loyalty Program",
-"new arrivals"
+"Loyalty Program"
 ],
 "in": false
 },
 {
 "t": "New Life New Adventures Musti Coffret Yellow",
 "u": "https://skinsociety.me/products/new-life-new-adventures-musti-coffret-yellow",
-"p": 16.1,
-"c": null,
+"p": 14.49,
+"c": 16.1,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5283004335346.jpg?v=1765975047&width=400",
 "type": "Dermocosmetics",
@@ -54244,8 +54254,8 @@
 "Category_Baby & Mom",
 "Dermocosmetics",
 "Eau De Parfum",
-"Gift Sets",
-"Loyalty Program"
+"EOY26",
+"Gift Sets"
 ],
 "in": false
 },
@@ -58347,7 +58357,7 @@
 "Lip Gloss",
 "Lips"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Terra Fig Leaf Shower Gel",
@@ -59091,8 +59101,8 @@
 {
 "t": "Boss The Scent Elixir Parfum Intense",
 "u": "https://skinsociety.me/products/boss-the-scent-elixir-parfum-intense",
-"p": 168.03,
-"c": null,
+"p": 151.23,
+"c": 168.03,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3616305040633-1_2dd7ff36-2f97-4afa-9f59-eed955ab250c.jpg?v=1765982989&width=400",
 "type": "Luxury",
@@ -59100,19 +59110,19 @@
 "Brand_Hugo Boss",
 "Category_Fragrances",
 "Eau De Parfum",
+"EOY26",
 "father27",
 "For Him",
 "Fragrances",
-"Loyalty Program",
-"Luxury"
+"Loyalty Program"
 ],
 "in": true
 },
 {
 "t": "Bouncy Plump Smoothing Primer Hydrating & Plumping",
 "u": "https://skinsociety.me/products/bouncy-plump-smoothing-primer-hydrating-plumping",
-"p": 5.5,
-"c": 0.0,
+"p": 4.95,
+"c": 5.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/4059729542359.jpg?v=1765982848&width=400",
 "type": "Casual",
@@ -59122,17 +59132,17 @@
 "Casual Skin Care",
 "Category_Skin Care",
 "Day & Night Care",
+"EOY26",
 "Item Type_Day & Night Care",
-"Loyalty Program",
-"Moisturizers"
+"Loyalty Program"
 ],
 "in": false
 },
 {
 "t": "Camouflage + Matt Concealer Waterproof",
 "u": "https://skinsociety.me/products/camouflage-matt-concealer-waterproof",
-"p": 4.3,
-"c": 0.0,
+"p": 3.87,
+"c": 4.3,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/4059729518224.jpg?v=1765981798&width=400",
 "type": "Casual",
@@ -59142,9 +59152,9 @@
 "Casual Make Up",
 "Category_Make Up",
 "Concealer",
+"EOY26",
 "Eyes",
-"Loyalty Program",
-"Make Up"
+"Loyalty Program"
 ],
 "in": false
 }
