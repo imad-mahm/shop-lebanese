@@ -203,7 +203,7 @@
 "p": 65.49,
 "c": 0.0,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/Christmas_Packages_Christmas_Wishes.png?v=1796065097&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/Christmas_Packages_Christmas_Wishes.jpg?v=1797575300&width=400",
 "type": "ARRANGEMENT",
 "tags": [],
 "in": true
@@ -214,7 +214,7 @@
 "p": 66.6,
 "c": 0.0,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/Christmas_Packages_Reserve_of_Stars.png?v=1796065171&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/Christmas_Packages_Reserve_of_Stars.jpg?v=1797575268&width=400",
 "type": "ARRANGEMENT",
 "tags": [],
 "in": true
@@ -1501,7 +1501,7 @@
 {
 "t": "La Croix De Carbonnieux Pessac-Léognan Bordeaux France 2021",
 "u": "https://www.enoteca.com.lb/products/la-croix-de-carbonnieux-pessac-leognan-bordeaux-france",
-"p": 35.52,
+"p": 57.72,
 "c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/Wine_Croix_Carbonnieux_White.webp?v=1777984621&width=400",
@@ -1597,7 +1597,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/FrenchWine_DamedeBouard.webp?v=1755691697&width=400",
 "type": "WINE - IMP",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Château Clou du Pin Red Bordeaux France 2023",
@@ -3423,7 +3423,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/French_Wine_Verso_Haut_Batailly.webp?v=1755603826&width=400",
 "type": "",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Château Suduiraut Lions de Suduiraut Blanc Sec Bordeaux France 2023",
@@ -3505,7 +3505,7 @@
 {
 "t": "Les Hauts de Smith Pessac-Léognan Bordeaux France 2019",
 "u": "https://www.enoteca.com.lb/products/les-hauts-de-smith-pessac-leognan-bordeaux-france-2019",
-"p": 75.48,
+"p": 83.25,
 "c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/French_Wine_Hauts_de_Smith.webp?v=1755603824&width=400",
@@ -4748,7 +4748,7 @@
 {
 "t": "Tesseron LOT No 29 French Cognac 70cl",
 "u": "https://www.enoteca.com.lb/products/tesseron-lot-no-29-cognac-70cl",
-"p": 832.5,
+"p": 888.0,
 "c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/Cognac_TesseronNo29.webp?v=1755093609&width=400",
@@ -4759,7 +4759,7 @@
 {
 "t": "Tesseron Composition  Fine Champagne French Cognac 70cl",
 "u": "https://www.enoteca.com.lb/products/tesseron-composition-fine-champagne-cognac-70cl",
-"p": 94.35,
+"p": 83.25,
 "c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/Cognac_TesseronCompostion.webp?v=1755093610&width=400",
@@ -4886,7 +4886,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/Tequila_JoseCuervoReservaFamiliaExtraAnejo.webp?v=1755163752&width=400",
 "type": "",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "1800 Añejo Tequila 70cl",
@@ -8247,7 +8247,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/Armagnac_VS.webp?v=1755109778&width=400",
 "type": "",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Havana Club Añejo 7 Years Old Rum 70cl",
@@ -8428,7 +8428,7 @@
 {
 "t": "Tesseron LOT No 53 French Cognac 70cl",
 "u": "https://www.enoteca.com.lb/products/tesseron_lot_no_53_cognac_70cl",
-"p": 444.0,
+"p": 466.2,
 "c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/Cognac_TesseronNo53.webp?v=1755093610&width=400",
@@ -8527,7 +8527,7 @@
 {
 "t": "Tesseron LOT No 90 French Cognac 70cl",
 "u": "https://www.enoteca.com.lb/products/tesseron_lot_no_90_cognac_70cl",
-"p": 166.5,
+"p": 155.4,
 "c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/Cognac_TesseronNo90.webp?v=1755093609&width=400",
@@ -8538,7 +8538,7 @@
 {
 "t": "Tesseron LOT No 76 French Cognac 70cl",
 "u": "https://www.enoteca.com.lb/products/tesseron_lot_no_76_cognac_70cl",
-"p": 275.02,
+"p": 233.1,
 "c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/Cognac_TesseronNo76.webp?v=1755093610&width=400",
@@ -9284,7 +9284,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/FrenchWine_SeptChenesRed.webp?v=1755705413&width=400",
 "type": "",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Haras de Pirque Reserva de Propiedad Maipo Valley Chile 2019",
@@ -9471,7 +9471,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/FrenchWine_BouchardP_F_Nuits-Saint-Georges.webp?v=1755524128&width=400",
 "type": "",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Les Hauts de Meyney Saint-Estèphe Bordeaux France 2012",
@@ -9803,7 +9803,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/IXSIR_cBlanc.webp?v=1754581800&width=400",
 "type": "",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Gentil Hugel Alsace France 2023",
@@ -9891,7 +9891,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0754/4851/6821/files/French_Wine_Malandes_Grand_Cru_Vaudesir.webp?v=1755595210&width=400",
 "type": "",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Château Le Breton Bordeaux Supérieur France 2022",

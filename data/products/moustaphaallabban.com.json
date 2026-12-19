@@ -4231,7 +4231,7 @@
 "Gift Sets",
 "ny26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sisley Eau De Sisley N2 Edt",
@@ -11557,7 +11557,7 @@
 "Eau De Parfume Women",
 "Women"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lattafa Give Me Gourmand Vanilla Freak Edp",
@@ -17932,21 +17932,6 @@
 "in": true
 },
 {
-"t": "Lancome Tresor Edp",
-"u": "https://moustaphaallabban.com/products/lancome-tresor-edp",
-"p": 153.2,
-"c": 180.23,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0377/3258/1508/products/3147758034929.jpg?v=1754304449&width=400",
-"type": "Perfumes & Fragrances",
-"tags": [
-"Eau De Parfume Women",
-"mom25",
-"Women"
-],
-"in": true
-},
-{
 "t": "Lancome Idole Power Edp",
 "u": "https://moustaphaallabban.com/products/lancome-idole-power-edp",
 "p": 171.81,
@@ -18566,19 +18551,6 @@
 "c": 167.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0377/3258/1508/files/7640177361356_229581c5-600c-4c80-ae9f-f2c63dd12b75.png?v=1765838455&width=400",
-"type": "Perfumes & Fragrances",
-"tags": [
-"Gift Sets"
-],
-"in": true
-},
-{
-"t": "Chopard Malaki Leather Edp Gift Set",
-"u": "https://moustaphaallabban.com/products/chopard-malaki-leather-edp-gift-set",
-"p": 83.3,
-"c": 119.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0377/3258/1508/files/propfix_10188490571908.jpg?v=1797086792&width=400",
 "type": "Perfumes & Fragrances",
 "tags": [
 "Gift Sets"
@@ -20346,7 +20318,7 @@
 "Eau De Parfume Men",
 "Men"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Kate Spade Cherie Je T'Aime Edp Gift Set",
@@ -20662,20 +20634,6 @@
 "Eau De Parfume Women",
 "Men",
 "Niche Perfumes",
-"Women"
-],
-"in": true
-},
-{
-"t": "Dolce & Gabbana My Devotion Intense Women Edp",
-"u": "https://moustaphaallabban.com/products/dolce-gabbana-my-devotion-intense-women-edp",
-"p": 166.5,
-"c": 222.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0377/3258/1508/files/propfix_10134261203076.jpg?v=1797086697&width=400",
-"type": "Perfumes & Fragrances",
-"tags": [
-"Eau De Parfume Women",
 "Women"
 ],
 "in": true
@@ -40661,23 +40619,6 @@
 "in": true
 },
 {
-"t": "Memo Irish Leather Edp",
-"u": "https://moustaphaallabban.com/products/memo-irish-leather-edp",
-"p": 289.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0377/3258/1508/files/propfix_7158092005508.jpg?v=1797085827&width=400",
-"type": "Niche Perfumes",
-"tags": [
-"Eau De Parfume Men",
-"Eau De Parfume Women",
-"Men",
-"Niche Perfumes",
-"Women"
-],
-"in": true
-},
-{
 "t": "Memo French Leather Edp",
 "u": "https://moustaphaallabban.com/products/memo-french-leather-edp",
 "p": 289.0,
@@ -42688,6 +42629,64 @@
 "SKINCARE",
 "Skincare Lux",
 "Skincare Sale",
+"view all luxury skincare"
+],
+"in": true
+},
+{
+"t": "Lancome Exfoliance Confort Creme Gommante Lissante",
+"u": "https://moustaphaallabban.com/products/lancome-exfoliance-confort-creme-gommante-lissante",
+"p": 46.75,
+"c": 55.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0377/3258/1508/files/propfix_7096575131780.jpg?v=1797085794&width=400",
+"type": "Lancome Skincare",
+"tags": [
+"Skin Care",
+"SKINCARE",
+"Skincare Lux",
+"Skincare Sale",
+"view all luxury skincare"
+],
+"in": true
+},
+{
+"t": "Bourjois  Air Mat 24H Foundation",
+"u": "https://moustaphaallabban.com/products/bourjois-air-mat-24h-foundation",
+"p": 15.1,
+"c": 17.76,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0377/3258/1508/products/3052503155104.jpg?v=1734214987&width=400",
+"type": "Face",
+"tags": [
+"Foundation"
+],
+"in": true
+},
+{
+"t": "Bourjois - Brow Fiber Oh Oui! Eyebrow fixing gel",
+"u": "https://moustaphaallabban.com/products/bourjois-brow-fiber-oh-oui-eyebrow-fixing-gel-003-brown",
+"p": 10.38,
+"c": 12.21,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0377/3258/1508/products/N30067080A_1.jpg?v=1734214987&width=400",
+"type": "Eyes",
+"tags": [
+"Eyebrow"
+],
+"in": true
+},
+{
+"t": "Clarins UV PLUS Anti-Pollution Sunscreen Multi-Protection Beige",
+"u": "https://moustaphaallabban.com/products/clarins-uv-plus-anti-pollution-sunscreen-multi-protection",
+"p": 51.71,
+"c": 60.83,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0377/3258/1508/products/3666057022685.webp?v=1750708244&width=400",
+"type": "Clarins Skincare",
+"tags": [
+"Clarins",
+"Clarins Skincare",
 "view all luxury skincare"
 ],
 "in": true
