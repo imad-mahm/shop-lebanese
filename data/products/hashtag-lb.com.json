@@ -1,5 +1,71 @@
 [
 {
+"t": "G-mom jeans 1117",
+"u": "https://www.hashtag-lb.com/products/g-mom-jeans-1117",
+"p": 45.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/c27b2e11-6a3e-45b6-98d4-da44d195bfd7.jpg?v=1797784932&width=400",
+"type": "Jeans",
+"tags": [],
+"in": true
+},
+{
+"t": "G-Jeans 1054",
+"u": "https://www.hashtag-lb.com/products/g-jeans-1054",
+"p": 45.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/25ad0ac7-5040-4f1e-a6d1-b9cb9ca3baa8.jpg?v=1797784737&width=400",
+"type": "Jeans",
+"tags": [],
+"in": true
+},
+{
+"t": "G-wid leg jeans",
+"u": "https://www.hashtag-lb.com/products/g-wid-leg-jeans",
+"p": 45.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/7a40fcfd-c413-4536-8558-9351668fae04.jpg?v=1797784531&width=400",
+"type": "Jeans",
+"tags": [],
+"in": true
+},
+{
+"t": "G-Blazer 5439",
+"u": "https://www.hashtag-lb.com/products/g-blazer-5439",
+"p": 45.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/e2667691-e76c-44e8-95b8-1f574a0a950b.jpg?v=1797783401&width=400",
+"type": "BLAZERS",
+"tags": [],
+"in": true
+},
+{
+"t": "G-wool top 159",
+"u": "https://www.hashtag-lb.com/products/g-wool-top-159",
+"p": 39.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/2c7c27c4-b3a0-4052-a83a-ac269ced4121.jpg?v=1797783154&width=400",
+"type": "TOP",
+"tags": [],
+"in": true
+},
+{
+"t": "G-push up jeans",
+"u": "https://www.hashtag-lb.com/products/g-push-up-jeans",
+"p": 45.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/5929da99-8237-49c6-9246-b4a215e014cb.jpg?v=1797782383&width=400",
+"type": "Jeans",
+"tags": [],
+"in": true
+},
+{
 "t": "G- fleeced jeans",
 "u": "https://www.hashtag-lb.com/products/g-fleeced-jeans",
 "p": 55.0,
@@ -8,7 +74,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/096df1ca-857c-4dfc-b277-6a88ca82ef0f.jpg?v=1797597778&width=400",
 "type": "jeans",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "G-top 158",
@@ -63,7 +129,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/0e3c7e3f-d224-4127-9203-a70e0d98640c.jpg?v=1797514527&width=400",
 "type": "TOP",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "G-top-251104",
@@ -1460,7 +1526,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/0f4fb15a-05d7-4c87-94cb-486f2c8cea01.jpg?v=1793362366&width=400",
 "type": "Vest",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "G-top 4821",
@@ -1714,17 +1780,6 @@
 "type": "Pants",
 "tags": [],
 "in": true
-},
-{
-"t": "coat",
-"u": "https://www.hashtag-lb.com/products/coat",
-"p": 35.0,
-"c": 55.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/1b8a1c3f-9bd8-4a67-821f-8ca3eaa351ba.jpg?v=1792420019&width=400",
-"type": "jacket",
-"tags": [],
-"in": false
 },
 {
 "t": "vest 268362",
@@ -2537,17 +2592,6 @@
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/IMG_20260610_180015_616.jpg?v=1781252932&width=400",
 "type": "T-shirt",
-"tags": [],
-"in": true
-},
-{
-"t": "wide leg pants 5156",
-"u": "https://www.hashtag-lb.com/products/wide-leg-pants-5156",
-"p": 32.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/39cc65cd-0d8b-45fb-89a8-4bb01b0d0cdb_1.jpg?v=1780921667&width=400",
-"type": "pants",
 "tags": [],
 "in": true
 },
