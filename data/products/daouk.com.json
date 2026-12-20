@@ -5,7 +5,7 @@
 "p": 99.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/remington-as7580-izzat-daouk-angle.jpg?v=1797538896&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/remington-as7580-dry-and-style-caring-rotating-air-styler-1000w-izzat-daouk-1.jpg?v=1797663793&width=400",
 "type": "Airstyler",
 "tags": [
 "1000W",
@@ -13,7 +13,8 @@
 "AS7580",
 "Blow Dry & Style – Caring",
 "Remington",
-"Rotating Air Styler"
+"Rotating Air Styler",
+"seo-rewritten"
 ],
 "in": true
 },
@@ -23,13 +24,14 @@
 "p": 49.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/remington-wfs200-izzat-daouk-angle.jpg?v=1797538918&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/remington-bareme-2-in-1-facial-hair-remover-wfs200e51-izzat-daouk-1.jpg?v=1797663794&width=400",
 "type": "Facial Hair Remover",
 "tags": [
 "BareMe",
 "Brow Trimmer",
 "Facial Hair Remover",
 "Remington",
+"seo-rewritten",
 "WFS200",
 "WFS200E51"
 ],
@@ -41,12 +43,13 @@
 "p": 89.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/remington-s8550-izzat-daouk-angle.jpg?v=1797538917&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/remington-s8550-shine-therapy-wide-plate-straightener-izzat-daouk-1.jpg?v=1797663794&width=400",
 "type": "Straighteners",
 "tags": [
 "Argan Oil",
 "Remington",
 "S8550",
+"seo-rewritten",
 "Shine Therapy",
 "Straightener",
 "Wide Plate"
@@ -59,9 +62,11 @@
 "p": 44.0,
 "c": 55.0,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/180054.jpg?v=1797600500&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/k18-triple-bright-purple-shampoo-125ml-izzat-daouk-1.jpg?v=1797663794&width=400",
 "type": "Shampoo & Conditioning",
-"tags": [],
+"tags": [
+"seo-rewritten"
+],
 "in": true
 },
 {
@@ -196,7 +201,7 @@
 "p": 99.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/remington-ci41ms5e51-trendology-5-in-1-multi-styler-izzat-daouk-1.jpg?v=1797577452&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/1_remington_ci41ms_banner_1000x1000px_1.webp?v=1797704489&width=400",
 "type": "Hair Styler",
 "tags": [
 "kb-rewritten",
@@ -1519,7 +1524,7 @@
 "p": 24.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-institute-scented-bath-gold-complete-care-set-6-pcs-izzat-daouk-1.jpg?v=1797252413&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/GLOW55STOREIDCScentedBathGoldCompleteCareSet.jpg?v=1797704435&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
@@ -9307,7 +9312,7 @@
 {
 "t": "Dior Sauvage Eau de Parfum 100ml",
 "u": "https://daouk.com/products/sauvage-eau-de-parfum-100ml",
-"p": 179.0,
+"p": 185.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/dior-sauvage-eau-de-parfum-100ml-izzat-daouk-2.jpg?v=1796714043&width=400",
@@ -14501,7 +14506,7 @@
 "p": 139.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sephora-favorites-vacay-all-day-makeup-and-skincare-value-set-izzat-daouk-1.png?v=1794899561&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/0415d8506a4772ca91bb-s2969780-main-zoom.jpg?v=1797704319&width=400",
 "type": "Gift Set",
 "tags": [
 "2026",
@@ -16527,7 +16532,7 @@
 "kb-rewritten",
 "seo-rewritten"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Hugo Boss Hugo Just Different Eau de Toilette 200ml",
@@ -25314,7 +25319,7 @@
 "kb-rewritten",
 "seo-rewritten"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Essence Tinted Moisturizing Cream Skin Tint 40",
@@ -27819,7 +27824,7 @@
 {
 "t": "Bleu de Chanel Eau de Parfum 100ml",
 "u": "https://daouk.com/products/bleu-de-chanel-eau-de-parfum-100ml",
-"p": 238.65,
+"p": 199.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/bleu-de-chanel-eau-de-parfum-100ml-izzat-daouk-1.jpg?v=1790541000&width=400",
@@ -32916,7 +32921,7 @@
 "p": 149.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/montale-paris-arabians-tonka-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1790537614&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/f8b856c8-8e63-4e25-990d-b490a0d7e3ea.png?v=1797680461&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
@@ -34621,7 +34626,7 @@
 "p": 109.89,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/mont-blanc-gift-coffret-for-him-izzat-daouk-1.webp?v=1791959440&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/88270a99-05fc-48d9-802c-bb2d66e0b6c1.png?v=1797712551&width=400",
 "type": "Perfume",
 "tags": [
 "gift set for him",
