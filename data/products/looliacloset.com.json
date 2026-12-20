@@ -131,7 +131,7 @@
 "Haircare_experience26",
 "Kérastase"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Blue Me Matte Liquid Lipstick",
@@ -151,7 +151,7 @@
 "day26ramadangift",
 "Kiko Milano"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Visionairy Gel Lipstick",
@@ -2225,7 +2225,7 @@
 "Factorybundle",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Calcium Dark Spot Cover Eye Cream + Cemenrete Calcium Multi Balm + FREE Pink Eye Mask At 10% OFF",
@@ -2243,7 +2243,7 @@
 "Factorybundle",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Duo Of Active Shampoo+Fortifying Mask",
@@ -3280,7 +3280,7 @@
 "Factorybundle",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Snail 96 Mucin Power Essence + Snail 92 All In One Cream + FREE Eye Mask At 10% OFF",
@@ -3916,7 +3916,7 @@
 "Frag_Xmas_Promo",
 "Halloween 2025"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Uomo Men Eau De Toilette",
@@ -4454,120 +4454,120 @@
 {
 "t": "Centella Hyalu-Cica Cloudy Mist",
 "u": "https://looliacloset.com/products/hyalu-cica-cloudy-mist",
-"p": 24.0,
-"c": null,
+"p": 18.0,
+"c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Skin1004_Madagascar_Centella_Hyalu-Cica_Cloudy_Mist_120ML.jpg?v=1761731383&width=400",
 "type": "Toner",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "budget20_50",
 "Cica_cica",
-"Cica_Infused",
-"COSRX_SOMEBYMI"
+"Cica_Infused"
 ],
 "in": true
 },
 {
 "t": "Poremizing Fresh Ampoule",
 "u": "https://looliacloset.com/products/poremizing-fresh-ampoule",
-"p": 23.0,
-"c": null,
+"p": 17.25,
+"c": 23.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/SKIN1004_Madagascar_Centella_Poremizing_Fresh_Ampoule_100ML.jpg?v=1761661620&width=400",
 "type": "Face Serum",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "budget20_50",
 "Centella",
-"Cica_cica",
-"COSRX_SOMEBYMI"
+"Cica_cica"
 ],
 "in": true
 },
 {
 "t": "Quick Calming Pad",
 "u": "https://looliacloset.com/products/quick-calming-pad",
-"p": 22.0,
-"c": null,
+"p": 16.5,
+"c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/SKIN1004_Madagascar_Centella_Quick_Calming_Pad.jpg?v=1761656435&width=400",
 "type": "Toner",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "budget20_50",
 "Centella",
-"COSRX_SOMEBYMI",
-"discount-20-and-under"
+"COSRX_SOMEBYMI"
 ],
 "in": true
 },
 {
 "t": "Centella Toning Toner",
 "u": "https://looliacloset.com/products/centella-toning-toner",
-"p": 18.0,
-"c": null,
+"p": 13.5,
+"c": 18.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/SKIN1004_Madagascar_Centella_Toning_Toner_210ML_2_6278dec7-b1f5-4382-ac25-6829aed3e2d9.jpg?v=1761565420&width=400",
 "type": "Toner",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget10_20",
 "budget20",
 "budget20-40",
-"Centella",
-"COSRX_SOMEBYMI"
+"Centella"
 ],
 "in": true
 },
 {
 "t": "Centella Cream",
 "u": "https://looliacloset.com/products/centella-cream",
-"p": 10.0,
-"c": null,
+"p": 7.5,
+"c": 10.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/SKIN1004_Madagascar_Centella_Cream_30ml.jpg?v=1761653438&width=400",
 "type": "Face Cream",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget10_20",
 "budget20",
 "budget<10",
-"Centella",
-"COSRX_SOMEBYMI"
+"Centella"
 ],
 "in": true
 },
 {
 "t": "Centella Tone Brightening Cleansing Gel Foam",
 "u": "https://looliacloset.com/products/tone-brightening-cleansing-gel-foam",
-"p": 16.0,
-"c": null,
+"p": 12.0,
+"c": 16.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/SKIN1004_Madagascar_Centella_Tone_Brightening_Cleansing_Gel_Foam_125ML.jpg?v=1761567605&width=400",
 "type": "Cleanser",
 "tags": [
 "A8_KB_15",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget10_20",
 "budget20",
 "Centella",
-"COSRX_SOMEBYMI",
-"discount-20-and-under"
+"COSRX_SOMEBYMI"
 ],
 "in": true
 },
@@ -5903,7 +5903,7 @@
 "Gift Card",
 "Platform"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Platform Gift Card - 50 USD",
@@ -5919,7 +5919,7 @@
 "Gift Card",
 "Platform"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Absolut Repair Shampoo + Absolut Repair Mask At 15% OFF",
@@ -6256,28 +6256,30 @@
 {
 "t": "Cemenrete Calcium Multi Balm",
 "u": "https://looliacloset.com/products/dr-melaxin-cemenrete-calcium-multi-balm",
-"p": 27.0,
-"c": null,
+"p": 20.25,
+"c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Dr._Melaxin_Cemenrete_Calcium_Multi_Balm_Stick_with_Rebornic_Complex_and_Vitamin_D.png?v=1794909432&width=400",
 "type": "Balm",
 "tags": [
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Dr. Melaxin",
 "Factory Sync Transfer",
 "Multi Balm"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Peel Shot Exfoliating Black Rice Ampoule 80ml",
 "u": "https://looliacloset.com/products/dr-melaxin-peel-shot-black-rice-exfoliating-ampoule",
-"p": 28.0,
-"c": null,
+"p": 21.0,
+"c": 28.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/dr-melaxin-peel-shot-glow-black-rice-ampoule-80ml2-70-oz-8809886482373_1.jpg?v=1794842608&width=400",
 "type": "Exfoliating Ampoule",
 "tags": [
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Dr. Melaxin",
 "Exfoliating Ampoule",
@@ -6288,12 +6290,13 @@
 {
 "t": "Peel Shot Exfoliating White Rice Ampoule 80ml",
 "u": "https://looliacloset.com/products/dr-melaxin-peel-shot-exfoliating-white-rice-ampoule",
-"p": 28.0,
-"c": null,
+"p": 21.0,
+"c": 28.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Dr.Melaxin-Peel-Shot-Exfoliant-White-Rice-Ampoule.webp?v=1794842606&width=400",
 "type": "Exfoliating Ampoule",
 "tags": [
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Dr. Melaxin",
 "Exfoliating Ampoule",
@@ -6304,12 +6307,13 @@
 {
 "t": "Calcium Dark Spot Cover Eye Cream",
 "u": "https://looliacloset.com/products/dr-melaxin-calcium-dark-spot-cover-eye-cream",
-"p": 28.0,
-"c": null,
+"p": 21.0,
+"c": 28.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/dr-melaxin-calcium-dark-spot-eye-cream-15g-niacinamide-calcium-gluconate-eye-8809886481673.jpg?v=1794842607&width=400",
 "type": "Eye Cream",
 "tags": [
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Dr. Melaxin",
 "Eye Cream",
@@ -6576,12 +6580,13 @@
 {
 "t": "Calcium Volume Eye Patch",
 "u": "https://looliacloset.com/products/dr-melaxin-calcium-volume-eye-patch",
-"p": 28.0,
-"c": null,
+"p": 21.0,
+"c": 28.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/f8442f6aa51d25c6.png?v=1794845012&width=400",
 "type": "Patch",
 "tags": [
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Dr. Melaxin",
 "Eye Patch",
@@ -6592,17 +6597,18 @@
 {
 "t": "S-Zink Zero-Fit Ultra Thin Spot Patch (12mm x 72patches)",
 "u": "https://looliacloset.com/products/dr-melaxin-s-zink-zero-fit-ultra-thin-spot-patch-12mm",
-"p": 24.0,
-"c": null,
+"p": 18.0,
+"c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Dr._Melaxin_S-Zink_Zero-Fit_Ultra_Thin_Spot_Patch.webp?v=1794844552&width=400",
 "type": "Acne Patch",
 "tags": [
 "Acne Patch",
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Dr. Melaxin"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gift From Clinique: Take the Day Off Cleansing Balm 15ml",
@@ -6805,7 +6811,7 @@
 "L'Oréal Paris",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "2x Elnett Hairspray At 25% OFF",
@@ -8318,7 +8324,7 @@
 "CPD_FS26",
 "Discount_26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "The Worth It Glowset - Set 2",
@@ -10997,8 +11003,8 @@
 {
 "t": "The Magic Box",
 "u": "https://looliacloset.com/products/bassam-fattouh-ramadan-calendar",
-"p": 114.0,
-"c": null,
+"p": 85.5,
+"c": 114.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Bassam_Fattouh_Cosmetics_-_Ramadan_Calendar.jpg?v=1745561529&width=400",
 "type": "Advent Calendar",
@@ -11550,12 +11556,13 @@
 {
 "t": "The Peptide Collagen Hydrogel Eye Patch",
 "u": "https://looliacloset.com/products/cosrx-peptide-collagen-hydrogel-eye-patch",
-"p": 23.0,
-"c": null,
+"p": 17.25,
+"c": 23.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/COSRX_The_Peptide_Collagen_Hydrogel_Eye_Patch_11.jpg?v=1792079453&width=400",
 "type": "Eye Mask",
 "tags": [
+"BF_NOPROMO",
 "COSRX",
 "COSRX_SOMEBYMI",
 "Eye Masks",
@@ -11566,12 +11573,13 @@
 {
 "t": "PDRN Pink One Day Serum",
 "u": "https://looliacloset.com/products/medicube-pdrn-pink-one-day-serum",
-"p": 19.0,
-"c": null,
+"p": 14.25,
+"c": 19.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Medicube_PDRN_Pink_One_Day_Serum.jpg?v=1792077814&width=400",
 "type": "Face Serum",
 "tags": [
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Face Serum",
 "FEATURED_PRODUCTS",
@@ -11582,12 +11590,13 @@
 {
 "t": "AGE-R Glutathione Glow Capsule Cream",
 "u": "https://looliacloset.com/products/medicube-age-r-glutathione-glow-capsule-cream",
-"p": 26.0,
-"c": null,
+"p": 19.5,
+"c": 26.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Medicube_AGE-R_Glutathione_Glow_Capsule_Cream.jpg?v=1792075439&width=400",
 "type": "Face Cream",
 "tags": [
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Face Cream",
 "FEATURED_PRODUCTS",
@@ -11598,12 +11607,13 @@
 {
 "t": "Pure Retinol 0.15% Cream",
 "u": "https://looliacloset.com/products/dr-althea-pure-retinol-015-cream",
-"p": 24.0,
-"c": null,
+"p": 18.0,
+"c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Dr._Althea_Pure_Retinol_0.15_Cream.jpg?v=1792071170&width=400",
 "type": "Repairing Face Cream",
 "tags": [
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Dr Althea",
 "FEATURED_PRODUCTS",
@@ -11614,12 +11624,13 @@
 {
 "t": "PDRN Reju 5000 Cream",
 "u": "https://looliacloset.com/products/dr-althea-pdrn-reju-5000-cream",
-"p": 31.0,
-"c": null,
+"p": 23.25,
+"c": 31.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Dr._Althea_PDRN_Reju_5000_Cream.jpg?v=1792070522&width=400",
 "type": "Face Cream",
 "tags": [
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Dr Althea",
 "Face Cream",
@@ -11630,12 +11641,13 @@
 {
 "t": "To Be Youthful Eye Serum",
 "u": "https://looliacloset.com/products/dr-althea-to-be-youthful-eye-serum",
-"p": 24.0,
-"c": null,
+"p": 18.0,
+"c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Dr._Althea_To_Be_Youthful_Eye_Serum.jpg?v=1792069881&width=400",
 "type": "Eye Serum",
 "tags": [
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Dr Althea",
 "Eye Serum",
@@ -11646,12 +11658,13 @@
 {
 "t": "Retinal Shot Tightening Dual Cream",
 "u": "https://looliacloset.com/products/celimax-retinal-shot-tightening-dual-cream",
-"p": 26.0,
-"c": null,
+"p": 19.5,
+"c": 26.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Celimax_Retinal_Shot_Tightening_Dual_Cream.jpg?v=1792080333&width=400",
 "type": "Repairing Face Cream",
 "tags": [
+"BF_NOPROMO",
 "Celimax",
 "COSRX_SOMEBYMI",
 "FEATURED_PRODUCTS",
@@ -12950,13 +12963,14 @@
 {
 "t": "Vitamin C Booster Shot 30ml",
 "u": "https://looliacloset.com/products/arencia-vitamin-c-booster-shot-serum-30ml",
-"p": 24.0,
-"c": null,
+"p": 18.0,
+"c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Arencia_Vitamin_C_Booster_Shot_Serum_30ml_with_Vitamin_C_and_Niacinamide.png?v=1790769050&width=400",
 "type": "Face Cream",
 "tags": [
 "Arencia",
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Face Cream"
 ],
@@ -13242,12 +13256,13 @@
 {
 "t": "Bakuchiol plumping Capsule cream 50ml",
 "u": "https://looliacloset.com/products/eqqualberry-bakuchiol-plumping-capsule-cream-50ml",
-"p": 27.0,
-"c": null,
+"p": 20.25,
+"c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Eqqualberry_Bakuchiol_Plumping_Capsule_Cream.png?v=1788864887&width=400",
 "type": "Cream",
 "tags": [
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Cream",
 "Eqqualberry",
@@ -13258,12 +13273,13 @@
 {
 "t": "NAD+ Peptide Boosting Cream 50ml",
 "u": "https://looliacloset.com/products/eqqualberry-nad-peptide-boosting-cream-50ml",
-"p": 27.0,
-"c": null,
+"p": 20.25,
+"c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Eqqualberry_NAD_Peptide_Boosting_Cream.png?v=1788862697&width=400",
 "type": "Cream",
 "tags": [
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Cream",
 "Eqqualberry",
@@ -13274,14 +13290,15 @@
 {
 "t": "Vitamin Illuminating Cream 50ml",
 "u": "https://looliacloset.com/products/eqqualberry-vitamin-illuminating-cream-50-ml",
-"p": 27.0,
-"c": null,
+"p": 20.25,
+"c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Eqqualberry_Vitamin_Illuminating_Cream.png?v=1788862202&width=400",
 "type": "Cream",
 "tags": [
 "A8_KB_15",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Cream",
 "Eqqualberry",
@@ -13292,12 +13309,13 @@
 {
 "t": "PDRN Pink Vita Coating Mask",
 "u": "https://looliacloset.com/products/medicube-pdrn-pink-vita-coating-mask",
-"p": 4.0,
-"c": null,
+"p": 3.0,
+"c": 4.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/PDRN_Pink_Vita_Coating_mask.webp?v=1790093117&width=400",
 "type": "Face Mask",
 "tags": [
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "face mask",
 "Factory Sync Transfer",
@@ -13308,28 +13326,30 @@
 {
 "t": "PDRN Pink Collagen Volume Multi Balm 10g",
 "u": "https://looliacloset.com/products/medicube-pdrn-pink-collagen-volume-multi-balm-10g",
-"p": 26.0,
-"c": null,
+"p": 19.5,
+"c": 26.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Medicube_PDRN_Pink_Collagen.png?v=1790092909&width=400",
 "type": "Balm",
 "tags": [
 "Balm",
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Factory Sync Transfer",
 "Medicube"
 ],
-"in": false
+"in": true
 },
 {
 "t": "PDRN Lip Sleeping Mask 10g",
 "u": "https://looliacloset.com/products/medicube-pdrn-lip-sleeping-mask-10g",
-"p": 19.0,
-"c": null,
+"p": 14.25,
+"c": 19.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Medicube_PDRN_Lip_Sleeping_Mask.png?v=1790092561&width=400",
 "type": "Lip Mask",
 "tags": [
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Factory Sync Transfer",
 "Lip Mask",
@@ -13340,12 +13360,13 @@
 {
 "t": "Vanilla Hair & Body Fragrance Mist 100ml",
 "u": "https://looliacloset.com/products/medicube-vanilla-hair-body-fragrance-mist-100ml",
-"p": 24.0,
-"c": null,
+"p": 18.0,
+"c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Glow_Vanilla_Body_Mist.webp?v=1790092247&width=400",
 "type": "Body Mist",
 "tags": [
+"BF_NOPROMO",
 "Body Mist",
 "COSRX_SOMEBYMI",
 "Factory Sync Transfer",
@@ -13356,12 +13377,13 @@
 {
 "t": "Kojic Acid Turmeric Pad",
 "u": "https://looliacloset.com/products/medicube-kojic-acid-turmeric-pads-70",
-"p": 27.0,
-"c": null,
+"p": 20.25,
+"c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Medicube_Kojic_Acid_Turmeric.png?v=1790092137&width=400",
 "type": "Toner",
 "tags": [
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Factory Sync Transfer",
 "Medicube",
@@ -13372,12 +13394,13 @@
 {
 "t": "Deep Lifting Peptide Eye Cream 30ml",
 "u": "https://looliacloset.com/products/medicube-deep-lifting-peptide-eye-face-cream-30ml",
-"p": 28.0,
-"c": null,
+"p": 21.0,
+"c": 28.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Deep_Lifting_Peptide_Eye_Cream_For_Face_30ml.png?v=1790091561&width=400",
 "type": "Eye Cream",
 "tags": [
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Eye Cream",
 "Factory Sync Transfer",
@@ -14675,14 +14698,15 @@
 {
 "t": "345 Relief Cream Mask",
 "u": "https://looliacloset.com/products/dr-althea-345-relief-cream-mask",
-"p": 6.0,
-"c": null,
+"p": 4.5,
+"c": 6.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Dr._Althea_345_Relief_Cream_Mask.jpg?v=1785944614&width=400",
 "type": "Face Mask",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Dr Althea",
 "face mask",
@@ -14693,33 +14717,35 @@
 {
 "t": "345 Relief Cream Mist",
 "u": "https://looliacloset.com/products/dr-althea-345-relief-cream-mist-100ml",
-"p": 29.0,
-"c": null,
+"p": 21.75,
+"c": 29.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Dr._Althea_345_Relief_Cream_Mist.jpg?v=1785943082&width=400",
 "type": "Face Mist",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Dr Althea",
 "Face Mist",
 "FEATURED_PRODUCTS",
 "Viral_26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Vitamin C Boosting Serum",
 "u": "https://looliacloset.com/products/dr-althea-vitamin-c-boosting-serum-30ml",
-"p": 28.0,
-"c": null,
+"p": 21.0,
+"c": 28.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Dr._Althea_Vitamin_C_Boosting_Serum.jpg?v=1785941560&width=400",
 "type": "Face Serum",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "Dr Althea",
 "Face Serum",
@@ -14730,14 +14756,15 @@
 {
 "t": "Pure Grinding Cleansing Balm",
 "u": "https://looliacloset.com/products/dr-althea-pure-grinding-cleansing-balm-50ml",
-"p": 26.0,
-"c": null,
+"p": 19.5,
+"c": 26.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Dr._Althea_Pure_Grinding_Cleansing_Balm.jpg?v=1785946995&width=400",
 "type": "Cleansing Balm",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "Cleansing Balm",
 "COSRX_SOMEBYMI",
 "Dr Althea",
@@ -14748,14 +14775,15 @@
 {
 "t": "Advanced Snail Mucin Glass Glow Hydrogel Mask",
 "u": "https://looliacloset.com/products/cosrx-snail-mucin-glass-glow-hydrogel-mask",
-"p": 5.0,
-"c": null,
+"p": 3.75,
+"c": 5.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/COSRX_Snail_Mucin_Glass_Glow_Hydrogel_Mask.jpg?v=1785949130&width=400",
 "type": "Face Mask",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "COSRX",
 "COSRX_SOMEBYMI",
 "face mask",
@@ -14766,8 +14794,8 @@
 {
 "t": "Peptide Collagen Lifting Glow Hydrogel Mask",
 "u": "https://looliacloset.com/products/cosrx-peptide-collagen-lifting-glow-hydrogel-mask",
-"p": 5.0,
-"c": null,
+"p": 3.75,
+"c": 5.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/COSRX_The_Peptide_Collagen_Lifting_Glow_Hydrogel_Mask.jpg?v=1785953681&width=400",
 "type": "Face Mask",
@@ -14775,6 +14803,7 @@
 "A8_KB_10",
 "A8_Kbeauty",
 "All_Set",
+"BF_NOPROMO",
 "COSRX",
 "COSRX_SOMEBYMI",
 "face mask",
@@ -14785,8 +14814,8 @@
 {
 "t": "Centella Travel Kit",
 "u": "https://looliacloset.com/products/skin1004-madagascar-centella-travel-kit",
-"p": 28.0,
-"c": null,
+"p": 21.0,
+"c": 28.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2026-08-06T162017.242.jpg?v=1786022669&width=400",
 "type": "Skin Care Set",
@@ -14794,6 +14823,7 @@
 "A8_KB_10",
 "A8_Kbeauty",
 "All_Set",
+"BF_NOPROMO",
 "COSRX_SOMEBYMI",
 "FEATURED_PRODUCTS",
 "Skin 1004",
@@ -18911,220 +18941,220 @@
 {
 "t": "Kojic Acid Turmeric Overnight Wrapping Mask",
 "u": "https://looliacloset.com/products/medicube-kojic-acid-turmeric-night-wrapping-mask-75ml",
-"p": 24.0,
-"c": null,
+"p": 18.0,
+"c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-06-11T192723.139.png?v=1781195257&width=400",
 "type": "Face Mask",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "face mask",
 "FEATURED_PRODUCTS",
-"Medicube",
-"Skin Glow Edit"
+"Medicube"
 ],
 "in": true
 },
 {
 "t": "PDRN Pink Caffeine Overnight Wrapping Mask",
 "u": "https://looliacloset.com/products/medicube-pdrn-pink-caffeine-overnight-wrapping-mask-75ml",
-"p": 25.0,
-"c": null,
+"p": 18.75,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-06-11T191403.941.png?v=1781194458&width=400",
 "type": "Face Mask",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "face mask",
 "FEATURED_PRODUCTS",
-"Medicube",
-"Skin Glow Edit"
+"Medicube"
 ],
 "in": false
 },
 {
 "t": "Salmon PDRN Pink Collagen Gel Mask",
 "u": "https://looliacloset.com/products/medicube-pdrn-pink-collagen-gel-mask-4ea",
-"p": 7.0,
-"c": null,
+"p": 5.25,
+"c": 7.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Medicube_PDRN_Pink_Collagen_Gel_Mask_4EA_5.jpg?v=1781192588&width=400",
 "type": "Face Mask",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "face mask",
 "FEATURED_PRODUCTS",
-"Medicube",
-"Skin Glow Edit"
+"Medicube"
 ],
 "in": true
 },
 {
 "t": "Hypochlorous Acid Daily Facial Spray 125ml",
 "u": "https://looliacloset.com/products/medicube-hypochlorous-acid-facial-spray-125ml",
-"p": 24.0,
-"c": null,
+"p": 18.0,
+"c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Medicube_Hypochlorous_Acid_Daily_Facial_Spray.jpg?v=1781190254&width=400",
 "type": "Soothing Spray",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "Face Spray",
 "FEATURED_PRODUCTS",
-"Medicube",
-"Skin Glow Edit"
+"Medicube"
 ],
 "in": false
 },
 {
 "t": "Hyaluronic Moisturizing Capsule Cream",
 "u": "https://looliacloset.com/products/medicube-hyaluronic-moisturizing-capsule-cream-55g",
-"p": 26.0,
-"c": null,
+"p": 19.5,
+"c": 26.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Medicube_Hyaluronic_Acid_Capsule_Cream.jpg?v=1781189023&width=400",
 "type": "Face Cream",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "Face Cream",
 "FEATURED_PRODUCTS",
-"Medicube",
-"Skin Glow Edit"
+"Medicube"
 ],
 "in": true
 },
 {
 "t": "TXA Niacinamide Capsule Cream",
 "u": "https://looliacloset.com/products/medicube-txa-niacinamide-capsule-cream-55g",
-"p": 25.0,
-"c": null,
+"p": 18.75,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Medicube_TXA_Niacinamide_Capsule_Cream.jpg?v=1781187868&width=400",
 "type": "Face Cream",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "Face Cream",
 "FEATURED_PRODUCTS",
-"Medicube",
-"Skin Glow Edit"
+"Medicube"
 ],
 "in": true
 },
 {
 "t": "TXA Niacinamide Serum",
 "u": "https://looliacloset.com/products/medicube-txa-niacinamide-15-serum-30ml",
-"p": 25.0,
-"c": null,
+"p": 18.75,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Medicube_TXA_Niacinamide_Serum.jpg?v=1781185232&width=400",
 "type": "Face Serum",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "Face Serum",
 "FEATURED_PRODUCTS",
-"Medicube",
-"Skin Glow Edit"
+"Medicube"
 ],
 "in": false
 },
 {
 "t": "Kojic Acid Turmeric Niacinamide Serum",
 "u": "https://looliacloset.com/products/medicube-kojic-acid-turmeric-niacinamide-serum-30ml",
-"p": 25.0,
-"c": null,
+"p": 18.75,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-06-11T193151.960.png?v=1781195522&width=400",
 "type": "Face Serum",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "face mask",
 "FEATURED_PRODUCTS",
-"Medicube",
-"Skin Glow Edit"
+"Medicube"
 ],
 "in": true
 },
 {
 "t": "Zero Pore Blackhead Mud Mask",
 "u": "https://looliacloset.com/products/medicube-zero-pore-blackhead-mud-mask",
-"p": 22.0,
-"c": null,
+"p": 16.5,
+"c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/MMedicube_Zero_Pore_Blackhead_Mud_Mask.jpg?v=1781178174&width=400",
 "type": "Face Mask",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "face mask",
 "FEATURED_PRODUCTS",
-"Medicube",
-"Skin Glow Edit"
+"Medicube"
 ],
 "in": false
 },
 {
 "t": "PDRN Pink Peptide Eye Cream",
 "u": "https://looliacloset.com/products/medicube-pdrn-pink-peptide-eye-cream-30ml",
-"p": 24.0,
-"c": null,
+"p": 18.0,
+"c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Medicube_PDRN_Pink_Peptide_Eye_Cream.jpg?v=1781175014&width=400",
 "type": "Eye Cream",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "eye cream",
 "FEATURED_PRODUCTS",
-"Medicube",
-"Skin Glow Edit"
+"Medicube"
 ],
 "in": false
 },
 {
 "t": "Collagen Glow Booster Milk Serum",
 "u": "https://looliacloset.com/products/medicube-collagen-glow-booster-serum-15ml",
-"p": 26.0,
-"c": null,
+"p": 19.5,
+"c": 26.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-06-11T192035.243.png?v=1781194847&width=400",
 "type": "Face Serum",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "Face Serum",
 "Featured Products",
-"Medicube",
-"Skin Glow Edit"
+"Medicube"
 ],
 "in": true
 },
@@ -19176,7 +19206,6 @@
 "tags": [
 "All_Set",
 "Bassam Fattouh Cosmetics",
-"BF_NOPROMO",
 "BF_Palette",
 "BP_Lebanon",
 "eyeshadow palette",
@@ -21708,20 +21737,20 @@
 {
 "t": "345 relief cream 50ML +2x 10ml Mini Creams + Free Applicator",
 "u": "https://looliacloset.com/products/dr-althea-345-relief-cream-set-70ml",
-"p": 32.0,
-"c": null,
+"p": 24.0,
+"c": 32.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/dr_althea_packashot.jpg?v=1778842736&width=400",
 "type": "Face Cream",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "Dr. Althea",
 "Face Cream",
-"FEATURED_PRODUCTS",
-"Skin Glow Edit"
+"FEATURED_PRODUCTS"
 ],
 "in": false
 },
@@ -23199,20 +23228,20 @@
 {
 "t": "Centella Niacinamide 10 Boosting Shot Ampoule",
 "u": "https://looliacloset.com/products/niacinamide-10-boosting-shot-ampoule",
-"p": 22.0,
-"c": null,
+"p": 16.5,
+"c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Skin1004_Madagascar_Centella_Niacinamide_10_Boosting_Shot_Ampoule.jpg?v=1761733100&width=400",
 "type": "Face Serum",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "budget20_50",
 "COSRX_SOMEBYMI",
-"discount-20-and-under",
-"Face Serum"
+"discount-20-and-under"
 ],
 "in": true
 },
@@ -24373,13 +24402,14 @@
 {
 "t": "Axis-Y Dark Spot Correcting Glow Cream",
 "u": "https://looliacloset.com/products/axis-y-dark-spot-correcting-glow-cream",
-"p": 22.0,
-"c": null,
+"p": 16.5,
+"c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Axis-Y_Dark_Spot_Correcting_Glow_Cream.png?v=1774972844&width=400",
 "type": "Face Cream",
 "tags": [
 "Axis-Y",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "cream",
@@ -24391,13 +24421,14 @@
 {
 "t": "Axis-Y Sunday Morning Refreshing Cleansing Foam",
 "u": "https://looliacloset.com/products/axis-y-ph-5-5-moisturizing-cleansing-foam",
-"p": 16.0,
-"c": null,
+"p": 12.0,
+"c": 16.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Axis-Y_pH_5.5_moisturizing_cleansing_foam.png?v=1774971512&width=400",
 "type": "Cleanser",
 "tags": [
 "Axis-Y",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "cleanser",
 "COSRX_SOMEBYMI",
@@ -24408,13 +24439,14 @@
 {
 "t": "Axis-Y New Skin Resolution Gel Mask",
 "u": "https://looliacloset.com/products/axis-y-brightening-soothing-gel-mask",
-"p": 25.0,
-"c": null,
+"p": 18.75,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Axis-Y_brightening_and_soothing_gel_mask.png?v=1774968453&width=400",
 "type": "Face Mask",
 "tags": [
 "Axis-Y",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "mask",
@@ -24425,13 +24457,14 @@
 {
 "t": "Axis-Y Artichoke Intensive Skin Barrier Ampoule",
 "u": "https://looliacloset.com/products/axis-y-artichoke-barrier-ampoule",
-"p": 24.0,
-"c": null,
+"p": 18.0,
+"c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-03-31T171604.918.png?v=1774966930&width=400",
 "type": "Face Serum",
 "tags": [
 "Axis-Y",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "serum",
@@ -24442,8 +24475,8 @@
 {
 "t": "Axis-Y Complete No Stress Physical Sunscreen 50 mL",
 "u": "https://looliacloset.com/products/axis-y-no-stress-physical-sunscreen-spf50",
-"p": 22.0,
-"c": null,
+"p": 16.5,
+"c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Axis-Y_physical_sunscreen_SPF50.png?v=1774966187&width=400",
 "type": "Sunscreen",
@@ -24451,24 +24484,25 @@
 "A8_KB_10",
 "A8_Kbeauty",
 "Axis-Y",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "Skin Glow Edit",
-"Summer_2026",
-"SUNSCREEN"
+"Summer_2026"
 ],
 "in": true
 },
 {
 "t": "Axis-Y Dark Spot Correcting Glow Serum 50 mL",
 "u": "https://looliacloset.com/products/axis-y-dark-spot-correcting-serum-niacinamide",
-"p": 22.0,
-"c": null,
+"p": 16.5,
+"c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Axis-Y_dark_spot_correcting_serum.png?v=1774964711&width=400",
 "type": "Face Serum",
 "tags": [
 "Axis-Y",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "serum",
@@ -24479,13 +24513,14 @@
 {
 "t": "Axis-Y Vegan Collagen Eye Serum 10 mL",
 "u": "https://looliacloset.com/products/axis-y-vegan-collagen-eye-serum",
-"p": 22.0,
-"c": null,
+"p": 16.5,
+"c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Axis-Y_Vegan_Collagen_Eye_Serum.png?v=1774962975&width=400",
 "type": "Eye Serum",
 "tags": [
 "Axis-Y",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "serum",
@@ -24674,8 +24709,8 @@
 {
 "t": "Abib Jericho Rose Collagen Pad Firming Touch Hydrating Care 60 Pads",
 "u": "https://looliacloset.com/products/abib-jericho-rose-collagen-pad-firming-touch",
-"p": 18.2,
-"c": null,
+"p": 13.65,
+"c": 18.2,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/AbibJerichoRoseCollagenPadFirmingTouchhydratingantiagingskincarepads.jpg?v=1773844606&width=400",
 "type": "Pads",
@@ -24683,19 +24718,19 @@
 "A8_KB_15",
 "A8_Kbeauty",
 "Abib",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "Pads",
-"Skin Glow Edit",
-"SM_Facecare"
+"Skin Glow Edit"
 ],
 "in": true
 },
 {
 "t": "Abib PDRN Collagen Lip Mask Glazed Jelly Hydrating Treatment 11g",
 "u": "https://looliacloset.com/products/abib-pdrn-collagen-lip-mask-glazed-jelly",
-"p": 27.0,
-"c": null,
+"p": 20.25,
+"c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/ABIBPDRNCollagenLipMaskGlazedJellyhydratingglossyliptreatment.jpg?v=1773832107&width=400",
 "type": "Face Mask",
@@ -24703,19 +24738,19 @@
 "A8_KB_10",
 "A8_Kbeauty",
 "Abib",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "FEATURED_PRODUCTS",
-"Lip Balm",
-"skincare must"
+"Lip Balm"
 ],
 "in": true
 },
 {
 "t": "Abib Rice Probiotics Overnight Mask Barrier Jelly Hydrating Care 80 mL",
 "u": "https://looliacloset.com/products/abib-rice-probiotics-overnight-mask-barrier-jelly",
-"p": 18.85,
-"c": null,
+"p": 14.14,
+"c": 18.85,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/AbibRiceProbioticsOvernightMaskBarrierJellyhydratingskincaretreatment.jpg?v=1773833138&width=400",
 "type": "Face Mask",
@@ -24723,19 +24758,19 @@
 "A8_KB_10",
 "A8_Kbeauty",
 "Abib",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "mask",
-"Skin Glow Edit",
-"skincare must"
+"Skin Glow Edit"
 ],
 "in": true
 },
 {
 "t": "Abib Airy Sunstick Smoothing Bar SPF Pore & Oil Control 23g",
 "u": "https://looliacloset.com/products/abib-airy-sunstick-smoothing-bar-spf-pore-oil-control-23g",
-"p": 26.0,
-"c": null,
+"p": 19.5,
+"c": 26.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/AbibAirySunstickSmoothingBarlightweightsunscreenstickforoilcontrol.jpg?v=1773834886&width=400",
 "type": "Sunscreen",
@@ -24743,11 +24778,11 @@
 "A8_KB_10",
 "A8_Kbeauty",
 "Abib",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "Skin Glow Edit",
-"SM_Facecare",
-"SM_Kbeauty"
+"SM_Facecare"
 ],
 "in": true
 },
@@ -25316,28 +25351,28 @@
 {
 "t": "Zombie Beauty Cocoon Mask",
 "u": "https://looliacloset.com/products/zombie-beauty-cocoon-mask",
-"p": 6.0,
-"c": null,
+"p": 4.5,
+"c": 6.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Zombie_Beauty_Cocoon_Mask_100g.jpg?v=1761289806&width=400",
 "type": "Face Mask",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20",
 "budget<10",
 "COSRX_SOMEBYMI",
-"discount-20-and-under",
-"Face Cleanser"
+"discount-20-and-under"
 ],
 "in": false
 },
 {
 "t": "Zombie Beauty Pumpkin Pack",
 "u": "https://looliacloset.com/products/zombie-beauty-pumpkin-pack",
-"p": 25.0,
-"c": null,
+"p": 18.75,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Zombie_Beauty_Pumpkin_Pack.jpg?v=1761296714&width=400",
 "type": "Face Mask",
@@ -25345,31 +25380,31 @@
 "A8_KB_10",
 "A8_Kbeauty",
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_SouthKorea",
 "budget10_20",
-"budget20",
-"budget20-40"
+"budget20"
 ],
 "in": false
 },
 {
 "t": "Low pH Niacinamide Micellar Cleansing Water",
 "u": "https://looliacloset.com/products/low-ph-niacinamide-micellar-cleansing-water",
-"p": 11.0,
-"c": null,
+"p": 8.25,
+"c": 11.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/COSRX_Low_pH_Niacinamide_Micellar_Cleansing_Water.jpg?v=1728397936&width=400",
 "type": "Makeup Remover",
 "tags": [
 "After Ski Care",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget10_20",
 "Cleansers & Toners",
 "COSRX",
 "COSRX_SOMEBYMI",
-"discount-20-and-under",
-"dry skin"
+"discount-20-and-under"
 ],
 "in": false
 },
@@ -26175,8 +26210,8 @@
 {
 "t": "Aloe 54.2 Aqua Tone-up Sunscreen SPF 50+ PA++++",
 "u": "https://looliacloset.com/products/aloe-54-2-aqua-tone-up-sunscreen-spf-50-pa",
-"p": 18.0,
-"c": null,
+"p": 13.5,
+"c": 18.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/COSRX_Aloe_54.2_Aqua_Tone-up_Sunscreen_SPF_50_PA.jpg?v=1728396304&width=400",
 "type": "Sunscreen",
@@ -26184,11 +26219,11 @@
 "A8_KB_10",
 "A8_Kbeauty",
 "Beach Day Essentials",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget10_20",
 "budget20_50",
-"COSRX",
-"COSRX_SOMEBYMI"
+"COSRX"
 ],
 "in": false
 },
@@ -26724,60 +26759,60 @@
 {
 "t": "The Vita A Retinal Shot Tightening Booster",
 "u": "https://looliacloset.com/products/the-vita-a-retinal-shot-tightening-boosterthe-vita-a-retinal-shot-tightening-booster",
-"p": 23.99,
-"c": null,
+"p": 17.99,
+"c": 23.99,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/42_1ab08340-daba-4522-80bb-1648944bd2a6.png?v=1770107807&width=400",
 "type": "Serum",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "Celimax",
 "COSRX_SOMEBYMI",
 "Face Serum",
-"FEATURED_PRODUCTS",
-"glow-night"
+"FEATURED_PRODUCTS"
 ],
 "in": true
 },
 {
 "t": "147 Barrier Cream",
 "u": "https://looliacloset.com/products/147-barrier-cream",
-"p": 29.0,
-"c": null,
+"p": 21.75,
+"c": 29.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/35_b9d8ce8c-38b0-4a97-923b-373fed6a44a8.png?v=1770643191&width=400",
 "type": "Face Cream",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "Dr. Althea",
 "FEATURED_PRODUCTS",
-"Moisturiser",
-"repairing-cream"
+"Moisturiser"
 ],
 "in": false
 },
 {
 "t": "Advanced Snail Mucin Power Sheet Mask",
 "u": "https://looliacloset.com/products/advanced-snail-mucin-power-sheet-mask",
-"p": 5.0,
-"c": null,
+"p": 3.75,
+"c": 5.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/COSRX_Advanced_Snail_Mucin_Power_Sheet_Mask.jpg?v=1728396239&width=400",
 "type": "Face Mask",
 "tags": [
 "After Ski Care",
 "All_Set",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget<10",
 "COSRX",
 "COSRX_SOMEBYMI",
-"discount-20-and-under",
-"Everything Except LID LLD"
+"discount-20-and-under"
 ],
 "in": true
 },
@@ -28869,20 +28904,20 @@
 {
 "t": "Centella Probio-Cica Bakuchiol Eye Cream",
 "u": "https://looliacloset.com/products/probio-cica-bakuchiol-eye-cream",
-"p": 21.0,
-"c": null,
+"p": 15.75,
+"c": 21.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Skin1004_Madagascar_Centella_Probio-Cica_Bakuchiol_Eye_Cream.jpg?v=1768307071&width=400",
 "type": "Eye Cream",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "budget20_50",
 "Cica_cica",
-"Cica_Infused",
-"COSRX_SOMEBYMI"
+"Cica_Infused"
 ],
 "in": true
 },
@@ -28940,80 +28975,80 @@
 {
 "t": "Vitamin Illuminating Serum",
 "u": "https://looliacloset.com/products/vitamin-illuminating-serum",
-"p": 26.0,
-"c": null,
+"p": 19.5,
+"c": 26.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2026-01-08T151210.133.png?v=1772736789&width=400",
 "type": "Face Serum",
 "tags": [
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "Eqqualberry",
 "FEATURED_PRODUCTS",
 "glow-night",
 "New In Skincare",
-"serum",
-"Skin Glow Edit"
+"serum"
 ],
 "in": true
 },
 {
 "t": "Bakuchiol Plumping Serum",
 "u": "https://looliacloset.com/products/bakuchiol-plumping-serum-30ml",
-"p": 26.0,
-"c": null,
+"p": 19.5,
+"c": 26.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-01-08T145910.046.png?v=1768565460&width=400",
 "type": "Face Serum",
 "tags": [
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "Eqqualberry",
 "FEATURED_PRODUCTS",
 "glow-night",
 "New In Skincare",
-"serum",
-"Skin Care"
+"serum"
 ],
 "in": true
 },
 {
 "t": "NAD+ Peptide Boosting Serum",
 "u": "https://looliacloset.com/products/nad-peptide-boosting-serum",
-"p": 26.0,
-"c": null,
+"p": 19.5,
+"c": 26.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2026-01-08T152741.397.png?v=1768047280&width=400",
 "type": "Face Serum",
 "tags": [
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "Eqqualberry",
 "FEATURED_PRODUCTS",
 "glow-night",
 "New In Skincare",
-"serum",
-"Skin Glow Edit"
+"serum"
 ],
 "in": true
 },
 {
 "t": "Deep Vita C Capsule Cream",
 "u": "https://looliacloset.com/products/medicube-c-capsule-cream-55g",
-"p": 25.0,
-"c": null,
+"p": 18.75,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_92.png?v=1768231119&width=400",
 "type": "Face Cream",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "cream",
 "FEATURED_PRODUCTS",
-"Medicube",
-"ramadan-body-rituals"
+"Medicube"
 ],
 "in": true
 },
@@ -29040,12 +29075,13 @@
 {
 "t": "PDRN Pink Collagen Capsule cream 55g",
 "u": "https://looliacloset.com/products/medicube-pdrn-pink-capsule-cream-55g",
-"p": 26.0,
-"c": null,
+"p": 19.5,
+"c": 26.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/IMG-4549.png?v=1790250789&width=400",
 "type": "Face Cream",
 "tags": [
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "cream",
@@ -29067,12 +29103,12 @@
 "tags": [
 "Bassam Fattouh Cosmetics",
 "BF_Lipoffer",
-"BF_NOPROMO",
 "BP_Lebanon",
 "budget20-40",
 "Day13_ramadan",
 "eid-offers-1",
-"Eid_offer26"
+"Eid_offer26",
+"FEATURED_PRODUCTS"
 ],
 "in": true
 },
@@ -30349,7 +30385,7 @@
 "Mother's_Day26",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Nutritive Bain Satin Riche - Very Dry Hair + Nutritive Lotion Thermique Sublimatrice - Leave-In + FREE Packaging At 10% OFF",
@@ -30367,7 +30403,7 @@
 "Mother's_Day26",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Vitamin Activ Cg Radiance Intensive Cream",
@@ -30990,100 +31026,100 @@
 {
 "t": "Peach 70% Niacinamide Serum",
 "u": "https://looliacloset.com/products/peach-70-niacinamide-serum",
-"p": 27.0,
-"c": null,
+"p": 20.25,
+"c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/30_5144f90a-9df6-43f8-ab5f-c5d37e206826.png?v=1765451631&width=400",
 "type": "Face Serum",
 "tags": [
 "Anua",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "COSRX_SOMEBYMI",
 "for-her",
 "serum",
-"shop20-40",
-"shop20_50"
+"shop20-40"
 ],
 "in": true
 },
 {
 "t": "Heartleaf Pore Control Cleansing Oil",
 "u": "https://looliacloset.com/products/heartleaf-pore-control-cleansing-oil",
-"p": 25.0,
-"c": null,
+"p": 18.75,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/24_faff534f-d8c2-43db-a04e-3406212ccb12.png?v=1765450434&width=400",
 "type": "Cleanser",
 "tags": [
 "Anua",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "Cleansers & Toners",
 "COSRX_SOMEBYMI",
 "for-her",
-"shop20-40",
-"shop20_50"
+"shop20-40"
 ],
 "in": true
 },
 {
 "t": "Niacinamide 10 TXA 4 Serum for Brightening and Dark Spots",
 "u": "https://looliacloset.com/products/niacinamide-10-txa-4-serum-for-brightening-and-dark-spots",
-"p": 27.0,
-"c": null,
+"p": 20.25,
+"c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/18_8629c6ce-4b64-4bd6-8137-4a66ebb4c0de.png?v=1765447905&width=400",
 "type": "Face Serum",
 "tags": [
 "Anua",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_SouthKorea",
 "budget20-40",
 "COSRX_SOMEBYMI",
 "for-her",
-"glow-night",
-"kbeauty-jan-26"
+"glow-night"
 ],
 "in": true
 },
 {
 "t": "Heartleaf Quercetinol Pore Deep Cleansing Foam",
 "u": "https://looliacloset.com/products/heartleaf-quercetinol-pore-deep-cleansing-foam",
-"p": 19.0,
-"c": null,
+"p": 14.25,
+"c": 19.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/12_2dc8878f-7cae-414e-8b8c-25d9a7e367e8.png?v=1765447199&width=400",
 "type": "Cleanser",
 "tags": [
 "Anua",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20",
 "Cleansers & Toners",
 "COSRX_SOMEBYMI",
 "for-her",
-"kbeauty_20%",
-"shop10_20"
+"kbeauty_20%"
 ],
 "in": false
 },
 {
 "t": "Heartleaf 77 Soothing Toner",
 "u": "https://looliacloset.com/products/heartleaf-77-soothing-toner",
-"p": 25.0,
-"c": null,
+"p": 18.75,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Heartleaf77SoothingToner.png?v=1765446261&width=400",
 "type": "Toner",
 "tags": [
 "Anua",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "COSRX_SOMEBYMI",
 "for-her",
 "shop20-40",
-"shop20_50",
-"Skin Glow Edit"
+"shop20_50"
 ],
 "in": true
 },
@@ -31119,31 +31155,31 @@
 "Blue_Monday26",
 "BP_SouthKorea",
 "COSRX",
+"COSRX_SOMEBYMI",
 "Fall_Into_Hydra",
 "Mother's_Day26",
 "Skin Care Set",
-"Skin Glow Edit",
-"skincare must"
+"Skin Glow Edit"
 ],
 "in": false
 },
 {
 "t": "Bio Collagen-Real Deep Mask",
 "u": "https://looliacloset.com/products/bio-collagen-real-deep-mask",
-"p": 7.77,
-"c": null,
+"p": 5.83,
+"c": 7.77,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/K-Beauty.png?v=1770195310&width=400",
 "type": "Face Mask",
 "tags": [
 "All_Set",
+"BF_NOPROMO",
 "Biodance",
 "BP_SouthKorea",
 "budget20",
 "COSRX_SOMEBYMI",
 "face mask",
-"for-her",
-"glow-shine"
+"for-her"
 ],
 "in": false
 },
@@ -31645,8 +31681,8 @@
 {
 "t": "Bassam Fattouh x Clarins Christmas Beauty Box 2025",
 "u": "https://looliacloset.com/products/holiday-beauty-inside-kit",
-"p": 303.0,
-"c": null,
+"p": 227.25,
+"c": 303.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/WhatsApp_Image_2025-11-25_at_2.24.09_PM.jpg?v=1764073950&width=400",
 "type": "Advent Calendar",
@@ -31665,8 +31701,8 @@
 {
 "t": "Centella Hyalu-Cica Silky-Fit Sun Stick",
 "u": "https://looliacloset.com/products/hyalu-cica-silky-fit-sun-stick",
-"p": 12.0,
-"c": null,
+"p": 9.0,
+"c": 12.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/13_ceb18d8c-970d-48d7-aa8e-4d9c667e8d5f.png?v=1761314466&width=400",
 "type": "Sunscreen",
@@ -31674,19 +31710,19 @@
 "A8_KB_10",
 "A8_Kbeauty",
 "BF_2025",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20",
 "budget<10",
-"Centella",
-"Cica_cica"
+"Centella"
 ],
 "in": true
 },
 {
 "t": "Centella Zombie Beauty Witch Pack",
 "u": "https://looliacloset.com/products/zombie-beauty-witch-pack-1box-8ea-creamy-mud-pack-with-green-tea-water-calming-purifying-pore-care",
-"p": 20.0,
-"c": null,
+"p": 15.0,
+"c": 20.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/6_c02b2b93-19b2-4b5f-81e3-a0ac87e19f00.png?v=1761313832&width=400",
 "type": "Face Mask",
@@ -31694,11 +31730,11 @@
 "A8_KB_10",
 "A8_Kbeauty",
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_SouthKorea",
 "budget10_20",
-"budget20",
-"Centella"
+"budget20"
 ],
 "in": false
 },
@@ -34038,7 +34074,7 @@
 "FEATURED_PRODUCTS",
 "for-her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Fakhar Lattafa Extrait",
@@ -34420,140 +34456,140 @@
 {
 "t": "Centella Tone Brightening Capsule Ampoule",
 "u": "https://looliacloset.com/products/centella-tone-brightening-capsule-ampoule",
-"p": 17.0,
-"c": null,
+"p": 12.75,
+"c": 17.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/41_21fb71c2-d817-4469-a7e4-1a442dd638e1.png?v=1761732807&width=400",
 "type": "Face Serum",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget10_20",
 "budget20",
 "COSRX_SOMEBYMI",
-"discount-20-and-under",
-"for-her"
+"discount-20-and-under"
 ],
 "in": true
 },
 {
 "t": "* Glow 1004 Duo",
 "u": "https://looliacloset.com/products/glow-1004-duo",
-"p": 48.0,
-"c": null,
+"p": 36.0,
+"c": 48.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/37_95e6d97c-de3d-47f7-ba60-c59baa63a608.png?v=1761731430&width=400",
 "type": "Skin Care Set",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20_50",
 "budget40-60",
 "christmas-sets-2025",
-"Cica_cica",
-"COSRX_SOMEBYMI"
+"Cica_cica"
 ],
 "in": false
 },
 {
 "t": "Centella Retinol 0.2 Boosting Shot Ampoule",
 "u": "https://looliacloset.com/products/centella-retinol-0-2-boosting-shot-ampoule",
-"p": 24.0,
-"c": null,
+"p": 18.0,
+"c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/33_19b9dd1d-8016-4243-8c53-c3dce575cc01.png?v=1761730458&width=400",
 "type": "Face Serum",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "budget20_50",
 "COSRX_SOMEBYMI",
-"discount-20-and-under",
-"for-her"
+"discount-20-and-under"
 ],
 "in": true
 },
 {
 "t": "Centella Matrixyl 10 Boosting Shot Ampoule",
 "u": "https://looliacloset.com/products/centella-matrixyl-10-boosting-shot-ampoule",
-"p": 28.0,
-"c": null,
+"p": 21.0,
+"c": 28.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/30_420d1554-eef4-4499-818c-54b64b0168a7.png?v=1761729897&width=400",
 "type": "Face Serum",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "budget20_50",
 "COSRX_SOMEBYMI",
-"discount-20-and-under",
-"for-her"
+"discount-20-and-under"
 ],
 "in": true
 },
 {
 "t": "Centella Tea-Trica Relief Ampoule",
 "u": "https://looliacloset.com/products/centella-tea-trica-relief-ampoule",
-"p": 24.0,
-"c": null,
+"p": 18.0,
+"c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/26_d7ec727c-eed0-4f65-96fd-6b960418f07e.png?v=1761665624&width=400",
 "type": "Face Serum",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "budget20_50",
 "COSRX_SOMEBYMI",
-"discount-20-and-under",
-"for-her"
+"discount-20-and-under"
 ],
 "in": false
 },
 {
 "t": "Centella Air-Fit Suncream Light SPF30 PA++++",
 "u": "https://looliacloset.com/products/centella-air-fit-suncream-light-spf30-pa",
-"p": 19.0,
-"c": null,
+"p": 14.25,
+"c": 19.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/22_d66d004b-4de0-483f-831d-4384502182bd.png?v=1761661296&width=400",
 "type": "Sunscreen",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget10_20",
 "budget20",
 "COSRX_SOMEBYMI",
-"discount-20-and-under",
-"for-her"
+"discount-20-and-under"
 ],
 "in": true
 },
 {
 "t": "Centella Hyalu-Cica Water-Fit Sun Serum SPF50+ ,15mL",
 "u": "https://looliacloset.com/products/centella-hyalu-cica-water-fit-sun-serum-spf50",
-"p": 9.99,
-"c": null,
+"p": 7.49,
+"c": 9.99,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/FREE_18.png?v=1783958849&width=400",
 "type": "Face Serum",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget10_20",
 "budget20",
 "Cica_cica",
-"Cica_Infused",
-"COSRX_SOMEBYMI"
+"Cica_Infused"
 ],
 "in": false
 },
@@ -35078,17 +35114,37 @@
 {
 "t": "Centella Poremizing Deep Cleansing Foam",
 "u": "https://looliacloset.com/products/poremizing-deep-cleansing-foam",
-"p": 15.0,
-"c": null,
+"p": 11.25,
+"c": 15.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Centella_Poremizing_Deep_Cleansing_Foam_1.jpg?v=1761144616&width=400",
 "type": "Cleanser",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget10_20",
 "budget20",
+"Centella",
+"COSRX_SOMEBYMI"
+],
+"in": true
+},
+{
+"t": "Centella Poremizing Quick Clay Stick Mask",
+"u": "https://looliacloset.com/products/poremizing-quick-clay-stick-mask",
+"p": 16.5,
+"c": 22.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Centella_Poremizing_Quick_Clay_Stick_Mask.jpg?v=1761213808&width=400",
+"type": "Face Mask",
+"tags": [
+"A8_KB_10",
+"A8_Kbeauty",
+"BF_NOPROMO",
+"BP_SouthKorea",
+"budget20_50",
 "Centella",
 "COSRX_SOMEBYMI",
 "discount-20-and-under"
@@ -35096,50 +35152,30 @@
 "in": true
 },
 {
-"t": "Centella Poremizing Quick Clay Stick Mask",
-"u": "https://looliacloset.com/products/poremizing-quick-clay-stick-mask",
-"p": 22.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Centella_Poremizing_Quick_Clay_Stick_Mask.jpg?v=1761213808&width=400",
-"type": "Face Mask",
-"tags": [
-"A8_KB_10",
-"A8_Kbeauty",
-"BP_SouthKorea",
-"budget20_50",
-"Centella",
-"COSRX_SOMEBYMI",
-"discount-20-and-under",
-"face mask"
-],
-"in": true
-},
-{
 "t": "Centella Light Cleansing Oil",
 "u": "https://looliacloset.com/products/centella-light-cleansing-oil",
-"p": 21.0,
-"c": null,
+"p": 15.75,
+"c": 21.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Centella_Light_Cleansing_Oil.jpg?v=1761218772&width=400",
 "type": "Cleanser",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "budget20_50",
 "Centella",
-"Cleansers & Makeup Remover",
-"COSRX_SOMEBYMI"
+"Cleansers & Makeup Remover"
 ],
 "in": true
 },
 {
 "t": "Centella Zombie Beauty Zombie Pack & Activator Kit",
 "u": "https://looliacloset.com/products/zombie-beauty-zombie-pack-activator-kit",
-"p": 32.0,
-"c": null,
+"p": 24.0,
+"c": 32.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Centella_Zombie_Beauty_Zombie_Pack_amp_Activator_Kit_1.jpg?v=1761226169&width=400",
 "type": "Face Mask",
@@ -35148,18 +35184,18 @@
 "A8_Kbeauty",
 "All_Set",
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_SouthKorea",
-"budget20-40",
-"budget20_50"
+"budget20-40"
 ],
 "in": false
 },
 {
 "t": "Centella Zombie Beauty Mummy Pack & Activator Kit",
 "u": "https://looliacloset.com/products/zombie-beauty-mummy-pack-activator-kit",
-"p": 30.0,
-"c": null,
+"p": 22.5,
+"c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Centella_Zombie_Beauty_Mummy_Pack_amp_Activator_Kit_23.jpg?v=1761235366&width=400",
 "type": "Face Mask",
@@ -35167,39 +35203,39 @@
 "A8_KB_10",
 "A8_Kbeauty",
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_SouthKorea",
 "budget20-40",
-"budget20_50",
-"Centella"
+"budget20_50"
 ],
 "in": true
 },
 {
 "t": "Centella Ampoule",
 "u": "https://looliacloset.com/products/centella-ampoule",
-"p": 15.0,
-"c": null,
+"p": 11.25,
+"c": 15.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Centella_Ampoule_55ML.jpg?v=1761253679&width=400",
 "type": "Face Serum",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget10_20",
 "budget20",
 "Centella",
-"COSRX_SOMEBYMI",
-"discount-20-and-under"
+"COSRX_SOMEBYMI"
 ],
 "in": true
 },
 {
 "t": "Centella Hyalu-Cica Brightening Toner",
 "u": "https://looliacloset.com/products/hyalu-cica-brightening-toner",
-"p": 20.0,
-"c": null,
+"p": 15.0,
+"c": 20.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Centella_Hyalu-Cica_Brightening_Toner_210ML_1.jpg?v=1761255893&width=400",
 "type": "Toner",
@@ -35207,19 +35243,19 @@
 "A8_KB_10",
 "A8_Kbeauty",
 "BF_2025",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget10_20",
 "budget20",
-"Centella",
-"Cica_cica"
+"Centella"
 ],
 "in": true
 },
 {
 "t": "Centella Hyalu-Cica Sleeping Pack",
 "u": "https://looliacloset.com/products/hyalu-cica-sleeping-pack",
-"p": 19.0,
-"c": null,
+"p": 14.25,
+"c": 19.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/SKIN1004_Madagascar_Centella_Hyalu-Cica_Sleeping_Pack_30ML.jpg?v=1761299648&width=400",
 "type": "Face Mask",
@@ -35227,51 +35263,51 @@
 "A8_KB_10",
 "A8_Kbeauty",
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_SouthKorea",
 "budget10_20",
-"budget20",
-"Centella"
+"budget20"
 ],
 "in": false
 },
 {
 "t": "Centella Soothing Cream",
 "u": "https://looliacloset.com/products/centella-soothing-cream",
-"p": 16.0,
-"c": null,
+"p": 12.0,
+"c": 16.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/SKIN1004_Madagascar_Centella_Soothing_Cream_75ML.jpg?v=1761301963&width=400",
 "type": "Face Care",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget10_20",
 "budget20",
 "Centella",
-"COSRX_SOMEBYMI",
-"discount-20-and-under"
+"COSRX_SOMEBYMI"
 ],
 "in": true
 },
 {
 "t": "Centella Tone Brightening Capsule Ampoule",
 "u": "https://looliacloset.com/products/tone-brightening-capsule-ampoule",
-"p": 24.0,
-"c": null,
+"p": 18.0,
+"c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Centella_Tone_Brightening_Capsule_Ampoule.jpg?v=1761201764&width=400",
 "type": "Face Serum",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "budget20_50",
 "Centella",
-"COSRX_SOMEBYMI",
-"discount-20-and-under"
+"COSRX_SOMEBYMI"
 ],
 "in": true
 },
@@ -36038,20 +36074,20 @@
 {
 "t": "Zero Pore Pads",
 "u": "https://looliacloset.com/products/zero-pore-pads",
-"p": 25.0,
-"c": null,
+"p": 18.75,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Medicube_Zero_Pore_Pads.jpg?v=1760430555&width=400",
 "type": "Face Toner",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "COSRX_SOMEBYMI",
 "Face Toner",
-"FEATURED_PRODUCTS",
-"for-her"
+"FEATURED_PRODUCTS"
 ],
 "in": false
 },
@@ -36289,100 +36325,100 @@
 {
 "t": "Collagen Niacinamide Jelly Cream",
 "u": "https://looliacloset.com/products/collagen-niacinamide-jelly-cream",
-"p": 25.0,
-"c": null,
+"p": 18.75,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/MedicubeCollagenJellyCream.jpg?v=1768932649&width=400",
 "type": "Face Cream",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "COSRX_SOMEBYMI",
 "Face Cream",
-"face&body",
-"FEATURED_PRODUCTS"
+"face&body"
 ],
 "in": false
 },
 {
 "t": "Zero Exosome Shot 2000",
 "u": "https://looliacloset.com/products/zero-exosome-shot-2000",
-"p": 25.0,
-"c": null,
+"p": 18.75,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Medicube_Zero_Exosome_Shot_2000.jpg?v=1760389735&width=400",
 "type": "Face Serum",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "Face Serum",
 "FEATURED_PRODUCTS",
-"glow-night",
-"Medicube"
+"glow-night"
 ],
 "in": true
 },
 {
 "t": "PDRN Pink Peptide Serum",
 "u": "https://looliacloset.com/products/pdrn-pink-peptide-serum",
-"p": 25.0,
-"c": null,
+"p": 18.75,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Medicube_PDRN_Pink_Peptide_Serum.jpg?v=1760387529&width=400",
 "type": "Face Serum",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "Face Serum",
 "FEATURED_PRODUCTS",
-"glow-night",
-"Medicube"
+"glow-night"
 ],
 "in": false
 },
 {
 "t": "Collagen Night Wrapping Mask",
 "u": "https://looliacloset.com/products/collagen-night-wrapping-mask",
-"p": 25.0,
-"c": null,
+"p": 18.75,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Medicube_Collagen_Night_Wrapping_Mask.jpg?v=1760369487&width=400",
 "type": "Face Mask",
 "tags": [
 "A8_KB_15",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_SouthKorea",
 "COSRX_SOMEBYMI",
 "face mask",
-"FEATURED_PRODUCTS",
-"glow-shine"
+"FEATURED_PRODUCTS"
 ],
 "in": true
 },
 {
 "t": "345 Relief Cream",
 "u": "https://looliacloset.com/products/dr-althea-345-relief-cream",
-"p": 29.0,
-"c": null,
+"p": 21.75,
+"c": 29.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Dr_Althea_345_Relief_Cream.jpg?v=1760365367&width=400",
 "type": "Face Cream",
 "tags": [
 "A8_Kbeauty",
 "BF_2025",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "budget20_50",
 "check-sets",
-"COSRX_SOMEBYMI",
-"discount-20-and-under"
+"COSRX_SOMEBYMI"
 ],
 "in": true
 },
@@ -36489,20 +36525,20 @@
 {
 "t": "The Vitamin C 13 Serum",
 "u": "https://looliacloset.com/products/the-vitamin-c-13-serum",
-"p": 23.0,
-"c": null,
+"p": 17.25,
+"c": 23.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/COSRX_The_Vitamin_C_13_Serum.png?v=1728476641&width=400",
 "type": "Face Serum",
 "tags": [
 "ANTI-AGE",
+"BF_NOPROMO",
 "Blemishes",
 "BP_SouthKorea",
 "budget20-40",
 "budget20_50",
 "COSRX",
-"COSRX_SOMEBYMI",
-"discount-20-and-under"
+"COSRX_SOMEBYMI"
 ],
 "in": false
 },
@@ -38526,12 +38562,12 @@
 "tags": [
 "Bassam Fattouh Cosmetics",
 "BF_Lipoffer",
-"BF_NOPROMO",
 "BP_Lebanon",
 "budget20_50",
 "check-sets",
 "discount-20-and-under",
-"FEATURED_PRODUCTS"
+"FEATURED_PRODUCTS",
+"lip gloss"
 ],
 "in": true
 },
@@ -43712,7 +43748,7 @@
 "discount-20-and-under",
 "Fragrance Set"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Luna Rossa Ocean Gift Set",
@@ -45187,108 +45223,108 @@
 {
 "t": "Ultra-Light Invisible Sunscreen SPF 50 +",
 "u": "https://looliacloset.com/products/ultra-light-invisible-sunscreen",
-"p": 18.0,
-"c": null,
+"p": 13.5,
+"c": 18.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_14_b417302f-bc3b-4502-ab50-f8d2d2e49c59.png?v=1752500611&width=400",
 "type": "Sunscreen",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget10_20",
 "budget20",
 "COSRX",
-"COSRX_SOMEBYMI",
-"discount-20-and-under"
+"COSRX_SOMEBYMI"
 ],
 "in": false
 },
 {
 "t": "The Niacinamide 15 Serum",
 "u": "https://looliacloset.com/products/the-niacinamide-15-serum",
-"p": 25.0,
-"c": null,
+"p": 18.75,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/XXL_p0174375654.jpg?v=1752493121&width=400",
 "type": "Face Serum",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_SouthKorea",
 "budget20",
 "budget20-40",
-"budget20_50",
-"COSRX"
+"budget20_50"
 ],
 "in": true
 },
 {
 "t": "AHA/BHA Clarifying Treatment Toner",
 "u": "https://looliacloset.com/products/aha-bha-clarifying-treatment-toner-1",
-"p": 20.0,
-"c": null,
+"p": 15.0,
+"c": 20.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_9_b949cb1a-fd35-4873-91dd-d76c0aa7ce5f.png?v=1752489287&width=400",
 "type": "Toner",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget10_20",
 "budget20",
 "COSRX",
-"COSRX_SOMEBYMI",
-"discount-20-and-under"
+"COSRX_SOMEBYMI"
 ],
 "in": true
 },
 {
 "t": "BHA Blackhead Power Liquid",
 "u": "https://looliacloset.com/products/blackhead-power-liquid",
-"p": 13.0,
-"c": null,
+"p": 9.75,
+"c": 13.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_10_4b37b28f-f45f-4681-a83b-668bcac0a6e2.png?v=1752487005&width=400",
 "type": "Exfoliator",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget10_20",
 "budget20",
 "COSRX",
-"COSRX_SOMEBYMI",
-"discount-20-and-under"
+"COSRX_SOMEBYMI"
 ],
 "in": true
 },
 {
 "t": "Advanced Snail Peptide Eye Cream",
 "u": "https://looliacloset.com/products/advanced-snail-peptide-eye-cream",
-"p": 28.0,
-"c": null,
+"p": 21.0,
+"c": 28.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_6_fadb761c-906b-4e15-ac43-751cdaee7920.png?v=1752482454&width=400",
 "type": "Eye Cream",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "budget20_50",
 "COSRX_SOMEBYMI",
-"discount-20-and-under",
-"eye cream"
+"discount-20-and-under"
 ],
 "in": true
 },
 {
 "t": "Advanced Snail 92 All In One Cream",
 "u": "https://looliacloset.com/products/advanced-snail-92",
-"p": 26.0,
-"c": null,
+"p": 19.5,
+"c": 26.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_8_bc3ecf32-cef5-478a-aeb4-e9cd15f3a989.png?v=1752480036&width=400",
 "type": "Face Cream",
@@ -45296,19 +45332,19 @@
 "A8_KB_10",
 "A8_Kbeauty",
 "Acne Treatment",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20_50",
 "COSRX",
-"COSRX_SOMEBYMI",
-"discount-20-and-under"
+"COSRX_SOMEBYMI"
 ],
 "in": false
 },
 {
 "t": "Clear Fit Master Patch",
 "u": "https://looliacloset.com/products/clear-fit-master-patch",
-"p": 6.0,
-"c": null,
+"p": 4.5,
+"c": 6.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_6_ab3959a1-8bbf-4f04-a9a9-9ed0134c6a94.png?v=1752478071&width=400",
 "type": "Acne Patch",
@@ -45317,30 +45353,30 @@
 "A8_Kbeauty",
 "Acne Treatment",
 "BF_2025",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20",
-"budget<10",
-"COSRX"
+"budget<10"
 ],
 "in": false
 },
 {
 "t": "Advanced Snail Mucin Gel Cleanser",
 "u": "https://looliacloset.com/products/advanced-snail-mucin-gel-cleanser",
-"p": 19.0,
-"c": null,
+"p": 14.25,
+"c": 19.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_6_ed328e42-8e6a-4ddf-ab0b-4ef6f64a6ab0.png?v=1752484288&width=400",
 "type": "Cleanser",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget10_20",
 "budget20",
 "Cleanser",
-"COSRX",
-"COSRX_SOMEBYMI"
+"COSRX"
 ],
 "in": true
 },
@@ -45354,13 +45390,13 @@
 "type": "Highlighter",
 "tags": [
 "Bassam Fattouh Cosmetics",
-"BF_NOPROMO",
 "BP_Lebanon",
 "budget20-40",
 "budget20_50",
 "check-sets",
 "Day13_ramadan",
-"discount-20-and-under"
+"discount-20-and-under",
+"Eyebrow"
 ],
 "in": true
 },
@@ -45502,7 +45538,7 @@
 "face&body",
 "first_in_collection"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Shock Plump",
@@ -45635,12 +45671,12 @@
 "tags": [
 "All_Set",
 "Bassam Fattouh Cosmetics",
-"BF_NOPROMO",
 "BF_Palette",
 "BP_Lebanon",
 "budget50_100",
 "budget60+",
-"check-sets"
+"check-sets",
+"discount-20-and-under"
 ],
 "in": false
 },
@@ -47883,8 +47919,8 @@
 {
 "t": "Lip Sleeping Mask",
 "u": "https://looliacloset.com/products/lip-sleeping-mask",
-"p": 29.0,
-"c": null,
+"p": 21.75,
+"c": 29.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_4_42f7aa13-168a-4dae-b667-950d38a518e6.png?v=1751534072&width=400",
 "type": "Face Mask",
@@ -47892,11 +47928,11 @@
 "A8_KB_15",
 "A8_Kbeauty",
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_SouthKorea",
 "budget20-40",
-"budget20_50",
-"COSRX_SOMEBYMI"
+"budget20_50"
 ],
 "in": false
 },
@@ -48034,9 +48070,9 @@
 "BF NOV 2025",
 "BF_2025",
 "BF_50%",
-"BF_NOPROMO",
 "BFC_BW_2023",
-"Black Friday Offers"
+"Black Friday Offers",
+"Black Friday OffersMAKEUP"
 ],
 "in": false
 },
@@ -48231,12 +48267,12 @@
 "tags": [
 "Bassam Fattouh Cosmetics",
 "beauty",
-"BF_NOPROMO",
 "BFC_BW_2023",
 "Black Friday Offers",
 "Black Friday OffersMAKEUP",
 "Black Friday | Up To 40%",
-"Black Friday | Up To 50%"
+"Black Friday | Up To 50%",
+"BP_Lebanon"
 ],
 "in": false
 },
@@ -52736,8 +52772,8 @@
 {
 "t": "Advanced Snail 96 Mucin Power Essence",
 "u": "https://looliacloset.com/products/advanced-snail-96-mucin-power-essence-1",
-"p": 25.0,
-"c": null,
+"p": 18.75,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/COSRX.jpg?v=1744034957&width=400",
 "type": "Toner",
@@ -52745,11 +52781,11 @@
 "A8_KB_10",
 "A8_Kbeauty",
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_SouthKorea",
 "budget20",
-"budget20-40",
-"budget20_50"
+"budget20-40"
 ],
 "in": true
 },
@@ -53815,8 +53851,8 @@
 {
 "t": "* Retinol Intense Trial Kit",
 "u": "https://looliacloset.com/products/retinol-intense-trial-kit",
-"p": 22.0,
-"c": null,
+"p": 16.5,
+"c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Some_by_mi.jpg?v=1743237901&width=400",
 "type": "Skin Care Set",
@@ -53824,51 +53860,51 @@
 "A8_KB_10",
 "A8_Kbeauty",
 "All_Set",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "budget20_50",
-"christmas-sets-2025",
-"COSRX_SOMEBYMI"
+"christmas-sets-2025"
 ],
 "in": true
 },
 {
 "t": "Retinol Intense Reactivating Serum",
 "u": "https://looliacloset.com/products/retinol-intense-reactivating-serum",
-"p": 32.0,
-"c": null,
+"p": 24.0,
+"c": 32.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Some_by_mi_1.jpg?v=1743238505&width=400",
 "type": "Face Serum",
 "tags": [
 "A8_KB_15",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_SouthKorea",
 "budget20-40",
 "budget20_50",
-"COSRX_SOMEBYMI",
-"discount-20-and-under"
+"COSRX_SOMEBYMI"
 ],
 "in": true
 },
 {
 "t": "Retinol Intense Advanced Triple Action Eye Cream",
 "u": "https://looliacloset.com/products/retinol-intense-advanced-triple-action-eye-cream",
-"p": 24.0,
-"c": null,
+"p": 18.0,
+"c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Some_by_mi_2.jpg?v=1743239062&width=400",
 "type": "Eye Cream",
 "tags": [
 "A8_KB_10",
 "A8_Kbeauty",
+"BF_NOPROMO",
 "BP_SouthKorea",
 "budget20-40",
 "budget20_50",
 "COSRX_SOMEBYMI",
-"discount-20-and-under",
-"eye cream"
+"discount-20-and-under"
 ],
 "in": false
 },
@@ -56401,13 +56437,13 @@
 "type": "Brow Pencil",
 "tags": [
 "Bassam Fattouh Cosmetics",
-"BF_NOPROMO",
 "BP_Lebanon",
 "budget20_50",
 "check-sets",
 "discount-20-and-under",
 "Eye",
-"Eyebrow"
+"Eyebrow",
+"eyebrow pencil"
 ],
 "in": true
 },
@@ -56421,13 +56457,13 @@
 "type": "Eye Brush",
 "tags": [
 "Bassam Fattouh Cosmetics",
-"BF_NOPROMO",
 "BP_Lebanon",
 "Brush",
 "brushes",
 "budget20-40",
 "budget20_50",
-"check-sets"
+"check-sets",
+"discount-20-and-under"
 ],
 "in": false
 },
@@ -56441,13 +56477,13 @@
 "type": "Sponge",
 "tags": [
 "Bassam Fattouh Cosmetics",
-"BF_NOPROMO",
 "BP_Lebanon",
 "budget10_20",
 "check-sets",
 "discount-20-and-under",
 "Face Sponge",
-"FEATURED_PRODUCTS"
+"FEATURED_PRODUCTS",
+"Makeup Sponge"
 ],
 "in": false
 },
@@ -56462,12 +56498,12 @@
 "tags": [
 "Bassam Fattouh Cosmetics",
 "BF_Bride",
-"BF_NOPROMO",
 "BP_Lebanon",
 "budget20_50",
 "check-sets",
 "discount-20-and-under",
-"FEATURED_PRODUCTS"
+"FEATURED_PRODUCTS",
+"New In Loolia Closet"
 ],
 "in": false
 },
@@ -56481,13 +56517,13 @@
 "type": "Face Brush",
 "tags": [
 "Bassam Fattouh Cosmetics",
-"BF_NOPROMO",
 "BP_Lebanon",
 "Brush",
 "budget20_50",
 "check-sets",
 "discount-20-and-under",
-"FEATURED_PRODUCTS"
+"FEATURED_PRODUCTS",
+"Makeup Tools"
 ],
 "in": false
 },
@@ -56501,13 +56537,13 @@
 "type": "Face Brush",
 "tags": [
 "Bassam Fattouh Cosmetics",
-"BF_NOPROMO",
 "BP_Lebanon",
 "Brush",
 "budget20_50",
 "check-sets",
 "discount-20-and-under",
-"FEATURED_PRODUCTS"
+"FEATURED_PRODUCTS",
+"Makeup Tools"
 ],
 "in": false
 },
@@ -56522,12 +56558,12 @@
 "tags": [
 "All_Set",
 "Bassam Fattouh Cosmetics",
-"BF_NOPROMO",
 "BF_Palette",
 "BP_Lebanon",
 "budget50_100",
 "budget60+",
-"check-sets"
+"check-sets",
+"discount-20-and-under"
 ],
 "in": false
 }
