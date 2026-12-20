@@ -6,7 +6,7 @@
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Exotica_x_Rami_Kadi_x_Maison_M.png?v=1797590366&width=400",
-"type": "Plants",
+"type": "Flowers",
 "tags": [
 "Birthdays",
 "Flowers",
@@ -17,7 +17,7 @@
 "For Him",
 "For Mom"
 ],
-"in": false
+"in": true
 },
 {
 "t": "24 Red Tulips",
@@ -320,7 +320,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": false
+"in": true
 },
 {
 "t": "December Cheers",
@@ -699,7 +699,7 @@
 "For Her",
 "For Him"
 ],
-"in": false
+"in": true
 },
 {
 "t": "New Year Spark",
@@ -1976,22 +1976,6 @@
 "in": true
 },
 {
-"t": "Harvest Festival",
-"u": "https://exotica.com/products/harvest-festival",
-"p": 93.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Harvest___FestivalwithIrap.jpg?v=1792129168&width=400",
-"type": "Flowers",
-"tags": [
-"Congratulations",
-"Flower Boxes",
-"Flowers",
-"Mixed Flowers"
-],
-"in": true
-},
-{
 "t": "Sagittarius Celebrations",
 "u": "https://exotica.com/products/sagittarius-celebrations",
 "p": 97.0,
@@ -2115,7 +2099,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/SunlitSmiles.jpg?v=1791461742&width=400",
 "type": "Flowers",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Think Pink",
@@ -2574,7 +2558,7 @@
 "New Born",
 "Pink"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Soon to Be Mrs.",
@@ -2946,7 +2930,7 @@
 "Gift Bundles",
 "Gold"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Leafy Charm",
@@ -3217,7 +3201,7 @@
 "Indoor Plants",
 "Plants"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Blossoms of Spring",
@@ -3268,7 +3252,7 @@
 "Mixed Colors",
 "Mixed Flowers"
 ],
-"in": false
+"in": true
 },
 {
 "t": "S-Shape Elm Bonsai",
@@ -3953,7 +3937,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/HallabBaklava_be3dd2b6-e2d1-4656-9bd6-7bf860fbed3f.jpg?v=1766144197&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Artificial Ficus Lyrata",
@@ -4029,7 +4013,7 @@
 "Indoor Plants",
 "Plants"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Optistar Asian",
@@ -4109,7 +4093,7 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Phalaenopsis Boquetto",
@@ -4991,7 +4975,7 @@
 "Flower Boxes",
 "Mixed Colors"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Purple Fluff",
@@ -5583,7 +5567,7 @@
 "Graduation",
 "Handheld Bouquets"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Yellow Puffs",
@@ -5603,7 +5587,7 @@
 "Get Well Soon",
 "Graduation"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Blushing Petals",
