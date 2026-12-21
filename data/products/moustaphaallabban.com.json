@@ -7154,39 +7154,12 @@
 "in": true
 },
 {
-"t": "Coach Cherry Parfum Gift Set",
-"u": "https://moustaphaallabban.com/products/coach-cherry-parfum-gift-set",
-"p": 53.4,
-"c": 89.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0377/3258/1508/files/propfix_15537893867652.jpg?v=1797087199&width=400",
-"type": "Perfumes & Fragrances",
-"tags": [
-"Gift Sets",
-"ny26"
-],
-"in": true
-},
-{
 "t": "Montblanc Legend Edt Gift Set",
 "u": "https://moustaphaallabban.com/products/montblanc-legend-edt-gift-set-1",
 "p": 65.25,
 "c": 87.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0377/3258/1508/files/propfix_15537893736580.jpg?v=1797087198&width=400",
-"type": "Perfumes & Fragrances",
-"tags": [
-"Gift Sets"
-],
-"in": true
-},
-{
-"t": "Montblanc Legend Edp Gift Set",
-"u": "https://moustaphaallabban.com/products/montblanc-legend-edp-gift-set-1",
-"p": 75.0,
-"c": 100.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0377/3258/1508/files/propfix_15537893474436.jpg?v=1797087198&width=400",
 "type": "Perfumes & Fragrances",
 "tags": [
 "Gift Sets"
@@ -36691,7 +36664,7 @@
 "Eau De Parfume Men",
 "Men"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Afnan Supremacy Noir Edp",
@@ -42718,6 +42691,34 @@
 "c": 75.48,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0377/3258/1508/products/3274872327191.jpg?v=1624696139&width=400",
+"type": "Givenchy Skincare",
+"tags": [
+"Givenchy Skincare",
+"view all Luxury skincare"
+],
+"in": true
+},
+{
+"t": "Givenchy Hydra Cream N&C",
+"u": "https://moustaphaallabban.com/products/givenchy-hydra-cream-n-c-50ml",
+"p": 80.92,
+"c": 89.91,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0377/3258/1508/products/cd23df0c-3cf2-4bcf-9b5c-e45fba45be78.jpg?v=1628339120&width=400",
+"type": "Givenchy Skincare",
+"tags": [
+"Givenchy Skincare",
+"view all Luxury skincare"
+],
+"in": true
+},
+{
+"t": "Givenchy Hydra Cream Ds",
+"u": "https://moustaphaallabban.com/products/givenchy-hydra-cream-ds-50ml",
+"p": 80.92,
+"c": 89.91,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0377/3258/1508/products/3274872328464.jpg?v=1624695891&width=400",
 "type": "Givenchy Skincare",
 "tags": [
 "Givenchy Skincare",
