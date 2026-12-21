@@ -9,13 +9,13 @@
 "type": "Full-bodied Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Blend",
 "Grape Varieties:Cabernet Sauvignon",
-"Grape Varieties:Syrah",
-"Organic:Natural"
+"Grape Varieties:Syrah"
 ],
 "in": true
 },
@@ -28,14 +28,14 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/Pinot_Noir.png?v=1766482664&width=400",
 "type": "Full-bodied Red Wine",
 "tags": [
+"00Discount",
 "16-25",
 "Alcohol Level:Medium",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Pinot Noir",
 "Grape Varieties:Single Varietal",
-"Organic:Natural",
-"Organic:Organic"
+"Organic:Natural"
 ],
 "in": true
 },
@@ -88,14 +88,14 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/Shiraz.png?v=1766479859&width=400",
 "type": "Full-bodied Red Wine",
 "tags": [
+"00Discount",
 "16-25",
 "Alcohol Level:Medium",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Single Varietal",
 "Grape Varieties:Syrah",
-"Organic:Natural",
-"Organic:Organic"
+"Organic:Natural"
 ],
 "in": true
 },
@@ -128,14 +128,14 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/Merwah.png?v=1766479035&width=400",
 "type": "Dry White Wine",
 "tags": [
+"00Discount",
 "16-25",
 "Alcohol Level:Medium",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
 "Food Pairing:Grilled fish and seafood",
 "Food Pairing:Lebanese Mezze",
-"Food Pairing:Light cheese - Goat cheese",
-"Food Pairing:Pasta and pizza"
+"Food Pairing:Light cheese - Goat cheese"
 ],
 "in": true
 },
@@ -169,13 +169,13 @@
 "type": "Light Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "Autumn",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
 "Food Pairing:Grilled fish and seafood",
-"Food Pairing:Lebanese Mezze",
-"Food Pairing:Pasta and pizza"
+"Food Pairing:Lebanese Mezze"
 ],
 "in": true
 },
@@ -189,13 +189,13 @@
 "type": "Light Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
 "Food Pairing:Grilled fish and seafood",
 "Food Pairing:Lebanese Mezze",
-"Food Pairing:Pasta and pizza",
-"Food Pairing:Red meat - Beef - Pork - Lamb"
+"Food Pairing:Pasta and pizza"
 ],
 "in": true
 },
@@ -229,13 +229,13 @@
 "type": "Dry White Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "blossom",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
 "Food Pairing:Grilled fish and seafood",
-"Food Pairing:Lebanese Mezze",
-"Food Pairing:Light cheese - Goat cheese"
+"Food Pairing:Lebanese Mezze"
 ],
 "in": true
 },
@@ -308,6 +308,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/Augusta_Arak_Gift_Box_Duo.png?v=1796994492&width=400",
 "type": "",
 "tags": [
+"00Discount",
 "16-25",
 "Christmas2026"
 ],
@@ -462,14 +463,14 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/New_Corpus_Christi_Bottle.png?v=1733050952&width=400",
 "type": "Full-bodied Red Wine",
 "tags": [
+"00Discount",
 "26-35",
 "Alcohol Level:Medium",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Blend",
 "Grape Varieties:Cabernet Franc",
-"Grape Varieties:Cabernet Sauvignon",
-"Grape Varieties:Merlot"
+"Grape Varieties:Cabernet Sauvignon"
 ],
 "in": true
 },
@@ -482,14 +483,14 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/products/sept-winery-merweh.png?v=1691568646&width=400",
 "type": "Dry White Wine",
 "tags": [
+"00Discount",
 "26-35",
 "Alcohol Level:Medium",
 "blossom",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
 "Food Pairing:Grilled fish and seafood",
-"Food Pairing:Lebanese Mezze",
-"Food Pairing:Light cheese - Goat cheese"
+"Food Pairing:Lebanese Mezze"
 ],
 "in": true
 },
@@ -543,13 +544,13 @@
 "type": "Dry White Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "blossom",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
 "Food Pairing:Grilled fish and seafood",
-"Food Pairing:Lebanese Mezze",
-"Food Pairing:Light cheese - Goat cheese"
+"Food Pairing:Lebanese Mezze"
 ],
 "in": true
 },
@@ -562,14 +563,14 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/products/chateau-trois-collines-pinot-noir.png?v=1691568553&width=400",
 "type": "Full-bodied Red Wine",
 "tags": [
+"00Discount",
 "16-25",
 "Alcohol Level:Medium",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Pinot Noir",
 "Grape Varieties:Single Varietal",
-"Levain",
-"Region:Bekaa Valley"
+"Levain"
 ],
 "in": true
 },
@@ -743,13 +744,13 @@
 "type": "Full-bodied Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "Autumn",
 "bachelor",
 "BR",
 "Cozy",
-"Food Pairing:Red meat - Beef - Pork - Lamb",
-"Food Pairing:Strong cheese - Roquefort - Blue cheese"
+"Food Pairing:Red meat - Beef - Pork - Lamb"
 ],
 "in": true
 },
@@ -823,13 +824,13 @@
 "type": "Full-bodied Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "BR",
 "crimson",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
-"Grape Varieties:Blend",
-"Grape Varieties:Cabernet Sauvignon"
+"Grape Varieties:Blend"
 ],
 "in": true
 },
@@ -871,7 +872,7 @@
 "Grape Varieties:Blend",
 "Grape Varieties:Merlot"
 ],
-"in": true
+"in": false
 },
 {
 "t": "IXSIR Grande Reserve Red 2019",
@@ -1000,14 +1001,14 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/ELRedNV.png?v=1706525075&width=400",
 "type": "Full-bodied Red Wine",
 "tags": [
+"00Discount",
 "36-55",
 "Alcohol Level:Medium",
 "Cozy",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Blend",
-"Grape Varieties:Cabernet Sauvignon",
-"Grape Varieties:Merlot"
+"Grape Varieties:Cabernet Sauvignon"
 ],
 "in": true
 },
@@ -1020,6 +1021,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/LeVain_Gourmet_Cold_Cuts_Box.png?v=1796381204&width=400",
 "type": "",
 "tags": [
+"00Discount",
 "56+",
 "Christmas2026"
 ],
@@ -1034,6 +1036,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/LeVin_Gourmet_Cheese_Charcuterie_Box.png?v=1796381108&width=400",
 "type": "",
 "tags": [
+"00Discount",
 "56+",
 "Christmas2026"
 ],
@@ -1048,6 +1051,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/LeVin_Artisan_Cheese_Platter_Box.png?v=1796380540&width=400",
 "type": "",
 "tags": [
+"00Discount",
 "56+",
 "Christmas2026"
 ],
@@ -1104,6 +1108,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/The_Spicy_Syrah_Gift_Collection.png?v=1796394801&width=400",
 "type": "",
 "tags": [
+"00Discount",
 "56+",
 "CHR25",
 "Christmas2026"
@@ -1119,6 +1124,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/The_Powerful_Cabernet_Collection.png?v=1796394698&width=400",
 "type": "",
 "tags": [
+"00Discount",
 "36-55",
 "CHR25",
 "Christmas2026"
@@ -1134,6 +1140,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/The_Fruity_Merlot_Gift_Collection.png?v=1796310509&width=400",
 "type": "",
 "tags": [
+"00Discount",
 "36-55",
 "CHR25",
 "Christmas2026"
@@ -1149,6 +1156,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/The_Soft_Pinot_Gift_Set_Poster.png?v=1796308859&width=400",
 "type": "",
 "tags": [
+"00Discount",
 "36-55",
 "CHR25",
 "Christmas2026"
@@ -1164,6 +1172,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/ChatGPT_Image_Dec_3_2026_04_35_06_PM.png?v=1796308533&width=400",
 "type": "",
 "tags": [
+"00Discount",
 "36-55",
 "CHR25",
 "Christmas2026"
@@ -1179,6 +1188,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/The_Queen_of_Singles_Wine_Gift_Set.png?v=1796308048&width=400",
 "type": "",
 "tags": [
+"00Discount",
 "36-55",
 "CHR25",
 "Christmas2026"
@@ -1274,14 +1284,14 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/products/chateau-ksara-2007.png?v=1691568406&width=400",
 "type": "Full-bodied Red Wine",
 "tags": [
+"00Discount",
 "26-35",
 "Alcohol Level:Medium",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Blend",
 "Grape Varieties:Cabernet Sauvignon",
-"Grape Varieties:Merlot",
-"Grape Varieties:Petit Verdot"
+"Grape Varieties:Merlot"
 ],
 "in": true
 },
@@ -1294,14 +1304,14 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/products/vertical-33-carignan.png?v=1691568849&width=400",
 "type": "Light Red Wine",
 "tags": [
+"00Discount",
 "16-25",
 "Alcohol Level:Medium",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
 "Food Pairing:Grilled fish and seafood",
 "Food Pairing:Lebanese Mezze",
-"Food Pairing:Pasta and pizza",
-"Food Pairing:Red meat - Beef - Pork - Lamb"
+"Food Pairing:Pasta and pizza"
 ],
 "in": true
 },
@@ -1335,13 +1345,13 @@
 "type": "Dry White Wine",
 "tags": [
 "0-15",
-"00Discount",
 "Alcohol Level:Medium",
 "crimson",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
 "Food Pairing:Grilled fish and seafood",
-"Food Pairing:Lebanese Mezze"
+"Food Pairing:Lebanese Mezze",
+"Food Pairing:Light cheese - Goat cheese"
 ],
 "in": true
 },
@@ -1355,13 +1365,13 @@
 "type": "Full-bodied Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "CS",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Cabernet Sauvignon",
-"Grape Varieties:Single Varietal",
-"horeca"
+"Grape Varieties:Single Varietal"
 ],
 "in": true
 },
@@ -1375,13 +1385,13 @@
 "type": "Full-bodied Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "Cozy",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Carignan",
-"Grape Varieties:Single Varietal",
-"horeca"
+"Grape Varieties:Single Varietal"
 ],
 "in": true
 },
@@ -1395,13 +1405,13 @@
 "type": "Light Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "bf",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
 "Food Pairing:Grilled fish and seafood",
-"Food Pairing:Lebanese Mezze",
-"Food Pairing:Pasta and pizza"
+"Food Pairing:Lebanese Mezze"
 ],
 "in": true
 },
@@ -1415,13 +1425,13 @@
 "type": "Dry White Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "BeirutCellar",
 "blossom",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
-"Food Pairing:Grilled fish and seafood",
-"Food Pairing:Lebanese Mezze"
+"Food Pairing:Grilled fish and seafood"
 ],
 "in": true
 },
@@ -1435,13 +1445,13 @@
 "type": "Dry White Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "blossom",
 "crimson",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
-"Food Pairing:Grilled fish and seafood",
-"Food Pairing:Lebanese Mezze"
+"Food Pairing:Grilled fish and seafood"
 ],
 "in": false
 },
@@ -1495,13 +1505,13 @@
 "type": "Light Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
 "Food Pairing:Grilled fish and seafood",
 "Food Pairing:Lebanese Mezze",
-"Food Pairing:Pasta and pizza",
-"Food Pairing:Red meat - Beef - Pork - Lamb"
+"Food Pairing:Pasta and pizza"
 ],
 "in": true
 },
@@ -1515,13 +1525,13 @@
 "type": "Dry White Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "blossom",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
 "Food Pairing:Grilled fish and seafood",
-"Food Pairing:Lebanese Mezze",
-"Food Pairing:Light cheese - Goat cheese"
+"Food Pairing:Lebanese Mezze"
 ],
 "in": false
 },
@@ -1555,13 +1565,13 @@
 "type": "Dry White Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "Bal",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
 "Food Pairing:Grilled fish and seafood",
-"Food Pairing:Lebanese Mezze",
-"Food Pairing:Light cheese - Goat cheese"
+"Food Pairing:Lebanese Mezze"
 ],
 "in": true
 },
@@ -1595,13 +1605,13 @@
 "type": "Full-bodied Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "Bal",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Blend",
-"Grape Varieties:Cabernet Sauvignon",
-"Grape Varieties:Caladoc"
+"Grape Varieties:Cabernet Sauvignon"
 ],
 "in": false
 },
@@ -1615,13 +1625,13 @@
 "type": "Dry White Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "blossom",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
 "Food Pairing:Grilled fish and seafood",
-"Food Pairing:Lebanese Mezze",
-"Food Pairing:Light cheese - Goat cheese"
+"Food Pairing:Lebanese Mezze"
 ],
 "in": true
 },
@@ -1634,14 +1644,14 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/products/clos-du-phoenix-chateau-cabernet-sauvignon.png?v=1691568982&width=400",
 "type": "Full-bodied Red Wine",
 "tags": [
+"00Discount",
 "16-25",
 "Alcohol Level:Medium",
 "CS",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Cabernet Sauvignon",
-"Grape Varieties:Single Varietal",
-"horeca"
+"Grape Varieties:Single Varietal"
 ],
 "in": true
 },
@@ -1715,13 +1725,13 @@
 "type": "Full-bodied Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "bf",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Agiorgetiko",
-"Grape Varieties:Blend",
-"Grape Varieties:Mourvedre"
+"Grape Varieties:Blend"
 ],
 "in": false
 },
@@ -1855,13 +1865,13 @@
 "type": "Dry Rosé Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
 "Food Pairing:Grilled fish and seafood",
 "Food Pairing:Lebanese Mezze",
-"Food Pairing:Light cheese - Goat cheese",
-"Food Pairing:Pasta and pizza"
+"Food Pairing:Light cheese - Goat cheese"
 ],
 "in": true
 },
@@ -2046,6 +2056,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/malt-and-wheat-transparent.png?v=1767721623&width=400",
 "type": "Whisky",
 "tags": [
+"00Discount",
 "16-25",
 "Alcohol Level:High",
 "Region:Mount Lebanon",
@@ -2098,16 +2109,16 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/Vin_Des_Cimes_400x1200_Transparent.png?v=1766483948&width=400",
 "type": "",
 "tags": [
+"00Discount",
 "16-25",
 "Alcohol Level:High",
 "Grape Varieties:Single Varietal",
 "Grape Varieties:Syrah",
 "Region:North Lebanon",
 "syrah tasting",
-"Type:Red",
-"Vintage:2018"
+"Type:Red"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mont d'Almaz Merwah 2024",
@@ -2138,14 +2149,14 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/CHATEAURAYAKPNG_24.png?v=1765629992&width=400",
 "type": "",
 "tags": [
+"00Discount",
 "26-35",
 "Alcohol Level:High",
 "April26",
 "Grape Varieties:Blend",
 "Grape Varieties:Cabernet Sauvignon",
 "Grape Varieties:Merlot",
-"Grape Varieties:Syrah",
-"Organic:Natural"
+"Grape Varieties:Syrah"
 ],
 "in": true
 },
@@ -2158,14 +2169,14 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/CHATEAURAYAKPNG_25.png?v=1765630036&width=400",
 "type": "",
 "tags": [
+"00Discount",
 "36-55",
 "Alcohol Level:High",
 "April26",
 "Grape Varieties:Blend",
 "Grape Varieties:Cabernet Sauvignon",
 "Grape Varieties:Merlot",
-"Grape Varieties:Syrah",
-"Organic:Natural"
+"Grape Varieties:Syrah"
 ],
 "in": true
 },
@@ -2179,13 +2190,13 @@
 "type": "",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "April26",
 "elias",
 "Grape varieties:Mariame",
 "Grape Varieties:Syrah",
-"Grape Varieties:Touriga Nacional",
-"Region:Bekaa Valley"
+"Grape Varieties:Touriga Nacional"
 ],
 "in": true
 },
@@ -2398,14 +2409,14 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/products/chateau-trois-collines-syrah-2018.png?v=1691568489&width=400",
 "type": "Full-bodied Red Wine",
 "tags": [
+"00Discount",
 "16-25",
 "Alcohol Level:Medium",
 "bf",
 "Earthy",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
-"Grape Varieties:Single Varietal",
-"Grape Varieties:Syrah"
+"Grape Varieties:Single Varietal"
 ],
 "in": true
 },
@@ -2438,14 +2449,14 @@
 "img": "",
 "type": "Full-bodied Red Wine",
 "tags": [
+"00Discount",
 "16-25",
 "Alcohol Level:Medium",
 "bf",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Blend",
-"Grape Varieties:Cabernet Sauvignon",
-"Grape Varieties:Syrah"
+"Grape Varieties:Cabernet Sauvignon"
 ],
 "in": true
 },
@@ -2598,13 +2609,13 @@
 "type": "Dry White Wine",
 "tags": [
 "0-15",
-"00Discount",
 "Alcohol Level:Medium",
 "blossom",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
 "Food Pairing:Grilled fish and seafood",
-"Food Pairing:Lebanese Mezze"
+"Food Pairing:Lebanese Mezze",
+"Food Pairing:Light cheese - Goat cheese"
 ],
 "in": true
 },
@@ -2678,13 +2689,13 @@
 "type": "Full-bodied Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Cabernet Sauvignon",
 "Grape Varieties:Merlot",
-"Grape Varieties:Syrah",
-"horeca"
+"Grape Varieties:Syrah"
 ],
 "in": true
 },
@@ -2697,14 +2708,14 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/products/karam-wines-saint-john.png?v=1691568683&width=400",
 "type": "Full-bodied Red Wine",
 "tags": [
+"00Discount",
 "16-25",
 "Alcohol Level:Medium",
 "Cozy",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Blend",
-"Grape Varieties:Cabernet Sauvignon",
-"Grape Varieties:Merlot"
+"Grape Varieties:Cabernet Sauvignon"
 ],
 "in": true
 },
@@ -2778,13 +2789,13 @@
 "type": "Dry White Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "bachelor",
 "blossom",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
-"Food Pairing:Grilled fish and seafood",
-"Food Pairing:Lebanese Mezze"
+"Food Pairing:Grilled fish and seafood"
 ],
 "in": true
 },
@@ -2798,13 +2809,13 @@
 "type": "Full-bodied Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "crimson",
 "elias",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
-"Grape Varieties:Cinsault",
-"Grape Varieties:Single Varietal"
+"Grape Varieties:Cinsault"
 ],
 "in": true
 },
@@ -2857,6 +2868,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/files/AnisaraqqanafarTransparent.png?v=1709544178&width=400",
 "type": "Arak",
 "tags": [
+"00Discount",
 "36-55",
 "Alcohol Level:High",
 "Levain",
@@ -2937,13 +2949,13 @@
 "type": "Full-bodied Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "Bal",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Merlot",
-"Grape Varieties:Single Varietal",
-"Levain"
+"Grape Varieties:Single Varietal"
 ],
 "in": true
 },
@@ -2997,13 +3009,13 @@
 "type": "Dry White Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "blossom",
 "Chardonnay Single",
 "crimson",
 "Food Pairing:Aperitif",
-"Food Pairing:Cold cuts",
-"Food Pairing:Grilled fish and seafood"
+"Food Pairing:Cold cuts"
 ],
 "in": true
 },
@@ -3037,13 +3049,13 @@
 "type": "Dry White Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "bachelor",
 "Bal",
 "blossom",
 "Food Pairing:Aperitif",
-"Food Pairing:Cold cuts",
-"Food Pairing:Grilled fish and seafood"
+"Food Pairing:Cold cuts"
 ],
 "in": true
 },
@@ -3129,14 +3141,14 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/products/chateau-ksara-chardonnay-cuvee-du-pape.png?v=1691568865&width=400",
 "type": "Dry White Wine",
 "tags": [
+"00Discount",
 "26-35",
 "Alcohol Level:Medium",
 "Chardonnay Single",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
 "Food Pairing:Grilled fish and seafood",
-"Food Pairing:Lebanese Mezze",
-"Food Pairing:Light cheese - Goat cheese"
+"Food Pairing:Lebanese Mezze"
 ],
 "in": false
 },
@@ -3149,14 +3161,14 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/products/chateau-musar-arak-triple-distilled-70cl.png?v=1691568526&width=400",
 "type": "Arak",
 "tags": [
+"00Discount",
 "16-25",
 "Alcohol Level:Medium",
 "blossom",
 "Grape Varieties:Blend",
 "Levain",
 "Region:Bekaa Valley",
-"sunset",
-"Tannins:Balanced"
+"sunset"
 ],
 "in": true
 },
@@ -3188,14 +3200,14 @@
 "img": "https://cdn.shopify.com/s/files/1/0970/2132/products/chateau-ksara-le-souverain-2011.png?v=1691568435&width=400",
 "type": "Full-bodied Red Wine",
 "tags": [
+"00Discount",
 "36-55",
 "Alcohol Level:Medium",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Blend",
 "Grape Varieties:Cabernet Sauvignon",
-"Levain",
-"Region:Bekaa Valley"
+"Levain"
 ],
 "in": false
 },
@@ -3209,13 +3221,13 @@
 "type": "Dry White Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "Bal",
 "blossom",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
-"Food Pairing:Grilled fish and seafood",
-"Food Pairing:Lebanese Mezze"
+"Food Pairing:Grilled fish and seafood"
 ],
 "in": true
 },
@@ -3229,13 +3241,13 @@
 "type": "Full-bodied Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Carignan",
 "Grape Varieties:Single Varietal",
-"intnlcarday",
-"Region:Bekaa Valley"
+"intnlcarday"
 ],
 "in": false
 },
@@ -3467,13 +3479,13 @@
 "type": "Arak",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:High",
 "blossom",
 "horeca",
 "Levain",
 "Region:Mount Lebanon",
-"sunset",
-"Tannins:No Tannins"
+"sunset"
 ],
 "in": true
 },
@@ -3546,13 +3558,13 @@
 "type": "Full-bodied Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "Cozy",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Blend",
-"Grape Varieties:Merlot",
-"Grape Varieties:Sangiovese"
+"Grape Varieties:Merlot"
 ],
 "in": true
 },
@@ -3586,13 +3598,13 @@
 "type": "Sweet Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:High",
 "blossom",
 "Food Pairing:Desserts",
 "Food Pairing:Foie gras",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
-"Grape Varieties:Pinot Gris",
-"horeca"
+"Grape Varieties:Pinot Gris"
 ],
 "in": true
 },
@@ -3766,13 +3778,13 @@
 "type": "Light Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "BeirutCellar",
 "elias",
 "Food Pairing:Aperitif",
 "Food Pairing:Cold cuts",
-"Food Pairing:Grilled fish and seafood",
-"Food Pairing:Lebanese Mezze"
+"Food Pairing:Grilled fish and seafood"
 ],
 "in": true
 },
@@ -3806,13 +3818,13 @@
 "type": "Full-bodied Red Wine",
 "tags": [
 "0-15",
+"00Discount",
 "Alcohol Level:Medium",
 "Cozy",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Single Varietal",
-"Grape Varieties:Syrah",
-"Region:South Lebanon"
+"Grape Varieties:Syrah"
 ],
 "in": true
 },
@@ -3826,13 +3838,13 @@
 "type": "Full-bodied Red Wine",
 "tags": [
 "0-15",
-"00Discount",
 "Alcohol Level:Medium",
 "Food Pairing:Red meat - Beef - Pork - Lamb",
 "Food Pairing:Strong cheese - Roquefort - Blue cheese",
 "Grape Varieties:Blend",
 "Grape Varieties:Cabernet Sauvignon",
-"Grape Varieties:Carignan"
+"Grape Varieties:Carignan",
+"Grape Varieties:Cinsault"
 ],
 "in": false
 }

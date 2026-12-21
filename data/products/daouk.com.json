@@ -1,6 +1,6 @@
 [
 {
-"t": "Remington Dry and Style Caring Rotating Air Styler AS7580 1000W",
+"t": "Remington AS7580 Blow Dry and Style Caring Rotating Air Styler 1000W",
 "u": "https://daouk.com/products/remington-as7580-dry-style-caring-rotating-air-styler-1000w",
 "p": 99.0,
 "c": null,
@@ -12,6 +12,7 @@
 "Airstyler",
 "AS7580",
 "Blow Dry & Style – Caring",
+"kb-rewritten",
 "Remington",
 "Rotating Air Styler",
 "seo-rewritten"
@@ -30,6 +31,7 @@
 "BareMe",
 "Brow Trimmer",
 "Facial Hair Remover",
+"kb-rewritten",
 "Remington",
 "seo-rewritten",
 "WFS200",
@@ -47,6 +49,7 @@
 "type": "Straighteners",
 "tags": [
 "Argan Oil",
+"kb-rewritten",
 "Remington",
 "S8550",
 "seo-rewritten",
@@ -57,7 +60,7 @@
 "in": true
 },
 {
-"t": "K18 TRIPLE BRIGHT PURPLE SHAMPOO 125ML",
+"t": "K18 Triple Bright Purple Shampoo 125ml",
 "u": "https://daouk.com/products/k18-triple-bright-purple-shampoo-125ml",
 "p": 44.0,
 "c": 55.0,
@@ -65,6 +68,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/k18-triple-bright-purple-shampoo-125ml-izzat-daouk-1.jpg?v=1797663794&width=400",
 "type": "Shampoo & Conditioning",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -98,16 +102,16 @@
 "BF_10",
 "Black_Friday_2026",
 "Intelligent",
+"kb-rewritten",
 "Keratin",
 "Protect",
 "Remington",
-"S8598",
-"seo-rewritten"
+"S8598"
 ],
 "in": true
 },
 {
-"t": "Remington Curl & Straight Confidence Rotating Hot Air Styler",
+"t": "Remington AS8606 Curl and Straight Confidence Rotating Hot Air Styler 800W",
 "u": "https://daouk.com/products/remington-as8606-curl-straight-confidence-rotating-hot-air-styler",
 "p": 98.79,
 "c": null,
@@ -117,6 +121,7 @@
 "tags": [
 "BF_10",
 "Black_Friday_2026",
+"kb-rewritten",
 "Remington As8606 Curl & Straight Confidence Rotating Hot Air Styler",
 "seo-rewritten"
 ],
@@ -134,16 +139,16 @@
 "BF_10",
 "Black_Friday_2026",
 "Coconut",
+"kb-rewritten",
 "Remington",
 "S5901",
 "seo-rewritten",
-"Smooth",
-"Straightener"
+"Smooth"
 ],
 "in": true
 },
 {
-"t": "REMINGTON CB9800 PROLUXE-YOU HAIR STYLING BRUSH 38MM",
+"t": "Remington CB9800 PROluxe You Adaptive Hot Brush 38mm",
 "u": "https://daouk.com/products/remington-cb9800-proluxe-you-hair-styling-brush-38mm",
 "p": 135.0,
 "c": null,
@@ -151,12 +156,13 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/remington-cb9800-proluxe-you-hair-styling-brush-38mm-izzat-daouk-1.jpg?v=1797577447&width=400",
 "type": "",
 "tags": [
+"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "Remington D5901 Coconut Smooth Hairdryer",
+"t": "Remington D5901 Coconut Smooth Hair Dryer 2200W",
 "u": "https://daouk.com/products/remington-d5901-coconut-smooth-hairdryer",
 "p": 79.0,
 "c": null,
@@ -169,14 +175,14 @@
 "Coconut",
 "D5901",
 "Hairdryer",
+"kb-rewritten",
 "Remington",
-"seo-rewritten",
-"Smooth"
+"seo-rewritten"
 ],
 "in": true
 },
 {
-"t": "Remington D3010 Power Dry 2000",
+"t": "Remington D3010 Power Dry 2000 Hair Dryer",
 "u": "https://daouk.com/products/remington-d3010-power-dry-2000",
 "p": 39.0,
 "c": null,
@@ -189,9 +195,9 @@
 "Black_Friday_2026",
 "D3010",
 "Dry",
+"kb-rewritten",
 "Power",
-"Remington",
-"seo-rewritten"
+"Remington"
 ],
 "in": true
 },
@@ -6197,25 +6203,6 @@
 "in": true
 },
 {
-"t": "Essence Gel Nail Color",
-"u": "https://daouk.com/products/essence-nail-polish",
-"p": 2.46,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/essence-gel-nail-color-izzat-daouk-1.webp?v=1796714131&width=400",
-"type": "Nail Polish",
-"tags": [
-"ESSENCE NAIL COLOR",
-"Gel Nail",
-"kb-rewritten",
-"Nail",
-"nail care",
-"Nail Polish",
-"seo-rewritten"
-],
-"in": true
-},
-{
 "t": "Essence Eyeliner Pen Extra Long Lasting 010",
 "u": "https://daouk.com/products/essence-eyeliner-pen-extra-long-lasting-010",
 "p": 3.9,
@@ -11009,22 +10996,6 @@
 "in": false
 },
 {
-"t": "Urban Care Sun Care Set",
-"u": "https://daouk.com/products/urban-care-sun-care-set",
-"p": 8.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/urban-care-sun-care-set-izzat-daouk-1.jpg?v=1792177657&width=400",
-"type": "Hair Oil Set",
-"tags": [
-"BF_20",
-"Black_Friday_2026",
-"kb-rewritten",
-"seo-rewritten"
-],
-"in": true
-},
-{
 "t": "Urban Care Sea Minerals Body Wash 500ml",
 "u": "https://daouk.com/products/urban-care-sea-minerals-body-wash-500-ml",
 "p": 5.0,
@@ -14226,7 +14197,7 @@
 "p": 85.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/charlotte-tilbury-big-lip-plumpgasm-mini-trio-izzat-daouk-1.png?v=1794899562&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/Product-Full.png?v=1797801369&width=400",
 "type": "Gift Set",
 "tags": [
 "2026",
@@ -15144,7 +15115,7 @@
 "seo-rewritten",
 "Women"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Solis Starline Hair Dryer 315B",
@@ -15650,7 +15621,7 @@
 "p": 16.56,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/urban-care-heat-protection-hair-spray-230c-izzat-daouk-1.jpg?v=1794295057&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/Urban-Care-Heat-Protect.jpg?v=1797801774&width=400",
 "type": "",
 "tags": [
 "kb-rewritten",
@@ -16104,7 +16075,7 @@
 "p": 69.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/olaplex-no-3-plus-complete-repair-treatment-100ml-izzat-daouk-1.jpg?v=1791963720&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/OlaplexNo.3PlusUltimateRepairTreatment100ml_1.avif?v=1797763779&width=400",
 "type": "HAIR CARE",
 "tags": [
 "Hair",
@@ -16113,7 +16084,7 @@
 "seo-rewritten",
 "Women"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Ice Platinum Laser Hair Removal System with Two Handpieces",
@@ -16341,7 +16312,7 @@
 "seo-rewritten",
 "volume_deal"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Wella Koleston Perfect 3/0 Permanent Hair Color 60ml",
@@ -45233,7 +45204,7 @@
 "seo-rewritten",
 "Strips"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Elie Saab Girl of Now Shine Eau de Parfum",
@@ -46607,23 +46578,6 @@
 "seo-rewritten"
 ],
 "in": false
-},
-{
-"t": "Color Club Nail Lacquer 15ml",
-"u": "https://daouk.com/products/color-club-nail-lacquer-15ml",
-"p": 5.44,
-"c": 6.09,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/color-club-nail-lacquer-15ml-izzat-daouk-1.jpg?v=1790540824&width=400",
-"type": "Nail Polish",
-"tags": [
-"Beauty",
-"Color Club Nail Lacquer Whispering White 11663",
-"kb-rewritten",
-"seo-rewritten",
-"Women"
-],
-"in": true
 },
 {
 "t": "Emporio Armani Stronger with You Intensely Eau de Parfum 100ml",
@@ -50232,5 +50186,54 @@
 "perfume for him"
 ],
 "in": true
+},
+{
+"t": "Versace pour Homme Dylan Blue Eau de Toilette 100ml",
+"u": "https://daouk.com/products/versace-pour-homme-dylan-blue-eau-de-toilette-100ml",
+"p": 143.19,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/versace-pour-homme-dylan-blue-eau-de-toilette-100ml-izzat-daouk-1.jpg?v=1792177733&width=400",
+"type": "Perfume",
+"tags": [
+"eau de toilette for him",
+"kb-rewritten",
+"perfume for him",
+"seo-rewritten"
+],
+"in": true
+},
+{
+"t": "Lancome Tresor in Love Eau de Parfum 75ml",
+"u": "https://daouk.com/products/lancome-paris-tresor-in-love-leau-de-parfum-75ml",
+"p": 154.29,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lancome-tresor-in-love-eau-de-parfum-75ml-izzat-daouk-1.png?v=1791873070&width=400",
+"type": "Perfume",
+"tags": [
+"eau de perfume for her",
+"kb-rewritten",
+"perfume",
+"perfume for her",
+"seo-rewritten"
+],
+"in": true
+},
+{
+"t": "Nina Ricci Premier Jour Eau de Parfum 100ml",
+"u": "https://daouk.com/products/nina-ricci-premier-jour-100ml-eau-de-parfum",
+"p": 99.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/nina-ricci-premier-jour-eau-de-parfum-100ml-izzat-daouk-1.png?v=1790540775&width=400",
+"type": "Perfume",
+"tags": [
+"eau de perfume for her",
+"kb-rewritten",
+"perfume for her",
+"seo-rewritten"
+],
+"in": false
 }
 ]
