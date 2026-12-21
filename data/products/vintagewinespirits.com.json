@@ -34,21 +34,6 @@
 "in": true
 },
 {
-"t": "Veuve Clicquot Rosé",
-"u": "https://vintagewinespirits.com/products/veuve-clicquot-rose",
-"p": 160.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/LMD-0605_1728x_6a487cc5-32ca-4c5f-91b8-7c1764c4b4e2.jpg?v=1726748032&width=400",
-"type": "Champagne",
-"tags": [
-"BNY",
-"Champagne",
-"Women's Day"
-],
-"in": true
-},
-{
 "t": "Laurent-Perrier La Cuvée + Coffret",
 "u": "https://vintagewinespirits.com/products/laurent-perrier-la-cuvee-coffret-75-champagne",
 "p": 80.0,
@@ -1533,7 +1518,7 @@
 "meat",
 "medium bodied"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Glenfiddich 18 Years Old",
