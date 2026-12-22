@@ -52,7 +52,7 @@
 {
 "t": "Custom Order",
 "u": "https://exotica.com/products/custom-order-2",
-"p": 694.0,
+"p": 42.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/0000_produced_at_exotica.jpg?v=1744022321&width=400",
@@ -118,7 +118,7 @@
 "For Him",
 "For Mom"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Golden Woodland",
@@ -260,7 +260,7 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Fiery Tulips",
@@ -300,7 +300,7 @@
 "For Her",
 "For Him"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Evergreen Forest Box",
@@ -719,12 +719,12 @@
 "For Her",
 "For Him"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Christmas Cheers!",
 "u": "https://exotica.com/products/christmas-cheers",
-"p": 123.0,
+"p": 145.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Christmas_cheers.jpg?v=1795545767&width=400",
@@ -739,7 +739,7 @@
 "For Friends",
 "For Her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mistletoe Dreams",
@@ -839,7 +839,7 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Winter Cottage",
@@ -859,7 +859,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Holiday Forest",
@@ -1072,7 +1072,7 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Poinsettia Magic",
@@ -1543,7 +1543,7 @@
 "Indoor Plants",
 "Plants"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Small Dracaena Fragrans",
@@ -2975,7 +2975,7 @@
 {
 "t": "Rose Prestige",
 "u": "https://exotica.com/products/rose-prestige",
-"p": 120.0,
+"p": 130.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Rose_Prestige1.jpg?v=1795784644&width=400",
@@ -2990,7 +2990,7 @@
 "Handheld Bouquets",
 "mixedflowers-bouquet"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Vanilla Roses",
@@ -4078,7 +4078,7 @@
 {
 "t": "Centerpiece Magic",
 "u": "https://exotica.com/products/centerpiece-magic",
-"p": 130.0,
+"p": 150.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/CentrepieceMagic.png?v=1795600488&width=400",
@@ -4093,7 +4093,7 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Phalaenopsis Boquetto",
@@ -4625,7 +4625,7 @@
 {
 "t": "Serene Clouds",
 "u": "https://exotica.com/products/serene-clouds",
-"p": 100.0,
+"p": 115.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Serene_Clouds11.jpg?v=1796138041&width=400",
@@ -4863,9 +4863,9 @@
 "in": true
 },
 {
-"t": "Colourful Sprinkles",
-"u": "https://exotica.com/products/colourful-sprinkles",
-"p": 115.0,
+"t": "Colorful Sprinkles",
+"u": "https://exotica.com/products/colorful-sprinkles",
+"p": 130.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/colourful2.png?v=1796740802&width=400",
@@ -5149,7 +5149,7 @@
 {
 "t": "Blooms Of Youth",
 "u": "https://exotica.com/products/blooms-of-youth",
-"p": 100.0,
+"p": 115.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Blooms_Of_Youth11.jpg?v=1795782791&width=400",
@@ -5293,7 +5293,7 @@
 {
 "t": "Blush Crush",
 "u": "https://exotica.com/products/blush-crush",
-"p": 105.0,
+"p": 115.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Blush_Crush.png?v=1796739824&width=400",
@@ -5313,12 +5313,12 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/SablesGourmetsChocolateBiscuitBox.png?v=1796048509&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Peace & Love",
 "u": "https://exotica.com/products/peace-love",
-"p": 100.0,
+"p": 115.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Peace_Love1.jpg?v=1795776103&width=400",
@@ -5338,7 +5338,7 @@
 {
 "t": "Small Kisses",
 "u": "https://exotica.com/products/small-kisses",
-"p": 120.0,
+"p": 135.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Small_Kisses1.jpg?v=1795775202&width=400",
@@ -5552,7 +5552,7 @@
 {
 "t": "Love",
 "u": "https://exotica.com/products/love",
-"p": 120.0,
+"p": 135.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Love1.jpg?v=1795780509&width=400",
@@ -5572,7 +5572,7 @@
 {
 "t": "Yellow Puffs",
 "u": "https://exotica.com/products/yellow-puffs",
-"p": 100.0,
+"p": 115.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Yellow_Puffs1.jpg?v=1795783832&width=400",
@@ -5592,7 +5592,7 @@
 {
 "t": "Blushing Petals",
 "u": "https://exotica.com/products/blushing-petals",
-"p": 120.0,
+"p": 135.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Blushing_Petals1.jpg?v=1795777561&width=400",
@@ -5675,7 +5675,7 @@
 {
 "t": "For My Baby",
 "u": "https://exotica.com/products/for-my-baby",
-"p": 120.0,
+"p": 135.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/For_My_Baby1.jpg?v=1795776881&width=400",
@@ -5710,7 +5710,7 @@
 "For Him",
 "For Kids"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Champagne Drappier Brut Magnum",
@@ -6220,7 +6220,7 @@
 "Love & Romance",
 "Red"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Desert Giant",
@@ -6269,7 +6269,7 @@
 "Mixed Flowers",
 "Pink"
 ],
-"in": true
+"in": false
 },
 {
 "t": "50 White Roses",
@@ -6568,7 +6568,7 @@
 "Red",
 "Roses"
 ],
-"in": true
+"in": false
 },
 {
 "t": "IXSIR Grande Réserve Red Lebanon",
