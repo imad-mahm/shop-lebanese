@@ -1,5 +1,38 @@
 [
 {
+"t": "Margarita Pack 1800 Tequila 70Cl + Cointreau 70Cl",
+"u": "https://vintagewinespirits.com/products/margarita-pack-copy",
+"p": 35.0,
+"c": 51.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/MargaritaPackSide1.png?v=1796657660&width=400",
+"type": "Tequila",
+"tags": [
+"Christmas Packs"
+],
+"in": true
+},
+{
+"t": "Château Beaumont Haut-Médoc 2018",
+"u": "https://vintagewinespirits.com/products/chateau-beaumont-haut-medoc-2016-copy",
+"p": 40.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/chateau_beaumont_haut_-_medoc_2018.jpg?v=1797857856&width=400",
+"type": "Wine",
+"tags": [
+"2013",
+"Bordeaux",
+"France",
+"lamb",
+"poultry",
+"red",
+"red meat",
+"SF"
+],
+"in": true
+},
+{
 "t": "Château Lynch-Bages 2019",
 "u": "https://vintagewinespirits.com/products/chateau-lynch-bages-2018-copy",
 "p": 330.0,
@@ -66,7 +99,7 @@
 "red",
 "smoked meat"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Joseph Drouhin La Forêt Bourgogne Chardonnay 2023",
@@ -1518,7 +1551,7 @@
 "meat",
 "medium bodied"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Glenfiddich 18 Years Old",
@@ -2701,7 +2734,7 @@
 "Champagne",
 "Women's Day"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Veuve Clicquot Brut",
@@ -3101,7 +3134,7 @@
 "prosecco",
 "WF25"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Vosne-Romanée, Domaine Mongeard-Mugneret",
@@ -3334,7 +3367,7 @@
 "Premium Deals 25",
 "Premium Picks"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Château La Croix Saint-Vincent",
@@ -3872,7 +3905,7 @@
 "Restock Your Bar",
 "The Essentials"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Provence Rose By Ott 2025",
@@ -4092,7 +4125,7 @@
 "Pasta/Pizza",
 "Piedmont"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Araucano Cabernet Sauvignon 2019",
@@ -4680,7 +4713,7 @@
 "wine",
 "WinesNA&R"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Joseph Drouhin Côte De Nuit-Village 2022",
@@ -7765,7 +7798,7 @@
 "spirits",
 "SSteals"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Jack Daniel's -  1 LTR",
@@ -8042,7 +8075,7 @@
 "FWS",
 "New & Restocked"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Piccini Millerighe Nero D'avola 2024",

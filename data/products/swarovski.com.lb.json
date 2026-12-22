@@ -1,5 +1,25 @@
 [
 {
+"t": "Mesmera ear cuffs, Marquise cut, White, Rhodium plated",
+"u": "https://swarovski.com.lb/products/5747998",
+"p": 220.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0026/9854/3213/files/5747998_png.jpg?v=1788530657&width=400",
+"type": "Earcuffs",
+"tags": [
+"Category_Earcuff",
+"Category_Earrings",
+"Collection_Mesmera",
+"Color_White",
+"Material_Rhodium plated",
+"Material_White Rhodium Plated",
+"New Collection",
+"Preorder"
+],
+"in": true
+},
+{
 "t": "Swan pendant, Mixed cuts, Swan, White, Mixed metal finish",
 "u": "https://swarovski.com.lb/products/5766824",
 "p": 235.0,
@@ -21442,7 +21462,7 @@
 "Selection_Gift",
 "Valentine_Gifts"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gema necklace, Mixed cuts, Dangling crystals, Multicolored, 18K gold finish",
@@ -24449,7 +24469,7 @@
 "Material_Gold-tone plated",
 "Selection_Gift"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Idyllia earrings Set (3), Mixed cuts, Flower, Multicolored, Gold-tone plated",
