@@ -1,5 +1,65 @@
 [
 {
+"t": "L’Oréal Paris Elvive Extraordinary Nourishing Full Routine",
+"u": "https://skinsociety.me/products/l-oreal-paris-elvive-extraordinary-nourishing-full-routine",
+"p": 18.61,
+"c": 22.38,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/OAPHoliday-Bundles_ELVIVE52.jpg?v=1797925864&width=400",
+"type": "",
+"tags": [
+"Brand_Elvive",
+"Bundle",
+"Category_Hair Expert",
+"Conditioner",
+"Hair Care",
+"Hair Expert",
+"Item Type_Shampoo",
+"Leave-in Conditioner"
+],
+"in": true
+},
+{
+"t": "L’Oréal Paris Elvive 72H Hyaluron Moisture Offer",
+"u": "https://skinsociety.me/products/l-oreal-paris-elvive-72h-hyaluron-moisture-offer",
+"p": 12.82,
+"c": 16.02,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/OAPHoliday-Bundles_ELVIVE50.jpg?v=1797922972&width=400",
+"type": "Casual",
+"tags": [
+"beautyblack",
+"Brand_Elvive",
+"Bundle",
+"Casual",
+"Casual Hair Care",
+"Category_Hair Expert",
+"Conditioner",
+"Hair Expert"
+],
+"in": true
+},
+{
+"t": "Black And White Box",
+"u": "https://skinsociety.me/products/black-and-white-box",
+"p": 0.0,
+"c": null,
+"cur": "USD",
+"img": "",
+"type": "POSM",
+"tags": [
+"Category_POSM",
+"holiday255",
+"holidaycpd",
+"No-Sync",
+"oap anniversary",
+"OAPB2G1",
+"POSM",
+"SEARCH_IGNORE"
+],
+"in": true
+},
+{
 "t": "Rice Pure Jelly Eye Patch",
 "u": "https://skinsociety.me/products/rice-pure-jelly-eye-patch",
 "p": 59.94,
@@ -897,7 +957,7 @@
 "Loyalty Program",
 "new arrivals"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Rejuvenating Caviar PDRN Real Deep Mask 1 BOX",
@@ -1958,7 +2018,7 @@
 "Baby & Mom",
 "Baby Feeding"
 ],
-"in": false
+"in": true
 },
 {
 "t": "The Ultimate Christmas Glow",
@@ -3319,7 +3379,7 @@
 "Gift Sets",
 "Loyalty Program"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Lady Tenderness Gift Set  - Body Mist 85ml + Body Lotion 90ml",
@@ -4100,8 +4160,8 @@
 {
 "t": "Squanorm Anti-Dandruff Treatment Shampoo - Oily Dandruff",
 "u": "https://skinsociety.me/products/squanorm-anti-dandruff-treatment-shampoo-oily-dandruff-ducray",
-"p": 12.0,
-"c": 16.0,
+"p": 12.75,
+"c": 17.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/1_2_b6e5b402-6d11-42f6-86eb-825b05edb9c5.png?v=1785483231&width=400",
 "type": "Dermocosmetics",
@@ -4429,7 +4489,7 @@
 "Product Type_Feeding Sets & Utensils",
 "Sub Category_Baby Feeding"
 ],
-"in": true
+"in": false
 },
 {
 "t": "HC 35 Compact Hair Dryer",
@@ -4509,7 +4569,7 @@
 "Foot & Hand Care",
 "For Her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gentle Scoop Silicone Spoons",
@@ -4629,7 +4689,7 @@
 "eye creams & serums",
 "Gift Sets"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Isdinceutics Retinal Intense Serum + Free Fotoultra Magic Repair SPF50 - Kit",
@@ -4689,7 +4749,7 @@
 "Face Serums",
 "Gift Sets"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Uriage Depiderm Serum + Free Depiderm Eye Contour - Kit",
@@ -5164,7 +5224,7 @@
 "3701429855024",
 "Brand_Adopt"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cœur à Cœur Set - EDP 30ml & Shower Gel & Body Milk",
@@ -5224,7 +5284,7 @@
 "Item Type_Day & Night Care",
 "Loyalty Program"
 ],
-"in": true
+"in": false
 },
 {
 "t": "HC50 Hair Dryer",
@@ -5284,7 +5344,7 @@
 "Category_Parapharmacy",
 "Category_Tools & Accessories"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Manicure/Pedicure Set",
@@ -6057,7 +6117,7 @@
 "Product Type_Urinary Comfort",
 "Standard Size"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Bactigyn",
@@ -6097,7 +6157,7 @@
 "Product Type_Sleeping & Stress Disorder",
 "Sleeping & Stress Disorder"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mustela Pannier Clay - Gift",
@@ -6813,7 +6873,7 @@
 "Moisturizers",
 "No-Sync"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Miracle 360 Cup 12M+",
@@ -7008,7 +7068,7 @@
 "Loyalty Program",
 "No-Sync"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lift Integral The Firmness And Lift Anti-Aging Cream Routine",
@@ -7328,7 +7388,7 @@
 "8436591926290",
 "8436591926290-42516332314717"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mini Candle Set - Candy Cane + Cinnamon Roll + Galette des Rois",
@@ -7933,8 +7993,8 @@
 {
 "t": "Style Fixing Gel For Hair Styling",
 "u": "https://skinsociety.me/products/style-fixing-gel-for-hair-styling",
-"p": 16.5,
-"c": 22.0,
+"p": 17.25,
+"c": 23.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_03dae75e-66fb-4286-a7bb-64d50053d2ed.png?v=1794831184&width=400",
 "type": "Dermocosmetics",
@@ -8188,7 +8248,7 @@
 "Face Serums",
 "Item Type_Day & Night Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Total Eye Lift Collection Set",
@@ -8248,7 +8308,7 @@
 "Brand_Clarins",
 "Category_ Skin Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Hydra-Essentiel Collection Set",
@@ -8288,7 +8348,7 @@
 "eye creams & serums",
 "Gift Sets"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Extra-Firming Collection Christmas Set",
@@ -8308,7 +8368,7 @@
 "Brand_Clarins",
 "Category_ Skin Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Eye Collection Set",
@@ -8328,7 +8388,7 @@
 "Brand_Clarins",
 "Category_Skin Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cryo Mask Holiday Set",
@@ -8348,7 +8408,7 @@
 "Luxury",
 "Luxury Skin Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Beauty Flash Balm Collection",
@@ -8528,7 +8588,7 @@
 "Hand & Foot",
 "Hands & Feet"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Néroli Gift Set - Well-Being Fragrant Water 30ml & Hand Cream 30ml",
@@ -9525,7 +9585,7 @@
 "new arrivals",
 "No-Sync"
 ],
-"in": true
+"in": false
 },
 {
 "t": "La Nuit de l’Homme Eau de Parfum",
@@ -10381,7 +10441,7 @@
 "Eau De Toilette",
 "For Her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Hydra Bomb Green Tea Super-Hydrating & Rebalancing Tissue Mask",
@@ -12336,7 +12396,7 @@
 "Product Type_Digestive Problems",
 "Sub Category_Food Supplements"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Krampix Magnesium+ B6",
@@ -12776,7 +12836,7 @@
 "8011607393855",
 "8011607393855-43096565284957"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Let's Bloom Body Milk",
@@ -12953,8 +13013,8 @@
 {
 "t": "Gentle Eye Makeup Remover - Sensitive Eyes",
 "u": "https://skinsociety.me/products/gentle-eye-makeup-remover-sensitive-eyes-avene",
-"p": 13.5,
-"c": 18.0,
+"p": 14.25,
+"c": 19.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/products/3282779051378.jpg?v=1674490823&width=400",
 "type": "Dermocosmetics",
@@ -13264,8 +13324,8 @@
 {
 "t": "Sublime Curl Nutri-Activating Cream - Wavy, Curly Hair",
 "u": "https://skinsociety.me/products/sublime-curl-nutri-activating-cream-wavy-curly-hair-rene-furterer",
-"p": 21.75,
-"c": 29.0,
+"p": 22.5,
+"c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_365d1d57-0a85-40cc-b11a-e728654e237b.png?v=1792068599&width=400",
 "type": "Dermocosmetics",
@@ -13596,7 +13656,7 @@
 "POSM",
 "SEARCH_IGNORE"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Medicube PDRN Hydrating Gel Cleanser - Gift",
@@ -13822,8 +13882,8 @@
 {
 "t": "DermAbsolu Intensive Reshaping Night Cream",
 "u": "https://skinsociety.me/products/dermabsolu-intensive-reshaping-night-cream",
-"p": 33.75,
-"c": 45.0,
+"p": 34.5,
+"c": 46.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updatedphoto_0800a888-0688-43a0-92a6-6d738f0b88a5.png?v=1791808255&width=400",
 "type": "Dermocosmetics",
@@ -14237,7 +14297,7 @@
 "Make Up",
 "new arrivals"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Garnier Small Mochi Mystery - Gift",
@@ -16622,8 +16682,8 @@
 {
 "t": "Epithelliale Ultra Repair Balm Patch",
 "u": "https://skinsociety.me/products/epithelliale-ultra-repair-balm-patch",
-"p": 16.5,
-"c": 22.0,
+"p": 17.25,
+"c": 23.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/1_2_3928c8ae-7989-476b-a31d-84ae9835235b.png?v=1790247055&width=400",
 "type": "Dermocosmetics",
@@ -16959,8 +17019,8 @@
 {
 "t": "Blond Highlights Conditioner with Chamomile - Blond Hair",
 "u": "https://skinsociety.me/products/blond-highlights-conditioner-with-chamomile-blond-hair-klorane",
-"p": 9.75,
-"c": 13.0,
+"p": 10.5,
+"c": 14.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/klorane-blond-highlights-conditioner-with-chamomile-blond-hair-skin-society-shop-address-country-1.jpg?v=1686484070&width=400",
 "type": "Dermocosmetics",
@@ -17133,13 +17193,13 @@
 "Parapharmacy",
 "Product Type_Anemia"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Nourishing Conditioner with Mango Butter - Dry Hair",
 "u": "https://skinsociety.me/products/nourishing-conditioner-with-mango-butter-dry-hair-klorane",
-"p": 9.75,
-"c": 13.0,
+"p": 10.5,
+"c": 14.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/klorane-nourishing-conditioner-with-mango-butter-dry-hair-skin-society-shop-address-country-1.jpg?v=1686484070&width=400",
 "type": "Dermocosmetics",
@@ -17193,7 +17253,7 @@
 "No-Sync",
 "Parapharmacy"
 ],
-"in": true
+"in": false
 },
 {
 "t": "GlobiFer Iron Capsules",
@@ -19505,7 +19565,7 @@
 "Casual Fragrances",
 "Category_Bath & Body"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Frozen Gift Set Body Spray 200ml & Elsa Shower Gel & Shampoo 1D 400ml",
@@ -19844,7 +19904,7 @@
 "Loyalty Program",
 "new arrivals"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Eau my Unicorn Gift Set Body Spray 200ml & Shower gel & Shampoo 1D 400ml",
@@ -20190,10 +20250,10 @@
 {
 "t": "Elvive Hyaluron Pure Full Routine Bundle",
 "u": "https://skinsociety.me/products/elvive-hyaluron-pure-full-routine-bundle",
-"p": 12.39,
+"p": 14.0,
 "c": 17.7,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/Artboard1copy_88184d93-3156-4cac-bdfc-e0f356ac4e64.jpg?v=1788870086&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/OAPHoliday-Bundles_ELVIVE51.jpg?v=1797925121&width=400",
 "type": "Casual",
 "tags": [
 "2025 JAN Flash Sale",
@@ -20245,7 +20305,7 @@
 "Parapharmacy",
 "Product Type_Digestive Problems"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Double Wood Magnesium Malate 1500Mg",
@@ -20305,7 +20365,7 @@
 "Product Type_Pain & Cramps",
 "Product Type_Sleeping & Stress Disorder"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Double Wood Magnesium L-threonate",
@@ -20325,7 +20385,7 @@
 "Parapharmacy",
 "Product Type_Memory & Concentration"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Glycolic-Bright Glowing Day Cream & Glycolic Bright Anti-Dark Spot Daily UV Fluid Duo",
@@ -22638,7 +22698,7 @@
 "Color_Bronzer",
 "LIQUIDATION35"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revolution Air Blur Matte Liquid Lipstick",
@@ -23598,7 +23658,7 @@
 "Baby & Mom",
 "Baby Cream & Lotion"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Velvety Shower Oil Enriched with Argan & Almond Oils - Sensitive & Dry Skin",
@@ -23723,8 +23783,8 @@
 {
 "t": "Elution Rebalancing Shampoo - Limits Recurrence",
 "u": "https://skinsociety.me/products/elution-rebalancing-shampoo-limits-recurrence-ducray",
-"p": 14.25,
-"c": 19.0,
+"p": 15.0,
+"c": 20.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/ducray-elution-rebalancing-shampoo-limits-recurrence-skin-society-shop-address-country-1.jpg?v=1686483808&width=400",
 "type": "Dermocosmetics",
@@ -24143,8 +24203,8 @@
 {
 "t": "Color Enhancing Shampoo with Pomegranate - Color-Treated Hair",
 "u": "https://skinsociety.me/products/color-enhancing-shampoo-with-pomegranate-color-treated-hair-klorane",
-"p": 7.5,
-"c": 10.0,
+"p": 8.25,
+"c": 11.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/klorane-color-enhancing-shampoo-with-pomegranate-color-treated-hair-skin-society-shop-address-country-1.jpg?v=1686488559&width=400",
 "type": "Dermocosmetics",
@@ -24398,7 +24458,7 @@
 "Acne & Blemishes",
 "Acne-Prone Skin"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Vamp! Lip Pencil",
@@ -24898,7 +24958,7 @@
 "Item Type_Eau de Toilette",
 "Loyalty Program"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Allure Homme Sport Eau Extreme",
@@ -25171,7 +25231,7 @@
 "Brand_Paco Rabanne",
 "Category_Fragrances"
 ],
-"in": false
+"in": true
 },
 {
 "t": "DRAW ENTRY CARD - K-BEAUTY BUNDLE GIFT",
@@ -26508,7 +26568,7 @@
 "Loyalty Program",
 "Masks & Patches"
 ],
-"in": true
+"in": false
 },
 {
 "t": "PDRN Collagen Gua Sha Neck Wrinkle Cream 5% Volufiline",
@@ -26844,7 +26904,7 @@
 "Luxury",
 "Luxury Fragrances"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Flower By Kenzo Coffret",
@@ -27340,7 +27400,7 @@
 "SAVE20",
 "SAVE22"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Veea Face Lip Nourishing Mask",
@@ -28559,7 +28619,7 @@
 {
 "t": "Joone Washing Gel",
 "u": "https://skinsociety.me/products/joone-washing-gel",
-"p": 19.98,
+"p": 20.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3760303887438.jpg?v=1786017151&width=400",
@@ -28574,7 +28634,7 @@
 "Product Type_Body Wash & Shower Gel",
 "SAVE20"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Joone Washing Cream",
@@ -28619,7 +28679,7 @@
 {
 "t": "Joone Gentle Shampoo",
 "u": "https://skinsociety.me/products/joone-gentle-shampoo",
-"p": 19.98,
+"p": 20.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3760303883478.jpg?v=1786016584&width=400",
@@ -28634,12 +28694,12 @@
 "Product Type_Shampoo",
 "SAVE20"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Joone Hydrating Milk",
 "u": "https://skinsociety.me/products/joone-hydrating-milk",
-"p": 19.98,
+"p": 20.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3760303880101.jpg?v=1786016469&width=400",
@@ -28654,7 +28714,7 @@
 "Product Type_Body Lotion & Oils",
 "SAVE20"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Enlighten Vitamin C 15% + PHA Serum",
@@ -28774,7 +28834,7 @@
 "Skin Care",
 "Sub Category_Sun Care"
 ],
-"in": false
+"in": true
 },
 {
 "t": "K Ceutic SPF 50",
@@ -28987,7 +29047,7 @@
 "SAVE22",
 "SEARCH_IGNORE"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Ralph Lauren Blue Navy Cap - Gift",
@@ -29844,7 +29904,7 @@
 "face wash",
 "Face Wash & Cleansers"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Uriage AP hair anti hair loss shampoo",
@@ -30044,7 +30104,7 @@
 "Category_Make Up",
 "Category_Tools & Accessories"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Isdin Love Your Skin Beach Bag - Gift",
@@ -31077,7 +31137,7 @@
 "Product Type_Nerves",
 "Sub Category_Food Supplements"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Magvida Advanced Magnesium Glycinate",
@@ -32682,8 +32742,8 @@
 {
 "t": "Ducray Kelual DS Anti-Dandruff Cleansing Gel",
 "u": "https://skinsociety.me/products/ducray-kelual-ds-anti-dandruff-cleansing-gel",
-"p": 12.75,
-"c": 17.0,
+"p": 13.5,
+"c": 18.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/1_2_186ee719-4395-4b6e-8388-23f42c4f5fcd.png?v=1784208074&width=400",
 "type": "Dermocosmetics",
@@ -32782,8 +32842,8 @@
 {
 "t": "Hydrance SPF 30 Moisturizing Cream,40ml",
 "u": "https://skinsociety.me/products/hydrance-spf-30-moisturizing-cream-40ml",
-"p": 21.0,
-"c": 28.0,
+"p": 21.75,
+"c": 29.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/1_2_cfabe509-8316-4f69-b707-e397aa9b553c.png?v=1784197924&width=400",
 "type": "Dermocosmetics",
@@ -32822,8 +32882,8 @@
 {
 "t": "Ducray Kelual DS Intensive Anti-dandruff Treatment Shampoo",
 "u": "https://skinsociety.me/products/ducray-kelual-ds-intensive-anti-dandruff-treatment-shampoo",
-"p": 15.75,
-"c": 21.0,
+"p": 16.5,
+"c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/1_2.png?v=1784187911&width=400",
 "type": "Dermocosmetics",
@@ -32877,7 +32937,7 @@
 "Product Type_Cardiovascular Diseases",
 "Sub Category_Food Supplements"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Noreva Trio White Méla Anti-dark spot eye contour",
@@ -33896,26 +33956,6 @@
 "in": true
 },
 {
-"t": "Glycolic Gloss Full Routine",
-"u": "https://skinsociety.me/products/glycolic-gloss-full-routine-1",
-"p": 10.05,
-"c": 12.54,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/updated3.jpg?v=1785488460&width=400",
-"type": "Casual",
-"tags": [
-"Brand_Elvive",
-"Bundle",
-"Casual Hair Care",
-"Category_Hair Expert",
-"Conditioner",
-"GLYCOLIC GLOSS",
-"Hair Care",
-"Hair Expert"
-],
-"in": false
-},
-{
 "t": "Age Lift Face & Eye Duo",
 "u": "https://skinsociety.me/products/age-lift-face-eye-duo",
 "p": 44.75,
@@ -34091,8 +34131,8 @@
 {
 "t": "Color Glow Repairing Glow Conditioner",
 "u": "https://skinsociety.me/products/color-glow-repairing-glow-conditioner",
-"p": 32.25,
-"c": 43.0,
+"p": 33.75,
+"c": 45.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/u5wa3z31qn5sjrqnpwbkrntd6wew68pxa646bko_f8dfa281-b73e-43db-adca-c993a95730c3.webp?v=1782895956&width=400",
 "type": "Dermocosmetics",
@@ -34245,7 +34285,7 @@
 {
 "t": "Actimega",
 "u": "https://skinsociety.me/products/actimega",
-"p": 18.87,
+"p": 19.43,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5281066101060.jpg?v=1783079451&width=400",
@@ -34560,8 +34600,8 @@
 {
 "t": "Melascreen Control Invisible Fluid SPF50+ 30ml",
 "u": "https://skinsociety.me/products/melascreen-control-invisible-fluid-spf50-30-ml",
-"p": 21.0,
-"c": 28.0,
+"p": 20.25,
+"c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/ducray-melascreen-control-365-jours-fluide-invisible-spf50-30ml.jpg?v=1782812899&width=400",
 "type": "Dermocosmetics",
@@ -35889,7 +35929,7 @@
 "Parapharmacy",
 "Product Type_Detox"
 ],
-"in": true
+"in": false
 },
 {
 "t": "NOW Glucomannan 575 Mg",
@@ -36692,7 +36732,7 @@
 "Hair Expert",
 "Item Type_Shampoo"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Absolu Kératine Mask & Shampoo Duo",
@@ -37788,7 +37828,7 @@
 "Product Type_Healthy Snacking",
 "Sub Category_Nutrition"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Caramel Waffle Biscuit",
@@ -38473,8 +38513,8 @@
 {
 "t": "Avene Ultra Fluid Invisible SPF50",
 "u": "https://skinsociety.me/products/avene-ultra-fluid-invisible-spf50",
-"p": 21.75,
-"c": 29.0,
+"p": 23.25,
+"c": 31.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3282770392654.jpg?v=1763549869&width=400",
 "type": "Dermocosmetics",
@@ -38533,8 +38573,8 @@
 {
 "t": "Dermabsolu Redensifying Day Cream",
 "u": "https://skinsociety.me/products/dermabsolu-redensifying-day-cream",
-"p": 36.0,
-"c": 48.0,
+"p": 36.75,
+"c": 49.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/u5wa3z31qn5sjwnqz45id1nw9rf1r1pebyxcsaa.webp?v=1778834530&width=400",
 "type": "Dermocosmetics",
@@ -38917,7 +38957,7 @@
 "Parapharmacy",
 "Product Type_Joints & Cartilages"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Thyroid Energy",
@@ -39174,7 +39214,7 @@
 "Loyalty Program",
 "Parapharmacy"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Candida Support",
@@ -39274,7 +39314,7 @@
 "Product Type_Joints & Cartilages",
 "Sub Category_Food Supplements"
 ],
-"in": true
+"in": false
 },
 {
 "t": "ArthroCare Advanced Joint Support",
@@ -40010,8 +40050,8 @@
 {
 "t": "High Protection Tinted Compact Sable SPF50",
 "u": "https://skinsociety.me/products/high-protection-tinted-compact-sable-spf50",
-"p": 26.99,
-"c": 35.99,
+"p": 27.0,
+"c": 36.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/avene-compact-color-spf50-sand.jpg?v=1777101801&width=400",
 "type": "Dermocosmetics",
@@ -40242,7 +40282,7 @@
 "Product Type_Blood Sugar Control",
 "Sub Category_Food Supplements"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Alfa Fresh Minty Mouthwash 0.12%",
@@ -40282,7 +40322,7 @@
 "Parapharmacy",
 "Product Type_Foot Health Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Maybelline Lifter Serum Concealer, Full Coverage, Includes 2% Peptides + Caffeine to Hydrate & Brighten Under Eyes",
@@ -40415,7 +40455,7 @@
 {
 "t": "Betafort Omega-3 1000MG",
 "u": "https://skinsociety.me/products/betafort-omega-3-1000mg",
-"p": 18.87,
+"p": 22.2,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5281066101299.jpg?v=1776429816&width=400",
@@ -40693,8 +40733,8 @@
 {
 "t": "Body 24-Hour Effective Deodorant",
 "u": "https://skinsociety.me/products/avene-deodorant-efficacite-24h",
-"p": 12.0,
-"c": 16.0,
+"p": 12.75,
+"c": 17.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/1_1_7c471339-61cf-400e-87d6-1501b804719d.png?v=1778661109&width=400",
 "type": "Dermocosmetics",
@@ -42018,7 +42058,7 @@
 "tags": [
 "5283001033191"
 ],
-"in": false
+"in": true
 },
 {
 "t": "GlobiFer Baby Liquid Iron",
@@ -42114,7 +42154,7 @@
 "Product Type_Hair Treatment/Others",
 "SAVE20"
 ],
-"in": true
+"in": false
 },
 {
 "t": "ROSELIFT Masque Tenseur Liftant",
@@ -42313,8 +42353,8 @@
 {
 "t": "Melascreen Control 365 Days Tinted Protective Anti Spots Fluid SPF 50+",
 "u": "https://skinsociety.me/products/melascreen-control-365-days-tinted-protective-anti-spots-fluid-spf-50",
-"p": 21.0,
-"c": 28.0,
+"p": 21.75,
+"c": 29.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/u5wa3z31qn5secsfz14e1ckztxxm3gtc7sxu6fe.webp?v=1774342834&width=400",
 "type": "Dermocosmetics",
@@ -42333,8 +42373,8 @@
 {
 "t": "Avène mineral fluid SPF50+ Sunscreen 40ml | Ultra Light 100% Mineral Filter for Intolerant Skin - Matte Finish",
 "u": "https://skinsociety.me/products/ultra-light-mineral-filter-for-intolerant-skin-matte-finish",
-"p": 22.5,
-"c": 30.0,
+"p": 23.25,
+"c": 31.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/AveneUltraLight100_MineralFilterForIntolerantSkinFluidMatteFinishSunscreenSPF50.webp?v=1774342638&width=400",
 "type": "Dermocosmetics",
@@ -42353,8 +42393,8 @@
 {
 "t": "Protect X-Trem Stick Invisible Very High Protection SPF 50+",
 "u": "https://skinsociety.me/products/protect-x-trem-stick-invisible-very-high-protection-spf-50",
-"p": 17.35,
-"c": 23.13,
+"p": 17.25,
+"c": 23.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/6267062_1.webp?v=1774273187&width=400",
 "type": "Dermocosmetics",
@@ -44686,12 +44726,12 @@
 "Protein Bars",
 "Sub Category_Nutrition"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Quest Chocolate Peanut Butter Protein Bar",
 "u": "https://skinsociety.me/products/quest-chocolate-peanut-butter-protein-bar",
-"p": 7.26,
+"p": 8.96,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/888849000456.jpg?v=1773400597&width=400",
@@ -44808,8 +44848,8 @@
 {
 "t": "Sabal Sebum-Regulating Treatment Shampoo For Oily Hair",
 "u": "https://skinsociety.me/products/sabal-sebum-regulating-treatment-shampoo-for-oily-hair",
-"p": 11.25,
-"c": 15.0,
+"p": 12.0,
+"c": 16.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/7_ab33d020-0904-4358-8d93-d7451e7cb168.png?v=1772181147&width=400",
 "type": "Dermocosmetics",
@@ -44828,8 +44868,8 @@
 {
 "t": "Sabal Argeal Saily Sebum-Absorbing Shampoo For Oily Hair",
 "u": "https://skinsociety.me/products/sabal-argeal-saily-sebum-absorbing-shampoo-for-oily-hair",
-"p": 14.25,
-"c": 19.0,
+"p": 15.0,
+"c": 20.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/1_1_edea02da-fe30-4977-951f-70fc9acec503.png?v=1772109140&width=400",
 "type": "Dermocosmetics",
@@ -45002,26 +45042,6 @@
 "Sub Category_Value Deals",
 "SubCategory_Value Deals",
 "Value Deal"
-],
-"in": false
-},
-{
-"t": "Colour Protect Shampoo & Conditioner & Extraordinary Hair Oil Treatment",
-"u": "https://skinsociety.me/products/colour-protect-shampoo-conditioner-extraordinary-hair-oil-treatment",
-"p": 13.3,
-"c": 16.62,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/sArtboard1copy12-100_787bd0be-f772-42b9-a967-adbadc4feb9b.jpg?v=1773131633&width=400",
-"type": "Casual",
-"tags": [
-"Bundle",
-"No-Sync",
-"oap3",
-"Product Type_Value Deals",
-"Sub Category_Value Deals",
-"SubCategory_Value Deals",
-"Value Deal",
-"Value Deals"
 ],
 "in": false
 },
@@ -46552,7 +46572,7 @@
 "Parapharmacy",
 "Product Type_Cardiovascular Diseases"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Super Enzymes",
@@ -46657,7 +46677,7 @@
 {
 "t": "Crispy Cappucino Wafer",
 "u": "https://skinsociety.me/products/crispy-cappucino-wafer",
-"p": 0.74,
+"p": 0.73,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/7630486403731.jpg?v=1772630979&width=400",
@@ -46672,7 +46692,7 @@
 "Parapharmacy",
 "Product Type_Diabetic Friendly"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Crispy Strawberry Wafer",
@@ -46812,7 +46832,7 @@
 "Product Type_Organic Variety",
 "Sub Category_Nutrition"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Myactide-Rx",
@@ -48122,7 +48142,7 @@
 "Product Type_Healthy Snacking",
 "Sub Category_Nutrition"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Classic Monk Fruit Sweetner",
@@ -48162,7 +48182,7 @@
 "Product Type_Organic Variety",
 "Sub Category_Nutrition"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Natural Almond Flour",
@@ -48382,7 +48402,7 @@
 "Product Type_Healthy Snacking",
 "Sub Category_Nutrition"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Kids Peanut Puffs Chips",
@@ -48507,8 +48527,8 @@
 {
 "t": "Triphasic Active Grow Fortifying Anti-Breakage Mask",
 "u": "https://skinsociety.me/products/triphasic-active-grow-fortifying-anti-breakage-mask",
-"p": 32.25,
-"c": 43.0,
+"p": 33.75,
+"c": 45.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/rene-furterer-triphasic-active-grow-mask-200-ml.jpg?v=1770989069&width=400",
 "type": "Dermocosmetics",
@@ -48527,8 +48547,8 @@
 {
 "t": "Triphasic Grow Growth Activating Shampoo",
 "u": "https://skinsociety.me/products/triphasic-grow-growth-activating-shampoo",
-"p": 21.75,
-"c": 29.0,
+"p": 22.5,
+"c": 30.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/furterer-triphasic-active-grow-growth-activating-shampoo-200ml.png?v=1770991449&width=400",
 "type": "Dermocosmetics",
@@ -48547,8 +48567,8 @@
 {
 "t": "A-Derma Biology Hydra-Protective Dermatological Cleansing Foam",
 "u": "https://skinsociety.me/products/a-derma-biology-hydra-protective-dermatological-cleansing-foam",
-"p": 14.25,
-"c": 19.0,
+"p": 15.0,
+"c": 20.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/7123406_adermabiologyespuma150ml.webp?v=1770799302&width=400",
 "type": "Dermocosmetics",
@@ -49002,7 +49022,7 @@
 "Product Type_Healthy Snacking",
 "Sub Category_Nutrition"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lemon Wafer",
@@ -50285,7 +50305,7 @@
 "Sub Category_Dental Care",
 "Toothbrushes"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Interdental Angle Brush Size 1 -0.45MM",
@@ -50390,7 +50410,7 @@
 {
 "t": "Liquid Allulose Sweetner",
 "u": "https://skinsociety.me/products/liquid-allulose-sweetner",
-"p": 6.74,
+"p": 6.75,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5285001705894.jpg?v=1770048178&width=400",
@@ -50465,7 +50485,7 @@
 "Product Type_Healthy Snacking",
 "Sub Category_Nutrition"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Organic Maple Peanut Butter",
@@ -50490,7 +50510,7 @@
 {
 "t": "Crunchy Peanut Butter",
 "u": "https://skinsociety.me/products/crunchy-peanut-butter",
-"p": 3.4,
+"p": 3.45,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5285001705320.jpg?v=1768235642&width=400",
@@ -50505,7 +50525,7 @@
 "Product Type_Organic Variety",
 "Sub Category_Nutrition"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Creamy Peanut Butter",
@@ -50545,7 +50565,7 @@
 "Product Type_Organic Variety",
 "Sub Category_Nutrition"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Organic Sesame Tahini",
@@ -50570,7 +50590,7 @@
 {
 "t": "Natural Psyllium Husk Powder",
 "u": "https://skinsociety.me/products/natural-psyllium-husk-powder",
-"p": 8.74,
+"p": 9.75,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5285001704873.jpg?v=1770047805&width=400",
@@ -50605,7 +50625,7 @@
 "Product Type_Diabetic Friendly",
 "Sub Category_Nutrition"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Organic Golden Flaxseeds",
@@ -51150,7 +51170,7 @@
 {
 "t": "Sucralose Sachets",
 "u": "https://skinsociety.me/products/sucralose-sachets",
-"p": 4.75,
+"p": 5.48,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/7630486401782.jpg?v=1768923131&width=400",
@@ -51165,7 +51185,7 @@
 "Product Type_Diabetic Friendly",
 "Sub Category_Nutrition"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Natural Milk Chocolate",
@@ -51470,7 +51490,7 @@
 {
 "t": "Stevia Sugar",
 "u": "https://skinsociety.me/products/stevia-sugar",
-"p": 6.05,
+"p": 6.36,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/7630486402550.jpg?v=1768923380&width=400",
@@ -51485,7 +51505,7 @@
 "Product Type_Diabetic Friendly",
 "Sub Category_Nutrition"
 ],
-"in": false
+"in": true
 },
 {
 "t": "White Chocolate With Goji Berry",
@@ -52545,7 +52565,7 @@
 "Product Type_Healthy Snacking",
 "Sub Category_Nutrition"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Cheese Rice Cake Pops",
@@ -52625,7 +52645,7 @@
 "Product Type_Healthy Snacking",
 "Sub Category_Nutrition"
 ],
-"in": false
+"in": true
 },
 {
 "t": "White Chocolate Rice Bar",
@@ -52765,7 +52785,7 @@
 "Product Type_Healthy Snacking",
 "Sub Category_Nutrition"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Little Nature Biscuit",
@@ -54082,7 +54102,7 @@
 {
 "t": "Orzobon Instant Barley Drink",
 "u": "https://skinsociety.me/products/orzobon-instant-barley-drink",
-"p": 6.65,
+"p": 6.75,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/8018699002917.jpg?v=1768235874&width=400",
@@ -54137,7 +54157,7 @@
 "Product Type_Organic Variety",
 "Sub Category_Nutrition"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Organic Chlorella Powder",
@@ -54384,7 +54404,7 @@
 "Product Type_Gluten Free",
 "Sub Category_Nutrition"
 ],
-"in": true
+"in": false
 },
 {
 "t": "White Square Bread",
@@ -54777,7 +54797,7 @@
 "Parapharmacy",
 "Product Type_Accessories"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Tongue Cleaner",
@@ -54917,7 +54937,7 @@
 "Product Type_Accessories",
 "Sub Category_Family Health"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Comfort Polypropylen Filler",
@@ -54977,7 +54997,7 @@
 "Product Type_Accessories",
 "Sub Category_Family Health"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Mama Herbal Nursing Tea",
@@ -55437,7 +55457,7 @@
 "Product Type_Toothpaste",
 "Sub Category_Dental Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Strip 4Pcs (NG-101S)",
@@ -55617,7 +55637,7 @@
 "Medical Skin Care",
 "new arrivals"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sunscreen Spf50 Tinted Medium",
@@ -55697,7 +55717,7 @@
 "eye creams & serums",
 "Eyes"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Holly the Hot Choccy Buddy",
@@ -56637,7 +56657,7 @@
 "Parapharmacy",
 "Product Type_Gluten Free"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Organic Dark Chocolate Filled Biscuit",
@@ -56857,7 +56877,7 @@
 "Sub Category_Dental Care",
 "Toothbrushes"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lacalut Sensitive Toothpaste",
@@ -57097,7 +57117,7 @@
 "Sub Category_Dental Care",
 "Toothpaste"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Fresh Mint Mouthwash (1+1)",
@@ -57197,7 +57217,7 @@
 "Item Type_Face Wash & Cleansers",
 "Item Type_Make Up Removers"
 ],
-"in": true
+"in": false
 },
 {
 "t": "OG Towels",
@@ -57277,7 +57297,7 @@
 "Product Type_Toothbrushes",
 "Sub Category_Dental Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Total Plaque Pro Release Whitening Toothpaste",
@@ -57582,7 +57602,7 @@
 {
 "t": "Black Volcano Toothpaste",
 "u": "https://skinsociety.me/products/black-volcano-toothpaste",
-"p": 8.65,
+"p": 8.66,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/8017331089675.jpg?v=1766421140&width=400",
@@ -58417,7 +58437,7 @@
 "OMG",
 "Product Type_Bath & Body"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Synchro Skin Radiant Lifting Concealer",
@@ -59134,26 +59154,6 @@
 "Day & Night Care",
 "EOY26",
 "Item Type_Day & Night Care",
-"Loyalty Program"
-],
-"in": false
-},
-{
-"t": "Camouflage + Matt Concealer Waterproof",
-"u": "https://skinsociety.me/products/camouflage-matt-concealer-waterproof",
-"p": 3.87,
-"c": 4.3,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/4059729518224.jpg?v=1765981798&width=400",
-"type": "Casual",
-"tags": [
-"Brand_Essence",
-"Casual",
-"Casual Make Up",
-"Category_Make Up",
-"Concealer",
-"EOY26",
-"Eyes",
 "Loyalty Program"
 ],
 "in": false
