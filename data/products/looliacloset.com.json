@@ -1,5 +1,101 @@
 [
 {
+"t": "Oat Shampoo",
+"u": "https://looliacloset.com/products/klorane-oat-shampoo",
+"p": 11.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/klorane-oat-shampoo-200ml.png?v=1797945869&width=400",
+"type": "Shampoo",
+"tags": [
+"babies & kids",
+"Black Friday Hairecare Offers",
+"Black Friday Offers",
+"Black Friday | Up To 40%",
+"Black Friday | Up To 50%",
+"BP_France",
+"budget<10",
+"DCRY_ADRM_AVN"
+],
+"in": false
+},
+{
+"t": "Quinine Conditioner",
+"u": "https://looliacloset.com/products/klorane-quinine-conditioner",
+"p": 14.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/klorane-quinine-conditioner-200ml.jpg?v=1797947008&width=400",
+"type": "Conditioner",
+"tags": [
+"Anti-Hair Loss",
+"Blue_Monday26",
+"BP_France",
+"budget20",
+"budget<10",
+"conditioner",
+"FEATURED_PRODUCTS",
+"for-her"
+],
+"in": false
+},
+{
+"t": "Advanced Night Repair Eye Lift + Sculpt Eye Cream",
+"u": "https://looliacloset.com/products/advanced-night-repair-eye-lift-sculpt-eye-cream",
+"p": 102.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Advanced_Night_Repair_Eye_Lift_Sculpt_Eye_Cream.png?v=1760444197&width=400",
+"type": "Eye Cream",
+"tags": [
+"BP_US",
+"budget50_100",
+"budget60+",
+"discount-20-to-30",
+"Estée Lauder",
+"eye cream",
+"FEATURED_PRODUCTS",
+"for-her"
+],
+"in": true
+},
+{
+"t": "Double Wear Foundation Pump",
+"u": "https://looliacloset.com/products/estee-lauder-double-wear-foundation-pump",
+"p": 16.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Est_e_Lauder_Double_Wear_Foundation_Pump.jpg?v=1784212566&width=400",
+"type": "Makeup Tools",
+"tags": [
+"BP_US",
+"Estee Lauder",
+"FEATURED_PRODUCTS",
+"Makeup Tools"
+],
+"in": true
+},
+{
+"t": "Facial Brush | 4 in 1",
+"u": "https://looliacloset.com/products/facial-brush-4-in-1",
+"p": 5.8,
+"c": 6.82,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Geske_-_Facial_Brush_4_in_1_-_Gray.jpg?v=1729682825&width=400",
+"type": "Facial Brush",
+"tags": [
+"All_Set",
+"BF_2025",
+"BP_Germany",
+"budget<10",
+"check-sets",
+"discount-20-and-under",
+"Geske",
+"shp_50_less_bf_23"
+],
+"in": true
+},
+{
 "t": "The Hyaluronic Set",
 "u": "https://looliacloset.com/products/the-ordinary-the-hyaluronic-set",
 "p": 13.0,
@@ -75,7 +171,7 @@
 "Electric Shaver",
 "Remington"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Trim & Fit Detail Kit",
@@ -91,7 +187,7 @@
 "Hair Trimmer",
 "Remington"
 ],
-"in": true
+"in": false
 },
 {
 "t": "My Groom Hair Clipper",
@@ -107,7 +203,7 @@
 "Hair Clippers&Trimmers",
 "Remington"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Hello Kitty & Friends Hair Color Mascara",
@@ -505,7 +601,8 @@
 "Bundle",
 "Factorybundle",
 "Haircare_experience26",
-"Ifran"
+"Ifran",
+"Valued Bundles"
 ],
 "in": true
 },
@@ -697,7 +794,7 @@
 "Haircare_experience26",
 "Kérastase"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Genesis Trio Thermique 27 Set",
@@ -729,7 +826,7 @@
 "Haircare_experience26",
 "Kérastase"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gloss Absolu Creme Duo 27 Set",
@@ -761,7 +858,7 @@
 "Haircare_experience26",
 "Kérastase"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Blue Me Matte Liquid Lipstick",
@@ -1736,7 +1833,7 @@
 "Factorybundle",
 "Revilin"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gift From Revilin : Gua Sha",
@@ -3227,7 +3324,7 @@
 "Factorybundle",
 "LDB"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Invisible Hydrating Fluid Sunscreen + FREE Mini Hydrating Cleanser",
@@ -3773,7 +3870,7 @@
 "Day17_Ramadan",
 "discount-20-to-30"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Curl & Straight Hair Dryer, 3 Styling Nozzles",
@@ -3833,7 +3930,7 @@
 "Day17_Ramadan",
 "discount-20-to-30"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Silk Hair Dryer",
@@ -3873,7 +3970,7 @@
 "Day17_Ramadan",
 "discount-20-to-30"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Ceramic Straightener",
@@ -3893,7 +3990,7 @@
 "Day17_Ramadan",
 "discount-20-to-30"
 ],
-"in": true
+"in": false
 },
 {
 "t": "345 Relief Cream + 345 Relief Cream Mist + FREE Eye Mask At 10% OFF",
@@ -4742,7 +4839,7 @@
 "OAP_Holidays",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revitalift Day Cream + Night Cream + FREE Gifting Box At 25% OFF",
@@ -4822,7 +4919,7 @@
 "OAP_Holidays",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revitalift Day Cream + Laser Retinol Night Serum At 25% OFF",
@@ -4842,7 +4939,7 @@
 "OAP_Holidays",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Hyaluron Expert Serum + Day Cream + Night Cream + FREE Hyaluron Expert Cleansing Gel + FREE Gifting Box",
@@ -5041,7 +5138,7 @@
 "L'Oréal Paris",
 "OAP_Holidays"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Men Expert Barber Club , Wash + Deodorant Spray + Moisturizer + Beard Oil  At 30% OFF",
@@ -5060,7 +5157,7 @@
 "OAP_Holidays",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Any 2 Treatments At 20% OFF",
@@ -6070,7 +6167,7 @@
 "Factorybundle",
 "NYX Professional Makeup"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Face Glue Setting Spray + Primer + The Brow Glue Crazy Lift Gel + FREE Pouch",
@@ -6625,7 +6722,7 @@
 "Day17_Ramadan",
 "discount-20-to-30"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Loolia Christmas Box",
@@ -7551,7 +7648,7 @@
 "L'Oréal Paris",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Men Expert Barber Club , Wash + Roll On + Moisturizer + Beard Oil + FREE Comb At 30% OFF",
@@ -8872,7 +8969,7 @@
 "Garnier_UD_BF",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Any Ultra Doux Shampoo + Conditioner + Leave In + FREE Floral String Bag At 20% OFF",
@@ -8891,7 +8988,7 @@
 "Garnier_UD_BF",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Any Ultra Doux Shampoo + Conditioner + Leave In + FREE Floral String Bag At 20% OFF",
@@ -9052,7 +9149,7 @@
 "Garnier_UD_BF",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Ultra Doux Avocado Shea Butter Shampoo + Conditioner + Leave In + Serum + FREE Floral String Bag At 25% OFF",
@@ -9200,7 +9297,7 @@
 "Garnier_UD_BF",
 "UD_Grape"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Wibo Star Box Christmas Advent Calendar 2026",
@@ -9234,7 +9331,7 @@
 "hide_product_status",
 "SEARCHANISE_IGNORE"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Any Elvive Shampoo + Any Conditioner + Any Oil Replacement + FREE Heart Brush At 25% OFF",
@@ -9599,7 +9696,7 @@
 "OAP_Skin_BF",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Hyaluron Expert Cleansing Gel + Face Serum + Day Cream + Night Cream + FREE Pouch At 30% OFF",
@@ -10858,7 +10955,7 @@
 "Remington",
 "Remington_November26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "F4 Style Series Foil Shaver",
@@ -10892,7 +10989,7 @@
 "Remington",
 "Remington_November26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "X3 Power-X Series Hair Clipper Gift Pack",
@@ -10909,7 +11006,7 @@
 "Remington",
 "Remington_November26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Style Edition Straightener Gift Set",
@@ -10943,7 +11040,7 @@
 "Remington",
 "Remington_November26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "AIRvive Rotating Curling Wand",
@@ -10960,7 +11057,7 @@
 "Remington",
 "Remington_November26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sapphire Luxe Airstyler",
@@ -10977,7 +11074,7 @@
 "Remington",
 "Remington_November26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Shine Therapy PRO AC Hair Dryer",
@@ -10994,7 +11091,7 @@
 "Remington",
 "Remington_November26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Silk AC Hair Dryer",
@@ -11011,7 +11108,7 @@
 "Remington",
 "Remington_November26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "AIRvive Digital Hair Dryer",
@@ -11045,7 +11142,7 @@
 "Remington",
 "Remington_November26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Pearl Straightener",
@@ -11062,7 +11159,7 @@
 "Remington",
 "Remington_November26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "AIRvive 2-in-1 Air Styler",
@@ -11079,7 +11176,7 @@
 "Remington",
 "Remington_November26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Klorane Volumizing Shampoo with Almond Milk",
@@ -11456,7 +11553,7 @@
 "women'secret",
 "WS_MIST_NOPROMO"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Body Mist - Twilight Allure 250mL",
@@ -12781,7 +12878,7 @@
 "Revitalift_bundles",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revitalift Triple Power Serum + Eye Corrector + Day Cream At 15% OFF",
@@ -14345,7 +14442,7 @@
 "Factorybundle",
 "Foundation"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Hydra Matte Lipstick 409",
@@ -15443,7 +15540,7 @@
 "Skin 1004",
 "Skin Care Set"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Line Loud Lip Liner Pencil + Lip Gloss + FREE Line Gloss Holder",
@@ -16663,7 +16760,7 @@
 "Skin Glow Edit",
 "SUNSCREEN"
 ],
-"in": false
+"in": true
 },
 {
 "t": "MINT- 11 Piece Brush Set With Holder",
@@ -21142,7 +21239,7 @@
 "FEATURED_PRODUCTS",
 "Tubbees"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cherry Luxe Gift Box",
@@ -22835,7 +22932,7 @@
 "Nasmati",
 "nasmati_act"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Moroccan Argan Oil Heat Protectant Spray 110 mL",
@@ -24221,7 +24318,7 @@
 "L'Oréal Paris",
 "Skin Glow Edit"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Lip Bundle Matte Ink, Gloss, Vinyl + Free Hair Clip At 20% OFF",
@@ -25372,7 +25469,7 @@
 "Skin Glow Edit",
 "skincare must"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Abib Airy Sunstick Smoothing Bar SPF Pore & Oil Control 23g",
@@ -25392,7 +25489,7 @@
 "SM_Facecare",
 "SM_Kbeauty"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Maybelline Colossal Bubble Washable Mascara for Bold Volume",
@@ -27482,7 +27579,7 @@
 "Hair Clippers&Trimmers",
 "Hair Tools"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Multi Groomer MT725E",
@@ -27502,7 +27599,7 @@
 "Hair Clippers&Trimmers",
 "Hair Tools"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Men's  Hair Trimmer E695E",
@@ -27522,7 +27619,7 @@
 "Hair Clippers&Trimmers",
 "Hair Tools"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Super-X Metal Grooming Kit",
@@ -27636,7 +27733,7 @@
 "Hair Multi-Styler",
 "Hair Tools"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Easy Waves C260E",
@@ -27745,7 +27842,7 @@
 "Hair Straightener",
 "Hair Tools"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Smooth Ceramic 230",
@@ -27819,7 +27916,7 @@
 "Hair Dryer",
 "Hair Tools"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Turbo Smooth Hair Dryer 2200W",
@@ -28063,7 +28160,7 @@
 "CPD_ex_april26",
 "CPD_EXC_17March"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Panthenol Comfort Moisturizing Cream Jar - Anti-Scratching Cream For Dry Skin, Atopy Prone Skin and Eczema - Face, Hands & Body 400 mL",
@@ -32323,7 +32420,7 @@
 "Centella",
 "Cica_cica"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Centella Zombie Beauty Witch Pack",
@@ -33183,7 +33280,7 @@
 "makeup must",
 "Wibo"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Sundrop - Vitamin D infused Serum",
@@ -33442,7 +33539,7 @@
 "FEATURED_PRODUCTS",
 "for-her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "The Face Glue Setting Spray",
@@ -35178,7 +35275,7 @@
 "discount-20-and-under",
 "for-her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Centella Hyalu-Cica Water-Fit Sun Serum SPF50+ ,15mL",
@@ -35816,7 +35913,7 @@
 "budget20_50",
 "Centella"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Centella Ampoule",
@@ -35856,7 +35953,7 @@
 "Centella",
 "Cica_cica"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Centella Hyalu-Cica Sleeping Pack",
@@ -35916,7 +36013,7 @@
 "COSRX_SOMEBYMI",
 "discount-20-and-under"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Hyaluron Expert Replumping Face Serum, with 1.5% Hyaluronic Acid, for Fine Lines Reduction, Hydration and Youthful Looking Skin , 30ml",
@@ -36096,7 +36193,7 @@
 "Day17_Ramadan",
 "discount-20-to-30"
 ],
-"in": true
+"in": false
 },
 {
 "t": "My Stylist Hairdryer",
@@ -36136,7 +36233,7 @@
 "Day17_Ramadan",
 "discount-20-to-30"
 ],
-"in": true
+"in": false
 },
 {
 "t": "My Stylist Straightener",
@@ -36196,7 +36293,7 @@
 "Day17_Ramadan",
 "discount-20-to-30"
 ],
-"in": true
+"in": false
 },
 {
 "t": "PRO-Sleek & Curl Hair Straightener",
@@ -36216,7 +36313,7 @@
 "Day17_Ramadan",
 "discount-20-to-30"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Rose Shimmer Straightener",
@@ -36236,7 +36333,7 @@
 "Day17_Ramadan",
 "discount-20-to-30"
 ],
-"in": true
+"in": false
 },
 {
 "t": "* Style Edition Gift Set",
@@ -36296,7 +36393,7 @@
 "Day17_Ramadan",
 "discount-20-to-30"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Extra Slim Straightener",
@@ -36336,7 +36433,7 @@
 "discount-20-to-30",
 "for-her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "ONE Straight & Curl Styler",
@@ -36356,7 +36453,7 @@
 "Day17_Ramadan",
 "discount-20-to-30"
 ],
-"in": true
+"in": false
 },
 {
 "t": "PRO-Ceramic Extra Wide Plate Hair Straightener",
@@ -36436,7 +36533,7 @@
 "Electric Shaver",
 "giveaway-spot"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Multistyler 5-in-1: Smooth, Curl, Wave, Spiral, Waffle",
@@ -36456,7 +36553,7 @@
 "discount-20-to-30",
 "giveaway-spot"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Wet 2 Straight Pro Straightener",
@@ -36496,7 +36593,7 @@
 "discount-20-to-30",
 "FEATURED_PRODUCTS"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Keratin Protect Intelligent Straightener",
@@ -36536,7 +36633,7 @@
 "Electric Shaver",
 "FEATURED_PRODUCTS"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Shine Therapy PRO Straightener",
@@ -36556,7 +36653,7 @@
 "discount-20-to-30",
 "FEATURED_PRODUCTS"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Advanced Colour Protect Dryer",
@@ -36576,7 +36673,7 @@
 "giveaway-spot",
 "Hair Dryer"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Curl & Straight Confidence 2-in-1 Straightener",
@@ -36596,7 +36693,7 @@
 "discount-20-to-30",
 "giveaway-spot"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Proluxe Hair Straightener",
@@ -36636,7 +36733,7 @@
 "giveaway-spot",
 "Hair Dryer"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Paradigme Eau De Parfum",
@@ -38227,7 +38324,7 @@
 "FEATURED_PRODUCTS",
 "Kiehl's"
 ],
-"in": false
+"in": true
 },
 {
 "t": "HK Friends 50Pcs Nail Remover Pads",
@@ -42370,7 +42467,7 @@
 "for-him",
 "Frag_Xmas_Promo"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Badee Al Oud Amethyst",
@@ -45610,7 +45707,7 @@
 "lid-lld-26",
 "lid-lld-price"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Shine Bright Nail Polish",
@@ -47082,7 +47179,7 @@
 "eid-offers-1",
 "Face Oil"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Midnight Recovery Concentrate",
@@ -47821,7 +47918,7 @@
 "eid-offers-1",
 "Eid_offer26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Vital Skin-Strengthening Hyaluronic Acid Super Serum",
@@ -47941,7 +48038,7 @@
 "discount-20-and-under",
 "Eid_offer26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Facial Hydration Refresher | 4 in 1",
@@ -47961,7 +48058,7 @@
 "discount-20-and-under",
 "Face Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Facial Hydration Refresher | 4 in 1",
@@ -47981,7 +48078,7 @@
 "discount-20-and-under",
 "for-her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Micro Current Face-Lifter | 6 in 1",
@@ -48001,7 +48098,7 @@
 "Featured Products",
 "Geske"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Micro Dermabrasion Blackhead Remover | 7 in 1",
@@ -48021,7 +48118,7 @@
 "discount-20-and-under",
 "Featured Products"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Micro Current Face-Lift Pen | 6 in 1",
@@ -48061,7 +48158,7 @@
 "discount-20-and-under",
 "Eid_offer26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sonic Warm & Cool Mask | 9 in 1",
@@ -48101,7 +48198,7 @@
 "discount-20-and-under",
 "Face Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sonic LED Full Body Brush| 9 in 1",
@@ -48121,7 +48218,7 @@
 "discount-20-and-under",
 "for-her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sonic Cool & Warm Body and Face Massager| 9 in 1",
@@ -48141,7 +48238,7 @@
 "discount-20-and-under",
 "Featured Products"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cool & Warm Eye and Face Massager| 7 in 1",
@@ -48161,7 +48258,7 @@
 "discount-20-and-under",
 "Featured Products"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cool & Warm Face and Body Massager| 7 in 1",
@@ -48181,7 +48278,7 @@
 "discount-20-and-under",
 "Eid_offer26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Skin Firming Wand| 7 in 1",
@@ -48201,7 +48298,7 @@
 "check-sets",
 "discount-20-and-under"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Aqua-Stream Face Cleanser| 8 in 1",
@@ -48221,7 +48318,7 @@
 "discount-20-and-under",
 "Eid_offer26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cool & Warm Duo Eye Massager| 7 in 1",
@@ -48241,7 +48338,7 @@
 "discount-20-and-under",
 "Eid_offer26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cool & Warm Eye Massager| 7 in 1",
@@ -48261,7 +48358,7 @@
 "check-sets",
 "discount-20-and-under"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Precision Trimmer | 4 in 1",
@@ -48301,7 +48398,7 @@
 "discount-20-and-under",
 "for-her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sonic Thermo Facial Brush & Facelifter | 8-in-1",
@@ -48321,7 +48418,7 @@
 "discount-20-and-under",
 "Face Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Anti Irritation Cream",
@@ -51016,7 +51113,7 @@
 "Black Friday Offers",
 "Black Friday OffersMAKEUP"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Even Better Clinical Vitamin Makeup Foundation SPF 50",
@@ -53494,7 +53591,7 @@
 "Kiehl Sampling Campaign",
 "lid-lld-price"
 ],
-"in": false
+"in": true
 },
 {
 "t": "All Hours Hyper Finish Setting Powder",
@@ -53594,7 +53691,7 @@
 "cpd-exc-0426",
 "CPD_ALL"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Men Expert Barber Club 3 in 1 Wash",
@@ -54853,7 +54950,7 @@
 "CeraVe",
 "cerave_open"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Moisturising Cream for Dry to Very Dry Skin",
@@ -56394,105 +56491,5 @@
 "La Roche-Posay"
 ],
 "in": false
-},
-{
-"t": "Anthelios UVMune 400 Invisible Sunscreen SPF50+",
-"u": "https://looliacloset.com/products/la-roche-posay-anthelios-uvmune-400-invisible-sunscreen-spf50-50ml",
-"p": 22.44,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/La_Roche-Posay_Anthelios_UVMune_400_Invisible_Sunscreen_SPF50.jpg?v=1739983604&width=400",
-"type": "Sunscreen",
-"tags": [
-"BF_2025",
-"Blue_Monday26",
-"BP_France",
-"budget10_20",
-"check-sets",
-"dermo must",
-"discount-20-to-30",
-"extra20"
-],
-"in": true
-},
-{
-"t": "Anthelios UVMune 400 Invisible Tinted Sunscreen SPF50+",
-"u": "https://looliacloset.com/products/la-roche-posay-anthelios-uvmune-400-invisible-tinted-sunscreen-spf50-50ml",
-"p": 24.47,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/La_Roche-Posay_Anthelios_UVMune_400_Invisible_Tinted_Sunscreen_SPF50.jpg?v=1739983881&width=400",
-"type": "Sunscreen",
-"tags": [
-"Beach Day Essentials",
-"BF_2025",
-"Blue_Monday26",
-"BP_France",
-"budget10_20",
-"check-sets",
-"discount-20-to-30",
-"Kiehl Sampling Campaign"
-],
-"in": true
-},
-{
-"t": "Anthelios UVMune 400 Moisturizing Sunscreen SPF50+",
-"u": "https://looliacloset.com/products/la-roche-posay-anthelios-uvmune-400-moisturizing-sunscreen-spf50-50ml",
-"p": 22.44,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875797719_1.jpg?v=1738248155&width=400",
-"type": "Sunscreen",
-"tags": [
-"Beach Day Essentials",
-"BF_2025",
-"Blue_Monday26",
-"BP_France",
-"budget10_20",
-"check-sets",
-"discount-20-to-30",
-"Kiehl Sampling Campaign"
-],
-"in": true
-},
-{
-"t": "B3 Retinol Serum to Regenerate and Resurface",
-"u": "https://looliacloset.com/products/la-roche-posay-b3-retinol-serum-to-regenerate-and-resurface-30ml",
-"p": 46.91,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/La_Roche-Posay_Retinol_B3_Serum.jpg?v=1739984506&width=400",
-"type": "Face Serum",
-"tags": [
-"BF_2025",
-"Blue_Monday26",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"glow-night",
-"Kiehl Sampling Campaign"
-],
-"in": false
-},
-{
-"t": "Cicaplast Baume B5+ Ultra Reparing Soothing Balm",
-"u": "https://looliacloset.com/products/la-roche-posay-cicaplast-baume-b5-ultra-reparing-soothing-balm-100ml",
-"p": 17.33,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/La_Roche-Posay_Cicaplast_Baume_B5_Ultra_Reparing_Soothing_Balm.jpg?v=1739984730&width=400",
-"type": "Repairing Face Cream",
-"tags": [
-"Baby and Mom",
-"Baby Category",
-"Baby Cream",
-"BF_2025",
-"Blue_Monday26",
-"Body Balm",
-"Body Care",
-"BP_France"
-],
-"in": true
 }
 ]
