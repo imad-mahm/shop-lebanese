@@ -1,5 +1,71 @@
 [
 {
+"t": "G- hoodie jacket",
+"u": "https://www.hashtag-lb.com/products/g-hoodie-jacket-5",
+"p": 29.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/1001514969.jpg?v=1797968905&width=400",
+"type": "jacket",
+"tags": [],
+"in": false
+},
+{
+"t": "G-Hoodie jacket",
+"u": "https://www.hashtag-lb.com/products/g-hoodie-jacket-4",
+"p": 29.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/d103ebba-ffef-4c0a-979d-a6188eafb96f.jpg?v=1797955208&width=400",
+"type": "jacket",
+"tags": [],
+"in": true
+},
+{
+"t": "G-hoodie jacket",
+"u": "https://www.hashtag-lb.com/products/g-hoodie-jacket-3",
+"p": 29.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/74bc7682-0035-480f-aecc-9967eb4ffee0.jpg?v=1797955048&width=400",
+"type": "jacket",
+"tags": [],
+"in": true
+},
+{
+"t": "G-hoodie jacket",
+"u": "https://www.hashtag-lb.com/products/g-hoodie-jacket-2",
+"p": 29.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/5feb351f-59bd-4bbc-824f-c2ae07e013ee.jpg?v=1797954916&width=400",
+"type": "jacket",
+"tags": [],
+"in": true
+},
+{
+"t": "G-Wool set",
+"u": "https://www.hashtag-lb.com/products/g-wool-set-1",
+"p": 45.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/40bbe1bf-511e-4986-8caa-05d4710b714d.jpg?v=1797948493&width=400",
+"type": "set",
+"tags": [],
+"in": true
+},
+{
+"t": "G-wool dress",
+"u": "https://www.hashtag-lb.com/products/g-wool-dress",
+"p": 45.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/9042f92b-ec05-4f5a-b9fe-ecd94d23daca_-_Copy.jpg?v=1797947696&width=400",
+"type": "dress",
+"tags": [],
+"in": true
+},
+{
 "t": "G-mom jeans 1117",
 "u": "https://www.hashtag-lb.com/products/g-mom-jeans-1117",
 "p": 45.0,
@@ -93,7 +159,7 @@
 "p": 29.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/0fe69277-6ac3-4036-86f5-d89c4b59f9fb.jpg?v=1797516077&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/5e522e02-9835-4040-af53-87be52a7c234.jpg?v=1798032220&width=400",
 "type": "TOP",
 "tags": [],
 "in": true
@@ -244,7 +310,7 @@
 {
 "t": "G-coat 160",
 "u": "https://www.hashtag-lb.com/products/g-coat-160",
-"p": 49.0,
+"p": 45.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/b477d7ac-740c-4a9b-addb-6cacd2094df5.jpg?v=1797337841&width=400",
@@ -612,17 +678,6 @@
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/1001502855.jpg?v=1796320669&width=400",
 "type": "Jeans",
-"tags": [],
-"in": true
-},
-{
-"t": "G-top",
-"u": "https://www.hashtag-lb.com/products/g-top-1",
-"p": 19.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/1001502846.jpg?v=1796320475&width=400",
-"type": "TOP",
 "tags": [],
 "in": true
 },
@@ -1219,17 +1274,6 @@
 "type": "TOP",
 "tags": [],
 "in": true
-},
-{
-"t": "G-top 4749",
-"u": "https://www.hashtag-lb.com/products/g-top-4749",
-"p": 22.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/eda8a916-ab60-4e96-a2b8-468865e05b92-Copy.jpg?v=1793102440&width=400",
-"type": "TOP",
-"tags": [],
-"in": false
 },
 {
 "t": "G-Top 48809",
@@ -2132,17 +2176,6 @@
 "type": "top",
 "tags": [],
 "in": true
-},
-{
-"t": "G-TOP 261087",
-"u": "https://www.hashtag-lb.com/products/g-top-261087",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/bb6ac70a-62a1-4b55-ae4d-dd7536bd7c57.jpg?v=1789995886&width=400",
-"type": "top",
-"tags": [],
-"in": false
 },
 {
 "t": "G-set 908459",
