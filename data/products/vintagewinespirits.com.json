@@ -1,5 +1,65 @@
 [
 {
+"t": "Château Haut-Batailley Pauillac 2016",
+"u": "https://vintagewinespirits.com/products/chateau-haut-batailley-2012-75-wine",
+"p": 143.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/products/Chateau-Haut-Batailley-2012.jpg?v=1680179013&width=400",
+"type": "Wine",
+"tags": [
+"2012",
+"Bordeaux",
+"cheese",
+"duck",
+"FB",
+"France",
+"Open That Bottle Night",
+"red"
+],
+"in": true
+},
+{
+"t": "Malbec Mendoza 2023, Achaval Ferrer",
+"u": "https://vintagewinespirits.com/products/malbec-mendoza-2022-achaval-ferrer-copy",
+"p": 32.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/products/Malbec-Mendoza-Achaval-Ferrer.jpg?v=1680179130&width=400",
+"type": "Wine",
+"tags": [
+"Argentina",
+"New World",
+"pork",
+"red",
+"red meat",
+"SF",
+"smoked meat",
+"Sonoma"
+],
+"in": true
+},
+{
+"t": "Piccini Chianti Red 2025",
+"u": "https://vintagewinespirits.com/products/piccini-chianti-red-2024-copy",
+"p": 11.5,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/chianti.png?v=1703068119&width=400",
+"type": "Wine",
+"tags": [
+"Italy",
+"LightBodied",
+"meat",
+"OWF26",
+"Pasta/Pizza",
+"RDWine",
+"red",
+"SF"
+],
+"in": true
+},
+{
 "t": "Margarita Pack 1800 Tequila 70Cl + Cointreau 70Cl",
 "u": "https://vintagewinespirits.com/products/margarita-pack-copy",
 "p": 35.0,
@@ -15,7 +75,7 @@
 {
 "t": "Château Beaumont Haut-Médoc 2018",
 "u": "https://vintagewinespirits.com/products/chateau-beaumont-haut-medoc-2016-copy",
-"p": 40.0,
+"p": 45.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/chateau_beaumont_haut_-_medoc_2018.jpg?v=1797857856&width=400",
@@ -1103,7 +1163,7 @@
 "Gifts_of_Love_Wine",
 "LightBodied"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Côtes Du Rhône \"Parallèle 45\" White 2025",
@@ -1320,7 +1380,7 @@
 "WF25",
 "Wine New Arrivals & Back in Stock"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Les Fiefs De Lagrange St-Julien 2019",
@@ -1360,7 +1420,7 @@
 "France",
 "light cheese"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Roseblood D’Estoublon Rosé",
@@ -2385,7 +2445,7 @@
 "tags": [
 "WineS26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Château Martinon Blanc 2023",
@@ -2608,26 +2668,6 @@
 "WineS26"
 ],
 "in": true
-},
-{
-"t": "Piccini Chianti Red 2024",
-"u": "https://vintagewinespirits.com/products/piccini-chianti-red-2023-copy",
-"p": 11.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0738/8597/4801/files/chianti.png?v=1703068119&width=400",
-"type": "Wine",
-"tags": [
-"Italy",
-"LightBodied",
-"meat",
-"OWF26",
-"Pasta/Pizza",
-"RDWine",
-"red",
-"SF"
-],
-"in": false
 },
 {
 "t": "Oyster Adriatic Gin 700 ML",
@@ -3134,7 +3174,7 @@
 "prosecco",
 "WF25"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Vosne-Romanée, Domaine Mongeard-Mugneret",
@@ -3214,7 +3254,7 @@
 "meat",
 "poultry"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Soto de Torres Ibéricos Rioja Crianza 2021",
@@ -3496,7 +3536,7 @@
 "Under 30$ BF",
 "WorldCup26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mijenta Blanco",
@@ -4025,7 +4065,7 @@
 "WF25",
 "WineS26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "La Scolca Gavi Dei Gavi Etichetta Nera 2025",
@@ -4045,7 +4085,7 @@
 "fathers-day",
 "gift ideas"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Aurora Rosé 2023",
@@ -4926,7 +4966,7 @@
 "red meat",
 "SSteals"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Marquis De Mons 2016",
@@ -5151,7 +5191,7 @@
 "Italy",
 "LightBodied"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Château Bois Pertuis Rouge MAGNUM 2020",
@@ -5231,7 +5271,7 @@
 "Sparkling Wine",
 "The Essentials"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Bulleit Bourbon 70Cl",
@@ -10815,7 +10855,7 @@
 "Champagne",
 "France"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Marie Brizard Triple Sec 70 Cl",
