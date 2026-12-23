@@ -2019,7 +2019,7 @@
 "tags": [
 "BAGS"
 ],
-"in": true
+"in": false
 },
 {
 "t": "BLUE DHALIA ON LAGOON BIG BOX CLUTCH",
@@ -2366,7 +2366,7 @@
 "tags": [
 "APPAREL"
 ],
-"in": false
+"in": true
 },
 {
 "t": "SAOUDIYAH DIRIYAH PALM GRACE CLUTCH",
@@ -3590,17 +3590,6 @@
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0828/5483/8550/files/FAVOR-BLACK-MENOTTES-TASSEL-WRISTLET-FRONT.webp?v=1774265782&width=400",
 "type": "Wristlet",
-"tags": [],
-"in": false
-},
-{
-"t": "BACKGAMMON CLUTCH",
-"u": "https://sarahsbag.com/products/backgammon-clutch",
-"p": 595.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0828/5483/8550/files/BACKGAMMON-CLUTCH-FRONT_c6ba7738-c5bc-4e01-9937-da0e4d969b47.jpg?v=1770979875&width=400",
-"type": "Clutch",
 "tags": [],
 "in": false
 },
