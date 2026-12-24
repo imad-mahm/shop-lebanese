@@ -930,7 +930,7 @@
 "Loyalty Program",
 "Luxury"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Club Soleil Slim Lipstick",
@@ -1830,7 +1830,7 @@
 "Fragrances",
 "Item Type_Eau de Toilette"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Spider-Man Gift Set - Eau de Toilette 150ml + CrossBody Bag + Shoe Buckle",
@@ -2760,7 +2760,7 @@
 "Moisturizers",
 "No-Sync"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga Hydra-Aox Antioxidant Coffret",
@@ -3600,7 +3600,7 @@
 "Product Type_Bath Accessories",
 "Sub Category_Baby Bath"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Brica Swing Mirror Baby In Sight",
@@ -4172,7 +4172,7 @@
 "Gifts & Sets",
 "Loyalty Program"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Apivita My Beeloved Oil With Free Tonic Mountain Tea Body Milk - Kit",
@@ -5382,7 +5382,7 @@
 "eye creams & serums",
 "Gift Sets"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Uriage Age Absolu Rosy Cream + Free Depiderm Eye Contour - Kit",
@@ -5722,7 +5722,7 @@
 "Item Type_Day & Night Care",
 "Moisturizers"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Avène Clear & Smooth Skin Duo Kit",
@@ -6337,7 +6337,7 @@
 "Make Up",
 "new arrivals"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Revolution The Master Icon Matte Nudes Palette",
@@ -6457,7 +6457,7 @@
 "No-Sync",
 "Product Type_Eyes"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Revolution Mini Reloaded Palette Purple Please",
@@ -7058,7 +7058,7 @@
 "Gift Sets",
 "Loyalty Program"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Scented Garden Tin 3Pcs Gift Set",
@@ -7881,7 +7881,7 @@
 "new arrivals",
 "No-Sync"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Pomagranate Color Protection Ritual",
@@ -8381,7 +8381,7 @@
 "Item Type_Eye Patches",
 "new arrivals"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Skin Remedy Single Barrier Boosting Sheet Mask",
@@ -8501,7 +8501,7 @@
 "Loyalty Program",
 "new arrivals"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Flick It Precision Brush Liner",
@@ -9294,7 +9294,7 @@
 "No-Sync",
 "Product Type_Body Lotion & Oils"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Home Fragrance - Comme un Dimanche",
@@ -9414,7 +9414,7 @@
 "No-Sync",
 "Product Type_Body Lotion & Oils"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Jean-Marie Farina Pouch - Well-being Fragrant Water 100ml & Deodorant 50g",
@@ -10914,7 +10914,7 @@
 "Eau De Toilette",
 "EOY26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Coffret LoveMe The Emerald Elixir",
@@ -11600,7 +11600,7 @@
 "POSM",
 "SEARCH_IGNORE"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Maybelline New York Beauty Blender Jar Orange & Yellow - Gift",
@@ -12709,7 +12709,7 @@
 "Category_Tools & Accessories",
 "EOY26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Shimmer Body Oil",
@@ -13912,7 +13912,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/8411114084510.webp?v=1792140660&width=400",
 "type": "Casual",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Acne Pimple Master Patch",
@@ -14910,7 +14910,7 @@
 "Make Up",
 "new arrivals"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Garnier Small Mochi Mystery - Gift",
@@ -15146,7 +15146,7 @@
 "Gift Sets",
 "Item Type_Day & Night Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sunny Vibes Eau De Parfum",
@@ -15466,7 +15466,7 @@
 "new arrivals",
 "No-Sync"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Retinol 0.5% Intensive Age Refining 29G",
@@ -15865,7 +15865,7 @@
 "Product Type_Fatigue & Energy",
 "Sub Category_Food Supplements"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Makulin Plus",
@@ -16385,7 +16385,7 @@
 "Gift Sets",
 "Loyalty Program"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Hair Clip - 8393",
@@ -16525,7 +16525,7 @@
 "Category_Tools & Accessories",
 "Hair Accessories"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Hair Clip - 8389",
@@ -17248,7 +17248,7 @@
 "Item Type_Day & Night Care",
 "korean"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L’Oréal Paris Elvive Collagen Lifter Fiber Thickening Serum",
@@ -18211,8 +18211,8 @@
 {
 "t": "BakuVita Intensive Eye Serum",
 "u": "https://skinsociety.me/products/bakuvita-intensive-eye-serum",
-"p": 44.96,
-"c": 49.95,
+"p": 45.01,
+"c": 50.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/1_446d36d0-5908-4c45-82a4-6724b747bb60.webp?v=1770985211&width=400",
 "type": "Dermocosmetics",
@@ -18448,8 +18448,8 @@
 {
 "t": "BakuVita Treatment Toner",
 "u": "https://skinsociety.me/products/bakuvita-treatment-toner",
-"p": 44.96,
-"c": 49.95,
+"p": 45.01,
+"c": 50.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/1_495c7f13-a09f-4e90-9928-fe58de8ee839.webp?v=1770974714&width=400",
 "type": "Dermocosmetics",
@@ -19938,7 +19938,7 @@
 "new arrivals",
 "No-Sync"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Dermopure Duo Pack + Oil Control SPF50+ Gift",
@@ -20593,7 +20593,7 @@
 "Fragrances",
 "Gift Sets"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Paw Patrol Skye Gift Set 1D Shower Gel/Shampoo 2in1 400ml & Sponge",
@@ -23371,7 +23371,7 @@
 "8011607386772",
 "8011607386772-42384827678813"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Juicy Bomb Shiny Lipgloss",
@@ -23511,7 +23511,7 @@
 "4099702000667",
 "4099702000667-41651871350877"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Facefinity All Day Flawless Vegan 3 in 1 Foundation",
@@ -23571,7 +23571,7 @@
 "Category_Make Up",
 "Lip Liner"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Wonder Me Natural Sculpt",
@@ -23591,7 +23591,7 @@
 "Category_Make Up",
 "Contour"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Vamp! Extreme Mascara",
@@ -25664,7 +25664,7 @@
 "Loyalty Program",
 "Luxury"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Allure - Eau de Parfum",
@@ -28263,7 +28263,7 @@
 "EOY26",
 "Gift Sets"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Holistic Beauty Bath & Body 4pcs Set",
@@ -30238,7 +30238,7 @@
 "Item Type_Face Serums",
 "Moisturizers"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Keratin Alpha Sleek Serum",
@@ -31390,7 +31390,7 @@
 "Luxury Make Up",
 "Make Up"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Futurist HydraPlump Lip Balm",
@@ -32250,7 +32250,7 @@
 "50-70% BF 2024",
 "Brand_Kenzo"
 ],
-"in": true
+"in": false
 },
 {
 "t": "High Definition Eyebrow Pencil",
@@ -34621,7 +34621,7 @@
 "Eye Care",
 "Gift Sets"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Garnier Olia Sunflower Yellow Towel - Gift",
@@ -34992,7 +34992,7 @@
 "Luxury Skin Care",
 "new arrivals"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Hydra Zen Starter Kit",
@@ -36342,7 +36342,7 @@
 "Parapharmacy",
 "Product Type_Memory & Concentration"
 ],
-"in": true
+"in": false
 },
 {
 "t": "NOW Psyllium Husk 500 Mg",
@@ -38621,7 +38621,7 @@
 "Lipstick",
 "Loyalty Program"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Baby Got Glow Highlighter Stick",
@@ -38981,7 +38981,7 @@
 "EOY26",
 "Loyalty Program"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Kiss on Cheeks Ph-reacting Lip & Cheek Stick",
@@ -50155,7 +50155,7 @@
 "Parapharmacy",
 "Product Type_Body Building"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gusto Pizza Natuchips",
@@ -58370,7 +58370,7 @@
 "Product Type_Toothbrushes",
 "Sub Category_Dental Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Little Smiles Maximum Cavity Kids Toothpaste 3 Years+",

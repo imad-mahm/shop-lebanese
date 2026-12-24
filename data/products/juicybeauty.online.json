@@ -1,5 +1,49 @@
 [
 {
+"t": "Christmas Package 3",
+"u": "https://juicybeauty.online/shop/christmas-package-3/",
+"p": 33.15,
+"c": null,
+"cur": "USD",
+"img": "https://juicybeauty.online/wp-content/uploads/2026/12/Bundle-5.jpg-500x500.jpeg?wsr",
+"type": "Bundles",
+"tags": [],
+"in": true
+},
+{
+"t": "Christmas Package 2",
+"u": "https://juicybeauty.online/shop/christmas-package-2/",
+"p": 75.65,
+"c": null,
+"cur": "USD",
+"img": "https://juicybeauty.online/wp-content/uploads/2026/12/Bundle-4.jpg-500x500.jpeg?wsr",
+"type": "Bundles",
+"tags": [],
+"in": true
+},
+{
+"t": "Christmas Package 1",
+"u": "https://juicybeauty.online/shop/christmas-package-1/",
+"p": 45.0,
+"c": null,
+"cur": "USD",
+"img": "https://juicybeauty.online/wp-content/uploads/2026/12/Bundle-3.jpg-500x500.jpeg?wsr",
+"type": "Bundles",
+"tags": [],
+"in": false
+},
+{
+"t": "The Christmas Bundle",
+"u": "https://juicybeauty.online/shop/the-christmas-bundle/",
+"p": 16.0,
+"c": null,
+"cur": "USD",
+"img": "https://juicybeauty.online/wp-content/uploads/2026/12/Christmas-bundle-Lips.jpg-500x500.jpeg?wsr",
+"type": "Bundles",
+"tags": [],
+"in": true
+},
+{
 "t": "Brow soap",
 "u": "https://juicybeauty.online/shop/brow-soap/",
 "p": 12.0,
@@ -162,7 +206,7 @@
 "img": "https://juicybeauty.online/wp-content/uploads/2026/06/img_7355-500x500.jpeg?wsr",
 "type": "Eyes, Mascara",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Icy Eyebrow Freeze Mascara",
