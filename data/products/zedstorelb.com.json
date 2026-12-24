@@ -1,5 +1,33 @@
 [
 {
+"t": "Free Gift Mystery Ruby Beauty M Box 35$",
+"u": "https://zedstorelb.com/products/free-gift-mystery-ruby-beauty-box-50",
+"p": 0.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/611586.jpg?v=1798055404&width=400",
+"type": "FREE Gift",
+"tags": [
+"freegift",
+"giftcollection"
+],
+"in": true
+},
+{
+"t": "Free Gift Mystery Ruby Beauty S Box 20$",
+"u": "https://zedstorelb.com/products/free-gift-mystery-ruby-beauty-box-30",
+"p": 0.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/611587.jpg?v=1798055455&width=400",
+"type": "FREE Gift",
+"tags": [
+"freegift",
+"giftcollection"
+],
+"in": true
+},
+{
 "t": "Maybelline New York Lifter Plump & Glow Foundation SPF 15, 30ml",
 "u": "https://zedstorelb.com/products/maybelline-new-york-lifter-plump-glow-foundation-spf-15-30ml",
 "p": 13.5,
@@ -789,7 +817,7 @@
 "Purito Seoul",
 "Skincare"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Tocobo Cica Calming Sun Serum SPF50+ PA++++, 50ml",
@@ -1416,7 +1444,7 @@
 "tags": [
 "Bundlecollection"
 ],
-"in": true
+"in": false
 },
 {
 "t": "25% OFF x2 Maybelline Super Stay Vinyl",
@@ -2221,7 +2249,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/4059729625878_01_51b4.jpg?v=1795712212&width=400",
 "type": "Highlighter",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Essence Club Soleil Eyeshadow Palette",
@@ -2981,7 +3009,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/46690.jpg?v=1794649673&width=400",
 "type": "Body Lotion",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Avene Tolerance gentle cleanser 400ml",
@@ -6114,7 +6142,7 @@
 "Serum",
 "Vegan"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lattafa Hayaati Perfumed Deodorant Spray 200ml",
@@ -6987,7 +7015,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/rn-image_picker_lib_temp_b9a3ae76-b4fa-480e-a366-e7046cb720fd.png?v=1790185120&width=400",
 "type": "musk",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "L'Oreal Paris Wrinkle Expert 45+ Anti-Wrinkle Intensive Care SPF 20",
@@ -15115,7 +15143,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/essencePrincessFalseLashEffectMascaraExtremeWP.png?v=1778144096&width=400",
 "type": "Mascara",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Avene Ultra Plumping Serum SPF 50+ Sunscreen Ultra Light Hydrating Hyaluronic Acid Serum 30ml",
@@ -15416,7 +15444,7 @@
 "tags": [
 "sephoracollection"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Victoria's Secret Fragrance Mist Collection 4 Piece Mini Mist Gift Set 75ml",
@@ -20040,7 +20068,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/essenceLashWithoutLimitsTubingLength_VolumeMascara04.png?v=1766134295&width=400",
 "type": "Mascara",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Pastel 906",
@@ -23063,7 +23091,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/Benefit_Cosmetics_-_The_POREfessional_face_primer_-_Normal_Size.webp?v=1760608031&width=400",
 "type": "Cream",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Celimax The Vita-A Retinol Shot Tightening Serum 30ml",
@@ -25107,7 +25135,7 @@
 "sephoracollection",
 "splashlotion"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Too Faced Super Fine Brow Detailer Eyebrow Pencil Soft Black",
@@ -31340,7 +31368,7 @@
 "tags": [
 "sephoracollection"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gisou Honey Infused Lip Oil -Strawberry Sorbet 8ml",
@@ -33322,7 +33350,7 @@
 "oilyskincollection",
 "tancollection"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lattafa Hayaati Gold Elixir Perfume 100ml",
@@ -35100,7 +35128,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/avene-dermabsolu-baume-nuit-reconfortant-40ml_579x.progressive_902c4568-8ff3-4693-89a2-461cef6bde6c.webp?v=1737125572&width=400",
 "type": "cream",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Cosrx Advanced Snail Mucin Power Sheet Mask 25ml",
@@ -38265,31 +38293,5 @@
 "type": "Eyeshadow",
 "tags": [],
 "in": false
-},
-{
-"t": "Essence I Love Crazy Volume Mascara Blue",
-"u": "https://zedstorelb.com/products/essence-i-love-crazy-volume-mascara-blue",
-"p": 3.9,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/Studio-Project-2024-10-30T114124.566.jpg?v=1730281428&width=400",
-"type": "Mascara",
-"tags": [
-"Essence I Love Crazy Volume Mascara Blue"
-],
-"in": true
-},
-{
-"t": "Elephant Hair Detangler BRH7106",
-"u": "https://zedstorelb.com/products/elephant-hair-detangler-brh7106",
-"p": 3.2,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/WhatsAppImage2026-04-15at4.00.28PM.jpg?v=1776258097&width=400",
-"type": "Brush",
-"tags": [
-"Elephant Hair Detangler BRH7106"
-],
-"in": true
 }
 ]
