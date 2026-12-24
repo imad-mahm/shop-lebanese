@@ -1,5 +1,27 @@
 [
 {
+"t": "Souchet Christmas Tree Chocolate",
+"u": "https://exotica.com/products/souchet-christmas-tree-chocolate",
+"p": 9.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/souchet_-_Milk_Croquant_Christmas_Tree.png?v=1797862940&width=400",
+"type": "Add-Ons",
+"tags": [],
+"in": true
+},
+{
+"t": "Souchet Reindeer Chocolate",
+"u": "https://exotica.com/products/souchet-reindeer-chocolate",
+"p": 15.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Reindeer_in_plain_milk_chocolate_-_Souchet.png?v=1797863087&width=400",
+"type": "Add-Ons",
+"tags": [],
+"in": true
+},
+{
 "t": "Panettone Celebrations",
 "u": "https://exotica.com/products/panettone-celebrations",
 "p": 147.0,
@@ -17,7 +39,7 @@
 "For Him",
 "For Mom"
 ],
-"in": false
+"in": true
 },
 {
 "t": "24 Red Tulips",
@@ -52,7 +74,7 @@
 {
 "t": "Custom Order",
 "u": "https://exotica.com/products/custom-order-2",
-"p": 42.0,
+"p": 26.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/0000_produced_at_exotica.jpg?v=1744022321&width=400",
@@ -118,7 +140,7 @@
 "For Him",
 "For Mom"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Golden Woodland",
@@ -160,15 +182,15 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/SesobelChocolate-DippedOrangeSlices.png?v=1796287967&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Pink Poinsettias Box",
 "u": "https://exotica.com/products/pink-poinsettias-box",
-"p": 90.0,
+"p": 105.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Pink_Poinsettias_Box_-_e_FIXED.png?v=1796813811&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Pink_poinsettia_box_with_chocolate_figures.png?v=1798108397&width=400",
 "type": "Plants",
 "tags": [
 "Birthdays",
@@ -185,10 +207,10 @@
 {
 "t": "White Poinsettias Box",
 "u": "https://exotica.com/products/white-poinsettias-box",
-"p": 90.0,
+"p": 105.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/White_Poinsettias_Box_-_E_Fixed.png?v=1796813838&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/White_poinsettias_with_reindeer_and_chocolates.png?v=1798108879&width=400",
 "type": "Plants",
 "tags": [
 "Birthdays",
@@ -205,10 +227,10 @@
 {
 "t": "Red Poinsettias Box",
 "u": "https://exotica.com/products/red-poinsettias-box",
-"p": 90.0,
+"p": 105.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Red_Poinsettias_Box_-_E_FIXED.png?v=1796813881&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Poinsettia_with_reindeer_and_tree_chocolates.png?v=1798108768&width=400",
 "type": "Plants",
 "tags": [
 "Birthdays",
@@ -239,26 +261,6 @@
 "For Him",
 "For Mom",
 "For Teta"
-],
-"in": true
-},
-{
-"t": "Christmas Night Reserve",
-"u": "https://exotica.com/products/christmas-night-reserve",
-"p": 215.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/christmas_night_reserve.png?v=1797934501&width=400",
-"type": "Plants",
-"tags": [
-"For Colleagues",
-"For Dad",
-"For Friends",
-"For Her",
-"For Him",
-"For Mom",
-"For Teta",
-"Gift Bundles"
 ],
 "in": true
 },
@@ -301,46 +303,6 @@
 "For Him"
 ],
 "in": false
-},
-{
-"t": "Evergreen Forest Box",
-"u": "https://exotica.com/products/evergreen-forest-box",
-"p": 138.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Evergreen_forest_box.jpg?v=1795617231&width=400",
-"type": "Plants",
-"tags": [
-"Brown",
-"For Colleagues",
-"For Dad",
-"For Friends",
-"For Her",
-"For Him",
-"For Mom",
-"For Teta"
-],
-"in": true
-},
-{
-"t": "December Cheers",
-"u": "https://exotica.com/products/december-cheers",
-"p": 156.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/december_cheers.png?v=1795602714&width=400",
-"type": "Plants",
-"tags": [
-"Birthdays",
-"Congratulations",
-"Flower Boxes",
-"Flowers",
-"For Colleagues",
-"For Dad",
-"For Friends",
-"For Her"
-],
-"in": true
 },
 {
 "t": "Poinsettia Velvet",
@@ -405,10 +367,10 @@
 {
 "t": "Slice of Joy",
 "u": "https://exotica.com/products/slice-of-joy",
-"p": 136.0,
+"p": 105.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/SliceofJoy.png?v=1795601701&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/SliceofJoy_no_cake.png?v=1798097269&width=400",
 "type": "Flowers",
 "tags": [
 "For Colleagues",
@@ -439,46 +401,6 @@
 "For Him",
 "For Mom",
 "For Teta"
-],
-"in": true
-},
-{
-"t": "Sip & Be Merry",
-"u": "https://exotica.com/products/sip-be-merry",
-"p": 95.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Sip_BeMerry.png?v=1795601949&width=400",
-"type": "Flowers",
-"tags": [
-"For Dad",
-"For Friends",
-"For Her",
-"For Him",
-"For Mom",
-"For Teta",
-"Gift Bundles",
-"Mixed Colors"
-],
-"in": true
-},
-{
-"t": "Season’s Treatings",
-"u": "https://exotica.com/products/season-s-treatings",
-"p": 136.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Season_sTreatings.png?v=1795593823&width=400",
-"type": "Plants",
-"tags": [
-"For Colleagues",
-"For Dad",
-"For Friends",
-"For Her",
-"For Him",
-"For Mom",
-"For Teta",
-"Gift Bundles"
 ],
 "in": true
 },
@@ -724,10 +646,10 @@
 {
 "t": "Christmas Cheers!",
 "u": "https://exotica.com/products/christmas-cheers",
-"p": 145.0,
+"p": 135.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Christmas_cheers.jpg?v=1795545767&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Christmas_cheers_d08acf68-04e6-4895-9096-0613292d6ab8.jpg?v=1798035161&width=400",
 "type": "Flowers",
 "tags": [
 "Birthdays",
@@ -782,46 +704,6 @@
 "in": false
 },
 {
-"t": "Rudolph's Grove",
-"u": "https://exotica.com/products/rudolphs-grove",
-"p": 125.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Rudolph_sGrove.png?v=1795602057&width=400",
-"type": "Plants",
-"tags": [
-"For Colleagues",
-"For Dad",
-"For Friends",
-"For Her",
-"For Him",
-"For Mom",
-"For Teta",
-"Gift Bundles"
-],
-"in": true
-},
-{
-"t": "Joy to the World",
-"u": "https://exotica.com/products/joy-to-the-world",
-"p": 126.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/JoytotheWorld_2.png?v=1795601834&width=400",
-"type": "Plants",
-"tags": [
-"For Colleagues",
-"For Dad",
-"For Friends",
-"For Her",
-"For Him",
-"For Mom",
-"For Teta",
-"Gift Bundles"
-],
-"in": true
-},
-{
 "t": "Holiday Hometown",
 "u": "https://exotica.com/products/holiday-hometown",
 "p": 125.0,
@@ -870,7 +752,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/HolidayForest.png?v=1795598460&width=400",
 "type": "Plants",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Fantastic Orchid",
@@ -1010,7 +892,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Falalalala",
@@ -1052,7 +934,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/festive_feeling.png?v=1795598305&width=400",
 "type": "Flowers",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Mon Beau Sapin",
@@ -1261,7 +1143,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Dracaena_M.jpg?v=1791201271&width=400",
 "type": "Plants",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Small Peace Lily",
@@ -1668,7 +1550,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Bear_in_Pink_Dress.jpg?v=1790315472&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Bear in Pink Pyjamas with Cushion",
@@ -1995,10 +1877,10 @@
 "p": 115.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/cozy_box.png?v=1797430430&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/cozy_box_b86b16fa-d8b8-409f-9113-ff087fca324e.png?v=1798018559&width=400",
 "type": "Flowers",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Flamingo Red",
@@ -2324,7 +2206,7 @@
 "Handheld Bouquets",
 "mixedflowers-bouquet"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Trust our Florists",
@@ -2558,7 +2440,7 @@
 "New Born",
 "Pink"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Soon to Be Mrs.",
@@ -2682,7 +2564,7 @@
 "p": 148.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Success_Sparkles_030d32ff-ddf7-4735-a1ce-bd40a78883be.png?v=1797434204&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/success_sparkle.png?v=1798024884&width=400",
 "type": "Flowers",
 "tags": [
 "Congratulations",
@@ -2716,7 +2598,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/sables_mini.jpg?v=1779106320&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Mionetto Prosecco Rosé Mini",
@@ -2910,7 +2792,7 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Oh Christmas Tree!",
@@ -2990,7 +2872,7 @@
 "Handheld Bouquets",
 "mixedflowers-bouquet"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Vanilla Roses",
@@ -3093,7 +2975,7 @@
 "p": 130.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/blue_sky.png?v=1797937638&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Blue_Sky_4587933a-6898-45b9-904d-da9b72d35050.jpg?v=1798035626&width=400",
 "type": "Flowers",
 "tags": [
 "Birthdays",
@@ -3558,7 +3440,7 @@
 "Plants",
 "Thank You"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Ruby Reds",
@@ -3876,7 +3758,7 @@
 "Get Well Soon",
 "Graduation"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Sablés Gourmets Large Box",
@@ -3926,7 +3808,7 @@
 "For Him",
 "For Kids"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Hallab Baklava Tin Box - 630 g",
@@ -3937,7 +3819,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/HallabBaklava_be3dd2b6-e2d1-4656-9bd6-7bf860fbed3f.jpg?v=1766144197&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Artificial Ficus Lyrata",
@@ -4056,26 +3938,6 @@
 "in": true
 },
 {
-"t": "Santa's Forest",
-"u": "https://exotica.com/products/santas-forest",
-"p": 115.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Santa_s_Forest.png?v=1795522432&width=400",
-"type": "Plants",
-"tags": [
-"For Colleagues",
-"For Dad",
-"For Friends",
-"For Her",
-"For Him",
-"For Mom",
-"For Teta",
-"Gift Bundles"
-],
-"in": true
-},
-{
 "t": "Centerpiece Magic",
 "u": "https://exotica.com/products/centerpiece-magic",
 "p": 150.0,
@@ -4127,7 +3989,7 @@
 "Plants",
 "Thank You"
 ],
-"in": true
+"in": false
 },
 {
 "t": "24 Mixed Tulips",
@@ -4899,7 +4761,7 @@
 "For Friends",
 "For Her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "50 Mixed Roses",
@@ -5091,7 +4953,7 @@
 "Plants",
 "Succulents & Cacti"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Desert Bloom",
@@ -5364,7 +5226,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/BonsaiEssence.jpg?v=1795165897&width=400",
 "type": "Plants",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Deep Coral",
@@ -5607,7 +5469,7 @@
 "Graduation",
 "Handheld Bouquets"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Rainbow Feels",
@@ -6286,7 +6148,7 @@
 "Roses",
 "White"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Serene Blessings",
@@ -6406,7 +6268,7 @@
 "tags": [
 "Wine & Spirits"
 ],
-"in": true
+"in": false
 },
 {
 "t": "EL IXSIR White Lebanon",
