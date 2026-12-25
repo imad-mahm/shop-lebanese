@@ -725,7 +725,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/606223.jpg?v=1797523315&width=400",
 "type": "Eyelashes glue",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Medicube Zero Pore Pad 2.0 2 pads",
@@ -1781,7 +1781,7 @@
 "tags": [
 "Bundlecollection"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sheglam Multi-Faced Makeup Sponge",
@@ -1920,7 +1920,7 @@
 "tags": [
 "body mist"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Jaguar Evolution Eau De Toilette For Men 100ml",
@@ -2479,7 +2479,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/4059729541970_1.webp?v=1795008813&width=400",
 "type": "Concealer",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Essence Silky Blur Flawless Setting Spray",
@@ -2954,7 +2954,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/RT_10112400_CHEEKHUGGINGCONTOURBRUSH_OOPFRONT.webp?v=1794592713&width=400",
 "type": "Makeup Brushes",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Real Techniques New Nudes 2.0 H-Diamond Blending Brush (RT 135) - Limited Edition",
@@ -5457,8 +5457,8 @@
 {
 "t": "Ruby Beauty Be You! Eyeshadow Palette 12 Colors - Shade 01",
 "u": "https://zedstorelb.com/products/ruby-beauty-be-you-eyeshadow-palette-12-colors-shade-01",
-"p": 5.6,
-"c": null,
+"p": 4.48,
+"c": 5.6,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/ChatGPTImageSep4_2026_02_32_45PM.webp?v=1791316641&width=400",
 "type": "Eyeshadow Palette",
@@ -5468,8 +5468,8 @@
 {
 "t": "Ruby Beauty Be You! Eyeshadow Palette 12 Colors - Shade 02",
 "u": "https://zedstorelb.com/products/ruby-beauty-be-you-eyeshadow-palette-12-colors-shade-02",
-"p": 5.6,
-"c": null,
+"p": 4.48,
+"c": 5.6,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/ChatGPTImageSep4_2026_02_35_01PM.webp?v=1791316613&width=400",
 "type": "Eyeshadow Palette",
@@ -5706,7 +5706,7 @@
 "tags": [
 "sephoracollection"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sol de Janeiro Bom Dia Bright Party of Two Set",
@@ -6643,7 +6643,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/13A6E414-119B-47FC-ACAC-84D84C40559C.webp?v=1789744964&width=400",
 "type": "Body Splash",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Hola Cosmetics Musk Have Hydrating Hair & Body Mist",
@@ -8434,8 +8434,8 @@
 {
 "t": "Ruby Beauty Luxury 3D Faux Mink Lashes - Mia (RB-202)",
 "u": "https://zedstorelb.com/products/ruby-beauty-luxury-3d-faux-mink-lashes-mia-rb-202",
-"p": 3.0,
-"c": null,
+"p": 2.4,
+"c": 3.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/rn-image_picker_lib_temp_4e74c116-b8d8-48cb-b114-123f7505df78.png?v=1787902310&width=400",
 "type": "Eyelashes",
@@ -8445,8 +8445,8 @@
 {
 "t": "Ruby Beauty Luxury 3D Faux Mink Lashes - Lily (RB-203)",
 "u": "https://zedstorelb.com/products/ruby-beauty-luxury-3d-faux-mink-lashes-lily-rb-203",
-"p": 3.0,
-"c": null,
+"p": 2.4,
+"c": 3.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/rn-image_picker_lib_temp_1a6f951e-6f4b-4428-a8a5-e08728c93612.png?v=1787902288&width=400",
 "type": "Eyelashes",
@@ -8456,8 +8456,8 @@
 {
 "t": "Ruby Beauty Luxury 3D Faux Mink Lashes - Grace (RB-202)",
 "u": "https://zedstorelb.com/products/ruby-beauty-luxury-3d-faux-mink-lashes-grace-rb-202",
-"p": 3.0,
-"c": null,
+"p": 2.4,
+"c": 3.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/GRACE.webp?v=1787900455&width=400",
 "type": "Eyelashes",
@@ -8467,8 +8467,8 @@
 {
 "t": "Ruby Beauty Luxury 3D Faux Mink Lashes - Victoria (RB-202)",
 "u": "https://zedstorelb.com/products/ruby-beauty-luxury-3d-faux-mink-lashes-victoria-rb-202",
-"p": 3.0,
-"c": null,
+"p": 2.4,
+"c": 3.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/RB-202VICTORIA.webp?v=1787900408&width=400",
 "type": "Eyelashes",
@@ -8478,8 +8478,8 @@
 {
 "t": "Ruby Beauty Luxury 3D Faux Mink Lashes - Anna (RB-203)",
 "u": "https://zedstorelb.com/products/ruby-beauty-luxury-3d-faux-mink-lashes-anna-rb-203",
-"p": 3.0,
-"c": null,
+"p": 2.4,
+"c": 3.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/images_c66dddd5-b7d2-45ba-9c42-2c642dd0ea5d.jpg?v=1787900261&width=400",
 "type": "Eyelashes",
@@ -9123,7 +9123,7 @@
 "Nails",
 "New Releases"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Ice Oh My Bordeaux! N94 15ml",
@@ -10086,8 +10086,8 @@
 {
 "t": "Ruby Beauty Lashes Eyelashes Madison RB-202",
 "u": "https://zedstorelb.com/products/ruby-beauty-lashes-eyelashes-madison-rb-202",
-"p": 3.0,
-"c": null,
+"p": 2.4,
+"c": 3.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/RB-202MADISON.webp?v=1786525567&width=400",
 "type": "lashes",
@@ -10589,8 +10589,8 @@
 {
 "t": "Ruby Beauty Highlighter RB-5008",
 "u": "https://zedstorelb.com/products/ruby-beauty-highlighter-rb-5008",
-"p": 3.3,
-"c": null,
+"p": 2.64,
+"c": 3.3,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/WHITE_1e316ef7-9ecc-475c-b290-0eb419c66b04.webp?v=1785595666&width=400",
 "type": "Highlighter",
@@ -10966,8 +10966,8 @@
 {
 "t": "Ruby Beauty Glitter Lip Gloss rb-5017",
 "u": "https://zedstorelb.com/products/ruby-beauty-glitter-lip-gloss-rb-5017",
-"p": 5.55,
-"c": null,
+"p": 4.44,
+"c": 5.55,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/01_5.webp?v=1784966761&width=400",
 "type": "Lip Gloss",
@@ -10988,8 +10988,8 @@
 {
 "t": "Ruby Beauty 2in1 Concealer & Contouring Stick rb-5002",
 "u": "https://zedstorelb.com/products/ruby-beauty-2in1-concealer-contouring-stick-rb-5002",
-"p": 6.66,
-"c": null,
+"p": 5.33,
+"c": 6.66,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/01_5230f3cc-bdc6-4c9c-8764-3f6772f029ad.webp?v=1784964504&width=400",
 "type": "stick",
@@ -10999,8 +10999,8 @@
 {
 "t": "Ruby Beauty Hydrating Lipstick rb-5016",
 "u": "https://zedstorelb.com/products/ruby-beauty-hydrating-lipstick-rb-5016",
-"p": 5.55,
-"c": null,
+"p": 4.44,
+"c": 5.55,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/01_9.webp?v=1784966129&width=400",
 "type": "Lipstick",
@@ -11010,8 +11010,8 @@
 {
 "t": "Ruby Beauty Loose Setting Powder – Lightweight & Natural Finish rb-5011",
 "u": "https://zedstorelb.com/products/ruby-beauty-loose-setting-powder-lightweight-natural-finish-rb-5011",
-"p": 4.4,
-"c": null,
+"p": 3.52,
+"c": 4.4,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/loose-setting-powder-ruby-beauty-lebanon_jpg_cc630000-182b-43ba-8f9f-53b39fd06bc1.webp?v=1784965497&width=400",
 "type": "Powder",
@@ -12855,8 +12855,8 @@
 {
 "t": "Ruby Beauty Rosy Cheeks Liquid Blush RB-5009",
 "u": "https://zedstorelb.com/products/ruby-beauty-rosy-cheeks-liquid-blush-rb-5009",
-"p": 3.3,
-"c": null,
+"p": 2.64,
+"c": 3.3,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/WhatsAppImage2026-04-21at2.11.10PM_d86fac2f-dc53-4866-bee5-f0f8c659273a.webp?v=1782303674&width=400",
 "type": "Blush",
@@ -13290,8 +13290,8 @@
 {
 "t": "Ruby Beauty Jelly Glow Highlighter Stick RB-5021",
 "u": "https://zedstorelb.com/products/ruby-beauty-jelly-glow-highlighter-stick-rb-5021",
-"p": 2.77,
-"c": null,
+"p": 2.22,
+"c": 2.77,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/WhatsAppImage2026-04-17at11.04.47AM.webp?v=1781454101&width=400",
 "type": "Eyeshadow",
@@ -13301,8 +13301,8 @@
 {
 "t": "Ruby Beauty Complete Glam Eyeshadow and Face Palette RB-5018-2",
 "u": "https://zedstorelb.com/products/ruby-beauty-complete-glam-eyeshadow-and-face-palette-rb-5018-2",
-"p": 8.0,
-"c": null,
+"p": 6.4,
+"c": 8.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/WhatsAppImage2026-06-08at12.42.29PM_5.webp?v=1781453844&width=400",
 "type": "Eyeshadow",
@@ -13312,8 +13312,8 @@
 {
 "t": "Ruby Beauty Complete Glam Eyeshadow and Face Palette RB-5018-1",
 "u": "https://zedstorelb.com/products/ruby-beauty-complete-glam-palette-rb-5018-1",
-"p": 8.0,
-"c": null,
+"p": 6.4,
+"c": 8.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/WhatsAppImage2026-06-08at12.42.27PM_6.webp?v=1781453641&width=400",
 "type": "Eyeshadow",
@@ -13323,8 +13323,8 @@
 {
 "t": "Ruby Beauty Galaxy Glow RB-5013",
 "u": "https://zedstorelb.com/products/ruby-beauty-galaxy-glow-rb-5013",
-"p": 4.0,
-"c": null,
+"p": 3.2,
+"c": 4.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/WhatsAppImage2026-04-16at1.47.01PM.webp?v=1781453435&width=400",
 "type": "Highlighter",
@@ -13334,8 +13334,8 @@
 {
 "t": "Ruby Beauty Glow & Bloom Blush RB-5007",
 "u": "https://zedstorelb.com/products/ruby-beauty-glow-bloom-blush-rb-5007",
-"p": 4.0,
-"c": null,
+"p": 3.2,
+"c": 4.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/02_3_fda3e251-430e-4915-81b8-203bfbb1d73f.webp?v=1781453261&width=400",
 "type": "Blush",
@@ -13345,8 +13345,8 @@
 {
 "t": "Ruby Beauty Flower Jelly Lip Balm Lipstick RB-5006",
 "u": "https://zedstorelb.com/products/ruby-beauty-flower-jelly-lip-balm-lipstick-rb-5006",
-"p": 3.3,
-"c": null,
+"p": 2.64,
+"c": 3.3,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/WhatsApp_Image_2026-06-08_at_12.42.27_PM_1.webp?v=1781452978&width=400",
 "type": "Lipstick",
@@ -13356,8 +13356,8 @@
 {
 "t": "Ruby Beauty Lip Plump Gloss Lipstick RB-5005",
 "u": "https://zedstorelb.com/products/ruby-beauty-lip-plump-gloss-lipstick-rb-5005",
-"p": 3.3,
-"c": null,
+"p": 2.64,
+"c": 3.3,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/WhatsAppImage2026-06-08at12.42.27PM_2_880e0ae7-e70e-4ba8-b55c-5403088581ef.webp?v=1781452824&width=400",
 "type": "Lipstick",
@@ -13367,8 +13367,8 @@
 {
 "t": "Ruby Beauty Berry Jelly Stick Blush RB-5001",
 "u": "https://zedstorelb.com/products/ruby-beauty-berry-jelly-stick-blush-rb-5001",
-"p": 4.4,
-"c": null,
+"p": 3.52,
+"c": 4.4,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/WhatsAppImage2026-06-08at12.10.11PM.webp?v=1781452524&width=400",
 "type": "Blush",
@@ -13400,8 +13400,8 @@
 {
 "t": "Ruby Beauty Eyeshadow Dreamscape Palette RB-5020",
 "u": "https://zedstorelb.com/products/ruby-beauty-eyeshadow-dreamscape-palette-rb-5020",
-"p": 9.0,
-"c": null,
+"p": 7.2,
+"c": 9.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/WhatsAppImage2026-06-08at12.42.29PM_2.webp?v=1781367841&width=400",
 "type": "Eyeshadow",
@@ -16047,8 +16047,8 @@
 {
 "t": "Ruby Beauty Eyebrow Pencil Waterproof Rb-5000",
 "u": "https://zedstorelb.com/products/ruby-beauty-eyebrow-pencil-waterproof-rb-5000",
-"p": 3.88,
-"c": null,
+"p": 3.1,
+"c": 3.88,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/rn-image_picker_lib_temp_e46bcf46-02ab-4735-8e22-d58b728c43b1.jpg?v=1777230145&width=400",
 "type": "eyebrow pencil",
@@ -16478,8 +16478,8 @@
 {
 "t": "Ruby Beauty Eye Brow Plucker 049",
 "u": "https://zedstorelb.com/products/ruby-beauty-eye-brow-plucker-049",
-"p": 2.2,
-"c": null,
+"p": 1.76,
+"c": 2.2,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/RB-049.webp?v=1775809939&width=400",
 "type": "tweezer",
@@ -16489,19 +16489,19 @@
 {
 "t": "Ruby Beauty Professional Nail File 100/180 – Dual Grit Manicure File rb-048",
 "u": "https://zedstorelb.com/products/ruby-beauty-professional-nail-file-100-180-dual-grit-manicure-file-rb-048",
-"p": 1.0,
-"c": null,
+"p": 0.8,
+"c": 1.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/RB-048.webp?v=1775809323&width=400",
 "type": "nail file",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Ruby Beauty Beauty Blenders x3 rb-057",
 "u": "https://zedstorelb.com/products/ruby-beauty-beauty-blenders-x3-rb-057",
-"p": 4.5,
-"c": null,
+"p": 3.6,
+"c": 4.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/RB-8-01.webp?v=1776029128&width=400",
 "type": "beauty blender",
@@ -16511,8 +16511,8 @@
 {
 "t": "Ruby Beauty Makeup Sponge Duo (Big & Small) RB-070",
 "u": "https://zedstorelb.com/products/ruby-beauty-makeup-sponge-duo-big-small-rb-070",
-"p": 2.4,
-"c": null,
+"p": 1.92,
+"c": 2.4,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/rn-image_picker_lib_temp_610101a7-4ae3-463c-959d-4e148daee809.jpg?v=1788159506&width=400",
 "type": "beauty blender",
@@ -16522,8 +16522,8 @@
 {
 "t": "Ruby Beauty Makeup Sponge With Holder – Soft Blending Beauty Blender RB-071",
 "u": "https://zedstorelb.com/products/ruby-beauty-makeup-sponge-with-holder-soft-blending-beauty-blender-rb-071",
-"p": 2.0,
-"c": null,
+"p": 1.6,
+"c": 2.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/ruby-beauty-makeup-sponge-with-holder.webp?v=1776028993&width=400",
 "type": "beauty blender",
@@ -17779,8 +17779,8 @@
 {
 "t": "Ruby Beauty Loose Setting Powder – Lightweight & Natural Finish rb-4031",
 "u": "https://zedstorelb.com/products/ruby-beauty-loose-setting-powder-lightweight-natural-finish-rb-4031",
-"p": 3.85,
-"c": null,
+"p": 3.08,
+"c": 3.85,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/loose-setting-powder-ruby-beauty-lebanon_jpg.webp?v=1772184483&width=400",
 "type": "Loose powder",
@@ -17851,7 +17851,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/Rasasi_Hawas_Black_Eau_De_Parfum_Pour_Homme_-_100ml.webp?v=1772116176&width=400",
 "type": "eau de perfum",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Al Rasasi Rumz 9325 For Men Eau De Perfum 100ml",
@@ -18028,8 +18028,8 @@
 {
 "t": "Ruby Beauty Liquid Concealer Rb-4034",
 "u": "https://zedstorelb.com/products/ruby-beauty-liquid-concealer-rb-4034",
-"p": 2.6,
-"c": null,
+"p": 2.08,
+"c": 2.6,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/ruby-beauty-liquid-concealer-01-open_jpg_357c574f-d7fc-4a5b-b381-2f0a10942d48.webp?v=1771841337&width=400",
 "type": "Concealer",
@@ -18067,7 +18067,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/shopping_06ebd785-e83f-4cc9-ae27-3b81f8d917d6.webp?v=1771664311&width=400",
 "type": "perfume",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Vichy Liftactiv Collagen Specialist Eye Care Cream Anti-Ageing 15ml",
@@ -18205,7 +18205,7 @@
 "B1G12026",
 "l'orealmakeup"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Dior Backstage Blush Rosy Glow 001 Pink",
@@ -19454,8 +19454,8 @@
 {
 "t": "Ruby Beauty Blush Powder RB-4037",
 "u": "https://zedstorelb.com/products/ruby-beauty-blush-powder-rb-4037",
-"p": 3.88,
-"c": null,
+"p": 3.1,
+"c": 3.88,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/ruby-beauty-blush-powder_2.webp?v=1767861596&width=400",
 "type": "Blush",
@@ -19630,8 +19630,8 @@
 {
 "t": "Ruby Beauty Nail Brush rb-0354",
 "u": "https://zedstorelb.com/products/ruby-beauty-nail-brush-rb-0354",
-"p": 5.0,
-"c": null,
+"p": 4.0,
+"c": 5.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/107_cc64c703-6aa3-4ae6-8df8-27dd518ff3e2.webp?v=1767005521&width=400",
 "type": "nail brush",
@@ -19641,8 +19641,8 @@
 {
 "t": "Ruby Beauty Professional Nail Art Brush Set – 3 Precision Gel Brushes rb-076",
 "u": "https://zedstorelb.com/products/ruby-beauty-professional-nail-art-brush-set-3-precision-gel-brushes-rb-076",
-"p": 3.77,
-"c": null,
+"p": 3.02,
+"c": 3.77,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/RB-076.webp?v=1767005309&width=400",
 "type": "Brush",
@@ -19652,8 +19652,8 @@
 {
 "t": "Ruby Beauty Scalp Massager rb-420-14(color will be chosen randomly)",
 "u": "https://zedstorelb.com/products/ruby-beauty-scalp-massager-rb-420-14",
-"p": 2.0,
-"c": null,
+"p": 1.6,
+"c": 2.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/409-02.webp?v=1767005073&width=400",
 "type": "scalp massager",
@@ -19663,8 +19663,8 @@
 {
 "t": "Ruby Beauty Hair Brush rb-415 ( the color will be chosen randomly)",
 "u": "https://zedstorelb.com/products/ruby-beauty-hair-brush-rb-415-the-color-will-be-chosen-randomly",
-"p": 3.35,
-"c": null,
+"p": 2.68,
+"c": 3.35,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/15_658fb087-26ad-4057-bc09-1bb345f9f7fd.webp?v=1767004785&width=400",
 "type": "hair brush",
@@ -19674,8 +19674,8 @@
 {
 "t": "Ruby Beauty Hair Brush rb 420-10 (the color will be chosen randomly)",
 "u": "https://zedstorelb.com/products/ruby-beauty-hair-brush-rb-420-10",
-"p": 3.35,
-"c": null,
+"p": 2.68,
+"c": 3.35,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/420-10.webp?v=1767004526&width=400",
 "type": "hair brush",
@@ -19685,8 +19685,8 @@
 {
 "t": "Ruby Beauty Hair Brush rb-413 (the color will be chosen randomly)",
 "u": "https://zedstorelb.com/products/ruby-beauty-hair-brush-rb-413-the-color-will-be-chosen-randomly",
-"p": 3.0,
-"c": null,
+"p": 2.4,
+"c": 3.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/413.webp?v=1767004340&width=400",
 "type": "hair brush",
@@ -20172,8 +20172,8 @@
 {
 "t": "Ruby Beauty Be You Liquid Eyeliner RB-4025",
 "u": "https://zedstorelb.com/products/ruby-beauty-be-you-liquid-eyeliner-rb-4025",
-"p": 2.77,
-"c": null,
+"p": 2.22,
+"c": 2.77,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/ruby-beauty-liquid-eyeliner-black_jpg.webp?v=1765880269&width=400",
 "type": "Eyeliner",
@@ -20183,8 +20183,8 @@
 {
 "t": "Ruby Beauty Prismatic Eyeshadow Palette – 18 Shades RB-4043",
 "u": "https://zedstorelb.com/products/ruby-beauty-prismatic-eyeshadow-palette-18-shades-rb-4043",
-"p": 5.0,
-"c": null,
+"p": 4.0,
+"c": 5.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/ruby-beauty-prismatic-eyeshadow-palette-open.webp?v=1765879956&width=400",
 "type": "Eyeshadow",
@@ -21086,7 +21086,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/stick-highlighter-baby-got-glow.jpg?v=1763806432&width=400",
 "type": "Highlighter",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Essence Bouncy Plump Smoothing Primer 30ml",
@@ -22280,8 +22280,8 @@
 {
 "t": "Ruby Beauty Powder Blush RB 4030",
 "u": "https://zedstorelb.com/products/ruby-beauty-powder-blush",
-"p": 3.3,
-"c": null,
+"p": 2.64,
+"c": 3.3,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/ruby-beauty-powder-blush-1.webp?v=1761581365&width=400",
 "type": "Blush",
@@ -22357,8 +22357,8 @@
 {
 "t": "Ruby Beauty Liquid Eyeliner – Intense Black",
 "u": "https://zedstorelb.com/products/liquid-eyeliner-intense-black",
-"p": 2.8,
-"c": null,
+"p": 2.24,
+"c": 2.8,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/ruby-beauty-liquid-eyeliner-intense-black.webp?v=1761381592&width=400",
 "type": "eyeliner",
@@ -22368,8 +22368,8 @@
 {
 "t": "Ruby Beauty 2-in-1 Lip Oil & Gel Mascara – Clear",
 "u": "https://zedstorelb.com/products/ruby-beauty-2-in-1-lip-oil-gel-mascara-clear",
-"p": 2.8,
-"c": null,
+"p": 2.24,
+"c": 2.8,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/4054.webp?v=1761382117&width=400",
 "type": "lip oil",
@@ -24585,8 +24585,8 @@
 {
 "t": "Ruby Beauty Eyeshadow Palette – 14 Shades Rb-4045-1",
 "u": "https://zedstorelb.com/products/ruby-beauty-eyeshadow-palette-14-shades",
-"p": 5.0,
-"c": null,
+"p": 4.0,
+"c": 5.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/ruby-beauty-eyeshadow-palette-4045-version1-open.webp?v=1758356746&width=400",
 "type": "Eyeshadow",
@@ -26060,8 +26060,8 @@
 {
 "t": "Ruby Beauty 14 Shades Eyeshadow Rb-4045-2",
 "u": "https://zedstorelb.com/products/ruby-beauty-14-shades-eyeshadow",
-"p": 5.0,
-"c": null,
+"p": 4.0,
+"c": 5.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/4c726ca4-7fd4-47b7-b393-a3d1760d9e1a-315x315.jpg?v=1757590933&width=400",
 "type": "Eyeshadow",
@@ -26071,8 +26071,8 @@
 {
 "t": "Ruby Beauty Liquid Blush – Highly Pigmented",
 "u": "https://zedstorelb.com/products/ruby-beauty-liquid-blush-highly-pigmented-2",
-"p": 3.0,
-"c": null,
+"p": 2.4,
+"c": 3.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/ruby-beauty-liquid-blush-shade-01.webp?v=1757589457&width=400",
 "type": "Blush",
@@ -26118,8 +26118,8 @@
 {
 "t": "Ruby Beauty 3D Face & Body Massager Plastic",
 "u": "https://zedstorelb.com/products/ruby-beauty-3d-face-body-massager",
-"p": 4.4,
-"c": null,
+"p": 3.52,
+"c": 4.4,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/3d-face-body-massager-ruby-beauty-box_jpg.webp?v=1757412484&width=400",
 "type": "massager",
@@ -26131,8 +26131,8 @@
 {
 "t": "Ruby Beauty Corrector Palette – 12 Colors Professional",
 "u": "https://zedstorelb.com/products/ruby-beauty-corrector-palette-12-colors-professional",
-"p": 7.23,
-"c": null,
+"p": 5.78,
+"c": 7.23,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/RB-4024-01.webp?v=1757411722&width=400",
 "type": "Corrector palette",
@@ -26142,8 +26142,8 @@
 {
 "t": "Ruby Beauty Hydrating Primer with Hyaluronic Acid – Makeup Base",
 "u": "https://zedstorelb.com/products/ruby-beauty-hydrating-primer-with-hyaluronic-acid-makeup-base",
-"p": 3.9,
-"c": null,
+"p": 3.12,
+"c": 3.9,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/ruby-beauty-hydrating-primer-hyaluronic-acid-front.webp?v=1757411311&width=400",
 "type": "Primer",
@@ -26688,7 +26688,7 @@
 "dryskincollection",
 "l'orealmakeup"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Profite Glossy Lip Balm",
@@ -26783,8 +26783,8 @@
 {
 "t": "Ruby Beauty Long-Lasting Eyeliner Gel with Brush RB-4041",
 "u": "https://zedstorelb.com/products/ruby-beauty-long-lasting-eyeliner-gel-with-brush",
-"p": 2.77,
-"c": null,
+"p": 2.22,
+"c": 2.77,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/eyeliner-gel-with-brush-ruby-beauty-lebanon_jpg.webp?v=1754929618&width=400",
 "type": "eyeliner",
@@ -26794,8 +26794,8 @@
 {
 "t": "Ruby Beauty Glitter Highlighter – Waterproof Brightening Pencil RB-4058",
 "u": "https://zedstorelb.com/products/ruby-beauty-glitter-highlighter-waterproof-brightening-pencil",
-"p": 2.25,
-"c": null,
+"p": 1.8,
+"c": 2.25,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/glitter-highlighter-pencil-ruby-beauty-lebanon_jpg.webp?v=1754567804&width=400",
 "type": "Highilighter",
@@ -26805,8 +26805,8 @@
 {
 "t": "Ruby Beauty Dual Tint – Lips & Cheeks Gel RB 4016",
 "u": "https://zedstorelb.com/products/ruby-beauty-dual-tint-lips-cheeks-gel",
-"p": 2.25,
-"c": null,
+"p": 1.8,
+"c": 2.25,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/ruby-beauty-lips-cheeks-tint-love-talk_jpg_bf07a338-2b88-4416-aa6e-859fa15de5e5.webp?v=1754929894&width=400",
 "type": "lip tint",
@@ -26851,8 +26851,8 @@
 {
 "t": "Ruby Beauty Volume Mascara RB-4027",
 "u": "https://zedstorelb.com/products/ruby-beauty-volume-mascara",
-"p": 3.33,
-"c": null,
+"p": 2.66,
+"c": 3.33,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/ruby-beauty-volume-mascara-swatch-black_webp.webp?v=1754929710&width=400",
 "type": "Mascara",
@@ -26873,8 +26873,8 @@
 {
 "t": "Ruby Beauty Crystal Plumping Lipgloss Lipstick RB 4028",
 "u": "https://zedstorelb.com/products/ruby-beauty-crystal-plumping-lipgloss-lipstick",
-"p": 3.15,
-"c": null,
+"p": 2.52,
+"c": 3.15,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/rn-image_picker_lib_temp_9cfba26a-2c29-46f2-a28d-745e379f0371.png?v=1753540900&width=400",
 "type": "lipstick",
@@ -27627,8 +27627,8 @@
 {
 "t": "Ruby Beauty Hot Honey Contour Stick RB 4051",
 "u": "https://zedstorelb.com/products/ruby-beauty-hot-honey-contour-stick",
-"p": 3.33,
-"c": null,
+"p": 2.66,
+"c": 3.33,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/rn-image_picker_lib_temp_63282121-00e8-428d-87a5-0d3fc2bc8e96.png?v=1753540775&width=400",
 "type": "Contouring",
@@ -27638,8 +27638,8 @@
 {
 "t": "Ruby Beauty Blush Stick Sweet Creature RB 4050",
 "u": "https://zedstorelb.com/products/ruby-beauty-blush-stick-sweet-creature-rb-4050",
-"p": 3.33,
-"c": null,
+"p": 2.66,
+"c": 3.33,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/rn-image_picker_lib_temp_d3bf8862-e553-4398-89ea-a6bc80e48331.png?v=1753540636&width=400",
 "type": "Blush",
@@ -30978,7 +30978,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/byphasse-serum-antiarrugas-retinol-2-86458.jpg?v=1744888947&width=400",
 "type": "Serum",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Byphasse Niacinamide Anti Dark Serum 50ml",
@@ -32077,7 +32077,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/images_558981e5-398e-4a8f-b94d-b52e5bd516ec.jpg?v=1743076742&width=400",
 "type": "perfume",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Lattafa Sehr eau de parfum 100ml",
@@ -34928,8 +34928,8 @@
 {
 "t": "Ruby Beauty Glitter Eyeliner RB-3030",
 "u": "https://zedstorelb.com/products/ruby-beauty-glitter-eyeliner-rb-3030",
-"p": 2.5,
-"c": null,
+"p": 2.0,
+"c": 2.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/RB-3030-All_f7bfd308-e3db-4565-b4e5-48c4bd625a55.webp?v=1737458512&width=400",
 "type": "liquid liner",
@@ -35782,7 +35782,7 @@
 {
 "t": "Quick Fix Eyelash Glue Duo Strong 7g",
 "u": "https://zedstorelb.com/products/quick-fix-eyelash-glue-duo-strong-7g",
-"p": 5.7,
+"p": 6.5,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/7-1-420x420.png?v=1736502824&width=400",
@@ -36460,8 +36460,8 @@
 {
 "t": "Ruby Beauty Hair Brush RB-420-9",
 "u": "https://zedstorelb.com/products/ruby-beauty-hair-brush-rb-420-9",
-"p": 3.0,
-"c": null,
+"p": 2.4,
+"c": 3.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/Capture_3a7acf49-030c-4ffc-925a-679dbb7ed902.png?v=1734444355&width=400",
 "type": "Brush",
@@ -37598,8 +37598,8 @@
 {
 "t": "Ruby Beauty Large Makeup Bag",
 "u": "https://zedstorelb.com/products/ruby-beauty-large-makeup-bag",
-"p": 8.0,
-"c": null,
+"p": 6.4,
+"c": 8.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/L.webp?v=1731596231&width=400",
 "type": "Makeup bag",
@@ -37624,8 +37624,8 @@
 {
 "t": "Ruby Beauty Makeup Bag 065",
 "u": "https://zedstorelb.com/products/ruby-beauty-makeup-bag-065",
-"p": 13.0,
-"c": null,
+"p": 10.4,
+"c": 13.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/RB-4-01.webp?v=1731595976&width=400",
 "type": "Makeup bag",
@@ -37635,8 +37635,8 @@
 {
 "t": "Ruby Beauty Small Makeup Bag 060",
 "u": "https://zedstorelb.com/products/ruby-beauty-small-makeup-bag-060",
-"p": 2.1,
-"c": null,
+"p": 1.68,
+"c": 2.1,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/RB-5-01.webp?v=1731595743&width=400",
 "type": "pouch",
@@ -37818,8 +37818,8 @@
 {
 "t": "Ruby Beauty Duo Blush RB-3029",
 "u": "https://zedstorelb.com/products/ruby-beauty-duo-blush-rb-3029",
-"p": 5.0,
-"c": null,
+"p": 4.0,
+"c": 5.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/Rb-3029-4-01.webp?v=1731157244&width=400",
 "type": "Blush",
