@@ -30,7 +30,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/74bc7682-0035-480f-aecc-9967eb4ffee0.jpg?v=1797955048&width=400",
 "type": "jacket",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "G-hoodie jacket",
@@ -174,17 +174,6 @@
 "type": "TOP",
 "tags": [],
 "in": true
-},
-{
-"t": "G-top 26243",
-"u": "https://www.hashtag-lb.com/products/g-top-26243",
-"p": 35.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/0e3c7e3f-d224-4127-9203-a70e0d98640c.jpg?v=1797514527&width=400",
-"type": "TOP",
-"tags": [],
-"in": false
 },
 {
 "t": "G-top-251104",
@@ -735,17 +724,6 @@
 "type": "jacket",
 "tags": [],
 "in": true
-},
-{
-"t": "G- Jacket",
-"u": "https://www.hashtag-lb.com/products/g-jacket-1",
-"p": 69.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/1001496255.jpg?v=1795596063&width=400",
-"type": "jacket",
-"tags": [],
-"in": false
 },
 {
 "t": "G-wide leg jeans 5612",
@@ -1471,7 +1449,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/d50a2df8-6b53-4921-b640-d93de957da4c.jpg?v=1793618571&width=400",
 "type": "jacket",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "G-vest 930",
@@ -1482,7 +1460,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/5c987fe9-d0be-45dd-8d23-22bf636e26cd.jpg?v=1793617850&width=400",
 "type": "Vest",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "G- top 1117E",
@@ -1582,17 +1560,6 @@
 "type": "jacket",
 "tags": [],
 "in": true
-},
-{
-"t": "G-wide leg jeans 1061\\1060",
-"u": "https://www.hashtag-lb.com/products/g-wide-leg-jeans",
-"p": 45.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/61edc999-e56e-4617-83fe-cee2f914e629.jpg?v=1793349650&width=400",
-"type": "Jeans",
-"tags": [],
-"in": false
 },
 {
 "t": "g- straight  jeans  1092",
@@ -2021,7 +1988,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/0bb00f32-1423-442b-a6f3-ef58f453091b.jpg?v=1790767758&width=400",
 "type": "TOP",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "G-wool top 251113",
@@ -2241,29 +2208,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/1001428390.jpg?v=1789642842&width=400",
 "type": "TOP",
 "tags": [],
-"in": false
-},
-{
-"t": "G-jeans 26797",
-"u": "https://www.hashtag-lb.com/products/g-jeans",
-"p": 45.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/b56f4016-2de2-4a12-a8ee-6ab78fd9abfd.jpg?v=1789462666&width=400",
-"type": "Jeans",
-"tags": [],
-"in": false
-},
-{
-"t": "G-jeans 1085",
-"u": "https://www.hashtag-lb.com/products/g-jeans-1085",
-"p": 45.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/5f3a7a96-bcb5-407a-a093-06546784b73d.jpg?v=1789462366&width=400",
-"type": "Jeans",
-"tags": [],
-"in": false
+"in": true
 },
 {
 "t": "g-wide leg jeans 26800",
@@ -2362,7 +2307,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/75404d53-9b02-4a0a-ab2e-1c2ed685b32e.jpg?v=1788691184&width=400",
 "type": "jeans",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "G-Wide leg jeans 890",
@@ -2373,7 +2318,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/1eaf4d78-d29b-487d-84a9-e06d7ca463e0.jpg?v=1788690663&width=400",
 "type": "jeans",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "slouchy pants 16394",
