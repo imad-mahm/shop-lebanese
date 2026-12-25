@@ -1,5 +1,41 @@
 [
 {
+"t": "Christmas Gift : Travel Size",
+"u": "https://looliacloset.com/products/christmas-gift-travel-size",
+"p": 5.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Christmas_Gift_Travel_Size.png?v=1797276273&width=400",
+"type": "GWP",
+"tags": [
+"_appmaker_disable_purchase",
+"GWP",
+"Hidden recommendation",
+"hide_product_status",
+"Loolia Closet",
+"SEARCHANISE_IGNORE"
+],
+"in": true
+},
+{
+"t": "Gift From Loolia Closet",
+"u": "https://looliacloset.com/products/exclusive-dermo-gift",
+"p": 0.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_52_be74ef7b-a48c-4e4b-9a12-ee17974b040e_1.png?v=1783414702&width=400",
+"type": "GWP",
+"tags": [
+"_appmaker_disable_purchase",
+"GWP",
+"Hidden recommendation",
+"hide_product_status",
+"Loolia Closet",
+"SEARCHANISE_IGNORE"
+],
+"in": true
+},
+{
 "t": "Panorama Mascara + Telescopic Extensionist Mascara + FREE Panorama Black Mirror At 20% OFF",
 "u": "https://looliacloset.com/products/panorama-mascara-telescopic-extensionist-mascara-free-panorama-black-mirror-at-20-off",
 "p": 23.52,
@@ -12,7 +48,8 @@
 "CPD_Bundle",
 "Factorybundle",
 "L'Oréal Paris",
-"PanoramaxExtensionist"
+"PanoramaxExtensionist",
+"Valued Bundles"
 ],
 "in": true
 },
@@ -29,7 +66,8 @@
 "CPD_Bundle",
 "Factorybundle",
 "L'Oréal Paris",
-"PanoramaxExtensionist"
+"PanoramaxExtensionist",
+"Valued Bundles"
 ],
 "in": true
 },
@@ -246,40 +284,40 @@
 {
 "t": "Oat Shampoo",
 "u": "https://looliacloset.com/products/klorane-oat-shampoo",
-"p": 11.0,
-"c": null,
+"p": 8.8,
+"c": 11.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/klorane-oat-shampoo-200ml.png?v=1797945869&width=400",
 "type": "Shampoo",
 "tags": [
 "babies & kids",
+"BF_NOPROMO",
 "Black Friday Hairecare Offers",
 "Black Friday Offers",
 "Black Friday | Up To 40%",
 "Black Friday | Up To 50%",
 "BP_France",
-"budget<10",
-"DCRY_ADRM_AVN"
+"budget<10"
 ],
 "in": true
 },
 {
 "t": "Quinine Conditioner",
 "u": "https://looliacloset.com/products/klorane-quinine-conditioner",
-"p": 14.0,
-"c": null,
+"p": 11.2,
+"c": 14.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/klorane-quinine-conditioner-200ml.jpg?v=1797947008&width=400",
 "type": "Conditioner",
 "tags": [
 "Anti-Hair Loss",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20",
 "budget<10",
 "conditioner",
-"FEATURED_PRODUCTS",
-"for-her"
+"FEATURED_PRODUCTS"
 ],
 "in": true
 },
@@ -555,40 +593,40 @@
 {
 "t": "Purifying Shampoo with Citrus",
 "u": "https://looliacloset.com/products/klorane-vitamin-shampoo-with-citron",
-"p": 10.0,
-"c": null,
+"p": 8.0,
+"c": 10.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_3.png?v=1761131995&width=400",
 "type": "Shampoo",
 "tags": [
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20",
 "budget<10",
 "cedrat shampoo",
 "citrus shampoo",
-"clarifying formula with cedrat.",
-"clarifying shampoo"
+"clarifying formula with cedrat."
 ],
 "in": true
 },
 {
 "t": "Polysianes Sublime Sun Spray SPF 30",
 "u": "https://looliacloset.com/products/klorane-polysianes-sublime-sun-spray-spf-30",
-"p": 24.0,
-"c": null,
+"p": 19.2,
+"c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_20.png?v=1761300706&width=400",
 "type": "spray",
 "tags": [
 "anti-aging sunscreen",
 "antioxidant-rich sunscreen",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "broad-spectrum sunscreen",
 "budget10_20",
-"Ducra_Klorane_OS",
-"eco-friendly sunscreen"
+"Ducra_Klorane_OS"
 ],
 "in": true
 },
@@ -615,88 +653,88 @@
 {
 "t": "Conditioner with Organic Mint",
 "u": "https://looliacloset.com/products/klorane-conditioner-with-organic-mint",
-"p": 12.0,
-"c": null,
+"p": 9.6,
+"c": 12.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2025-10-23T152829.420.png?v=1761222616&width=400",
 "type": "Conditioner",
 "tags": [
 "Anti-pollution conditioner",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20",
 "budget<10",
 "conditioner",
-"Detangling conditioner",
-"Ducra_Klorane_OS"
+"Detangling conditioner"
 ],
 "in": true
 },
 {
 "t": "Quenching Shampoo with Prickly Pear",
 "u": "https://looliacloset.com/products/klorane-prickly-pear-thirst-quenching-shampoo",
-"p": 12.0,
-"c": null,
+"p": 9.6,
+"c": 12.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_6.png?v=1761132541&width=400",
 "type": "Shampoo",
 "tags": [
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20",
 "budget<10",
 "Cleanse",
 "damaged hair",
-"Dry",
-"dull"
+"Dry"
 ],
 "in": true
 },
 {
 "t": "Polysianes Dry Sun Oil for Body and Hair SPF30",
 "u": "https://looliacloset.com/products/klorane-polysianes-dry-sun-oil-for-body-and-hair-spf30",
-"p": 27.0,
-"c": null,
+"p": 21.6,
+"c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_22.png?v=1761306479&width=400",
 "type": "Body Oil",
 "tags": [
 "anti-aging sunscreen",
 "antioxidant-rich sunscreen",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "broad-spectrum sunscreen",
 "budget10_20",
-"dry oil",
-"dry sunscreen oil"
+"dry oil"
 ],
 "in": true
 },
 {
 "t": "Klorane Mango Shampoo",
 "u": "https://looliacloset.com/products/klorane-mango-shampoo",
-"p": 10.0,
-"c": null,
+"p": 8.0,
+"c": 10.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/02638-01.webp?v=1760972280&width=400",
 "type": "Shampoo",
 "tags": [
 "anti-dryness",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20",
 "budget<10",
 "cleansing",
-"Ducra_Klorane_OS",
-"FEATURED_PRODUCTS"
+"Ducra_Klorane_OS"
 ],
 "in": true
 },
 {
 "t": "Baby Moisturizing Lotion with Calendula",
 "u": "https://looliacloset.com/products/klorane-baby-moisturizing-lotion",
-"p": 22.0,
-"c": null,
+"p": 17.6,
+"c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_15.png?v=1761214097&width=400",
 "type": "Lotion",
@@ -715,68 +753,68 @@
 {
 "t": "Anti-dandruff Treatment and Rebalancing Shampoo",
 "u": "https://looliacloset.com/products/klorane-anti-dandruff-treatment-and-rebalancing-shampoo-200ml",
-"p": 11.0,
-"c": null,
+"p": 8.8,
+"c": 11.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_26.png?v=1763113981&width=400",
 "type": "Shampoo",
 "tags": [
 "ANTI-DANDRUFF",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget<10",
 "Ducra_Klorane_OS",
 "Klorane",
-"PF_mega",
-"PF_promoX"
+"PF_mega"
 ],
 "in": true
 },
 {
 "t": "Nourishing Dry Hair Oil with Mango",
 "u": "https://looliacloset.com/products/klorane-mango-oil",
-"p": 19.0,
-"c": null,
+"p": 15.2,
+"c": 19.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_76_2981dae4-1093-4b4e-8749-9baab8438964.png?v=1760972318&width=400",
 "type": "Hair Oil",
 "tags": [
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "budget20",
 "dry hair",
 "FEATURED_PRODUCTS",
-"for-her",
-"Hair oil"
+"for-her"
 ],
 "in": true
 },
 {
 "t": "Junior Detangling Shampoo with Peach Fragrance",
 "u": "https://looliacloset.com/products/klorane-junior-detangling-shampoo-with-peach-fragrance",
-"p": 11.0,
-"c": null,
+"p": 8.8,
+"c": 11.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_10.png?v=1761140515&width=400",
 "type": "Kids Shampoo",
 "tags": [
 "Baby Category",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "children haircare",
 "children shampoo",
 "daily use",
-"detangling shampoo",
-"eco-friendly shampoo"
+"detangling shampoo"
 ],
 "in": true
 },
 {
 "t": "Baby Organic Certified Nappy Cream",
 "u": "https://looliacloset.com/products/klorane-baby-certified-organic-change-cream",
-"p": 16.0,
-"c": null,
+"p": 12.8,
+"c": 16.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_77.png?v=1760972337&width=400",
 "type": "Cream",
@@ -795,20 +833,20 @@
 {
 "t": "Day Cream With Mango Butter 125ml",
 "u": "https://looliacloset.com/products/day-cream-with-mango-butter-125ml",
-"p": 13.0,
-"c": null,
+"p": 10.4,
+"c": 13.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/shedio_horis_titlo_50_1.jpg?v=1703763771&width=400",
 "type": "Leave-in",
 "tags": [
 "5BDAY_15%",
+"BF_NOPROMO",
 "Black Friday Hairecare Offers",
 "Black Friday Offers",
 "Black Friday | Up To 40%",
 "Black Friday | Up To 50%",
 "BLACK22",
-"BP_France",
-"budget20"
+"BP_France"
 ],
 "in": true
 },
@@ -1102,7 +1140,7 @@
 "Haircare_experience26",
 "Kérastase"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Blue Me Matte Liquid Lipstick",
@@ -1342,7 +1380,7 @@
 "discount-20-and-under",
 "Face Sponge"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Day & Night Lashes - Create it yourself",
@@ -1879,7 +1917,7 @@
 "Loolia Closet",
 "SEARCHANISE_IGNORE"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Any Serum + Glaze Drops Hair Oil + FREE Rattan Pouch + FREE Red Bag At 10% OFF",
@@ -2077,7 +2115,7 @@
 "Factorybundle",
 "Revilin"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gift From Revilin : Gua Sha",
@@ -3161,7 +3199,7 @@
 "Skin1004",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Acne Pimple Master Patch + Advanced Snail 92 All In One Cream 50g + FREE Pink Eye Mask At 10% OFF",
@@ -3468,8 +3506,8 @@
 {
 "t": "Hyaluron Activ B3 Renewal Firming Cream",
 "u": "https://looliacloset.com/products/eau-thermale-avene-cellular-regeneration-cream-hyaluron-activ-b3",
-"p": 53.0,
-"c": null,
+"p": 42.4,
+"c": 53.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_ad8e6fbb-86e2-4344-8ea7-c6a1b2676eda.png?v=1784194605&width=400",
 "type": "Face Cream",
@@ -4079,8 +4117,8 @@
 {
 "t": "Kelual kerato-reducing emulsion",
 "u": "https://looliacloset.com/products/kelual-keratoreducing-emulsion",
-"p": 11.0,
-"c": null,
+"p": 8.8,
+"c": 11.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/29_8780f2ca-5d06-42e4-a22a-e0f6e50c90b5.png?v=1766401297&width=400",
 "type": "Cradle Cap Cream",
@@ -4089,10 +4127,10 @@
 "AV_DCY_DSC",
 "babies & kids",
 "Baby Care",
+"BF_NOPROMO",
 "Black Friday Offers",
 "Black Friday skincare Offers",
-"Black Friday | Up to 30%",
-"Black Friday | Up To 40%"
+"Black Friday | Up to 30%"
 ],
 "in": false
 },
@@ -4378,7 +4416,7 @@
 "Factorybundle",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "PDRN Pink Collagen Capsule Cream + PDRN Pink Caffeine Wrapping Mask + FREE Eye Mask At 10% OFF",
@@ -4738,20 +4776,20 @@
 {
 "t": "Dercos Oil Control Shampoo",
 "u": "https://looliacloset.com/products/vichy-dercos-oil-control-shampoo-200ml",
-"p": 18.36,
-"c": null,
+"p": 14.69,
+"c": 18.36,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Oil_Control_Shampoo_200ml.jpg?v=1741866202&width=400",
 "type": "Shampoo",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "check-sets",
 "discount-20-to-30",
-"Kiehl Sampling Campaign",
-"LDB"
+"Kiehl Sampling Campaign"
 ],
 "in": true
 },
@@ -4813,20 +4851,20 @@
 {
 "t": "Moisturizing Cream for Dry Skin with Hyaluronic Acid",
 "u": "https://looliacloset.com/products/moisturizing-cream-for-dry-skin-with-hyaluronic-acid",
-"p": 7.39,
-"c": null,
+"p": 5.91,
+"c": 7.39,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/CeraVe_-_Moisturizing_Cream_for_Dry_Skin_with_Hyaluronic_Acid_-_50_ML.jpg?v=1759735745&width=400",
 "type": "Face Cream",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_US",
 "budget20",
 "budget<10",
 "CeraVe",
-"check-sets",
-"cream"
+"check-sets"
 ],
 "in": true
 },
@@ -10824,12 +10862,13 @@
 {
 "t": "Liftactiv Collagen 16 Eye Serum With Co Bonding Technology 15ml",
 "u": "https://looliacloset.com/products/vichy-liftactiv-collagen-16-eye-serum-15ml",
-"p": 37.98,
-"c": null,
+"p": 30.38,
+"c": 37.98,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_Liftactiv_Collagen_16_Eye_Serum_15ml.jpg?v=1793278310&width=400",
 "type": "Eye Serum",
 "tags": [
+"BF_NOPROMO",
 "Eye Serum",
 "LDB",
 "Vichy"
@@ -11425,20 +11464,20 @@
 {
 "t": "Klorane Volumizing Shampoo with Almond Milk",
 "u": "https://looliacloset.com/products/klorane-volumizing-shampoo-with-almond-milk",
-"p": 11.0,
-"c": null,
+"p": 8.8,
+"c": 11.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Hair_bundle_7_e-cards.png?v=1793189700&width=400",
 "type": "Shampoo",
 "tags": [
 "almond shampoo",
 "almond-based shampoo",
+"BF_NOPROMO",
 "BP_France",
 "budget<10",
 "eco-friendly shampoo",
 "fortifying shampoo",
-"gentle shampoo",
-"hair care with almond extract"
+"gentle shampoo"
 ],
 "in": false
 },
@@ -12384,12 +12423,13 @@
 {
 "t": "Mela B3 Double Dose Discoloration Treatment with Melasyl",
 "u": "https://looliacloset.com/products/la-roche-posay-mela-b3-double-dose-40ml",
-"p": 50.92,
-"c": null,
+"p": 40.74,
+"c": 50.92,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/La_Roche-Posay_Mela_B3_Double_Dose.png?v=1792154159&width=400",
 "type": "Repairing Face Cream",
 "tags": [
+"BF_NOPROMO",
 "FEATURED_PRODUCTS",
 "La Roche-Posay",
 "LDB",
@@ -13272,13 +13312,14 @@
 {
 "t": "Buy Klorane Petit Brin Scented Water & get a FREE 100ml Organic Change Cream",
 "u": "https://looliacloset.com/products/buy-klorane-petit-brin-scented-water-get-a-free-100ml-organic-change-cream",
-"p": 25.0,
-"c": null,
+"p": 20.0,
+"c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/k1_d41a4ee3-daa5-4a2d-8d80-4c207922103c.png?v=1791374369&width=400",
 "type": "Set",
 "tags": [
 "All_Set",
+"BF_NOPROMO",
 "Factory Sync Transfer",
 "Klorane",
 "Set"
@@ -13288,13 +13329,14 @@
 {
 "t": "Blemish Barrier Patches",
 "u": "https://looliacloset.com/products/cerave-blemish-barrier-patches",
-"p": 10.26,
-"c": null,
+"p": 8.21,
+"c": 10.26,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/CeraVe_Blemish_Barrier_Patches.jpg?v=1791210485&width=400",
 "type": "Acne Patch",
 "tags": [
 "Acne Patch",
+"BF_NOPROMO",
 "CeraVe",
 "cerave_open",
 "FEATURED_PRODUCTS",
@@ -13305,12 +13347,13 @@
 {
 "t": "Liftactiv Hydrating and Boosting Collagen 16 Collagel,  50ml",
 "u": "https://looliacloset.com/products/vichy-liftactiv-collagen-16-collagel",
-"p": 39.84,
-"c": null,
+"p": 31.87,
+"c": 39.84,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875945851_1_5006c68b-9765-4431-b17c-9254336be5d3.jpg?v=1787573253&width=400",
 "type": "Cream",
 "tags": [
+"BF_NOPROMO",
 "Cream",
 "Factory Sync Transfer",
 "LDB",
@@ -14184,12 +14227,13 @@
 {
 "t": "Quinine Intense Growth Accelerator Serum with Adenosine, 100ml",
 "u": "https://looliacloset.com/products/klorane-quinine-intense-growth-accelerator-serum-100ml",
-"p": 28.0,
-"c": null,
+"p": 22.4,
+"c": 28.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_Quinine_Intense_Growth_Accelerator_Serum_100ml.png?v=1790330516&width=400",
 "type": "Hair Treatment",
 "tags": [
+"BF_NOPROMO",
 "Hair Treatment",
 "Klorane"
 ],
@@ -14198,12 +14242,13 @@
 {
 "t": "Quinine Growth Accelerating Conditioner, 200ml",
 "u": "https://looliacloset.com/products/klorane-quinine-growth-accelerating-conditioner-200ml",
-"p": 13.0,
-"c": null,
+"p": 10.4,
+"c": 13.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_Quinine_Growth_Accelerating_Conditioner_200ml_1.png?v=1790331037&width=400",
 "type": "Conditioner",
 "tags": [
+"BF_NOPROMO",
 "Conditioner",
 "Klorane"
 ],
@@ -14212,12 +14257,13 @@
 {
 "t": "Quinine Growth Accelerating Shampoo, 200ml",
 "u": "https://looliacloset.com/products/klorane-quinine-growth-accelerator-shampoo-200ml",
-"p": 10.0,
-"c": null,
+"p": 8.0,
+"c": 10.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_Quinine_Growth_Accelerator_Shampoo_200ml_1.png?v=1790331397&width=400",
 "type": "Shampoo",
 "tags": [
+"BF_NOPROMO",
 "Klorane",
 "shampoo"
 ],
@@ -14895,12 +14941,13 @@
 {
 "t": "Dercos Aminexil Clinical R.E.G.E.N. Booster 90ml",
 "u": "https://looliacloset.com/products/dercos-aminexil-regen-booster-90ml",
-"p": 73.38,
-"c": null,
+"p": 58.7,
+"c": 73.38,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875932080_1.png?v=1788167506&width=400",
 "type": "Hair Treatment",
 "tags": [
+"BF_NOPROMO",
 "Hair Treatment",
 "LDB",
 "Vichy"
@@ -14910,12 +14957,13 @@
 {
 "t": "MelaB3 Dual Action Body Treatment 200ml",
 "u": "https://looliacloset.com/products/mela-b3-body-treatment-hyperpigmentation",
-"p": 33.48,
-"c": null,
+"p": 26.78,
+"c": 33.48,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875952958_1_89ce34ea-09fc-4287-89b3-a7a83e7482c2.png?v=1787573251&width=400",
 "type": "Body Cream",
 "tags": [
+"BF_NOPROMO",
 "Body Treatment",
 "Factory Sync Transfer",
 "La Roche-Posay",
@@ -14926,13 +14974,14 @@
 {
 "t": "Lipikar AP+Max Triple-Action Balm 72H 75mL",
 "u": "https://looliacloset.com/products/lipikar-baume-ap-max-dry-eczema-skin",
-"p": 17.68,
-"c": null,
+"p": 14.14,
+"c": 17.68,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875930116_1_3e33fd3c-b1ec-4c40-949a-54acca3f0b96.jpg?v=1787573249&width=400",
 "type": "Body Cream",
 "tags": [
 "Balm",
+"BF_NOPROMO",
 "Factory Sync Transfer",
 "La Roche-Posay",
 "LDB"
@@ -14942,12 +14991,13 @@
 {
 "t": "Anthelios UVAIR Daily SPF50+ 50ml",
 "u": "https://looliacloset.com/products/anthelios-uvair-spf50-daily-sunscreen",
-"p": 44.98,
-"c": null,
+"p": 35.98,
+"c": 44.98,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875932301_1_ca4496f6-20ba-40f1-9545-db4b4b44382f.jpg?v=1787573248&width=400",
 "type": "Sunscreen",
 "tags": [
+"BF_NOPROMO",
 "Factory Sync Transfer",
 "La Roche-Posay",
 "LDB",
@@ -15581,20 +15631,20 @@
 {
 "t": "Kelual DS Anti-Dandruff Treatment Shampoo",
 "u": "https://looliacloset.com/products/kelual-ds-treatment-shampoo",
-"p": 20.0,
-"c": null,
+"p": 16.0,
+"c": 20.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/17_1.png?v=1766401645&width=400",
 "type": "Shampoo",
 "tags": [
 "A_A_D",
 "AV_DCY_DSC",
+"BF_NOPROMO",
 "Black Friday Hairecare Offers",
 "Black Friday Offers",
 "Black Friday | Up to 30%",
 "Black Friday | Up To 40%",
-"Black Friday | Up To 50%",
-"Blue_Monday26"
+"Black Friday | Up To 50%"
 ],
 "in": true
 },
@@ -16102,7 +16152,7 @@
 "check-sets",
 "day24giftramadan"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gift From Maybelline : Metal Keychain",
@@ -16161,12 +16211,13 @@
 {
 "t": "Invisible Hydrating Fluid Sunscreen SPF50 ,50ml",
 "u": "https://looliacloset.com/products/cerave-invisible-hydrating-fluid-sunscreen-spf-50-50ml",
-"p": 22.11,
-"c": null,
+"p": 17.69,
+"c": 22.11,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_52.png?v=1785239838&width=400",
 "type": "Sunscreen",
 "tags": [
+"BF_NOPROMO",
 "BP_US",
 "CeraVe",
 "cerave_open",
@@ -16179,12 +16230,13 @@
 {
 "t": "Invisible Dry Touch Fluid Sunscreen SPF 50+ 50 mL",
 "u": "https://looliacloset.com/products/cerave-invisible-dry-touch-fluid-sunscreen-spf-50-50ml",
-"p": 22.11,
-"c": null,
+"p": 17.69,
+"c": 22.11,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_51_176a2947-1afb-4b84-96da-60a180f3b993.png?v=1785239341&width=400",
 "type": "Sunscreen",
 "tags": [
+"BF_NOPROMO",
 "BP_US",
 "CeraVe",
 "cerave_open",
@@ -16198,12 +16250,13 @@
 {
 "t": "Intensive Moisturising Lotion for Very Dry Skin 236ml",
 "u": "https://looliacloset.com/products/cerave-intensive-moisturising-lotion-236ml",
-"p": 21.94,
-"c": null,
+"p": 17.55,
+"c": 21.94,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_50_a527e868-0960-47bd-990b-6032280a0905.png?v=1785238808&width=400",
 "type": "Body Lotion",
 "tags": [
+"BF_NOPROMO",
 "Body Lotion",
 "BP_US",
 "CeraVe",
@@ -16216,12 +16269,13 @@
 {
 "t": "SA Smoothing Cream 340g",
 "u": "https://looliacloset.com/products/cerave-sa-smoothing-cream-340g",
-"p": 27.17,
-"c": null,
+"p": 21.74,
+"c": 27.17,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_49_39a3be36-41aa-4ef8-93be-0a0948e71543.png?v=1785237218&width=400",
 "type": "Body Cream",
 "tags": [
+"BF_NOPROMO",
 "Body Cream",
 "BP_US",
 "CeraVe",
@@ -16234,12 +16288,13 @@
 {
 "t": "Lipikar AP+MAX Triple Repair Moisturizing Cream 400mL",
 "u": "https://looliacloset.com/products/la-roche-posay-lipikar-ap-max-triple-repair-moisturizing-cream-400ml",
-"p": 33.69,
-"c": null,
+"p": 26.95,
+"c": 33.69,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_48.png?v=1785232401&width=400",
 "type": "Body Cream",
 "tags": [
+"BF_NOPROMO",
 "Body Cream",
 "BP_France",
 "FEATURED_PRODUCTS",
@@ -17026,12 +17081,13 @@
 {
 "t": "Ultra fluid Eclat Radiance SPF50+, 50ml",
 "u": "https://looliacloset.com/products/avene-ultra-fluid-radiance-spf50-50ml",
-"p": 33.0,
-"c": null,
+"p": 26.4,
+"c": 33.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/669348_40.png?v=1784645215&width=400",
 "type": "Sunscreen",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "Eau Thermale Avène",
 "Factory Sync Transfer",
@@ -17043,12 +17099,13 @@
 {
 "t": "Hydrance SPF 30 Moisturizing Cream,40ml",
 "u": "https://looliacloset.com/products/avene-hydrance-spf-30-moisturizing-cream-40ml",
-"p": 29.0,
-"c": null,
+"p": 23.2,
+"c": 29.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/669348_39.png?v=1784644562&width=400",
 "type": "Face Cream",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "Eau Thermale Avène",
 "Factory Sync Transfer",
@@ -17060,12 +17117,13 @@
 {
 "t": "Kelual DS Anti-dandruff cleansing gel 200ml",
 "u": "https://looliacloset.com/products/ducray-kelual-ds-anti-dandruff-cleansing-gel-200ml",
-"p": 18.0,
-"c": null,
+"p": 14.4,
+"c": 18.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/669348_38.png?v=1784644247&width=400",
 "type": "Cleanser",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "Cleanser Gel",
 "Ducray",
@@ -18528,12 +18586,13 @@
 {
 "t": "Hyalu B5 Suractivated Anti-wrinkle Replumping Serum 30ml",
 "u": "https://looliacloset.com/products/la-roche-posay-hyalu-b5-anti-wrinkle-serum-30ml",
-"p": 46.91,
-"c": null,
+"p": 37.53,
+"c": 46.91,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2026-06-23T122035.980.png?v=1782206448&width=400",
 "type": "Serum",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "FEATURED_PRODUCTS",
 "La Roche-Posay",
@@ -20133,20 +20192,20 @@
 {
 "t": "Melascreen SPF50+ Protective Anti-stain Fluid Invisible for pigmented skin, 30ml",
 "u": "https://looliacloset.com/products/ducray-melascreen-spf50-anti-dark-spot-fluid-30ml",
-"p": 27.0,
-"c": null,
+"p": 21.6,
+"c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2026-06-11T160922.994.png?v=1781183371&width=400",
 "type": "Sunscreen",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "Ducray",
 "Fall_Into_Hydra",
 "Skin Glow Edit",
 "SM_PF_25",
 "SM_Suncare",
-"Summer_Essentials_2026",
-"SUNSCREEN"
+"Summer_Essentials_2026"
 ],
 "in": true
 },
@@ -20231,20 +20290,20 @@
 {
 "t": "Anthelios UV Air Daily Ultra Light SPF50+",
 "u": "https://looliacloset.com/products/la-roche-posay-anthelios-uv-air-spf50-50ml",
-"p": 26.9,
-"c": null,
+"p": 21.52,
+"c": 26.9,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-06-09T163328.691.png?v=1781012018&width=400",
 "type": "Sunscreen",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "dermo must",
 "FEATURED_PRODUCTS",
 "La Roche-Posay",
 "LDB",
 "Skin Glow Edit",
-"SM_LDB_25",
-"SM_Suncare"
+"SM_LDB_25"
 ],
 "in": true
 },
@@ -22772,12 +22831,13 @@
 {
 "t": "Hyaluron Activ Procedure Firming Serum",
 "u": "https://looliacloset.com/products/avene-hexapeptide-firming-serum-18ml",
-"p": 95.0,
-"c": null,
+"p": 76.0,
+"c": 95.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-05-14T124232.813.png?v=1778751761&width=400",
 "type": "Face Serum",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "Eau Thermale Avène",
 "Face Serum",
@@ -22789,12 +22849,13 @@
 {
 "t": "Hyaluron Activ Procedure Micro-Lift Eye & Lip Cream - 0.05% Retinal",
 "u": "https://looliacloset.com/products/hyaluron-activ-procedure-micro-lift-eye-lip-cream-0-05-retinal",
-"p": 72.0,
-"c": null,
+"p": 57.6,
+"c": 72.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-05-14T122006.288.png?v=1778750416&width=400",
 "type": "Eye Cream",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "Eau Thermale Avène",
 "eye cream",
@@ -22806,20 +22867,20 @@
 {
 "t": "Hyaluron Activ Procedure Lifting Cream - 0.1% Retinal",
 "u": "https://looliacloset.com/products/avene-hyaluron-activ-b3-lifting-cream-30ml",
-"p": 66.0,
-"c": null,
+"p": 52.8,
+"c": 66.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_503aa9a2-8f13-4257-bc45-0683fcd2f4f7.png?v=1784195675&width=400",
 "type": "Face Care",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "Eau Thermale Avène",
 "Face Care",
 "Face Cream",
 "Fall_Into_Hydra",
 "Featured Products",
-"FEATURED_PRODUCTS",
-"Skin Glow Edit"
+"FEATURED_PRODUCTS"
 ],
 "in": true
 },
@@ -23987,20 +24048,20 @@
 {
 "t": "Dercos Energy + Stimulating and Anti Hair Loss Shampoo with Aminexil",
 "u": "https://looliacloset.com/products/vichy-dercos-energy-stimulating-and-anti-hair-loss-shampoo-with-aminexil-400ml",
-"p": 23.31,
-"c": null,
+"p": 18.65,
+"c": 23.31,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Energy_Stimulating_and_Anti_Hair_Loss_Shampoo_with_Aminexil_400ml.png?v=1741865879&width=400",
 "type": "Shampoo",
 "tags": [
 "Anti-hairloss",
 "BF_2025",
+"BF_NOPROMO",
 "BP_France",
 "budget10_20",
 "check-sets",
 "discount-20-to-30",
-"first_in_collection",
-"Kiehl Sampling Campaign"
+"first_in_collection"
 ],
 "in": false
 },
@@ -24111,12 +24172,13 @@
 {
 "t": "Avène 24H Sensitive Skin Deodorant Roll-On 50ml",
 "u": "https://looliacloset.com/products/avene-24h-sensitive-skin-deodorant-roll-on-50ml",
-"p": 17.0,
-"c": null,
+"p": 13.6,
+"c": 17.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Av_ne_24H_sensitive_skin_deodorant.png?v=1777548962&width=400",
 "type": "Deodorant",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "deodorant",
 "Eau Thermale Avène",
@@ -26245,40 +26307,40 @@
 {
 "t": "Hyaluron Activ B3 Renewal Firming Aqua Cream-in-gel",
 "u": "https://looliacloset.com/products/hyaluron-activ-b3-renewal-firming-aqua-cream-in-gel",
-"p": 53.0,
-"c": null,
+"p": 42.4,
+"c": 53.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_60e3f930-77b1-466f-8eff-27d643ee1396.png?v=1784196150&width=400",
 "type": "Face Cream",
 "tags": [
 "adj_hyalrun",
 "antiaging cream",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20_50",
 "budget40-60",
-"Checked_Charbel",
-"cream"
+"Checked_Charbel"
 ],
 "in": true
 },
 {
 "t": "Soothing Peony Shampoo",
 "u": "https://looliacloset.com/products/klorane-soothing-peony-shampoo",
-"p": 11.0,
-"c": null,
+"p": 8.8,
+"c": 11.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2025-10-23T144708.409.png?v=1761220061&width=400",
 "type": "Shampoo",
 "tags": [
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20",
 "budget<10",
 "calming hair care",
 "calming hair treatment",
-"calming shampoo",
-"eco-friendly shampoo"
+"calming shampoo"
 ],
 "in": false
 },
@@ -26673,33 +26735,34 @@
 {
 "t": "Melascreen Tinted Anti Spots Fluid Sunscreen SPF50+",
 "u": "https://looliacloset.com/products/melascreen-tinted-anti-spots-fluid-sunscreen-spf50",
-"p": 29.0,
-"c": null,
+"p": 23.2,
+"c": 29.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_90_5cb5f7d5-7c31-4868-ac38-e9e3c6fe8314.png?v=1772804749&width=400",
 "type": "Sunscreen",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "Ducra_Klorane_OS",
 "Ducray",
 "Fall_Into_Hydra",
 "FEATURED_PRODUCTS",
 "PF-cj",
-"pf-pi-2104",
-"Skin Glow Edit"
+"pf-pi-2104"
 ],
 "in": false
 },
 {
 "t": "Sabal Sebum-Regulating Treatment Shampoo For Oily Hair",
 "u": "https://looliacloset.com/products/sabal-sebum-regulating-treatment-shampoo-for-oily-hair",
-"p": 16.0,
-"c": null,
+"p": 12.8,
+"c": 16.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_25_f7fc36b9-5ad7-494a-a16f-8be7dffc4c98.jpg?v=1772446971&width=400",
 "type": "Shampoo",
 "tags": [
 "-Oily hair\n-Oily scalp \n-shampoo \n-treatment \n-sebum \n-sebo",
+"BF_NOPROMO",
 "BP_France",
 "Ducra_Klorane_OS",
 "Ducray",
@@ -26712,13 +26775,14 @@
 {
 "t": "Sabal Argeal Daily Sebum-Absorbing Shampoo For Oily Hair",
 "u": "https://looliacloset.com/products/sabal-argeal-daily-sebum-absorbing-shampoo-for-oily-hair",
-"p": 20.0,
-"c": null,
+"p": 16.0,
+"c": 20.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_24.jpg?v=1772447195&width=400",
 "type": "Shampoo",
 "tags": [
 "-Oily hair\n-Oily scalp \n-shampoo \n-treatment \n-sebum \n-sebo",
+"BF_NOPROMO",
 "BP_France",
 "Ducra_Klorane_OS",
 "Ducray",
@@ -26831,60 +26895,60 @@
 {
 "t": "Avène Mineral Fluid SPF50+ Sunscreen 40ml",
 "u": "https://looliacloset.com/products/avene-mineral-fluid-spf50-sunscreen-40ml",
-"p": 31.0,
-"c": null,
+"p": 24.8,
+"c": 31.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_83_1b0390b1-0fbf-4f04-a22b-3a9e16fb74e5.png?v=1772795072&width=400",
 "type": "Sunscreen",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "Eau Thermale Avène",
 "Fall_Into_Hydra",
 "FEATURED_PRODUCTS",
 "Skin Glow Edit",
 "SM_PF_25",
-"SM_Suncare",
-"Summer_2026"
+"SM_Suncare"
 ],
 "in": true
 },
 {
 "t": "Ultra Serum SPF 50+ Sunscreen",
 "u": "https://looliacloset.com/products/ultra-serum-spf-50-sunscreen",
-"p": 52.0,
-"c": null,
+"p": 41.6,
+"c": 52.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_72ee614c-596b-4aa3-9772-58809b1f3f28.png?v=1784194871&width=400",
 "type": "Sunscreen",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "Eau Thermale Avène",
 "Fall_Into_Hydra",
 "FEATURED_PRODUCTS",
 "PF-cj",
 "pf-pi-2104",
-"serum",
-"Skin Glow Edit"
+"serum"
 ],
 "in": false
 },
 {
 "t": "Ultra Fluid Tinted Perfector SPF 50+ Sunscreen",
 "u": "https://looliacloset.com/products/ultra-fluid-tinted-perfector-spf-50-sunscreen",
-"p": 31.0,
-"c": null,
+"p": 24.8,
+"c": 31.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_3e8a9ef0-d71d-47ae-805e-4833155193bc.png?v=1784196361&width=400",
 "type": "Sunscreen",
 "tags": [
 "avene \nSunscreen \nSun \nSPF \nsensitive \nprotection \nUV\nPhotoaging \nglow \nblue ligh\nultra-light \nfluid\ndry touch\ntinted\nenhancer\nbb cream",
+"BF_NOPROMO",
 "BP_France",
 "Eau Thermale Avène",
 "Fall_Into_Hydra",
 "FEATURED_PRODUCTS",
 "New In Skincare",
-"Skin Glow Edit",
-"SUNSCREEN"
+"Skin Glow Edit"
 ],
 "in": false
 },
@@ -26930,20 +26994,20 @@
 {
 "t": "Plumping mask with Prickly Pear",
 "u": "https://looliacloset.com/products/klorane-plumping-mask-with-prickly-pear",
-"p": 29.0,
-"c": null,
+"p": 23.2,
+"c": 29.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_7.png?v=1761133188&width=400",
 "type": "Hair Mask",
 "tags": [
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "budget20-40",
 "dry hair",
 "FEATURED_PRODUCTS",
-"for-her",
-"Glossy"
+"for-her"
 ],
 "in": false
 },
@@ -27069,20 +27133,20 @@
 {
 "t": "Ultra Fluid Invisible SPF50",
 "u": "https://looliacloset.com/products/avene-ultra-fluid-invisible-spf50-50ml",
-"p": 31.0,
-"c": null,
+"p": 24.8,
+"c": 31.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_1d396b7a-2ea6-4316-8924-d7beb5a5fa65.png?v=1784196252&width=400",
 "type": "Sunscreen",
 "tags": [
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20_50",
 "Eau Thermale Avène",
 "Fall_Into_Hydra",
 "PF_promoX",
-"PFDC_New",
-"Skin Glow Edit"
+"PFDC_New"
 ],
 "in": false
 },
@@ -27626,60 +27690,60 @@
 {
 "t": "Avène Tolerance Control Cream",
 "u": "https://looliacloset.com/products/avene-tolerance-control",
-"p": 31.0,
-"c": null,
+"p": 24.8,
+"c": 31.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_76_f4133359-6e65-46b7-8c79-64808f90003b.png?v=1772533270&width=400",
 "type": "Face Cream",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "cream",
 "Eau Thermale Avène",
 "Fall_Into_Hydra",
 "FEATURED_PRODUCTS",
 "Moisturiser",
-"PF_mega",
-"PF_promoX"
+"PF_mega"
 ],
 "in": false
 },
 {
 "t": "Cicalfate Hand Restorative Barrier Cream",
 "u": "https://looliacloset.com/products/cicalfate-hand-restorative-barrier-cream",
-"p": 15.0,
-"c": null,
+"p": 12.0,
+"c": 15.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/11_2.png?v=1766405631&width=400",
 "type": "Hand Cream",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "Cica_cica",
 "Cica_Infused",
 "DCRY_ADRM_AVN",
 "Eau Thermale Avène",
 "Fall_Into_Hydra",
-"Hand Cream",
-"PFDC_New"
+"Hand Cream"
 ],
 "in": false
 },
 {
 "t": "Toning Lotion",
 "u": "https://looliacloset.com/products/avene-lotion-tonique-200ml",
-"p": 19.0,
-"c": null,
+"p": 15.2,
+"c": 19.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-07-08T110147.762.png?v=1783497726&width=400",
 "type": "Toner",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "Eau Thermale Avène",
 "Fall_Into_Hydra",
 "FEATURED_PRODUCTS",
 "New In Skincare",
 "PF_mega",
-"PF_promoX",
-"PFDC_New"
+"PF_promoX"
 ],
 "in": true
 },
@@ -29866,7 +29930,7 @@
 "Cica_Infused",
 "COSRX_SOMEBYMI"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Vitamino Color Duo Set",
@@ -30440,20 +30504,20 @@
 {
 "t": "Liftactiv Collagen Specialist 16 Bonding Anti Aging Serum",
 "u": "https://looliacloset.com/products/liftactiv-collagen-specialist-16-bonding-anti-aging-serum",
-"p": 58.13,
-"c": null,
+"p": 46.5,
+"c": 58.13,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875912600_1.jpg?v=1768047518&width=400",
 "type": "Face Serum",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "budget60+",
 "dermo must",
 "for-her",
 "glow-night",
 "LDB",
-"serum",
-"shop50_100"
+"serum"
 ],
 "in": true
 },
@@ -30480,20 +30544,20 @@
 {
 "t": "Cicaplast Gel B5 Pro Recovery for Sensitive Skin",
 "u": "https://looliacloset.com/products/cicaplast-gel-b5-pro-recovery-for-sensitive-skin",
-"p": 19.08,
-"c": null,
+"p": 15.26,
+"c": 19.08,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875586269_1.jpg?v=1768047784&width=400",
 "type": "Repairing Face Cream",
 "tags": [
 "Baby Category",
 "Baby Cream",
+"BF_NOPROMO",
 "BP_France",
 "cleansing gel",
 "Day4_Ramadan",
 "dermo must",
-"La Roche-Posay",
-"LDB"
+"La Roche-Posay"
 ],
 "in": false
 },
@@ -30875,28 +30939,28 @@
 {
 "t": "Effaclar Duo+M 3H Spot Patches for Acne Prone Skin",
 "u": "https://looliacloset.com/products/effaclar-duo-m-3h-spot-patches-for-acne-prone-skin",
-"p": 15.29,
-"c": null,
+"p": 12.23,
+"c": 15.29,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875924887_1.jpg?v=1768046528&width=400",
 "type": "Pimple Patch",
 "tags": [
 "Acne Patch",
+"BF_NOPROMO",
 "BP_France",
 "budget20",
 "dermo must",
 "FEATURED_PRODUCTS",
 "for-her",
-"La Roche-Posay",
-"LDB"
+"La Roche-Posay"
 ],
 "in": true
 },
 {
 "t": "Cicalfate Lips Repair Balm For Dry Chapped Lips",
 "u": "https://looliacloset.com/products/cicalfate-lip-balm-10ml",
-"p": 12.0,
-"c": null,
+"p": 9.6,
+"c": 12.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/6_1_75b3aafa-5c7b-4506-bfb9-476109d40f46.png?v=1766405108&width=400",
 "type": "Repairing Face Cream",
@@ -31298,20 +31362,20 @@
 {
 "t": "Avene Cleanance Detox Mask",
 "u": "https://looliacloset.com/products/avene-cleanance-detox-mask",
-"p": 23.0,
-"c": null,
+"p": 18.4,
+"c": 23.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/AveneCleananceDetoxMask.webp?v=1765985565&width=400",
 "type": "Face Mask",
 "tags": [
 "Avene_Cleanance",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20",
 "DCRY_ADRM_AVN",
 "Eau Thermale Avène",
-"Fall_Into_Hydra",
-"for-her"
+"Fall_Into_Hydra"
 ],
 "in": true
 },
@@ -31354,20 +31418,20 @@
 {
 "t": "Vitamin Activ Cg Radiance Intensive Cream",
 "u": "https://looliacloset.com/products/vitamin-activ-cg-radiance-intensive-cream",
-"p": 64.0,
-"c": null,
+"p": 51.2,
+"c": 64.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_c92c4d95-4178-417f-a909-60f68b1ac690.png?v=1784195360&width=400",
 "type": "Face Cream",
 "tags": [
 "A8_upto40",
 "AvèneXRenée",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20_50",
 "budget40-60",
-"cream",
-"Eau Thermale Avène"
+"cream"
 ],
 "in": false
 },
@@ -31414,20 +31478,20 @@
 {
 "t": "AM Facial Moisturizing Lotion SPF50 for Normal to Dry Skin",
 "u": "https://looliacloset.com/products/am-facial-moisturizing-lotion-spf50-for-normal-to-dry-skin",
-"p": 18.81,
-"c": null,
+"p": 15.05,
+"c": 18.81,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_605ac44c-b000-4e61-91c4-b259be6cc761.png?v=1765797298&width=400",
 "type": "Face Cream",
 "tags": [
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_US",
 "CeraVe",
 "cerave_open",
 "dermo must",
 "LDB",
-"Lotion",
-"ramadan-body-rituals"
+"Lotion"
 ],
 "in": false
 },
@@ -32687,20 +32751,20 @@
 {
 "t": "Organic Nettle Shampoo",
 "u": "https://looliacloset.com/products/klorane-organic-nettle-shampoo",
-"p": 11.0,
-"c": null,
+"p": 8.8,
+"c": 11.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2025-10-23T131249.643.png?v=1761214380&width=400",
 "type": "Shampoo",
 "tags": [
 "balancing shampoo",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20",
 "budget<10",
 "DCRY_ADRM_AVN",
-"deep cleansing shampoo",
-"detoxifying shampoo"
+"deep cleansing shampoo"
 ],
 "in": true
 },
@@ -33546,20 +33610,20 @@
 {
 "t": "Cleanance Mattifying Aqua-Gel",
 "u": "https://looliacloset.com/products/avene-cleanance-aqua-gel",
-"p": 33.0,
-"c": null,
+"p": 26.4,
+"c": 33.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Av_ne_Cleanance_Mattifying_Aqua-Gel_50_ML.png?v=1763373569&width=400",
 "type": "Face Cream",
 "tags": [
 "Avene_Cleanance",
+"BF_NOPROMO",
 "BP_France",
 "budget20-40",
 "budget20_50",
 "Eau Thermale Avène",
 "Fall_Into_Hydra",
-"for-her",
-"PF-cj"
+"for-her"
 ],
 "in": true
 },
@@ -35382,8 +35446,8 @@
 {
 "t": "Micellar Lotion",
 "u": "https://looliacloset.com/products/micellar-lotion",
-"p": 26.0,
-"c": null,
+"p": 20.8,
+"c": 26.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Eau_Thermale_Avene_Micellar_Lotion_-_500_ML.jpg?v=1725011805&width=400",
 "type": "Makeup Remover",
@@ -35394,8 +35458,8 @@
 "After Ski Care",
 "AV_DCY_DSC",
 "AvèneXRenée",
-"Black Friday Offers",
-"Black Friday skincare Offers"
+"BF_NOPROMO",
+"Black Friday Offers"
 ],
 "in": false
 },
@@ -35582,88 +35646,88 @@
 {
 "t": "Brightening Spray with Chamomile",
 "u": "https://looliacloset.com/products/klorane-organic-chamomile-spray",
-"p": 21.0,
-"c": null,
+"p": 16.8,
+"c": 21.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_75_317bd6e9-d6eb-43d7-bf2d-1253a273ba8e.png?v=1760972258&width=400",
 "type": "Hair Mist",
 "tags": [
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "calming hair mist",
 "chamomile extract spray",
 "chamomile for blonde hair",
-"chamomile hair spray",
-"chamomile spray"
+"chamomile hair spray"
 ],
 "in": true
 },
 {
 "t": "Radiance Sublimating Shampoo with Pomegranate",
 "u": "https://looliacloset.com/products/klorane-sublimating-shampoo-with-pomegranate",
-"p": 11.0,
-"c": null,
+"p": 8.8,
+"c": 11.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_2.png?v=1761131488&width=400",
 "type": "Shampoo",
 "tags": [
 "antioxidant shampoo",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20",
 "budget<10",
 "color care shampoo",
-"color-enhancing formula",
-"color-enhancing shampoo"
+"color-enhancing formula"
 ],
 "in": false
 },
 {
 "t": "Dry Shampoo with Oat",
 "u": "https://looliacloset.com/products/klorane-tinted-dry-shampoo-with-oat-and-ceramide",
-"p": 22.0,
-"c": null,
+"p": 17.6,
+"c": 22.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-10-23T120636.744.png?v=1761210467&width=400",
 "type": "Dry Shampoo",
 "tags": [
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "brown hair",
 "budget10_20",
 "budget20",
 "ceramide-enriched dry shampoo",
-"colored dry shampoo",
-"DCRY_ADRM_AVN"
+"colored dry shampoo"
 ],
 "in": false
 },
 {
 "t": "Klorane Dry Shampoo with Oat Milk and Ceramide",
 "u": "https://looliacloset.com/products/klorane-dry-shampoo-with-oat-milk-and-ceramide",
-"p": 21.0,
-"c": null,
+"p": 16.8,
+"c": 21.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/02172-01.jpg?v=1760972277&width=400",
 "type": "Dry Shampoo",
 "tags": [
 "absorbent dry shampoo",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "ceramide-enriched hair care",
 "ceramide-infused dry shampoo",
-"DCRY_ADRM_AVN",
-"dry hair care"
+"DCRY_ADRM_AVN"
 ],
 "in": true
 },
 {
 "t": "Polysianes After-Sun Repair Oil for Body and Face",
 "u": "https://looliacloset.com/products/klorane-polysianes-after-sun-repair-oil-for-body-and-face",
-"p": 21.0,
-"c": null,
+"p": 16.8,
+"c": 21.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_23.png?v=1761306740&width=400",
 "type": "Body Oil",
@@ -35671,39 +35735,39 @@
 "after-sun care",
 "antioxidant protection",
 "antioxidant-rich oil",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
-"DCRY_ADRM_AVN",
-"dry skin repair"
+"DCRY_ADRM_AVN"
 ],
 "in": false
 },
 {
 "t": "Polysianes Sublime Sun Gel Cream SPF 30",
 "u": "https://looliacloset.com/products/klorane-polysianes-sublime-sun-gel-cream-spf-30",
-"p": 23.0,
-"c": null,
+"p": 18.4,
+"c": 23.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_24.png?v=1761307341&width=400",
 "type": "Body Sunscreen",
 "tags": [
 "after-sun hydration.",
 "antioxidant-rich sunscreen",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "broad-spectrum sunscreen",
 "budget10_20",
-"daily sun care",
-"DCRY_ADRM_AVN"
+"daily sun care"
 ],
 "in": true
 },
 {
 "t": "Polysianes After-Sun Sublimating Cream",
 "u": "https://looliacloset.com/products/klorane-polysianes-after-sun-sublimating-cream",
-"p": 23.0,
-"c": null,
+"p": 18.4,
+"c": 23.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_25.png?v=1761307881&width=400",
 "type": "Tanning Essentials",
@@ -35715,35 +35779,35 @@
 "after-sun tan enhancer.",
 "aloe vera",
 "anti-aging after-sun",
-"Blue_Monday26"
+"BF_NOPROMO"
 ],
 "in": true
 },
 {
 "t": "Nutrition Mango Mask",
 "u": "https://looliacloset.com/products/klorane-nutrition-mango-mask",
-"p": 20.0,
-"c": null,
+"p": 16.0,
+"c": 20.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2025-10-23T150239.874.png?v=1761221024&width=400",
 "type": "Hair Mask",
 "tags": [
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "budget20",
 "DCRY_ADRM_AVN",
 "dry hair",
-"FEATURED_PRODUCTS",
-"for-her"
+"FEATURED_PRODUCTS"
 ],
 "in": true
 },
 {
 "t": "Junior Shower Gel Body and Hair",
 "u": "https://looliacloset.com/products/klorane-junior-body-and-hair-shower-gel",
-"p": 9.0,
-"c": null,
+"p": 7.2,
+"c": 9.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_17.png?v=1761220217&width=400",
 "type": "Shower Gel",
@@ -35751,19 +35815,19 @@
 "2 في 1",
 "2-in-1",
 "Baby Category",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget<10",
-"children hair and body shower gel",
-"children shower gel"
+"children hair and body shower gel"
 ],
 "in": false
 },
 {
 "t": "Baby Detangling Shampoo with Calendula",
 "u": "https://looliacloset.com/products/klorane-baby-gentle-protective-shampoo",
-"p": 11.0,
-"c": null,
+"p": 8.8,
+"c": 11.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_9.png?v=1761135566&width=400",
 "type": "Kids Shampoo",
@@ -35773,17 +35837,17 @@
 "Baby gentle shampoo",
 "Baby shampoo",
 "Best baby shampoo for sensitive scalp",
+"BF_NOPROMO",
 "Blue_Monday26",
-"BP_France",
-"budget<10"
+"BP_France"
 ],
 "in": false
 },
 {
 "t": "Baby Gentle Superfatted Soap",
 "u": "https://looliacloset.com/products/klorane-baby-gentle-superfatted-soap",
-"p": 7.0,
-"c": null,
+"p": 5.6,
+"c": 7.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_16.png?v=1761214508&width=400",
 "type": "Cleanser",
@@ -35802,8 +35866,8 @@
 {
 "t": "Baby Cleansing Water with Calendula",
 "u": "https://looliacloset.com/products/klorane-baby-cleansing-water",
-"p": 19.0,
-"c": null,
+"p": 15.2,
+"c": 19.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_13.png?v=1761142897&width=400",
 "type": "Cleanser",
@@ -35822,80 +35886,80 @@
 {
 "t": "Baby Moisturizing Cream with Vitamins",
 "u": "https://looliacloset.com/products/klorane-baby-moisturizing-cream-with-vitamins",
-"p": 14.0,
-"c": null,
+"p": 11.2,
+"c": 14.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_12.png?v=1761142441&width=400",
 "type": "Cream",
 "tags": [
 "Baby moisturizer",
 "Baby skincare",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget<10",
 "Calendula",
-"Cream",
-"DCRY_ADRM_AVN"
+"Cream"
 ],
 "in": false
 },
 {
 "t": "Mango Conditioner",
 "u": "https://looliacloset.com/products/klorane-mango-conditioner",
-"p": 14.0,
-"c": null,
+"p": 11.2,
+"c": 14.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2025-10-23T154305.850.png?v=1761223609&width=400",
 "type": "Conditioner",
 "tags": [
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20",
 "budget<10",
 "conditioner",
 "DCRY_ADRM_AVN",
-"FEATURED_PRODUCTS",
-"for-her"
+"FEATURED_PRODUCTS"
 ],
 "in": false
 },
 {
 "t": "Radiance Conditioner with Pomegranate",
 "u": "https://looliacloset.com/products/klorane-conditioner-with-pomegranate",
-"p": 14.0,
-"c": null,
+"p": 11.2,
+"c": 14.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_1.png?v=1761131094&width=400",
 "type": "Conditioner",
 "tags": [
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20",
 "budget<10",
 "Color Protection Conditioner",
 "color-treated hair",
-"conditioner",
-"DCRY_ADRM_AVN"
+"conditioner"
 ],
 "in": false
 },
 {
 "t": "Brightening Conditioner with Chamomile",
 "u": "https://looliacloset.com/products/klorane-conditioner-with-chamomile",
-"p": 14.0,
-"c": null,
+"p": 11.2,
+"c": 14.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_18.png?v=1761299771&width=400",
 "type": "Conditioner",
 "tags": [
+"BF_NOPROMO",
 "Blonde hair",
 "Blonde hair brightening treatment",
 "Blue_Monday26",
 "BP_France",
 "Brightening Conditioner for Highlights",
 "budget20",
-"budget<10",
-"Chamomile"
+"budget<10"
 ],
 "in": true
 },
@@ -37151,8 +37215,8 @@
 {
 "t": "Cleanance AHA Exfoliating Serum + AV CLEANANCE GEL 15ML",
 "u": "https://looliacloset.com/products/cleanance-aha-exfoliating-serum-av-cleanance-gel-15ml",
-"p": 34.0,
-"c": null,
+"p": 27.2,
+"c": 34.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_7_656x_2x.progressive_3ea8bbf2-153a-4a0a-8786-5d92f96807d6.webp?v=1760538249&width=400",
 "type": "Face Serum",
@@ -37163,8 +37227,8 @@
 "AV_DCY_DSC",
 "Avene_Cleanance",
 "AvèneXRenée",
-"Black Friday Offers",
-"Black Friday skincare Offers"
+"BF_NOPROMO",
+"Black Friday Offers"
 ],
 "in": false
 },
@@ -38511,20 +38575,20 @@
 {
 "t": "Cicalfate Hydrating Repairing Emulsion For Damaged Skin",
 "u": "https://looliacloset.com/products/cicalfate-hydrating-skin-recovery-emulsion",
-"p": 20.0,
-"c": null,
+"p": 16.0,
+"c": 20.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_5.png?v=1766404696&width=400",
 "type": "Repairing Face Cream",
 "tags": [
+"BF_NOPROMO",
 "BP_France",
 "budget10_20",
 "Checked_Charbel",
 "Cica_cica",
 "Cica_Infused",
 "cream",
-"Eau Thermale Avène",
-"end-of-year-25-sale"
+"Eau Thermale Avène"
 ],
 "in": false
 },
@@ -38811,60 +38875,60 @@
 {
 "t": "Oil Control Moisturising Gel-Cream For Oily Skin",
 "u": "https://looliacloset.com/products/oil-control-moisturising-gel-cream-for-oily-skin",
-"p": 18.81,
-"c": null,
+"p": 15.05,
+"c": 18.81,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875904513_01_3699f92b-8853-41fd-afdf-bb47567c2f80.jpg?v=1758287624&width=400",
 "type": "Face Cream",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_US",
 "budget10_20",
 "budget20",
 "CeraVe",
-"cerave_open",
-"check-sets"
+"cerave_open"
 ],
 "in": true
 },
 {
 "t": "Hydrating Hyaluronic Acid Serum For Dry Skin",
 "u": "https://looliacloset.com/products/hydrating-hyaluronic-acid-serum-for-dry-skin",
-"p": 22.18,
-"c": null,
+"p": 17.74,
+"c": 22.18,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_36.png?v=1758289527&width=400",
 "type": "Face Serum",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_US",
 "budget10_20",
 "CeraVe",
 "check-sets",
-"discount-20-and-under",
-"glow-night"
+"discount-20-and-under"
 ],
 "in": false
 },
 {
 "t": "Resurfacing Retinol Serum with Retinol, Licorice Root Extract & Niacinamide",
 "u": "https://looliacloset.com/products/resurfacing-retinol-serum-to-reduce-the-appearance-of-post-acne-marks-and-pores-with-retinol-licorice-root-extract-niacinamide",
-"p": 25.01,
-"c": null,
+"p": 20.01,
+"c": 25.01,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875829007_01_c4239539-3ed4-48f6-a1b3-8de608b64b39.jpg?v=1758288594&width=400",
 "type": "Face Serum",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_US",
 "budget20_50",
 "CeraVe",
 "cerave_open",
-"check-sets",
-"discount-20-and-under"
+"check-sets"
 ],
 "in": false
 },
@@ -39815,7 +39879,7 @@
 "Essence_Choco",
 "FEATURED_PRODUCTS"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Love It A Choco' Lot highlighter glaze",
@@ -39880,40 +39944,40 @@
 {
 "t": "Anthelios UVMune 400 SPF 50+ Invisible Fluid for Dark Spots",
 "u": "https://looliacloset.com/products/anthelios-uvmune-400-spf-50-invisible-fluid-for-dark-spots",
-"p": 28.55,
-"c": null,
+"p": 22.84,
+"c": 28.55,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875917407_1_c6b61302-8b41-4403-b894-89fdbc2b6cd4.jpg?v=1758099968&width=400",
 "type": "Sunscreen",
 "tags": [
 "anthelios new",
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20_50",
 "check-sets",
-"discount-20-to-30",
-"first_in_collection"
+"discount-20-to-30"
 ],
 "in": false
 },
 {
 "t": "Anthelios UVMune 400 Oil Control Invisible Fluid Sunscreen SPF 50+ for Oily Skin",
 "u": "https://looliacloset.com/products/anthelios-uvmune-400-oil-control-invisible-fluid-sunscreen-spf-50-for-oily-skin",
-"p": 27.01,
-"c": null,
+"p": 21.61,
+"c": 27.01,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875847292_1_76316175-33bc-4658-bc44-a30745d0e4a9.jpg?v=1758099964&width=400",
 "type": "Sunscreen",
 "tags": [
 "anthelios new",
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "check-sets",
-"discount-20-to-30",
-"first_in_collection"
+"discount-20-to-30"
 ],
 "in": true
 },
@@ -40474,7 +40538,7 @@
 "The Ordinary",
 "The_Ordinary"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Glycolipid Cream Cleanser",
@@ -40856,48 +40920,48 @@
 {
 "t": "Ictyane HD Emollient Cream",
 "u": "https://looliacloset.com/products/ictyane-hd-emollient-cream",
-"p": 13.0,
-"c": null,
+"p": 10.4,
+"c": 13.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ducray_Ictyane_HD_Emollient_Cream.jpg?v=1723012029&width=400",
 "type": "Face Cream",
 "tags": [
 "A_A_D",
 "AV_DCY_DSC",
+"BF_NOPROMO",
 "Black Friday Offers",
 "Black Friday skincare Offers",
 "Black Friday | Up to 30%",
 "Black Friday | Up To 40%",
-"Black Friday | Up To 50%",
-"Blue_Monday26"
+"Black Friday | Up To 50%"
 ],
 "in": false
 },
 {
 "t": "Elution Gentle Rebalancing Shampoo",
 "u": "https://looliacloset.com/products/elution-gentle-rebalancing-shampoo",
-"p": 20.0,
-"c": null,
+"p": 16.0,
+"c": 20.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ducray_Elution_Gentle_Rebalancing_Shampoo.jpg?v=1722952991&width=400",
 "type": "Shampoo",
 "tags": [
 "A_A_D",
 "AV_DCY_DSC",
+"BF_NOPROMO",
 "Black Friday Hairecare Offers",
 "Black Friday Offers",
 "Black Friday | Up to 30%",
 "Black Friday | Up To 40%",
-"Black Friday | Up To 50%",
-"Blue_Monday26"
+"Black Friday | Up To 50%"
 ],
 "in": false
 },
 {
 "t": "Keracnyl Glycolic+ Cream",
 "u": "https://looliacloset.com/products/keracnyl-glycolic-cleansing-cream",
-"p": 19.0,
-"c": null,
+"p": 15.2,
+"c": 19.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/DucrayKeracnylGlycolic_CleansingCream.jpg?v=1722952256&width=400",
 "type": "Face Cream",
@@ -40905,8 +40969,128 @@
 "A_A_D",
 "acne skin",
 "AV_DCY_DSC",
+"BF_NOPROMO",
 "Black Friday Offers",
 "Black Friday skincare Offers",
+"Black Friday | Up to 30%",
+"Black Friday | Up To 40%"
+],
+"in": true
+},
+{
+"t": "Keracnyl Repair Compensatory Cream",
+"u": "https://looliacloset.com/products/keracnyl-repair-compensatory-cream",
+"p": 12.8,
+"c": 16.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ducray_-_Keracnyl_Repair_Compensatory_Cream_-_50_ML.jpg?v=1759324273&width=400",
+"type": "Face Cream",
+"tags": [
+"A_A_D",
+"AV_DCY_DSC",
+"BF_NOPROMO",
+"Black Friday Offers",
+"Black Friday skincare Offers",
+"Black Friday | Up to 30%",
+"Black Friday | Up To 40%",
+"Black Friday | Up To 50%"
+],
+"in": false
+},
+{
+"t": "Ictyane Cleansing Shower Cream",
+"u": "https://looliacloset.com/products/cleansing-shower-cream",
+"p": 12.0,
+"c": 15.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ducray_-_Ictyane_Cleansing_shower_cream_-_200_ML.jpg?v=1759323221&width=400",
+"type": "Shower Gel",
+"tags": [
+"A_A_D",
+"AV_DCY_DSC",
+"BF_NOPROMO",
+"Black Friday Offers",
+"Black Friday skincare Offers",
+"Black Friday | Up to 30%",
+"Black Friday | Up To 40%",
+"Black Friday | Up To 50%"
+],
+"in": false
+},
+{
+"t": "Sensinol Physio-Protective Shampoo",
+"u": "https://looliacloset.com/products/sensinol-physio-protective-shampoo",
+"p": 11.2,
+"c": 14.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ducray_Sensinol_Physio-Protective_Shampoo.jpg?v=1722948484&width=400",
+"type": "Shampoo",
+"tags": [
+"A_A_D",
+"AV_DCY_DSC",
+"BF_NOPROMO",
+"Black Friday Hairecare Offers",
+"Black Friday Offers",
+"Black Friday | Up to 30%",
+"Black Friday | Up To 40%",
+"Black Friday | Up To 50%"
+],
+"in": false
+},
+{
+"t": "Kelual Squanorm Anti-Dandruff & Itching Lotion",
+"u": "https://looliacloset.com/products/squanorm-zinc-anti-dandruff-lotion",
+"p": 15.2,
+"c": 19.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/12_1.png?v=1766400978&width=400",
+"type": "Hair Treatment",
+"tags": [
+"A_A_D",
+"AV_DCY_DSC",
+"BF_NOPROMO",
+"Black Friday Hairecare Offers",
+"Black Friday Offers",
+"Black Friday | Up to 30%",
+"Black Friday | Up To 40%",
+"Black Friday | Up To 50%"
+],
+"in": false
+},
+{
+"t": "Kelual Squanorm Anti-Dandruff Treatment Shampoo - Oily Dandruff",
+"u": "https://looliacloset.com/products/squanorm-anti-dandruff-shampoo-oily-dandruff",
+"p": 13.6,
+"c": 17.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_4.png?v=1766400558&width=400",
+"type": "Shampoo",
+"tags": [
+"A_A_D",
+"AV_DCY_DSC",
+"BF_NOPROMO",
+"Black Friday Hairecare Offers",
+"Black Friday Offers",
+"Black Friday | Up to 30%",
+"Black Friday | Up To 40%",
+"Black Friday | Up To 50%"
+],
+"in": false
+},
+{
+"t": "Kelual Squanorm Anti-Dandruff Treatment Shampoo - Dry Dandruff",
+"u": "https://looliacloset.com/products/squanorm-anti-dandruff-treatment-shampoo",
+"p": 13.6,
+"c": 17.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/6_04801e52-fb84-4913-904e-d8a7f7d45917.png?v=1766399664&width=400",
+"type": "Shampoo",
+"tags": [
+"A_A_D",
+"AV_DCY_DSC",
+"BF_NOPROMO",
+"Black Friday Hairecare Offers",
+"Black Friday Offers",
 "Black Friday | Up to 30%",
 "Black Friday | Up To 40%",
 "Black Friday | Up To 50%"
@@ -40914,150 +41098,30 @@
 "in": true
 },
 {
-"t": "Keracnyl Repair Compensatory Cream",
-"u": "https://looliacloset.com/products/keracnyl-repair-compensatory-cream",
-"p": 16.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ducray_-_Keracnyl_Repair_Compensatory_Cream_-_50_ML.jpg?v=1759324273&width=400",
-"type": "Face Cream",
-"tags": [
-"A_A_D",
-"AV_DCY_DSC",
-"Black Friday Offers",
-"Black Friday skincare Offers",
-"Black Friday | Up to 30%",
-"Black Friday | Up To 40%",
-"Black Friday | Up To 50%",
-"Blue_Monday26"
-],
-"in": false
-},
-{
-"t": "Ictyane Cleansing Shower Cream",
-"u": "https://looliacloset.com/products/cleansing-shower-cream",
-"p": 15.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ducray_-_Ictyane_Cleansing_shower_cream_-_200_ML.jpg?v=1759323221&width=400",
-"type": "Shower Gel",
-"tags": [
-"A_A_D",
-"AV_DCY_DSC",
-"Black Friday Offers",
-"Black Friday skincare Offers",
-"Black Friday | Up to 30%",
-"Black Friday | Up To 40%",
-"Black Friday | Up To 50%",
-"Blue_Monday26"
-],
-"in": false
-},
-{
-"t": "Sensinol Physio-Protective Shampoo",
-"u": "https://looliacloset.com/products/sensinol-physio-protective-shampoo",
-"p": 14.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ducray_Sensinol_Physio-Protective_Shampoo.jpg?v=1722948484&width=400",
-"type": "Shampoo",
-"tags": [
-"A_A_D",
-"AV_DCY_DSC",
-"Black Friday Hairecare Offers",
-"Black Friday Offers",
-"Black Friday | Up to 30%",
-"Black Friday | Up To 40%",
-"Black Friday | Up To 50%",
-"Blue_Monday26"
-],
-"in": false
-},
-{
-"t": "Kelual Squanorm Anti-Dandruff & Itching Lotion",
-"u": "https://looliacloset.com/products/squanorm-zinc-anti-dandruff-lotion",
-"p": 19.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/12_1.png?v=1766400978&width=400",
-"type": "Hair Treatment",
-"tags": [
-"A_A_D",
-"AV_DCY_DSC",
-"Black Friday Hairecare Offers",
-"Black Friday Offers",
-"Black Friday | Up to 30%",
-"Black Friday | Up To 40%",
-"Black Friday | Up To 50%",
-"Blue_Monday26"
-],
-"in": false
-},
-{
-"t": "Kelual Squanorm Anti-Dandruff Treatment Shampoo - Oily Dandruff",
-"u": "https://looliacloset.com/products/squanorm-anti-dandruff-shampoo-oily-dandruff",
-"p": 17.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_4.png?v=1766400558&width=400",
-"type": "Shampoo",
-"tags": [
-"A_A_D",
-"AV_DCY_DSC",
-"Black Friday Hairecare Offers",
-"Black Friday Offers",
-"Black Friday | Up to 30%",
-"Black Friday | Up To 40%",
-"Black Friday | Up To 50%",
-"Blue_Monday26"
-],
-"in": false
-},
-{
-"t": "Kelual Squanorm Anti-Dandruff Treatment Shampoo - Dry Dandruff",
-"u": "https://looliacloset.com/products/squanorm-anti-dandruff-treatment-shampoo",
-"p": 17.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/6_04801e52-fb84-4913-904e-d8a7f7d45917.png?v=1766399664&width=400",
-"type": "Shampoo",
-"tags": [
-"A_A_D",
-"AV_DCY_DSC",
-"Black Friday Hairecare Offers",
-"Black Friday Offers",
-"Black Friday | Up to 30%",
-"Black Friday | Up To 40%",
-"Black Friday | Up To 50%",
-"Blue_Monday26"
-],
-"in": true
-},
-{
 "t": "Anacaps Tri-Activ Food Supplement For Hair, Scalp And Nails",
 "u": "https://looliacloset.com/products/anacaps-tri-activ-food-supplement-for-hair-scalp-and-nails",
-"p": 22.2,
-"c": null,
+"p": 17.76,
+"c": 22.2,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ducray_Anacaps_Tri-Activ_Food_Supplement_For_Hair_Scalp_And_Nails.jpg?v=1722943020&width=400",
 "type": "Hair Treatment",
 "tags": [
 "A_A_D",
 "AV_DCY_DSC",
+"BF_NOPROMO",
 "Black Friday Hairecare Offers",
 "Black Friday Offers",
 "Black Friday | Up to 30%",
 "Black Friday | Up To 40%",
-"Black Friday | Up To 50%",
-"Blue_Monday26"
+"Black Friday | Up To 50%"
 ],
 "in": false
 },
 {
 "t": "Anaphase+ Anti-Hair Loss Complement Shampoo",
 "u": "https://looliacloset.com/products/anaphase-anti-hair-loss-complement-shampoo",
-"p": 18.0,
-"c": null,
+"p": 14.4,
+"c": 18.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ducray_Anaphase_Anti-Hair_Loss_Complement_Shampoo_200ml.jpg?v=1722942098&width=400",
 "type": "Shampoo",
@@ -41065,19 +41129,19 @@
 "A_A_D",
 "Anti-hairloss",
 "AV_DCY_DSC",
+"BF_NOPROMO",
 "Black Friday Hairecare Offers",
 "Black Friday Offers",
 "Black Friday | Up to 30%",
-"Black Friday | Up To 40%",
-"Black Friday | Up To 50%"
+"Black Friday | Up To 40%"
 ],
 "in": true
 },
 {
 "t": "Creastim Reactiv Anti-Hair Loss Lotion",
 "u": "https://looliacloset.com/products/creastim-reactiv-strengthening-lotion",
-"p": 62.0,
-"c": null,
+"p": 49.6,
+"c": 62.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ducray_Creastim_Reactiv_Strengthening_Lotion.jpg?v=1722938342&width=400",
 "type": "Hair Treatment",
@@ -41085,19 +41149,19 @@
 "A_A_D",
 "Anti-hairloss",
 "AV_DCY_DSC",
+"BF_NOPROMO",
 "Black Friday Hairecare Offers",
 "Black Friday Offers",
 "Black Friday | Up to 30%",
-"Black Friday | Up To 40%",
-"Black Friday | Up To 50%"
+"Black Friday | Up To 40%"
 ],
 "in": true
 },
 {
 "t": "Dexyane Anti-Scratching Emollient Cream",
 "u": "https://looliacloset.com/products/dexyane-anti-scratching-emollient-cream",
-"p": 27.0,
-"c": null,
+"p": 21.6,
+"c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ducray_Dexyane_Anti-Scratching_Emollient_Cream.jpg?v=1722937217&width=400",
 "type": "Repairing Cream",
@@ -41116,8 +41180,8 @@
 {
 "t": "Dexyane Ultra-Rich Cleansing Gel",
 "u": "https://looliacloset.com/products/dexyane-ultra-rich-cleansing-gel",
-"p": 27.0,
-"c": null,
+"p": 21.6,
+"c": 27.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ducray_Dexyane_Ultra-Rich_Cleansing_Gel.jpg?v=1722936545&width=400",
 "type": "Cleanser",
@@ -41125,19 +41189,19 @@
 "A_A_D",
 "AV_DCY_DSC",
 "babies & kids",
+"BF_NOPROMO",
 "Black Friday Offers",
 "Black Friday skincare Offers",
 "Black Friday | Up to 30%",
-"Black Friday | Up To 40%",
-"Black Friday | Up To 50%"
+"Black Friday | Up To 40%"
 ],
 "in": false
 },
 {
 "t": "Dexyane Med Soothing Repair Cream",
 "u": "https://looliacloset.com/products/dexyane-med-soothing-repair-cream",
-"p": 32.0,
-"c": null,
+"p": 25.6,
+"c": 32.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ducray_Dexyane_Med_Soothing_Repair_Cream.jpg?v=1722935708&width=400",
 "type": "Body Care",
@@ -41145,31 +41209,31 @@
 "A_A_D",
 "AV_DCY_DSC",
 "babies & kids",
+"BF_NOPROMO",
 "Black Friday Offers",
 "Black Friday skincare Offers",
 "Black Friday | Up to 30%",
-"Black Friday | Up To 40%",
-"Black Friday | Up To 50%"
+"Black Friday | Up To 40%"
 ],
 "in": false
 },
 {
 "t": "Elution Gentle Balancing Shampoo",
 "u": "https://looliacloset.com/products/elution-gentle-balancing-shampoo",
-"p": 24.0,
-"c": null,
+"p": 19.2,
+"c": 24.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ducray_Elution_Gentle_Balancing_Shampoo.jpg?v=1722934963&width=400",
 "type": "Shampoo",
 "tags": [
 "A_A_D",
 "AV_DCY_DSC",
+"BF_NOPROMO",
 "Black Friday Offers",
 "Black Friday skincare Offers",
 "Black Friday | Up to 30%",
 "Black Friday | Up To 40%",
-"Black Friday | Up To 50%",
-"Blue_Monday26"
+"Black Friday | Up To 50%"
 ],
 "in": false
 },
@@ -42729,7 +42793,7 @@
 "for-her",
 "for-him"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Asad",
@@ -43054,20 +43118,20 @@
 {
 "t": "LiftActiv Retinol Specialist Deep Wrinkle and Anti-Aging serum",
 "u": "https://looliacloset.com/products/liftactiv-retinol-specialist-deep-wrinkle-and-anti-aging-serum",
-"p": 50.99,
-"c": null,
+"p": 40.79,
+"c": 50.99,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_4.jpg?v=1755600015&width=400",
 "type": "Face Serum",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20_50",
 "budget40-60",
 "check-sets",
-"dermo must",
-"discount-20-to-30"
+"dermo must"
 ],
 "in": true
 },
@@ -44639,8 +44703,8 @@
 {
 "t": "Hydrance Aqua Gel",
 "u": "https://looliacloset.com/products/hydrance-aqua-gel-50ml",
-"p": 38.0,
-"c": null,
+"p": 30.4,
+"c": 38.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2026-07-06T143053.467.png?v=1783337584&width=400",
 "type": "Face Cream",
@@ -44648,11 +44712,11 @@
 "A_A_D",
 "AV_DCY_DSC",
 "AvèneXRenée",
+"BF_NOPROMO",
 "Black Friday Offers",
 "Black Friday skincare Offers",
 "Black Friday | Up to 30%",
-"Black Friday | Up To 40%",
-"Black Friday | Up To 50%"
+"Black Friday | Up To 40%"
 ],
 "in": false
 },
@@ -46264,7 +46328,7 @@
 "discount-20-and-under",
 "eye cream"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Advanced Snail 92 All In One Cream",
@@ -46469,20 +46533,20 @@
 {
 "t": "Effaclar Mattifying Moisturizer For Oily Skin",
 "u": "https://looliacloset.com/products/effaclar-mattifying-moisturizer-for-oily-skin",
-"p": 13.26,
-"c": null,
+"p": 10.61,
+"c": 13.26,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Effaclar_Mattifying_Moisturizer_For_Oily_Skin.png?v=1752677856&width=400",
 "type": "Face Cream",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget<10",
 "check-sets",
 "discount-20-to-30",
-"face&body",
-"first_in_collection"
+"face&body"
 ],
 "in": false
 },
@@ -48885,8 +48949,8 @@
 {
 "t": "Cleanance Comedomed Peeling Intensive Breakouts Cream",
 "u": "https://looliacloset.com/products/eau-thermale-avene-anti-blemishes-concentrate-cleanance-comedomed",
-"p": 32.0,
-"c": null,
+"p": 25.6,
+"c": 32.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Klorane_27.png?v=1763130563&width=400",
 "type": "Face Cream",
@@ -48894,11 +48958,11 @@
 "Acne Treatment",
 "Avene_Cleanance",
 "AvèneXRenée",
+"BF_NOPROMO",
 "BP_France",
 "budget10_20",
 "Checked_Charbel",
-"Eau Thermale Avène",
-"end-of-year-25-sale"
+"Eau Thermale Avène"
 ],
 "in": true
 },
@@ -48940,7 +49004,7 @@
 "CPD_ex_april26",
 "CPD_EXC_17March"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Elvive Glycolic Gloss Shampoo home glossing treatment 3% [Gloss Complex] with Glycolic Acid",
@@ -51593,7 +51657,7 @@
 "end-of-year-25-sale",
 "eoys25-20"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Advanced Light Ceramide Capsules Strengthening & Refining Serum",
@@ -51978,8 +52042,8 @@
 {
 "t": "Cicaplast Baume B5+ SPF 50 Soothing Repairing Balm for Dry, Irritated, & Sun-Exposed Skin",
 "u": "https://looliacloset.com/products/cicaplast-balm-b5-for-dry-skin-irritations",
-"p": 20.79,
-"c": null,
+"p": 16.63,
+"c": 20.79,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Cicaplast_Baume_B5_SPF_50_Soothing_Repairing_Balm_for_Dry_Irritated_Sun-Exposed_Skin_-_40_ML.jpg?v=1759316384&width=400",
 "type": "Repairing Face Cream",
@@ -51989,9 +52053,9 @@
 "Baby Cream",
 "balm",
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
-"BP_France",
-"budget10_20"
+"BP_France"
 ],
 "in": true
 },
@@ -53038,20 +53102,20 @@
 {
 "t": "Effaclar Micropeeling Cleansing Gel with Salicylic Acid For Oily Skin",
 "u": "https://looliacloset.com/products/effaclar-micropeeling-cleansing-gel-with-salicylic-acid-for-oily-skin",
-"p": 16.94,
-"c": null,
+"p": 13.55,
+"c": 16.94,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875708265_1.jpg?v=1744182845&width=400",
 "type": "Cleanser",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "budget20",
 "check-sets",
-"cleanser",
-"Day4_Ramadan"
+"cleanser"
 ],
 "in": true
 },
@@ -53738,20 +53802,20 @@
 {
 "t": "Pure Vitamin C12 Serum",
 "u": "https://looliacloset.com/products/pure-vitamin-c12-serum",
-"p": 46.91,
-"c": null,
+"p": 37.53,
+"c": 46.91,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875909235_1.jpg?v=1744008642&width=400",
 "type": "Face Serum",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20_50",
 "check-sets",
 "discount-20-to-30",
-"Featured Products",
-"glow-night"
+"Featured Products"
 ],
 "in": true
 },
@@ -54777,8 +54841,8 @@
 {
 "t": "Anthelios Dermo Pediatrics Baby Lotion SPF50+",
 "u": "https://looliacloset.com/products/anthelios-dermo-pediatrics-baby-lotion-spf",
-"p": 20.4,
-"c": null,
+"p": 16.32,
+"c": 20.4,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/LRP.jpg?v=1742809111&width=400",
 "type": "Sunscreen",
@@ -54787,10 +54851,10 @@
 "Baby Category",
 "Beach Day Essentials",
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
-"budget10_20",
-"check-sets"
+"budget10_20"
 ],
 "in": false
 },
@@ -55037,20 +55101,20 @@
 {
 "t": "Liftactiv Collagen Specialist Eye Care Cream Anti-Ageing",
 "u": "https://looliacloset.com/products/liftactiv-collagen-specialist-eye-care-cream-anti-ageing",
-"p": 38.73,
-"c": null,
+"p": 30.98,
+"c": 38.73,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Mavala_correcteur_2.png?v=1752677920&width=400",
 "type": "Eye Cream",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20_50",
 "check-sets",
 "discount-20-to-30",
-"eye cream",
-"Kiehl Sampling Campaign"
+"eye cream"
 ],
 "in": false
 },
@@ -55157,240 +55221,240 @@
 {
 "t": "Hydrating Cleanser for Normal to Dry Skin",
 "u": "https://looliacloset.com/products/cerave-hydrating-cleanser-face-and-body-wash-for-normal-to-dry-skin-with-hyaluronic-acid-and-ceramides-fragrance-free-paraben-free",
-"p": 14.42,
-"c": null,
+"p": 11.54,
+"c": 14.42,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/CeraVe_-_Hydrating_Cleanser_for_Normal_to_Dry_Skin.jpg?v=1742292942&width=400",
 "type": "Cleanser",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_US",
 "budget10_20",
 "budget20",
 "budget<10",
-"CeraVe",
-"cerave_open"
+"CeraVe"
 ],
 "in": true
 },
 {
 "t": "Moisturizing Lotion for Normal to Dry Skin",
 "u": "https://looliacloset.com/products/cerave-moisturizing-lotion-24h-body-and-face-moisturizer-for-normal-to-dry-skin-with-hyaluronic-acid-and-ceramides-non-comedogenic-oil-free-fragrance-free",
-"p": 26.94,
-"c": null,
+"p": 21.55,
+"c": 26.94,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-06-17T160512.867.png?v=1781701533&width=400",
 "type": "Body Cream",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "Body Care",
 "BP_US",
 "budget10_20",
 "budget20_50",
-"CeraVe",
-"cerave_open"
+"CeraVe"
 ],
 "in": false
 },
 {
 "t": "Moisturising Cream for Dry to Very Dry Skin",
 "u": "https://looliacloset.com/products/cerave-moisturizing-cream-48h-body-and-face-moisturizer-for-dry-to-very-dry-skin-with-hyaluronic-acid-and-ceramides-fragrance-free",
-"p": 21.31,
-"c": null,
+"p": 17.05,
+"c": 21.31,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/UntitledDesign-2026-10-30T121040.923.png?v=1793355182&width=400",
 "type": "Face Cream",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "Body Care",
 "BP_US",
 "budget10_20",
 "budget20",
-"budget20_50",
-"CeraVe"
+"budget20_50"
 ],
 "in": true
 },
 {
 "t": "AM Facial Moisturizing Lotion SPF30",
 "u": "https://looliacloset.com/products/cerave-am-facial-moisturizing-lotion-spf-30-day-face-moisturizer-for-normal-to-dry-skin-with-hyaluronic-acid-uv-protection-and-ceramides-non-comedogenic-oil-free-fragrance-free",
-"p": 18.81,
-"c": null,
+"p": 15.05,
+"c": 18.81,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/CeraVe_-_AM_Facial_Moisturizing_Lotion_SPF25.jpg?v=1742293798&width=400",
 "type": "Face Cream",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_US",
 "budget10_20",
 "budget20",
 "CeraVe",
-"cerave_open",
-"check-sets"
+"cerave_open"
 ],
 "in": true
 },
 {
 "t": "PM Facial Moisturizing Lotion Night Cream with Hyaluronic Acid",
 "u": "https://looliacloset.com/products/cerave-pm-facial-moisturizing-lotion-night-face-moisturizer-for-normal-to-dry-skin-with-hyaluronic-acid-niacinamide-and-ceramides-non-comedogenic-oil-free-fragrance-free-1-75oz-52-ml",
-"p": 18.81,
-"c": null,
+"p": 15.05,
+"c": 18.81,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/UntitledDesign-2026-10-30T121838.381.png?v=1793355601&width=400",
 "type": "Night Cream",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_US",
 "budget10_20",
 "budget20",
 "CeraVe",
-"check-sets",
-"Dermocosmetics"
+"check-sets"
 ],
 "in": false
 },
 {
 "t": "Eye Repair Cream for Dark Circles and Puffiness",
 "u": "https://looliacloset.com/products/cerave-eye-repair-cream-under-eye-cream-for-dark-circles-and-puffiness-delicate-skin-under-eye-area-with-hyaluronic-acid-and-ceramides-non-comedogenic-fragrance-free-0-5oz-14-ml",
-"p": 17.45,
-"c": null,
+"p": 13.96,
+"c": 17.45,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/CeraVe_-_Eye_Repair_Cream_for_Dark_Circles_and_Puffiness.jpg?v=1742294114&width=400",
 "type": "Eye Cream",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_US",
 "budget10_20",
 "budget20",
 "CeraVe",
-"cerave_open",
-"check-sets"
+"cerave_open"
 ],
 "in": true
 },
 {
 "t": "Therapeutic Hand Cream for Dry Cracked Hands",
 "u": "https://looliacloset.com/products/cerave-reparative-hand-cream-1-69oz-gb-fr",
-"p": 7.59,
-"c": null,
+"p": 6.07,
+"c": 7.59,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/CeraVe_-_Therapeutic_Hand_Cream_for_Dry_Cracked_Hands.jpg?v=1742294243&width=400",
 "type": "Hand Cream",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "Body Care",
 "BP_US",
 "budget<10",
 "CeraVe",
-"cerave_open",
-"check-sets"
+"cerave_open"
 ],
 "in": true
 },
 {
 "t": "Renewing Foot Cream for Dry, Rough, and Cracked feet",
 "u": "https://looliacloset.com/products/cerave-sa-renewing-foot-cream-foot-cream-for-dry-rough-cracked-feet-with-salicylic-acid-and-ceramides-fragrance-free-3oz-88-ml",
-"p": 13.35,
-"c": null,
+"p": 10.68,
+"c": 13.35,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/CeraVe_-_Renewing_Foot_Cream_for_Dry_Rough_and_Cracked_feet.jpg?v=1742294388&width=400",
 "type": "Body Cream",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "Body Care",
 "BP_US",
 "budget10_20",
 "CeraVe",
-"check-sets",
-"Dermocosmetics"
+"check-sets"
 ],
 "in": false
 },
 {
 "t": "Salicylic Acid Smoothing Cleanser For Normal, Dry And Rough Skin 236ml",
 "u": "https://looliacloset.com/products/cerave-sa-smoothing-cleanser-for-normal-dry-and-rough-skin-236ml",
-"p": 13.72,
-"c": null,
+"p": 10.98,
+"c": 13.72,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/CeraVe_-_Salicylic_Acid_Smoothing_Cleanser_For_Normal_Dry_And_Rough_Skin_236ml.jpg?v=1742294546&width=400",
 "type": "Face Care",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_US",
 "budget10_20",
 "budget20",
 "CeraVe",
-"check-sets",
-"dermo must"
+"check-sets"
 ],
 "in": false
 },
 {
 "t": "Foaming Cleanser for Normal to Oily Skin with Hyaluronic Acid",
 "u": "https://looliacloset.com/products/cerave-foaming-cleanser-for-normal-to-oily-skin-with-hyaluronic-acid-473ml",
-"p": 12.19,
-"c": null,
+"p": 9.75,
+"c": 12.19,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_-_2026-06-17T153429.272.png?v=1781699827&width=400",
 "type": "Cleanser",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_US",
 "budget10_20",
 "budget20",
 "CeraVe",
-"cerave_open",
-"check-sets"
+"cerave_open"
 ],
 "in": true
 },
 {
 "t": "Blemish Control Cleanser Face Wash For Acne & Blemish Prone Skin",
 "u": "https://looliacloset.com/products/blemish-control-cleanser-face-wash-for-acne-blemish-prone-skin-with-2-salicylic-acid-niacinamide-and-ceramides",
-"p": 14.09,
-"c": null,
+"p": 11.27,
+"c": 14.09,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/cerave.jpg?v=1742891020&width=400",
 "type": "Cleanser",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_US",
 "budget10_20",
 "budget20",
 "CeraVe",
-"check-sets",
-"Day4_Ramadan"
+"check-sets"
 ],
 "in": false
 },
 {
 "t": "Blemish Control Gel Facial Moisturizer For Acne & Blemishes with Glycolic Acid and Lactic Acid AHA/BHA",
 "u": "https://looliacloset.com/products/blemish-control-gel-cerave-facial-moisturizer-for-acne-blemishes-with-glycolic-acid-and-lactic-acid-aha-bha",
-"p": 21.94,
-"c": null,
+"p": 17.55,
+"c": 21.94,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/cerave_1.jpg?v=1742890909&width=400",
 "type": "Face Cream",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_US",
 "budget10_20",
 "budget20",
 "CeraVe",
-"cerave_open",
-"check-sets"
+"cerave_open"
 ],
 "in": false
 },
@@ -55577,554 +55641,334 @@
 {
 "t": "72 Hours Invisible Resist Deodorant for Men",
 "u": "https://looliacloset.com/products/72-hours-invisible-resist-deodorant-for-men",
-"p": 15.29,
-"c": null,
+"p": 12.23,
+"c": 15.29,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875894234_1_727b397f-53ec-4c5a-b2f7-6d69c353d2f7.png?v=1741873776&width=400",
 "type": "Deodorant",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "budget20",
 "check-sets",
-"deodorant roll-on",
-"discount-20-to-30"
+"deodorant roll-on"
 ],
 "in": true
 },
 {
 "t": "Invisible Resist 72h Anti-Stain Roll-On",
 "u": "https://looliacloset.com/products/invisible-resist-72h-anti-stain-roll-on",
-"p": 15.29,
-"c": null,
+"p": 12.23,
+"c": 15.29,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875894265_1.jpg?v=1779964305&width=400",
 "type": "Deodorant",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "budget20",
 "check-sets",
-"deodorant roll-on",
-"discount-20-to-30"
+"deodorant roll-on"
 ],
 "in": false
 },
 {
 "t": "48 Hour No Marks Anti-Perspirant Spray Deodorant",
 "u": "https://looliacloset.com/products/48-hour-no-marks-anti-perspirant-spray-deodorant",
-"p": 14.29,
-"c": null,
+"p": 11.43,
+"c": 14.29,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337871310592-1_b7b25b4e-2211-41ff-8345-5ecad702755c.jpg?v=1741876563&width=400",
 "type": "Deodorant",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "check-sets",
 "Deodorant",
-"discount-20-to-30",
-"LDB"
+"discount-20-to-30"
 ],
 "in": true
 },
 {
 "t": "Capital Soleil Spray SPF50+",
 "u": "https://looliacloset.com/products/capital-soleil-spray-spf50",
-"p": 33.62,
-"c": null,
+"p": 26.9,
+"c": 33.62,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875810869_1_3f07f31b-b21b-4ff2-ae9c-06b989eebb8e.jpg?v=1741876955&width=400",
 "type": "Body Sunscreen",
 "tags": [
 "Beach Day Essentials",
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20_50",
 "check-sets",
-"discount-20-to-30",
-"LC Anniversary 2025"
+"discount-20-to-30"
 ],
 "in": false
 },
 {
 "t": "Liftactiv Specialist B3 Anti Aging Serum for Dark Spots & Wrinkles",
 "u": "https://looliacloset.com/products/vichy-liftactiv-specialist-b3-anti-aging-serum-for-dark-spots-wrinkles-with-niacinamide-30ml",
-"p": 48.91,
-"c": null,
+"p": 39.13,
+"c": 48.91,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Liftactiv_Specialist_B3_Anti_Aging_Serum_for_Dark_Spots_Wrinkles.jpg?v=1741861685&width=400",
 "type": "Face Serum",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20_50",
 "budget40-60",
 "check-sets",
-"dermo must",
-"discount-20-to-30"
+"dermo must"
 ],
 "in": false
 },
 {
 "t": "Liftactiv Supreme HA Filler Hyaluronic Acid Serum To Reduce Wrinkles, Plump, & Smooth",
 "u": "https://looliacloset.com/products/vichy-liftactiv-supreme-ha-filler-hyaluronic-acid-serum-to-reduce-wrinkles-plump-smooth-30ml",
-"p": 53.02,
-"c": null,
+"p": 42.42,
+"c": 53.02,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Liftactiv_Supreme_HA_Filler_Hyaluronic_Acid_Serum_To_Reduce_Wrinkles_Plump_Smooth.jpg?v=1741861793&width=400",
 "type": "Face Serum",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20_50",
 "budget40-60",
 "check-sets",
-"discount-20-to-30",
-"Face Care"
+"discount-20-to-30"
 ],
 "in": true
 },
 {
 "t": "24 Hour Mineral Aluminium Free Deodorant Stick for Sensitive Skin",
 "u": "https://looliacloset.com/products/vichy-24-hour-mineral-aluminium-free-deodorant-stick-for-sensitive-skin-40ml",
-"p": 15.29,
-"c": null,
+"p": 12.23,
+"c": 15.29,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_24_Hour_Mineral_Aluminium_Free_Deodorant_Stick_for_Sensitive_Skin.jpg?v=1741861922&width=400",
 "type": "Deodorant",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "check-sets",
 "Deodorant",
-"discount-20-to-30",
-"first_in_collection"
+"discount-20-to-30"
 ],
 "in": false
 },
 {
 "t": "48 Hour Mineral Aluminum Free Spray Deodorant",
 "u": "https://looliacloset.com/products/vichy-48-hour-mineral-aluminum-free-spray-deodorant-125ml",
-"p": 14.29,
-"c": null,
+"p": 11.43,
+"c": 14.29,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_48_Hour_Mineral_Aluminum_Free_Spray_Deodorant.jpg?v=1741861961&width=400",
 "type": "Deodorant",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "check-sets",
 "Deodorant",
-"discount-20-to-30",
-"first_in_collection"
+"discount-20-to-30"
 ],
 "in": false
 },
 {
 "t": "48 Hours Anti Perspirant Beauty Deodorant for Women",
 "u": "https://looliacloset.com/products/vichy-48-hours-anti-perspirant-beauty-deodorant-for-women-50ml",
-"p": 14.29,
-"c": null,
+"p": 11.43,
+"c": 14.29,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337871325657_1.png?v=1779964123&width=400",
 "type": "Deodorant",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "budget20",
 "check-sets",
-"Deodorant",
-"discount-20-to-30"
+"Deodorant"
 ],
 "in": true
 },
 {
 "t": "48 Hours Anti Perspirant Deodorant for Sensitive Skin",
 "u": "https://looliacloset.com/products/vichy-48-hours-anti-perspirant-deodorant-for-sensitive-skin-50ml",
-"p": 14.29,
-"c": null,
+"p": 11.43,
+"c": 14.29,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337871320324_2.jpg?v=1779963562&width=400",
 "type": "Deodorant",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "budget20",
 "check-sets",
-"Deodorant",
-"discount-20-to-30"
+"Deodorant"
 ],
 "in": true
 },
 {
 "t": "Intensive 48 HR Roll-On Anti Perspirant Deodorant",
 "u": "https://looliacloset.com/products/vichy-48-hours-anti-perspirant-deodorant-intensive-treatment-50ml",
-"p": 14.29,
-"c": null,
+"p": 11.43,
+"c": 14.29,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337871320300_1.png?v=1779963404&width=400",
 "type": "Deodorant",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "budget20",
 "check-sets",
-"Deodorant",
-"discount-20-to-30"
+"Deodorant"
 ],
 "in": true
 },
 {
 "t": "48 Hours Mineral Aluminum Free Deodorant",
 "u": "https://looliacloset.com/products/vichy-48-hours-mineral-aluminum-free-deodorant-50ml",
-"p": 14.29,
-"c": null,
+"p": 11.43,
+"c": 14.29,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_48_Hours_Mineral_Aluminum_Free_Deodorant.jpg?v=1741862286&width=400",
 "type": "Deodorant",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "budget20",
 "check-sets",
-"Deodorant",
-"dermo must"
+"Deodorant"
 ],
 "in": false
 },
 {
 "t": "72 Hours Stress Resist Excessive Perspiration Deodorant",
 "u": "https://looliacloset.com/products/vichy-72-hours-stress-resist-excessive-perspiration-deodorant-50ml",
-"p": 14.29,
-"c": null,
+"p": 11.43,
+"c": 14.29,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337871324001_1.png?v=1779963823&width=400",
 "type": "Deodorant",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "check-sets",
 "Deodorant",
-"discount-20-to-30",
-"first_in_collection"
+"discount-20-to-30"
 ],
 "in": true
 },
 {
 "t": "96 Hour Clinical Control Deodorant for Men",
 "u": "https://looliacloset.com/products/vichy-96-hour-clinical-control-deodorant-for-men-50ml",
-"p": 14.4,
-"c": null,
+"p": 11.52,
+"c": 14.4,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_96_Hour_Clinical_Control_Deodorant_for_Men.jpg?v=1741862533&width=400",
 "type": "Deodorant",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "budget20",
 "check-sets",
-"Deodorant",
-"discount-20-to-30"
+"Deodorant"
 ],
 "in": false
 },
 {
 "t": "96 Hour Clinical Control Deodorant for Women",
 "u": "https://looliacloset.com/products/vichy-96-hour-clinical-control-deodorant-for-women-50ml",
-"p": 14.4,
-"c": null,
+"p": 11.52,
+"c": 14.4,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_96_Hour_Clinical_Control_Deodorant_for_Women.jpg?v=1741862735&width=400",
 "type": "Deodorant",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "check-sets",
 "Deodorant",
-"discount-20-to-30",
-"LDB"
+"discount-20-to-30"
 ],
 "in": true
 },
 {
 "t": "Capital Soleil UV - Age Anti Ageing Sunscreen SPF 50+ with Niacinamide",
 "u": "https://looliacloset.com/products/vichy-capital-soleil-uv-age-anti-ageing-sunscreen-spf-50-with-niacinamide-40ml",
-"p": 26.51,
-"c": null,
+"p": 21.21,
+"c": 26.51,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Capital_Soleil_UV_-_Age_Anti_Ageing_Sunscreen_SPF_50_with_Niacinamide.jpg?v=1741864569&width=400",
 "type": "Sunscreen",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "check-sets",
 "discount-20-to-30",
-"first_in_collection",
-"LC Anniversary 2025"
+"first_in_collection"
 ],
 "in": false
 },
 {
 "t": "Capital Soleil UV - Age Tinted Anti Ageing Sunscreen SPF 50+ with Niacinamide",
 "u": "https://looliacloset.com/products/vichy-capital-soleil-uv-age-tinted-anti-ageing-sunscreen-spf-50-with-niacinamide-40ml",
-"p": 28.55,
-"c": null,
+"p": 22.84,
+"c": 28.55,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Capital_Soleil_UV_-_Age_Tinted_Anti_Ageing_Sunscreen_SPF_50_with_Niacinamide.jpg?v=1741864845&width=400",
 "type": "Sunscreen",
 "tags": [
 "BF_2025",
-"Blue_Monday26",
-"BP_France",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"ENDOFSUMMER",
-"first_in_collection"
-],
-"in": false
-},
-{
-"t": "Capital Soleil BB Anti Shine Tinted Sunscreen for Combination to Oily Skin SPF 50+",
-"u": "https://looliacloset.com/products/vichy-capital-soleil-bb-anti-shine-tinted-sunscreen-for-combination-to-oily-skin-spf-50-50ml",
-"p": 22.44,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Capital_Soleil_BB_Anti_Shine_Tinted_Sunscreen_for_Combination_to_Oily_Skin_SPF_50.jpg?v=1741865031&width=400",
-"type": "Sunscreen",
-"tags": [
-"Beach Day Essentials",
-"BF_2025",
-"Blue_Monday26",
-"BP_France",
-"budget10_20",
-"check-sets",
-"discount-20-to-30",
-"first_in_collection"
-],
-"in": false
-},
-{
-"t": "Capital Soleil Dry Touch Anti Shine Sunscreen for Combination to Oily Skin SPF50",
-"u": "https://looliacloset.com/products/vichy-capital-soleil-dry-touch-anti-shine-sunscreen-for-combination-to-oily-skin-spf50-50ml",
-"p": 21.4,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Capital_Soleil_Dry_Touch_Anti_Shine_Sunscreen_for_Combination_to_Oily_Skin_SPF50.jpg?v=1741865075&width=400",
-"type": "Sunscreen",
-"tags": [
-"Beach Day Essentials",
-"BF_2025",
-"Blue_Monday26",
-"BP_France",
-"budget10_20",
-"check-sets",
-"discount-20-to-30",
-"first_in_collection"
-],
-"in": false
-},
-{
-"t": "Capital Soleil Velvety Sunscreen for Normal to dry Skin SPF 50",
-"u": "https://looliacloset.com/products/vichy-capital-soleil-velvety-sunscreen-for-normal-to-dry-skin-spf-50-50ml",
-"p": 19.37,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Capital_Soleil_Velvety_Sunscreen_for_Normal_to_dry_Skin_SPF_50.jpg?v=1741865163&width=400",
-"type": "Sunscreen",
-"tags": [
-"Beach Day Essentials",
-"BF_2025",
-"Blue_Monday26",
-"BP_France",
-"budget10_20",
-"check-sets",
-"discount-20-to-30",
-"first_in_collection"
-],
-"in": false
-},
-{
-"t": "Dercos Aminexil Clinical 5 Anti-Hair Fall Treatment for Men",
-"u": "https://looliacloset.com/products/vichy-dercos-aminexil-clinical-5-anti-hair-fall-treatment-for-men-x21-doses-6-ml",
-"p": 100.93,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Aminexil_Clinical_5_Anti-Hair_Fall_Treatment_for_Men.jpg?v=1741865240&width=400",
-"type": "Hair Treatment",
-"tags": [
-"BF_2025",
-"Blue_Monday26",
-"BP_France",
-"budget50_100",
-"check-sets",
-"discount-20-to-30",
-"Father's Day",
-"first_in_collection"
-],
-"in": false
-},
-{
-"t": "Dercos Aminexil Clinical 5 Anti-Hair Fall Treatment for Women",
-"u": "https://looliacloset.com/products/vichy-dercos-aminexil-clinical-5-anti-hair-fall-treatment-for-women-x21-doses-6ml",
-"p": 100.93,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Aminexil_Clinical_5_Anti-Hair_Fall_Treatment_for_Women.jpg?v=1741865288&width=400",
-"type": "Hair Treatment",
-"tags": [
-"BF_2025",
-"Blue_Monday26",
-"BP_France",
-"budget50_100",
-"budget60+",
-"check-sets",
-"discount-20-to-30",
-"first_in_collection"
-],
-"in": false
-},
-{
-"t": "Dercos Anti Dandruff Shampoo for Dry hair",
-"u": "https://looliacloset.com/products/vichy-dercos-anti-dandruff-shampoo-for-dry-hair-200ml",
-"p": 18.36,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Anti_Dandruff_Shampoo_for_Dry_hair.jpg?v=1741865340&width=400",
-"type": "Shampoo",
-"tags": [
-"BF_2025",
-"Blue_Monday26",
-"BP_France",
-"budget10_20",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"FEATURED_PRODUCTS"
-],
-"in": true
-},
-{
-"t": "Dercos Anti Dandruff Shampoo for Normal to Oily hair",
-"u": "https://looliacloset.com/products/vichy-dercos-anti-dandruff-shampoo-for-normal-to-oily-hair-200ml",
-"p": 18.36,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Anti_Dandruff_Shampoo_for_Normal_to_Oily_hair.jpg?v=1741865450&width=400",
-"type": "Shampoo",
-"tags": [
-"BF_2025",
-"Blue_Monday26",
-"BP_France",
-"budget10_20",
-"budget20_50",
-"check-sets",
-"discount-20-to-30",
-"Hair Care"
-],
-"in": true
-},
-{
-"t": "Dercos Anti Dandruff Shampoo for Sensitive Scalp",
-"u": "https://looliacloset.com/products/vichy-dercos-anti-dandruff-shampoo-for-sensitive-scalp-200ml",
-"p": 18.36,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Anti_Dandruff_Shampoo_for_Sensitive_Scalp.jpg?v=1741865524&width=400",
-"type": "Shampoo",
-"tags": [
-"BF_2025",
-"Blue_Monday26",
-"BP_France",
-"budget10_20",
-"check-sets",
-"discount-20-to-30",
-"Hair Care",
-"Kiehl Sampling Campaign"
-],
-"in": true
-},
-{
-"t": "Dercos Densi-Solutions Hair Thickening Conditioner",
-"u": "https://looliacloset.com/products/vichy-dercos-densi-solutions-hair-thickening-conditioner-200ml",
-"p": 18.29,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Densi-Solutions_Hair_Thickening_Conditioner_200ml.jpg?v=1741865612&width=400",
-"type": "Conditioner",
-"tags": [
-"BF_2025",
-"Blue_Monday26",
-"BP_France",
-"budget10_20",
-"check-sets",
-"discount-20-to-30",
-"first_in_collection",
-"Hair Care"
-],
-"in": false
-},
-{
-"t": "Dercos Densi-Solutions Hair Thickening Shampoo for Weak and Thinning hair",
-"u": "https://looliacloset.com/products/vichy-dercos-densi-solutions-hair-thickening-shampoo-for-weak-and-thinning-hair-250ml",
-"p": 19.44,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Densi-Solutions_Hair_Thickening_Shampoo_for_Weak_and_Thinning_hair_250ml.jpg?v=1741865678&width=400",
-"type": "Shampoo",
-"tags": [
-"BF_2025",
-"Blue_Monday26",
-"BP_France",
-"budget10_20",
-"check-sets",
-"discount-20-to-30",
-"Kiehl Sampling Campaign",
-"LDB"
-],
-"in": true
-},
-{
-"t": "Dercos Densi-Solutions Hair Thickening Treatment for Weak and Thinning hair",
-"u": "https://looliacloset.com/products/vichy-dercos-densi-solutions-hair-thickening-treatment-for-weak-and-thinning-hair-100ml",
-"p": 47.59,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Densi-Solutions_Hair_Thickening_Treatment_for_Weak_and_Thinning_hair_100ml.jpg?v=1741865769&width=400",
-"type": "Hair Treatment",
-"tags": [
-"Anti-hairloss",
-"BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20_50",
@@ -56132,345 +55976,525 @@
 "discount-20-to-30",
 "ENDOFSUMMER"
 ],
-"in": true
+"in": false
 },
 {
-"t": "Dercos Energy + Stimulating and Anti Hair Loss Shampoo with Aminexil",
-"u": "https://looliacloset.com/products/vichy-dercos-energy-stimulating-and-anti-hair-loss-shampoo-with-aminexil-200ml",
-"p": 18.36,
-"c": null,
+"t": "Capital Soleil BB Anti Shine Tinted Sunscreen for Combination to Oily Skin SPF 50+",
+"u": "https://looliacloset.com/products/vichy-capital-soleil-bb-anti-shine-tinted-sunscreen-for-combination-to-oily-skin-spf-50-50ml",
+"p": 17.95,
+"c": 22.44,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Energy_Stimulating_and_Anti_Hair_Loss_Shampoo_with_Aminexil_200ml.jpg?v=1741865994&width=400",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Capital_Soleil_BB_Anti_Shine_Tinted_Sunscreen_for_Combination_to_Oily_Skin_SPF_50.jpg?v=1741865031&width=400",
+"type": "Sunscreen",
+"tags": [
+"Beach Day Essentials",
+"BF_2025",
+"BF_NOPROMO",
+"Blue_Monday26",
+"BP_France",
+"budget10_20",
+"check-sets",
+"discount-20-to-30"
+],
+"in": false
+},
+{
+"t": "Capital Soleil Dry Touch Anti Shine Sunscreen for Combination to Oily Skin SPF50",
+"u": "https://looliacloset.com/products/vichy-capital-soleil-dry-touch-anti-shine-sunscreen-for-combination-to-oily-skin-spf50-50ml",
+"p": 17.12,
+"c": 21.4,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Capital_Soleil_Dry_Touch_Anti_Shine_Sunscreen_for_Combination_to_Oily_Skin_SPF50.jpg?v=1741865075&width=400",
+"type": "Sunscreen",
+"tags": [
+"Beach Day Essentials",
+"BF_2025",
+"BF_NOPROMO",
+"Blue_Monday26",
+"BP_France",
+"budget10_20",
+"check-sets",
+"discount-20-to-30"
+],
+"in": false
+},
+{
+"t": "Capital Soleil Velvety Sunscreen for Normal to dry Skin SPF 50",
+"u": "https://looliacloset.com/products/vichy-capital-soleil-velvety-sunscreen-for-normal-to-dry-skin-spf-50-50ml",
+"p": 15.5,
+"c": 19.37,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Capital_Soleil_Velvety_Sunscreen_for_Normal_to_dry_Skin_SPF_50.jpg?v=1741865163&width=400",
+"type": "Sunscreen",
+"tags": [
+"Beach Day Essentials",
+"BF_2025",
+"BF_NOPROMO",
+"Blue_Monday26",
+"BP_France",
+"budget10_20",
+"check-sets",
+"discount-20-to-30"
+],
+"in": false
+},
+{
+"t": "Dercos Aminexil Clinical 5 Anti-Hair Fall Treatment for Men",
+"u": "https://looliacloset.com/products/vichy-dercos-aminexil-clinical-5-anti-hair-fall-treatment-for-men-x21-doses-6-ml",
+"p": 80.74,
+"c": 100.93,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Aminexil_Clinical_5_Anti-Hair_Fall_Treatment_for_Men.jpg?v=1741865240&width=400",
+"type": "Hair Treatment",
+"tags": [
+"BF_2025",
+"BF_NOPROMO",
+"Blue_Monday26",
+"BP_France",
+"budget50_100",
+"check-sets",
+"discount-20-to-30",
+"Father's Day"
+],
+"in": false
+},
+{
+"t": "Dercos Aminexil Clinical 5 Anti-Hair Fall Treatment for Women",
+"u": "https://looliacloset.com/products/vichy-dercos-aminexil-clinical-5-anti-hair-fall-treatment-for-women-x21-doses-6ml",
+"p": 80.74,
+"c": 100.93,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Aminexil_Clinical_5_Anti-Hair_Fall_Treatment_for_Women.jpg?v=1741865288&width=400",
+"type": "Hair Treatment",
+"tags": [
+"BF_2025",
+"BF_NOPROMO",
+"Blue_Monday26",
+"BP_France",
+"budget50_100",
+"budget60+",
+"check-sets",
+"discount-20-to-30"
+],
+"in": false
+},
+{
+"t": "Dercos Anti Dandruff Shampoo for Dry hair",
+"u": "https://looliacloset.com/products/vichy-dercos-anti-dandruff-shampoo-for-dry-hair-200ml",
+"p": 14.69,
+"c": 18.36,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Anti_Dandruff_Shampoo_for_Dry_hair.jpg?v=1741865340&width=400",
 "type": "Shampoo",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
+"Blue_Monday26",
+"BP_France",
+"budget10_20",
+"budget20_50",
+"check-sets",
+"discount-20-to-30"
+],
+"in": true
+},
+{
+"t": "Dercos Anti Dandruff Shampoo for Normal to Oily hair",
+"u": "https://looliacloset.com/products/vichy-dercos-anti-dandruff-shampoo-for-normal-to-oily-hair-200ml",
+"p": 14.69,
+"c": 18.36,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Anti_Dandruff_Shampoo_for_Normal_to_Oily_hair.jpg?v=1741865450&width=400",
+"type": "Shampoo",
+"tags": [
+"BF_2025",
+"BF_NOPROMO",
+"Blue_Monday26",
+"BP_France",
+"budget10_20",
+"budget20_50",
+"check-sets",
+"discount-20-to-30"
+],
+"in": true
+},
+{
+"t": "Dercos Anti Dandruff Shampoo for Sensitive Scalp",
+"u": "https://looliacloset.com/products/vichy-dercos-anti-dandruff-shampoo-for-sensitive-scalp-200ml",
+"p": 14.69,
+"c": 18.36,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Anti_Dandruff_Shampoo_for_Sensitive_Scalp.jpg?v=1741865524&width=400",
+"type": "Shampoo",
+"tags": [
+"BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "check-sets",
 "discount-20-to-30",
-"haircare must",
+"Hair Care"
+],
+"in": true
+},
+{
+"t": "Dercos Densi-Solutions Hair Thickening Conditioner",
+"u": "https://looliacloset.com/products/vichy-dercos-densi-solutions-hair-thickening-conditioner-200ml",
+"p": 14.63,
+"c": 18.29,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Densi-Solutions_Hair_Thickening_Conditioner_200ml.jpg?v=1741865612&width=400",
+"type": "Conditioner",
+"tags": [
+"BF_2025",
+"BF_NOPROMO",
+"Blue_Monday26",
+"BP_France",
+"budget10_20",
+"check-sets",
+"discount-20-to-30",
+"first_in_collection"
+],
+"in": false
+},
+{
+"t": "Dercos Densi-Solutions Hair Thickening Shampoo for Weak and Thinning hair",
+"u": "https://looliacloset.com/products/vichy-dercos-densi-solutions-hair-thickening-shampoo-for-weak-and-thinning-hair-250ml",
+"p": 15.55,
+"c": 19.44,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Densi-Solutions_Hair_Thickening_Shampoo_for_Weak_and_Thinning_hair_250ml.jpg?v=1741865678&width=400",
+"type": "Shampoo",
+"tags": [
+"BF_2025",
+"BF_NOPROMO",
+"Blue_Monday26",
+"BP_France",
+"budget10_20",
+"check-sets",
+"discount-20-to-30",
 "Kiehl Sampling Campaign"
+],
+"in": true
+},
+{
+"t": "Dercos Densi-Solutions Hair Thickening Treatment for Weak and Thinning hair",
+"u": "https://looliacloset.com/products/vichy-dercos-densi-solutions-hair-thickening-treatment-for-weak-and-thinning-hair-100ml",
+"p": 38.07,
+"c": 47.59,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Densi-Solutions_Hair_Thickening_Treatment_for_Weak_and_Thinning_hair_100ml.jpg?v=1741865769&width=400",
+"type": "Hair Treatment",
+"tags": [
+"Anti-hairloss",
+"BF_2025",
+"BF_NOPROMO",
+"Blue_Monday26",
+"BP_France",
+"budget20_50",
+"check-sets",
+"discount-20-to-30"
+],
+"in": true
+},
+{
+"t": "Dercos Energy + Stimulating and Anti Hair Loss Shampoo with Aminexil",
+"u": "https://looliacloset.com/products/vichy-dercos-energy-stimulating-and-anti-hair-loss-shampoo-with-aminexil-200ml",
+"p": 14.69,
+"c": 18.36,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Energy_Stimulating_and_Anti_Hair_Loss_Shampoo_with_Aminexil_200ml.jpg?v=1741865994&width=400",
+"type": "Shampoo",
+"tags": [
+"BF_2025",
+"BF_NOPROMO",
+"Blue_Monday26",
+"BP_France",
+"budget10_20",
+"check-sets",
+"discount-20-to-30",
+"haircare must"
 ],
 "in": true
 },
 {
 "t": "Dercos Nutrients Protein Shampoo",
 "u": "https://looliacloset.com/products/vichy-dercos-nutrients-protein-shampoo-250ml",
-"p": 16.79,
-"c": null,
+"p": 13.43,
+"c": 16.79,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Dercos_Nutrients_Protein_Shampoo_250ml.jpg?v=1741866112&width=400",
 "type": "Shampoo",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "check-sets",
 "discount-20-to-30",
-"first_in_collection",
-"Kiehl Sampling Campaign"
+"first_in_collection"
 ],
 "in": false
 },
 {
 "t": "48 Hour Anti-Perspirant Optimal Tolerance Deodorant Spray for Men",
 "u": "https://looliacloset.com/products/vichy-homme-48-hour-anti-perspirant-optimal-tolerance-deodorant-spray-for-men-125ml",
-"p": 11.53,
-"c": null,
+"p": 9.22,
+"c": 11.53,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_48_Hour_Anti-Perspirant_Optimal_Tolerance_Deodorant_Spray_for_Men_125ml.png?v=1741866325&width=400",
 "type": "Deodorant",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget<10",
 "check-sets",
 "Deodorant",
-"discount-20-to-30",
-"Father's Day"
+"discount-20-to-30"
 ],
 "in": false
 },
 {
 "t": "48 Hour Anti-Perspirant/Stain Deodorant for Men",
 "u": "https://looliacloset.com/products/vichy-homme-48-hour-anti-perspirant-stain-deodorant-for-men-50ml",
-"p": 13.47,
-"c": null,
+"p": 10.78,
+"c": 13.47,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3337875585750_1_6d146edf-c76d-47d4-b167-6c5d7bb2083e.jpg?v=1741953079&width=400",
 "type": "Deodorant",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "check-sets",
 "Deodorant",
-"discount-20-to-30",
-"Father's Day"
+"discount-20-to-30"
 ],
 "in": false
 },
 {
 "t": "72 Hour Deodorant Anti Perspirant  Soothing Effect for men",
 "u": "https://looliacloset.com/products/vichy-homme-72-hour-deodorant-anti-perspirant-soothing-effect-for-men-50ml",
-"p": 12.68,
-"c": null,
+"p": 10.14,
+"c": 12.68,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_72_Hour_Deodorant_Anti_Perspirant_Soothing_Effect_for_men_50ml.jpg?v=1741955406&width=400",
 "type": "Deodorant",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20",
 "budget<10",
 "check-sets",
-"Deodorant",
-"discount-20-to-30"
+"Deodorant"
 ],
 "in": true
 },
 {
 "t": "Liftactiv Vitamin C 16% Serum for Anti Aging & Brightening",
 "u": "https://looliacloset.com/products/vichy-liftactiv-vitamin-c-15-serum-for-anti-aging-brightening-20ml",
-"p": 64.24,
-"c": null,
+"p": 51.39,
+"c": 64.24,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy.jpg?v=1750239699&width=400",
 "type": "Face Serum",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20_50",
 "budget40-60",
 "check-sets",
-"discount-20-to-30",
-"first_in_collection"
+"discount-20-to-30"
 ],
 "in": false
 },
 {
 "t": "Liftactiv Collagen Specialist Day Cream Anti Aging Face Moisturizer",
 "u": "https://looliacloset.com/products/vichy-liftactiv-collagen-specialist-day-cream-anti-aging-face-moisturizer-50ml",
-"p": 50.99,
-"c": null,
+"p": 40.79,
+"c": 50.99,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Liftactiv_Collagen_Specialist_Day_Cream_Anti_Aging_Face_Moisturizer_50ml.jpg?v=1741866726&width=400",
 "type": "Face Cream",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20_50",
 "check-sets",
 "cream",
-"discount-20-to-30",
-"first_in_collection"
+"discount-20-to-30"
 ],
 "in": false
 },
 {
 "t": "Liftactiv Collagen Specialist Night Cream Anti Aging Face Moisturizer",
 "u": "https://looliacloset.com/products/vichy-liftactiv-collagen-specialist-night-cream-anti-aging-face-moisturizer-50ml",
-"p": 50.99,
-"c": null,
+"p": 40.79,
+"c": 50.99,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Liftactiv_Collagen_Specialist_Night_Cream_Anti_Aging_Face_Moisturizer_50ml.jpg?v=1741866888&width=400",
 "type": "Night Cream",
 "tags": [
 "anti aging",
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20_50",
 "check-sets",
-"cream",
-"discount-20-to-30"
+"cream"
 ],
 "in": false
 },
 {
 "t": "Liftactiv Supreme Anti Aging Face Moisturizer Day Cream",
 "u": "https://looliacloset.com/products/vichy-liftactiv-supreme-anti-aging-face-moisturizer-day-cream-50ml",
-"p": 44.97,
-"c": null,
+"p": 35.98,
+"c": 44.97,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Liftactiv_Supreme_Anti_Aging_Face_Moisturizer_Day_Cream_50ml.jpg?v=1741867044&width=400",
 "type": "Face Cream",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20_50",
 "check-sets",
 "cream",
-"discount-20-to-30",
-"LDB"
+"discount-20-to-30"
 ],
 "in": false
 },
 {
 "t": "Liftactiv Supreme Anti Aging Face Moisturizer Night Cream with Vitamin C",
 "u": "https://looliacloset.com/products/vichy-liftactiv-supreme-anti-aging-face-moisturizer-night-cream-with-vitamin-c-50ml",
-"p": 38.48,
-"c": null,
+"p": 30.78,
+"c": 38.48,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Liftactiv_Supreme_Anti_Aging_Face_Moisturizer_Night_Cream_with_Vitamin_C_50ml.jpg?v=1741867136&width=400",
 "type": "Night Cream",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20_50",
 "check-sets",
 "cream",
-"discount-20-to-30",
-"first_in_collection"
+"discount-20-to-30"
 ],
 "in": false
 },
 {
 "t": "Mineral 89 Hyaluronic Acid Hydrating Serum for All Skin Types",
 "u": "https://looliacloset.com/products/vichy-mineral-89-hyaluronic-acid-hydrating-serum-for-all-skin-types-50ml",
-"p": 29.01,
-"c": null,
+"p": 23.21,
+"c": 29.01,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Mineral_89_Hyaluronic_Acid_Hydrating_Serum_for_All_Skin_Types.jpg?v=1741867184&width=400",
 "type": "Face Serum",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget20_50",
 "budget40-60",
 "check-sets",
-"dermo must",
-"discount-20-to-30"
+"dermo must"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Normaderm Phytosolution Face Cleanser Gel for Oily/Acne Skin",
 "u": "https://looliacloset.com/products/vichy-normaderm-phytosolution-face-cleanser-gel-for-oily-acne-skin-with-salicylic-acid-200ml",
-"p": 16.33,
-"c": null,
+"p": 13.06,
+"c": 16.33,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Normaderm_Phytosolution_Face_Cleanser_Gel_for_Oily_Acne_Skin.jpg?v=1741867487&width=400",
 "type": "Cleanser",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "check-sets",
 "Cleansers & Toners",
-"Day4_Ramadan",
-"dermo must"
+"Day4_Ramadan"
 ],
 "in": true
 },
 {
 "t": "Normaderm Phytosolution Face Cleanser Gel for Oily/Acne Skin with Salicylic Acid",
 "u": "https://looliacloset.com/products/vichy-normaderm-phytosolution-face-cleanser-gel-for-oily-acne-skin-with-salicylic-acid-400ml",
-"p": 25.15,
-"c": null,
+"p": 20.12,
+"c": 25.15,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Normaderm_Phytosolution_Face_Cleanser_Gel_for_Oily_Acne_Skin_with_Salicylic_Acid_400ml.jpg?v=1741867565&width=400",
 "type": "Cleanser",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "budget20",
 "check-sets",
-"cleanser",
-"Day4_Ramadan"
+"cleanser"
 ],
 "in": false
 },
 {
 "t": "Normaderm Pore Tightening Toner for Oily/Acne Skin with Salicylic and Glycolic acid",
 "u": "https://looliacloset.com/products/vichy-normaderm-pore-tightening-toner-for-oily-acne-skin-with-salicylic-and-glycolic-acid-200ml",
-"p": 19.19,
-"c": null,
+"p": 15.35,
+"c": 19.19,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Normaderm_Pore_Tightening_Toner_for_Oily_Acne_Skin_with_Salicylic_and_Glycolic_acid_200ml.jpg?v=1741958925&width=400",
 "type": "Toner",
 "tags": [
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget10_20",
 "check-sets",
 "discount-20-to-30",
-"first_in_collection",
-"LDB"
+"first_in_collection"
 ],
 "in": false
 },
 {
 "t": "Mineralizing Thermal Water, Hydrating Face Mist with Natural Antioxidants",
 "u": "https://looliacloset.com/products/vichy-mineralizing-thermal-water-hydrating-face-mist-with-natural-antioxidants-150ml",
-"p": 11.58,
-"c": null,
+"p": 9.26,
+"c": 11.58,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Mineralizing_Thermal_Water_Hydrating_Face_Mist_with_Natural_Antioxidants_150ml.jpg?v=1741867712&width=400",
 "type": "Face Mist",
 "tags": [
 "Beach Day Essentials",
 "BF_2025",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_France",
 "budget<10",
 "check-sets",
-"discount-20-to-30",
-"Face Mist"
-],
-"in": false
-},
-{
-"t": "Serie Expert Scalp Advanced Anti-Oilyness Serum",
-"u": "https://looliacloset.com/products/serie-expert-scalp-advanced-anti-oilyness-serum",
-"p": 62.25,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Serie_Expert_Scalp_Advanced_Anti-Oilyness_Serum.png?v=1741768027&width=400",
-"type": "Hair Treatment",
-"tags": [
-"BP_France",
-"budget50_100",
-"budget60+",
-"check-sets",
-"discount-20-and-under",
-"for-her",
-"for-him",
-"glow-night"
-],
-"in": false
-},
-{
-"t": "Corrector & Concealer Under Eye Brightening - 10 Light",
-"u": "https://looliacloset.com/products/essence-corrector-concealer-under-eye-brightening",
-"p": 4.1,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_5_4c631b63-184a-47d5-8f59-c6b8ad76d3fe.png?v=1753791941&width=400",
-"type": "Concealer",
-"tags": [
-"BP_Germany",
-"budget20",
-"budget<10",
-"check-sets",
-"Concealer",
-"discount-20-and-under",
-"Essence",
-"for-her"
+"discount-20-to-30"
 ],
 "in": false
 }
