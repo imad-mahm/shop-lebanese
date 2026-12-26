@@ -1,15 +1,27 @@
 [
 {
+"t": "test-1",
+"u": "https://daouk.com/products/test-3",
+"p": 1.0,
+"c": 1.0,
+"cur": "USD",
+"img": "",
+"type": "",
+"tags": [],
+"in": true
+},
+{
 "t": "IDC Institute Watermelon Keychain Lip Balm",
 "u": "https://daouk.com/products/idc-institute-watermelon-keychain-lip-balm",
 "p": 5.9,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-watermelon-keychain-lip-balm-main.jpg?v=1798143451&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-institute-watermelon-keychain-lip-balm-izzat-daouk-1.jpg?v=1798182263&width=400",
 "type": "Lip Care",
 "tags": [
 "IDC Institute",
-"Lip Care"
+"Lip Care",
+"seo-rewritten"
 ],
 "in": true
 },
@@ -19,11 +31,12 @@
 "p": 14.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-perfect-cuticles-tools.jpg?v=1798143450&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-institute-perfect-cuticles-izzat-daouk-1.jpg?v=1798182257&width=400",
 "type": "Nail Care",
 "tags": [
 "IDC Institute",
-"Nail Care"
+"Nail Care",
+"seo-rewritten"
 ],
 "in": true
 },
@@ -33,11 +46,12 @@
 "p": 30.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-natural-oil-perfect-bath-5-set.jpg?v=1798143450&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-institute-natural-oil-perfect-bath-5-pcs-izzat-daouk-1.jpg?v=1798182257&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
-"IDC Institute"
+"IDC Institute",
+"seo-rewritten"
 ],
 "in": true
 },
@@ -47,11 +61,12 @@
 "p": 9.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-mirror-x10-front.jpg?v=1798143450&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-institute-mirror-x10-magnification-small-izzat-daouk-1.jpg?v=1798182257&width=400",
 "type": "Accessories",
 "tags": [
 "Accessories",
-"IDC Institute"
+"IDC Institute",
+"seo-rewritten"
 ],
 "in": true
 },
@@ -61,11 +76,12 @@
 "p": 12.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-sponge-brush-pink.jpg?v=1798143450&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-institute-sponge-brush-izzat-daouk-1.jpg?v=1798182263&width=400",
 "type": "Makeup Tools",
 "tags": [
 "IDC Institute",
-"Makeup Tools"
+"Makeup Tools",
+"seo-rewritten"
 ],
 "in": true
 },
@@ -75,10 +91,11 @@
 "p": 13.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-facial-massage-ball-white.jpg?v=1798143449&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-institute-facial-massage-ball-izzat-daouk-1.jpg?v=1798182257&width=400",
 "type": "Skin Care Device",
 "tags": [
 "IDC Institute",
+"seo-rewritten",
 "Skin Care Device"
 ],
 "in": true
@@ -89,11 +106,12 @@
 "p": 45.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-scented-garden-wooden-blossom-full-set.jpg?v=1798143449&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-institute-scented-garden-wooden-blossom-izzat-daouk-1.jpg?v=1798182263&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
-"IDC Institute"
+"IDC Institute",
+"seo-rewritten"
 ],
 "in": true
 },
@@ -103,11 +121,12 @@
 "p": 43.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-petits-delices-super-set-set.jpg?v=1798143449&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-institute-petits-delices-super-set-7-pcs-izzat-daouk-1.jpg?v=1798182263&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
-"IDC Institute"
+"IDC Institute",
+"seo-rewritten"
 ],
 "in": true
 },
@@ -117,11 +136,12 @@
 "p": 50.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-petits-delices-briefcase-set-set.jpg?v=1798143448&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-institute-petits-delices-briefcase-set-7-pcs-izzat-daouk-1.jpg?v=1798182257&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
-"IDC Institute"
+"IDC Institute",
+"seo-rewritten"
 ],
 "in": true
 },
@@ -131,11 +151,12 @@
 "p": 24.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-natural-oil-at-home-massage-set-set.jpg?v=1798143448&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-institute-natural-oil-at-home-massage-set-3-pcs-izzat-daouk-1.jpg?v=1798182257&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
-"IDC Institute"
+"IDC Institute",
+"seo-rewritten"
 ],
 "in": true
 },
@@ -145,11 +166,12 @@
 "p": 12.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-double-bristle-rectangular-brush-white.jpg?v=1798143448&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-institute-double-bristle-rectangular-brush-izzat-daouk-1.jpg?v=1798182256&width=400",
 "type": "Hair Brush",
 "tags": [
 "Hair Brush",
-"IDC Institute"
+"IDC Institute",
+"seo-rewritten"
 ],
 "in": true
 },
@@ -159,11 +181,12 @@
 "p": 12.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-double-bristle-oval-brush-white.jpg?v=1798143448&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/idc-institute-double-bristle-oval-brush-izzat-daouk-1.jpg?v=1798182256&width=400",
 "type": "Hair Brush",
 "tags": [
 "Hair Brush",
-"IDC Institute"
+"IDC Institute",
+"seo-rewritten"
 ],
 "in": true
 },
@@ -269,6 +292,7 @@
 "tags": [
 "BF_10",
 "Black_Friday_2026",
+"image-upgraded",
 "kb-rewritten",
 "Remington As8606 Curl & Straight Confidence Rotating Hot Air Styler",
 "seo-rewritten"
@@ -392,6 +416,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/remington-as7700-blow-dry-and-style-airstyler-1200w-izzat-daouk-1.jpg?v=1797577451&width=400",
 "type": "HAIR AIR STYLER",
 "tags": [
+"image-upgraded",
 "kb-rewritten",
 "seo-rewritten"
 ],
@@ -9280,6 +9305,7 @@
 "tags": [
 "air styler",
 "hair styling tools",
+"image-upgraded",
 "kb-rewritten",
 "multi styler",
 "seo-rewritten",
@@ -13683,6 +13709,7 @@
 "11.11 Sale",
 "Hair",
 "Hair Curler",
+"image-upgraded",
 "kb-rewritten",
 "New",
 "seo-rewritten",
@@ -14890,9 +14917,10 @@
 "p": 138.75,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/nine-gear-ipl-energy-efficient-hair-removal-9-stages-izzat-daouk-1.jpg?v=1790540841&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/61JwFGQgRmL.jpg?v=1798204781&width=400",
 "type": "",
 "tags": [
+"image-upgraded",
 "kb-rewritten",
 "seo-rewritten"
 ],
@@ -22660,6 +22688,7 @@
 "BF_10",
 "Black_Friday_2026",
 "Cosrx2025",
+"image-upgraded",
 "kb-rewritten",
 "seo-rewritten"
 ],
@@ -27118,9 +27147,10 @@
 "p": 46.2,
 "c": 41.04,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/kerastase-symbiose-bain-creme-anti-pelliculaire-250ml-izzat-daouk-1.jpg?v=1791748559&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/kerastase-symbiose-bain-creme-anti-pelliculaire-250ml-izzat-daouk-1.webp?v=1798273931&width=400",
 "type": "",
 "tags": [
+"image-upgraded",
 "kb-rewritten",
 "KERASTASE",
 "seo-rewritten"
@@ -28142,6 +28172,7 @@
 "tags": [
 "Conditioner",
 "Hair Conditioner",
+"image-upgraded",
 "kb-rewritten",
 "LOREAL",
 "seo-rewritten"
@@ -28177,12 +28208,12 @@
 "ANTI-METAL CLEANSING CREAM SHAMPOO",
 "Hair",
 "Hair Shampoo",
+"image-upgraded",
 "kb-rewritten",
 "LOREAL",
-"seo-rewritten",
-"Shampoo"
+"seo-rewritten"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Garnier Color Naturals 4 Brown",
@@ -33017,7 +33048,7 @@
 "p": 7.9,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/hairiva-round-hot-tube-brush-izzat-daouk-1.jpg?v=1790523175&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/hairiva-round-hot-tube-brush-izzat-daouk-1_e2d1b932-8c53-4f3d-84ce-06c9ea8cc507.webp?v=1798201946&width=400",
 "type": "ROUND BRUSH",
 "tags": [
 "Hair",
@@ -41494,6 +41525,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/olaplex-no-4-bond-maintenance-shampoo-250ml-izzat-daouk-1.webp?v=1792877837&width=400",
 "type": "Hair Shampoo",
 "tags": [
+"image-upgraded",
 "kb-rewritten",
 "Olaplex Nº.4 Bond Maintenance Shampoo 250ml",
 "seo-rewritten"
@@ -50434,24 +50466,6 @@
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/essie-bahama-mama-nail-polish-izzat-daouk-1.jpg?v=1791272497&width=400",
-"type": "nail polish",
-"tags": [
-"essie",
-"kb-rewritten",
-"Nail",
-"nail care",
-"Nail Polish",
-"seo-rewritten"
-],
-"in": true
-},
-{
-"t": "Essie Angora Cardi Nail Polish",
-"u": "https://daouk.com/products/essie-nail-polish-color-42-angora-cardi",
-"p": 7.9,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/essie-angora-cardi-nail-polish-izzat-daouk-1.jpg?v=1791272482&width=400",
 "type": "nail polish",
 "tags": [
 "essie",
