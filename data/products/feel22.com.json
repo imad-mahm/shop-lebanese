@@ -52,7 +52,7 @@
 "Noel23",
 "valentineluxe"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Kérastase Gloss Absolu Trio 27 Gift Set",
@@ -599,14 +599,17 @@
 {
 "t": "MAC Liquid Foundation Pump",
 "u": "https://feel22.com/products/mac-foundation-pump",
-"p": 15.0,
-"c": null,
+"p": 4.5,
+"c": 15.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACFoundationPump.png?v=1797421238&width=400",
 "type": "Makeup Tools and Brushes",
 "tags": [
+"DEC26",
 "DECSKU26",
-"LUXEALL"
+"JAN26",
+"LUXEALL",
+"XMASSALE26"
 ],
 "in": true
 },
@@ -892,7 +895,7 @@
 "tags": [
 "DEC26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "OGX Rosemary Mint Shampoo & Penetrating Oil + Free Conditioner Bundle",
@@ -1555,7 +1558,7 @@
 "tags": [
 "DEC26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lierac Premium Voluptuous Cream Christmas Gift Set 2026",
@@ -2049,7 +2052,7 @@
 "nogiftinc",
 "OAPBF26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L'Oréal Paris Men Expert Hydra Bundle At 30% Off",
@@ -5049,14 +5052,17 @@
 {
 "t": "MAC Satin Soirée Mini Lip Trio Holiday Set - Holiday 2026 Limited Edition",
 "u": "https://feel22.com/products/mac-satin-soiree-mini-lip-trio-holiday-set-holiday-2026-limited-edition",
-"p": 41.0,
-"c": null,
+"p": 24.6,
+"c": 41.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACSatinSoireeMiniLipTrioHolidaySet-Holiday2026LimitedEdition.png?v=1795785565&width=400",
 "type": "Makeup Gifts and Sets",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
 "NOVSKU26",
+"XMASSALE26",
 "XMASSETS26"
 ],
 "in": true
@@ -5064,14 +5070,17 @@
 {
 "t": "MAC Festive Affair Lipglass Air Trio - Holiday 2026 Limited Edition Gift Set",
 "u": "https://feel22.com/products/mac-festive-affair-lipglass-air-trio-holiday-2026",
-"p": 72.0,
-"c": null,
+"p": 43.2,
+"c": 72.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACFestiveAffairLipglassAirTrio-Holiday2026LimitedEditionGiftSet.png?v=1795703449&width=400",
 "type": "Makeup Gifts and Sets",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
 "NOVSKU26",
+"XMASSALE26",
 "XMASSETS26"
 ],
 "in": true
@@ -5079,14 +5088,17 @@
 {
 "t": "MAC Dressed To Dazzle Eye Duo - Holiday 2026 Limited Edition Gift Set",
 "u": "https://feel22.com/products/mac-dressed-to-dazzle-eye-duo-holiday-2026",
-"p": 55.0,
-"c": null,
+"p": 33.0,
+"c": 55.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACDressedToDazzleEyeDuo-Holiday2026LimitedEditionGiftSet.png?v=1795703291&width=400",
 "type": "Makeup Gifts and Sets",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
 "NOVSKU26",
+"XMASSALE26",
 "XMASSETS26"
 ],
 "in": true
@@ -5094,14 +5106,17 @@
 {
 "t": "MAC Decadent Dazzlelips Crayon Duo - Holiday 2026 Limited Edition Gift Set",
 "u": "https://feel22.com/products/mac-decadent-dazzlelips-crayon-duo-holiday-2026",
-"p": 52.0,
-"c": null,
+"p": 31.2,
+"c": 52.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACDecadentDazzlelipsCrayonDuo-Holiday2026LimitedEditionGiftSet.png?v=1795703146&width=400",
 "type": "Makeup Gifts and Sets",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
 "NOVSKU26",
+"XMASSALE26",
 "XMASSETS26"
 ],
 "in": true
@@ -5109,43 +5124,52 @@
 {
 "t": "MAC Finishing Touch Brush Kit - Holiday 2026 Limited Edition Gift Set",
 "u": "https://feel22.com/products/mac-finishing-touch-brush-kit-holiday-2026",
-"p": 72.0,
-"c": null,
+"p": 43.2,
+"c": 72.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACFinishingTouchBrushKit-Holiday2026LimitedEditionGiftSet.png?v=1795703075&width=400",
 "type": "Makeup Tools and Brushes",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
-"NOVSKU26"
+"NOVSKU26",
+"XMASSALE26"
 ],
 "in": true
 },
 {
 "t": "MAC Living Legends Lip Trio - Holiday 2026 Limited Edition Gift Set",
 "u": "https://feel22.com/products/mac-living-legends-lip-trio-holiday-2026",
-"p": 41.0,
-"c": null,
+"p": 24.6,
+"c": 41.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACLivingLegendsLipTrio-Holiday2026LimitedEditionGiftSet.png?v=1795702866&width=400",
 "type": "Makeup Gifts and Sets",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
 "NOVSKU26",
+"XMASSALE26",
 "XMASSETS26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "MAC Celebrity Nudes Lip Vault - Holiday 2026 Limited Edition Gift Set",
 "u": "https://feel22.com/products/mac-celebrity-nudes-lip-vault-holiday-2026",
-"p": 107.0,
-"c": null,
+"p": 64.2,
+"c": 107.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACCelebrityNudesLipVault-Holiday2026LimitedEditionGiftSet.png?v=1795702785&width=400",
 "type": "Makeup Gifts and Sets",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
 "NOVSKU26",
+"XMASSALE26",
 "XMASSETS26"
 ],
 "in": true
@@ -5153,44 +5177,53 @@
 {
 "t": "MAC Teddy Party Mini Lip Trio - Holiday 2026 Limited Edition Gift Set",
 "u": "https://feel22.com/products/mac-teddy-party-mini-lip-trio-holiday-2026",
-"p": 41.0,
-"c": null,
+"p": 24.6,
+"c": 41.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACTeddyPartyMiniLipTrio-Holiday2026LimitedEditionGiftSet.png?v=1795702630&width=400",
 "type": "Makeup Gifts and Sets",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
 "NOVSKU26",
+"XMASSALE26",
 "XMASSETS26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "MAC Mini MAC Nudes Lip Combo - Holiday 2026 Limited Edition Gift Set",
 "u": "https://feel22.com/products/mac-mini-mac-nudes-lip-combo-holiday-2026",
-"p": 29.0,
-"c": null,
+"p": 17.4,
+"c": 29.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACMiniMACNudesLipCombo-Holiday2026LimitedEditionGiftSet.png?v=1795702530&width=400",
 "type": "Makeup Gifts and Sets",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
 "NOVSKU26",
+"XMASSALE26",
 "XMASSETS26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "MAC Signature Satin Lipstick - Holiday 2026 Limited Edition Gift Set",
 "u": "https://feel22.com/products/mac-signature-satin-lipstick-set-holiday-2026",
-"p": 112.0,
-"c": null,
+"p": 67.2,
+"c": 112.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACSignatureSatinLipstick-Holiday2026LimitedEditionGiftSet.png?v=1795702451&width=400",
 "type": "Makeup Gifts and Sets",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
 "NOVSKU26",
+"XMASSALE26",
 "XMASSETS26"
 ],
 "in": true
@@ -5198,43 +5231,52 @@
 {
 "t": "MAC Meld + Lock Fix+ Duo - Holiday 2026 Limited Edition Gift Set",
 "u": "https://feel22.com/products/mac-meld-lock-fix-duo-holiday-2026",
-"p": 49.0,
-"c": null,
+"p": 29.4,
+"c": 49.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACMeld_LockFix_Duo-Holiday2026LimitedEditionGiftSet.png?v=1795702143&width=400",
 "type": "Makeup Gifts and Sets",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
 "NOVSKU26",
+"XMASSALE26",
 "XMASSETS26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "MAC Eye Wear MAC Eye Shadow Palette - Holiday 2026 Limited Edition",
 "u": "https://feel22.com/products/mac-eye-wear-mac-eye-shadow-palette-holiday-2026",
-"p": 55.0,
-"c": null,
+"p": 33.0,
+"c": 55.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACEyeWearMACEyeShadowPalette-Holiday2026LimitedEdition.png?v=1795702061&width=400",
 "type": "Eyeshadow",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
-"NOVSKU26"
+"NOVSKU26",
+"XMASSALE26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "MAC 24 Days Of MAC Icons Advent Calendar - Holiday 2026 Limited Edition Gift Set",
 "u": "https://feel22.com/products/mac-24-days-of-mac-icons-advent-calendar-holiday-2026",
-"p": 316.0,
-"c": null,
+"p": 189.6,
+"c": 316.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MAC24DaysOfMACIconsAdventCalendar-Holiday2026LimitedEditionGiftSet2.png?v=1795701944&width=400",
 "type": "Makeup Gifts and Sets",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
 "NOVSKU26",
+"XMASSALE26",
 "XMASSETS26"
 ],
 "in": true
@@ -5256,70 +5298,85 @@
 {
 "t": "MAC Smoke + Ice Eye Shadow Duo - Holiday 2026 Limited Edition",
 "u": "https://feel22.com/products/mac-smoke-ice-eye-shadow-duo-holiday-2026",
-"p": 47.0,
-"c": null,
+"p": 28.2,
+"c": 47.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/luxeluminousMACSmoke_IceEyeShadowDuo-Holiday2026LimitedEdition.png?v=1795701508&width=400",
 "type": "Eyeshadow",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
-"NOVSKU26"
+"NOVSKU26",
+"XMASSALE26"
 ],
 "in": true
 },
 {
 "t": "MAC Fizzy Feels Lip Balm - Holiday 2026 Limited Edition",
 "u": "https://feel22.com/products/mac-fizzy-feels-lip-balm-holiday-2026",
-"p": 36.0,
-"c": null,
+"p": 21.6,
+"c": 36.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/crystalcaviarMACFizzyFeelsLipBalm-Holiday2026LimitedEdition.png?v=1795701234&width=400",
 "type": "Lip Care",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
-"NOVSKU26"
+"NOVSKU26",
+"XMASSALE26"
 ],
 "in": true
 },
 {
 "t": "MAC MACximal Sleek Satin Lipstick - Holiday 2026 Limited Edition",
 "u": "https://feel22.com/products/mac-macximal-sleek-satin-lipstick-holiday-2026",
-"p": 38.0,
-"c": null,
+"p": 22.8,
+"c": 38.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/cafemochalatteMACMACximalSleekSatinLipstick-Holiday2026LimitedEdition.png?v=1795700964&width=400",
 "type": "Lipstick",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
-"NOVSKU26"
+"NOVSKU26",
+"XMASSALE26"
 ],
 "in": true
 },
 {
 "t": "MAC Lipglass Air Non-Sticky Gloss - Holiday 2026 Limited Edition",
 "u": "https://feel22.com/products/mac-lipglass-air-non-sticky-gloss-holiday-2026",
-"p": 39.0,
-"c": null,
+"p": 23.4,
+"c": 39.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/snowkissedMACLipglassAirNon-StickyGloss-Holiday2026LimitedEdition.png?v=1795700463&width=400",
 "type": "Lip Gloss and Lip Tint",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
-"NOVSKU26"
+"NOVSKU26",
+"XMASSALE26"
 ],
 "in": true
 },
 {
 "t": "MAC Extra Dimension Skinfinish - Holiday 2026 Limited Edition",
 "u": "https://feel22.com/products/mac-extra-dimension-skinfinish-holiday-2026",
-"p": 52.0,
-"c": null,
+"p": 31.2,
+"c": 52.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACExtraDimensionSkinfinish-Holiday2026LimitedEdition.png?v=1795700102&width=400",
 "type": "Highlighter",
 "tags": [
+"DEC26",
+"JAN26",
 "LUXEALL",
-"NOVSKU26"
+"NOVSKU26",
+"XMASSALE26"
 ],
 "in": true
 },
@@ -14415,10 +14472,13 @@
 "type": "Highlighter",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "LUXEALL",
 "PMUP1126",
-"SEPSKU26"
+"SEPSKU26",
+"XMASSALE26"
 ],
 "in": true
 },
@@ -16937,7 +16997,7 @@
 "giftid-7857503142026",
 "giftid-8233553428618"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Giorgio Armani Acqua Di Gio Parfum For Men",
@@ -18035,8 +18095,8 @@
 {
 "t": "Essie Muchi Muchi 17 Nail Polish",
 "u": "https://feel22.com/products/essie-muchi-muchi-586-nail-polish",
-"p": 7.49,
-"c": null,
+"p": 5.99,
+"c": 7.49,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/products/30095199.jpg?v=1599656265&width=400",
 "type": "Nail Polish",
@@ -20028,39 +20088,40 @@
 {
 "t": "MAC Lustreglass Lipstick",
 "u": "https://feel22.com/products/mac-lustreglass-lipstick",
-"p": 36.0,
+"p": 18.0,
 "c": 36.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/syrup.png?v=1782829714&width=400",
 "type": "Lipstick",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"maclip",
-"maclips",
-"maclipstickday"
+"maclip"
 ],
 "in": true
 },
 {
 "t": "MAC Studio Radiance Moisturising + Illuminating Silky Primer",
 "u": "https://feel22.com/products/mac-studio-radiance-moisturising-illuminating-silky-primer",
-"p": 46.0,
+"p": 23.0,
 "c": 46.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACStudioRadianceMoisturising_IlluminatingSilkyPrimer.png?v=1782829416&width=400",
 "type": "Primer",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"macface",
-"MUPSKINALL926"
+"macface"
 ],
 "in": true
 },
@@ -20085,20 +20146,20 @@
 {
 "t": "MAC Connect In Colour Eye Shadow Palette: Unfiltered Nudes",
 "u": "https://feel22.com/products/mac-connect-in-colour-eye-shadow-palette-unfiltered-nudes",
-"p": 88.0,
+"p": 61.6,
 "c": 88.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACConnectInColourEyeShadowPaletteUnfilteredNudes_9d7ef343-02c2-4ec4-aa5c-e862d909b32e.png?v=1783064314&width=400",
 "type": "Eyeshadow",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"maceyes",
-"MUPSKINALL926",
-"PMUP1126"
+"maceyes"
 ],
 "in": false
 },
@@ -20145,20 +20206,20 @@
 {
 "t": "MAC Lusterglass Sheer And Shine Lipstick",
 "u": "https://feel22.com/products/mac-lusterglass-sheer-and-shine-lipstick",
-"p": 36.0,
-"c": null,
+"p": 18.0,
+"c": 36.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/773602790159-MACLustreglassSheer-ShineLipstick-Can_tDullMyShine.png?v=1785444750&width=400",
 "type": "Lipstick",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"maclip",
-"maclips",
-"maclipstickday"
+"maclip"
 ],
 "in": true
 },
@@ -22012,8 +22073,8 @@
 {
 "t": "Eucerin UreaRepair Dry Skin Body Lotion with 5% Urea",
 "u": "https://feel22.com/products/eucerin-urearepair-dry-skin-body-lotion-with-5-urea",
-"p": 23.09,
-"c": 28.86,
+"p": 28.86,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/37_233f8f58-f5b4-436a-8f9e-41e441c3bb81.png?v=1683622703&width=400",
 "type": "Body Lotion and Oil",
@@ -22886,8 +22947,8 @@
 {
 "t": "Maybelline New York Lifter Oil-in-Gel Lip Gloss with Hyaluronic Acid",
 "u": "https://feel22.com/products/maybelline-new-york-oil-in-gel-lip-gloss",
-"p": 11.0,
-"c": 0.0,
+"p": 8.8,
+"c": 11.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/1_1c91ce1d-5a5d-4ef4-9c12-b0bc7b58a8a0.png?v=1783700070&width=400",
 "type": "Lip Gloss and Lip Tint",
@@ -22899,7 +22960,7 @@
 "CPDALLOFALL",
 "cpdb1g1126",
 "CPDBF1126",
-"JULYSKU26"
+"DEC26"
 ],
 "in": true
 },
@@ -23196,8 +23257,8 @@
 {
 "t": "NYX Professional Makeup Buttermelt Glaze Stix Glow Boosting Highlighter",
 "u": "https://feel22.com/products/nyx-professional-makeup-buttermelt-glaze-stix-glow-boosting-highlighter",
-"p": 18.36,
-"c": null,
+"p": 14.69,
+"c": 18.36,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/NYX_Professional_Makeup_Buttermelt_Glaze_Stix_Glow_Boosting_Highlighter.png?v=1783675591&width=400",
 "type": "Highlighter",
@@ -23206,10 +23267,10 @@
 "CPD1226",
 "CPDALLOFALL",
 "cpdb1g1126",
+"DEC26",
 "JULYSKU26",
 "NYX1126",
-"NYXBF1126",
-"PMUP1126"
+"NYXBF1126"
 ],
 "in": true
 },
@@ -30152,11 +30213,11 @@
 "109BO26",
 "B2MAC1126",
 "BESTOF26",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
-"LUXEALL",
-"MACBF1126",
-"maclips"
+"LUXEALL"
 ],
 "in": true
 },
@@ -30170,32 +30231,33 @@
 "type": "Day and Night Cream",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "macskin",
-"MACSLC726",
-"MUPSKINALL926"
+"MACSLC726"
 ],
 "in": true
 },
 {
 "t": "MAC Pro Longwear Liquid Concealer",
 "u": "https://feel22.com/products/mac-pro-longwear-liquid-concealer",
-"p": 42.0,
+"p": 25.2,
 "c": 42.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/NW30_24f0bd85-9ac4-4a68-9c6d-4c307b4f4789.png?v=1782827332&width=400",
 "type": "Concealer and Corrector",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"macface",
-"MACSLC726",
-"MUPSKINALL926"
+"macface"
 ],
 "in": true
 },
@@ -30302,20 +30364,20 @@
 {
 "t": "MAC Eye Brows Big Boost Fibre Gel",
 "u": "https://feel22.com/products/mac-eye-brows-big-boost-fibre-gel",
-"p": 33.0,
+"p": 16.5,
 "c": 33.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/brunette_efbd95a6-018d-40b4-89d6-43e9825b8281.png?v=1782831204&width=400",
 "type": "Eyebrows",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"maceyes",
-"MUPSKINALL926",
-"PMUP1126"
+"maceyes"
 ],
 "in": true
 },
@@ -30516,20 +30578,20 @@
 {
 "t": "MAC Connect In Colour Eye Shadow Palette: Hi-Fi",
 "u": "https://feel22.com/products/mac-connect-in-colour-eye-shadow-palette-hi-fi",
-"p": 88.0,
+"p": 61.6,
 "c": 88.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACConnectInColourEyeShadowPaletteHi-Fi1.png?v=1783063753&width=400",
 "type": "Eyeshadow",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"maceyes",
-"MACSLC726",
-"MUPSKINALL926"
+"maceyes"
 ],
 "in": true
 },
@@ -30556,20 +30618,20 @@
 {
 "t": "MAC Connect In Colour Eye Shadow Palette: Encrypted Kyrptonite",
 "u": "https://feel22.com/products/mac-connect-in-colour-eye-shadow-palette-encrypted-kyrptonite",
-"p": 56.0,
+"p": 39.2,
 "c": 56.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACConnectInColourEyeShadowPalette_EncryptedKyrptonite1_eb948ef7-f5cc-4f1c-9d6a-03ef9208bb32.png?v=1783064035&width=400",
 "type": "Eyeshadow",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"maceyes",
-"MACSLC726",
-"MUPSKINALL926"
+"maceyes"
 ],
 "in": true
 },
@@ -30616,20 +30678,20 @@
 {
 "t": "MAC Studio Fix Sculpt And Shape Contour Palette",
 "u": "https://feel22.com/products/mac-studio-fix-sculpt-and-shape-contour-palette",
-"p": 72.0,
+"p": 50.4,
 "c": 72.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACStudioFixSculptAndShapeContourPalette.png?v=1782821753&width=400",
 "type": "Face Palette",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"macface",
-"MACSLC726",
-"MUPSKINALL926"
+"macface"
 ],
 "in": true
 },
@@ -30663,13 +30725,13 @@
 "type": "Powder",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"macface",
-"MACSLC726",
-"MUPSKINALL926"
+"macface"
 ],
 "in": true
 },
@@ -30696,20 +30758,20 @@
 {
 "t": "MAC Lash Dry Shampoo Mascara Refresher",
 "u": "https://feel22.com/products/mac-lash-dry-shampoo-mascara-refresher",
-"p": 36.0,
+"p": 21.6,
 "c": 36.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACLashDryShampooMascaraRefresher.png?v=1782821053&width=400",
 "type": "Mascara",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"maceyes",
-"mascaramac",
-"MUPSKINALL926"
+"maceyes"
 ],
 "in": true
 },
@@ -30736,20 +30798,20 @@
 {
 "t": "MAC Veluxe Brow Liner",
 "u": "https://feel22.com/products/mac-veluxe-brow-liner",
-"p": 31.0,
+"p": 18.6,
 "c": 31.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACVeluxeBrowLiner.png?v=1782820870&width=400",
 "type": "Eyebrows",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"maceyes",
-"MUPSKINALL926",
-"PMUP1126"
+"maceyes"
 ],
 "in": true
 },
@@ -30776,20 +30838,20 @@
 {
 "t": "MAC Squirt Plumping Gloss Stick",
 "u": "https://feel22.com/products/mac-squirt-plumping-gloss-stick",
-"p": 34.0,
+"p": 23.8,
 "c": 34.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/clear_ca7280bf-b7a4-463d-b3d1-d451b41c0d59.png?v=1782817579&width=400",
 "type": "Lip Gloss and Lip Tint",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"maclips",
-"maclipstickday",
-"maclipstickday2"
+"maclips"
 ],
 "in": true
 },
@@ -31013,13 +31075,13 @@
 "type": "Lip Care",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"maclips",
-"maclipstickday",
-"maclipstickday2"
+"maclips"
 ],
 "in": true
 },
@@ -31050,13 +31112,13 @@
 "type": "Eyebrows",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"maceyes",
-"MACSLC726",
-"MUPSKINALL926"
+"maceyes"
 ],
 "in": true
 },
@@ -31069,13 +31131,14 @@
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACMacximalSilkyMatteMiniLipstick_b65d906d-6740-4af9-81f9-2e53764f3765.png?v=1782909204&width=400",
 "type": "Lipstick",
 "tags": [
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "maclip",
 "maclips",
-"MUPSKINALL926",
-"PMUP1126"
+"MUPSKINALL926"
 ],
 "in": true
 },
@@ -31129,11 +31192,11 @@
 "109BO26",
 "B2MAC1126",
 "BESTOF26",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
-"LUXEALL",
-"MACBF1126",
-"maclip"
+"LUXEALL"
 ],
 "in": true
 },
@@ -31160,20 +31223,20 @@
 {
 "t": "MAC Strobe Liquid Blush",
 "u": "https://feel22.com/products/mac-strobe-liquid-blush",
-"p": 40.0,
-"c": null,
+"p": 28.0,
+"c": 40.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/nitelite.png?v=1782377117&width=400",
 "type": "Blush",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"maccblush",
-"macface",
-"MACSLC726"
+"maccblush"
 ],
 "in": false
 },
@@ -31187,13 +31250,13 @@
 "type": "BB and CC Cream",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"MACSLC726",
-"MUPSKINALL926",
-"PMUP1126"
+"MACSLC726"
 ],
 "in": true
 },
@@ -31285,13 +31348,13 @@
 "type": "Lip Liner",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"maclip",
-"maclipstickday",
-"maclipstickday2"
+"maclip"
 ],
 "in": true
 },
@@ -31316,19 +31379,20 @@
 {
 "t": "MAC Skinfinish Lightstruck Liquid Highlighter",
 "u": "https://feel22.com/products/mac-skinfinish-lightstruck-liquid-highlighter",
-"p": 55.0,
-"c": null,
+"p": 38.5,
+"c": 55.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/Glacial.png?v=1782380065&width=400",
 "type": "Highlighter",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
 "MACBF1126",
-"MACSLC726",
-"PMUP1126"
+"MACSLC726"
 ],
 "in": true
 },
@@ -31493,20 +31557,20 @@
 {
 "t": "MAC Studio Radiance Serum Powered Foundation",
 "u": "https://feel22.com/products/mac-studio-radiance-serum-powered-foundation",
-"p": 72.0,
-"c": null,
+"p": 50.4,
+"c": 72.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MACStudioRadianceSerumPoweredFoundation.png?v=1782853629&width=400",
 "type": "Foundation",
 "tags": [
 "B2MAC1126",
+"DEC26",
 "foundationmac",
 "influencer-combine",
+"JAN26",
 "JUNESKU26",
 "LUXEALL",
-"MACBF1126",
-"macface",
-"MACSLC726"
+"MACBF1126"
 ],
 "in": true
 },
@@ -32248,8 +32312,8 @@
 {
 "t": "NYX Professional Makeup Wonder Snatch Concealer, Liquid Concealer, Up to 24h Hydration, Waterproof Wear",
 "u": "https://feel22.com/products/nyx-professional-makeup-wonder-snatch-concealer",
-"p": 11.22,
-"c": null,
+"p": 8.98,
+"c": 11.22,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/packshottemplate-aleen_f609a7d8-886e-4b03-8bbf-94e2326c5b7b.png?v=1781697992&width=400",
 "type": "Concealer and Corrector",
@@ -32259,9 +32323,9 @@
 "BESTOF26",
 "CPD1226",
 "CPDALLOFALL",
+"DEC26",
 "JUNESKU26",
-"MUPSKINALL926",
-"PMUP1126"
+"MUPSKINALL926"
 ],
 "in": true
 },
@@ -32287,8 +32351,8 @@
 {
 "t": "NYX Professional Makeup Make 'Em Wonder Liquid Foundation, 24HR Foundation Makeup With A Soft Matte Finish, Buildable Full Coverage",
 "u": "https://feel22.com/products/nyx-professional-makeup-make-em-wonder-foundation",
-"p": 23.97,
-"c": null,
+"p": 19.18,
+"c": 23.97,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/packshot_template_-_aleen_2.png?v=1781696926&width=400",
 "type": "Foundation",
@@ -32298,9 +32362,9 @@
 "BESTOF26",
 "CPD1226",
 "CPDALLOFALL",
+"DEC26",
 "JUNESKU26",
-"MUPSKINALL926",
-"PMUP1126"
+"MUPSKINALL926"
 ],
 "in": true
 },
@@ -32427,8 +32491,8 @@
 {
 "t": "Eucerin Aquaphor Lip Balm",
 "u": "https://feel22.com/products/eucerin-aquaphor-lip-balm",
-"p": 9.94,
-"c": 12.43,
+"p": 12.43,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/products/PRODUCT-PAGEECN_191005_63875_Aquaphor_SOS_Lip_Repair_10ml_closed_standing_PS_4.jpg?v=1615483067&width=400",
 "type": "Lip Care",
@@ -32439,8 +32503,8 @@
 "bestof2023pharma",
 "BESTOF26",
 "BTSPHARMA26",
-"dec26",
-"dermocosmetics"
+"dermocosmetics",
+"drysensitivepharma"
 ],
 "in": true
 },
@@ -36068,8 +36132,8 @@
 {
 "t": "Garnier Ultra Doux Hair Food Kiwi Hydrating Hair Mask for Oily Roots & Dry Hair 390ml",
 "u": "https://feel22.com/products/garnier-ultra-doux-hair-food-mask-kiwi",
-"p": 5.77,
-"c": null,
+"p": 4.62,
+"c": 5.77,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/GarnierUltraDouxHairFoodMaskKiwi.png?v=1780474503&width=400",
 "type": "Hair Mask",
@@ -36079,9 +36143,9 @@
 "CPDALL1126",
 "CPDALLOFALL",
 "cpdb1g1126",
+"DEC26",
 "GUD1126",
-"hairfoodmask",
-"kiwijar"
+"hairfoodmask"
 ],
 "in": true
 },
@@ -38557,8 +38621,8 @@
 {
 "t": "L’Oréal Paris Hyaluron Tint Lip Stain Serum Long Lasting, Hydrating Lip Makeup Infused with Hyaluronic Acid 5ml",
 "u": "https://feel22.com/products/loreal-paris-hyaluron-tint-lip-stain-serum",
-"p": 13.8,
-"c": 0.0,
+"p": 11.04,
+"c": 13.8,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/berry_jolie_490_-_L_Oreal_Paris_Hyaluron_Tint_Lip_Stain_Serum_Long_Lasting_Hydrating_Lip_Makeup_Infused_with_Hyaluronic_Acid_5ml.png?v=1779092156&width=400",
 "type": "Lip Gloss and Lip Tint",
@@ -38569,8 +38633,8 @@
 "CPDALL1126",
 "CPDALLOFALL",
 "CPDBF1126",
-"HATINT",
-"lorealmakeupnew"
+"DEC26",
+"HATINT"
 ],
 "in": true
 },
@@ -39225,8 +39289,8 @@
 {
 "t": "Maybelline Cloudtopia Blush for Cheeks and Lip Mousse, Ultra-Vivid, Pigmented Formula for Up to 14HR of Blush and Lip Makeup Color",
 "u": "https://feel22.com/products/maybelline-cloudtopia-lip-cheek-tint",
-"p": 10.0,
-"c": null,
+"p": 8.0,
+"c": 10.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/Maybelline_Cloudtopia_Blush_for_Cheeks_and_Lip_Mousse_Ultra-Vivid_Pigmented_Formula_for_Up_to_14HR_of_Blush_and_Lip_Makeup_Color.png?v=1778493145&width=400",
 "type": "Blush",
@@ -39238,7 +39302,7 @@
 "CPDALLOFALL",
 "cpdb1g1126",
 "CPDBF1126",
-"MAYSKU26"
+"DEC26"
 ],
 "in": true
 },
@@ -39305,8 +39369,8 @@
 {
 "t": "Garnier Super UV Cooling Water Gel Sunscreen",
 "u": "https://feel22.com/products/garnier-super-uv-cooling-water-gel-sunscreen",
-"p": 13.99,
-"c": null,
+"p": 11.19,
+"c": 13.99,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/GarnierSuperUVCoolingWaterGelSunscreen.png?v=1778493434&width=400",
 "type": "Sun Protection",
@@ -39314,11 +39378,11 @@
 "ALLexcldVERTICALS",
 "CPD1226",
 "CPDALLOFALL",
+"DEC26",
 "FBNEX626",
 "garnierskin",
 "garniersun",
-"garniersuperuv",
-"GARSKIN726"
+"garniersuperuv"
 ],
 "in": true
 },
@@ -40072,8 +40136,8 @@
 {
 "t": "NYX Professional Makeup Lip Lingerie Liner Stain, Seamless Make Up With All-day Stain, Waterproof Lip Stain Finish",
 "u": "https://feel22.com/products/nyx-professional-makeup-lip-lingerie-liner-stain-seamless-make-up-with-all-day-stain-waterproof-lip-stain-finish",
-"p": 16.82,
-"c": null,
+"p": 13.46,
+"c": 16.82,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/NYXProfessionalMakeupLipLingerieLinerStain_SeamlessMakeUpWithAll-dayStain_WaterproofLipStainFinish.png?v=1777892290&width=400",
 "type": "Lip Liner",
@@ -40084,16 +40148,16 @@
 "CPD1226",
 "CPDALLOFALL",
 "cpdb1g1126",
-"IYNYK726",
-"MAYSKU26"
+"DEC26",
+"IYNYK726"
 ],
 "in": true
 },
 {
 "t": "NYX Professional Makeup Jelly Job Lip Gloss, Lip Tint Gloss With Full-Bodied, Smoothing, And Hyper-Glossy Shine",
 "u": "https://feel22.com/products/nyx-professional-makeup-jelly-job-lip-gloss-lip-tint-gloss-with-full-bodied-smoothing-and-hyper-glossy-shine",
-"p": 17.35,
-"c": null,
+"p": 13.88,
+"c": 17.35,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/NYXProfessionalMakeupJellyJobLipGloss_LipTintGlossWithFull-Bodied_Smoothing_AndHyper-GlossyShine.png?v=1777890153&width=400",
 "type": "Lip Gloss and Lip Tint",
@@ -40104,8 +40168,8 @@
 "CPD1226",
 "CPDALLOFALL",
 "cpdb1g1126",
-"IYNYK726",
-"MAYSKU26"
+"DEC26",
+"IYNYK726"
 ],
 "in": true
 },
@@ -40149,8 +40213,8 @@
 {
 "t": "Maybelline Serum Lipstick, Hydrating Lip Makeup with 8HRs of Lip Plumping Moisture with Hyaluronic Acid + Oil Blend",
 "u": "https://feel22.com/products/maybelline-serum-lipstick-hydrating-lip-makeup-with-8hrs-of-lip-plumping-moisture-with-hyaluronic-acid-oil-blend",
-"p": 10.0,
-"c": null,
+"p": 8.0,
+"c": 10.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/Maybelline_Serum_Lipstick_Hydrating_Lip_Makeup_with_8HRs_of_Lip_Plumping_Moisture_with_Hyaluronic_Acid_Oil_Blend_5fa7912a-07e5-4db8-b029-6e069ca93929.png?v=1777300596&width=400",
 "type": "Lipstick",
@@ -40189,8 +40253,8 @@
 {
 "t": "Maybelline Lifter Serum Concealer, Full Coverage, Includes 2% Peptides + Caffeine to Hydrate & Brighten Under Eyes",
 "u": "https://feel22.com/products/maybelline-lifter-serum-concealer-full-coverage-includes-2-peptides-caffeine-to-hydrate-brighten-under-eyes",
-"p": 9.5,
-"c": null,
+"p": 7.6,
+"c": 9.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/Maybelline_Serum_Lipstick_Hydrating_Lip_Makeup_with_8HRs_of_Lip_Plumping_Moisture_with_Hyaluronic_Acid_Oil_Blend_64ae6163-2be1-4811-8bc9-2fc5d7f862cc.png?v=1777299132&width=400",
 "type": "Concealer and Corrector",
@@ -40209,8 +40273,8 @@
 {
 "t": "L’Oréal Paris Infaillible 24H Power Glow Loose Powder in Mesh, Pore Blurring, Radiant Glow, and Hydrating Formula",
 "u": "https://feel22.com/products/loreal-paris-infallible-24h-power-glow-loose-powder-in-mech",
-"p": 18.0,
-"c": null,
+"p": 14.4,
+"c": 18.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/L_OrealParisInfaillible24HPowerGlowLoosePowderinMesh_PoreBlurring_RadiantGlow_andHydratingFormula.png?v=1776329467&width=400",
 "type": "Powder",
@@ -49848,8 +49912,8 @@
 {
 "t": "Maybelline New York Colossal Bubble Mascara Buildable Sleek Volume and Long Lasting 24HR Wear Mascara| Inflator Comb Brush to Separate Lashes",
 "u": "https://feel22.com/products/maybelline-new-york-colossal-bubble-mascara-buildable-sleek-volume-and-long-lasting-24hr-wear-mascara",
-"p": 10.5,
-"c": null,
+"p": 8.4,
+"c": 10.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MaybellineNewYorkColossalBubbleMascaraBuildableSleekVolumeandLongLasting24HRWearMascara_InflatorCombBrushtoSeparateLashes_2.png?v=1773838507&width=400",
 "type": "Mascara",
