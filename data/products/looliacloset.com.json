@@ -1,5 +1,23 @@
 [
 {
+"t": "Christmas Gift : Full Size",
+"u": "https://looliacloset.com/products/christmas-gift-full-size",
+"p": 15.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Christmas_Gift_Full_Size.png?v=1797276273&width=400",
+"type": "GWP",
+"tags": [
+"_appmaker_disable_purchase",
+"GWP",
+"Hidden recommendation",
+"hide_product_status",
+"Loolia Closet",
+"SEARCHANISE_IGNORE"
+],
+"in": true
+},
+{
 "t": "Gift From Loolia Closet : Pink Concealer Brush",
 "u": "https://looliacloset.com/products/gift-from-loolia-closet-pink-concealer-brush",
 "p": 0.0,
@@ -2369,7 +2387,7 @@
 "NYX Professional Makeup",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Buttermelt Highlighter Stix + Buttermelt Blush + Face Glue Setting Spray + FREE Mirror Suction At 20% OFF",
@@ -6482,7 +6500,7 @@
 "BrowGlue_CrazyLift",
 "NYX Professional Makeup"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gift From K-Beauty: Benton Fermentation Eye Cream",
@@ -7724,7 +7742,7 @@
 "Kérastase",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "The Signature Hair Set",
@@ -7742,7 +7760,7 @@
 "Kérastase",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gift From Loolia Closet: Furry Hair Pins",
@@ -12048,7 +12066,7 @@
 {
 "t": "Hydra Zen Starter Set",
 "u": "https://looliacloset.com/products/hydra-zen-starter-set",
-"p": 45.0,
+"p": 45.47,
 "c": 70.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/ANY2_32.png?v=1792420218&width=400",
@@ -12664,7 +12682,7 @@
 "Eye Serum",
 "FEATURED_PRODUCTS"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Retinal Shot Tightening Dual Cream",
@@ -12680,7 +12698,7 @@
 "FEATURED_PRODUCTS",
 "repairing-cream"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Infaillible 3-Second Setting Mist Spray 75ml + Tinted Serum + Concealer + FREE Pouch At 20% OFF",
@@ -12795,7 +12813,7 @@
 "Ifran",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Wonder Oil + Eyelash Booster At 15% OFF",
@@ -17361,7 +17379,7 @@
 "NYX Professional Makeup",
 "Nyx_Summer26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Plump Right Back Serum And Primer + Highlighter + Bronzer + Free Pouch",
@@ -17378,7 +17396,7 @@
 "NYX Professional Makeup",
 "Nyx_Summer26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Match Point Eau de Parfum",
@@ -18530,12 +18548,13 @@
 {
 "t": "Butter’d up Refill Pouch",
 "u": "https://looliacloset.com/products/ifran-butterd-up-mango-tanning-butter-refill",
-"p": 18.0,
-"c": null,
+"p": 13.5,
+"c": 18.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2026-06-24T123911.180.png?v=1782294232&width=400",
 "type": "Tanning Essentials",
 "tags": [
+"BF_NOPROMO",
 "BP_Lebanon",
 "FEATURED_PRODUCTS",
 "Ifran",
@@ -18547,20 +18566,20 @@
 {
 "t": "Butter’d Up Mango Applicator & Refill Pouch",
 "u": "https://looliacloset.com/products/ifran-butterd-up-tanning-butter-roll-on",
-"p": 32.0,
-"c": null,
+"p": 24.0,
+"c": 32.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/IMG_8059.webp?v=1785135905&width=400",
 "type": "Tanning Essentials",
 "tags": [
 "All_Set",
+"BF_NOPROMO",
 "BP_Lebanon",
 "FEATURED_PRODUCTS",
 "Ifran",
 "Skin Glow Edit",
 "sku-vendor",
-"Tanning Essentials",
-"Viral_26"
+"Tanning Essentials"
 ],
 "in": true
 },
@@ -19233,7 +19252,7 @@
 "Factorybundle",
 "NYX Professional Makeup"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lingerie Lip Liner  + Jelly Job Gloss + FREE Pouch",
@@ -22966,7 +22985,7 @@
 "Trop",
 "Viral_26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Viral Waterproof Nude Lip Liner",
@@ -24111,7 +24130,7 @@
 "NYX Professional Makeup",
 "Shop All"
 ],
-"in": true
+"in": false
 },
 {
 "t": "NYX Makeup Bundle: Brow Pencil + Lip Oil  + Face Glue Primer + FREE Pouch",
@@ -25572,7 +25591,7 @@
 "FEATURED_PRODUCTS",
 "for-her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Revitalift Laser X3 Triple Action Anti-Aging Day Cream, firm skin, and Brighten Complexion, SPF 25, 50ml",
@@ -30135,7 +30154,7 @@
 "Eid_offer26",
 "for-her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Shuhrah Elixir Pour Homme Eau de Parfum",
@@ -33566,12 +33585,13 @@
 {
 "t": "Sundrop - Vitamin D infused Serum",
 "u": "https://looliacloset.com/products/sundrop-vitamin-d-infused-serum",
-"p": 23.98,
-"c": null,
+"p": 17.98,
+"c": 23.98,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-11-18T182621.706.png?v=1763483194&width=400",
 "type": "Hair Treatment",
 "tags": [
+"BF_NOPROMO",
 "BP_Lebanon",
 "FEATURED_PRODUCTS",
 "glow-night",
@@ -33580,7 +33600,7 @@
 "New In Skincare",
 "serum"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Cleanance Mattifying Aqua-Gel",
@@ -34000,7 +34020,7 @@
 "FEATURED_PRODUCTS",
 "for-her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lift & Snatch! Brow Tint Pen",
@@ -34800,7 +34820,7 @@
 "For Unruly And Frizzy Hair",
 "for-her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sakeena",
@@ -35996,7 +36016,7 @@
 "Essence",
 "Essence New"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Juicy Bomb Party Jelly Blush",
@@ -37230,7 +37250,7 @@
 {
 "t": "MYSLF Absolu",
 "u": "https://looliacloset.com/products/myslf-absolu",
-"p": 143.13,
+"p": 152.69,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/10_c9b165ad-322e-49e9-9c55-289184ed5be4.png?v=1760534821&width=400",
@@ -42688,7 +42708,7 @@
 "Frag_Xmas_Promo",
 "fragrances must"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Badee Al Oud Noble Blush 100ml",
@@ -44259,7 +44279,7 @@
 "shop10_20",
 "shop20"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mascara Volume Extreme",
@@ -44299,7 +44319,7 @@
 "for-her",
 "Mascara_Concealer"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Banana Loose Powder",
@@ -45973,7 +45993,7 @@
 {
 "t": "All Hours Hyper Luminize Highlighter",
 "u": "https://looliacloset.com/products/ysl-ah-hyper-luminize-01",
-"p": 79.14,
+"p": 79.13,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/ALLHOURSHYPERLUMINIZEHIGHLIGHTER01.jpg?v=1753185710&width=400",
@@ -48224,33 +48244,13 @@
 {
 "t": "Floral Muse Hair Mist",
 "u": "https://looliacloset.com/products/floral-muse-hair-mist",
-"p": 20.0,
-"c": null,
+"p": 15.0,
+"c": 20.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ifran_-_Floral_Muse_Hair_Mist.png?v=1751610022&width=400",
 "type": "Hair Mist",
 "tags": [
-"BP_Lebanon",
-"budget10_20",
-"budget20",
-"budget20-40",
-"discount-20-to-30",
-"FEATURED_PRODUCTS",
-"for-her",
-"Hair Mist"
-],
-"in": false
-},
-{
-"t": "Peachy Kiss Hair Mist",
-"u": "https://looliacloset.com/products/peachy-kiss-hair-mist",
-"p": 20.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/5_10_8c709bf0-4b9f-4fb8-b798-8c3df0cc55f3.png?v=1796903058&width=400",
-"type": "Hair Mist",
-"tags": [
-"All_Set",
+"BF_NOPROMO",
 "BP_Lebanon",
 "budget10_20",
 "budget20",
@@ -48262,22 +48262,42 @@
 "in": true
 },
 {
+"t": "Peachy Kiss Hair Mist",
+"u": "https://looliacloset.com/products/peachy-kiss-hair-mist",
+"p": 15.0,
+"c": 20.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/5_10_8c709bf0-4b9f-4fb8-b798-8c3df0cc55f3.png?v=1796903058&width=400",
+"type": "Hair Mist",
+"tags": [
+"All_Set",
+"BF_NOPROMO",
+"BP_Lebanon",
+"budget10_20",
+"budget20",
+"budget20-40",
+"discount-20-to-30",
+"FEATURED_PRODUCTS"
+],
+"in": true
+},
+{
 "t": "Butter'd Up Tanning Butter",
 "u": "https://looliacloset.com/products/butterd-up-tanning-butter",
-"p": 21.0,
-"c": null,
+"p": 15.75,
+"c": 21.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ifran_-_Butter_d_Up_Tanning_Butter.png?v=1751610250&width=400",
 "type": "Tanning Essentials",
 "tags": [
+"BF_NOPROMO",
 "BP_Lebanon",
 "budget10_20",
 "discount-20-to-30",
 "FEATURED_PRODUCTS",
 "Ifran",
 "New In Loolia Closet2025",
-"Skin Glow Edit",
-"Summer_2026"
+"Skin Glow Edit"
 ],
 "in": true
 },
@@ -56450,26 +56470,6 @@
 "discount-20-to-30",
 "first_in_collection",
 "LDB"
-],
-"in": false
-},
-{
-"t": "Mineralizing Thermal Water, Hydrating Face Mist with Natural Antioxidants",
-"u": "https://looliacloset.com/products/vichy-mineralizing-thermal-water-hydrating-face-mist-with-natural-antioxidants-150ml",
-"p": 11.58,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Mineralizing_Thermal_Water_Hydrating_Face_Mist_with_Natural_Antioxidants_150ml.jpg?v=1741867712&width=400",
-"type": "Face Mist",
-"tags": [
-"Beach Day Essentials",
-"BF_2025",
-"Blue_Monday26",
-"BP_France",
-"budget<10",
-"check-sets",
-"discount-20-to-30",
-"Face Mist"
 ],
 "in": false
 }
