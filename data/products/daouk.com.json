@@ -1,5 +1,43 @@
 [
 {
+"t": "Majirel Ash Shades Permanent Hair Color 50ml",
+"u": "https://daouk.com/products/majirel-ash-shades-permanent-hair-color-50ml",
+"p": 14.5,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/majirel-7-1-ash-blonde-hair-color-50ml-izzat-daouk-1.jpg?v=1798457590&width=400",
+"type": "Hair Coloration",
+"tags": [
+"All Shades",
+"Ash",
+"Hair",
+"Hair Care",
+"hair color",
+"Hair Coloration",
+"image-upgraded",
+"kb-rewritten"
+],
+"in": true
+},
+{
+"t": "Lanvin Eclat d'Arpege Gift Set with Eau de Parfum 100ml Eau de Parfum 7.5ml and Body Lotion 100ml",
+"u": "https://daouk.com/products/lanvin-paris-eclat-darpege-happy",
+"p": 75.65,
+"c": 89.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lanvin-paris-eclat-darpege-happy-gift-set-izzat-daouk-1.webp?v=1797318752&width=400",
+"type": "Perfume Gift Sets",
+"tags": [
+"gift set for her",
+"image-upgraded",
+"kb-rewritten",
+"LANVIN HAPPY GIFT SET",
+"sale-badge",
+"seo-rewritten"
+],
+"in": true
+},
+{
 "t": "test-1",
 "u": "https://daouk.com/products/test-3",
 "p": 1.0,
@@ -474,8 +512,8 @@
 {
 "t": "Dolce & Gabbana The One for Men Gift Set with Eau de Parfum 100ml and Eau de Parfum 10ml",
 "u": "https://daouk.com/products/dolce-gabbana-the-one-set-edp-100ml-edp-10ml",
-"p": 125.0,
-"c": null,
+"p": 106.25,
+"c": 125.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/dolce-gabbana-the-one-edp-100ml-gift-set-izzat-daouk-1.jpg?v=1797404653&width=400",
 "type": "Perfume Gift Sets",
@@ -483,19 +521,19 @@
 "Dolce & Gabbana",
 "Gift Set",
 "gift set for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
-"seo-rewritten",
-"xmas him"
+"sale-badge"
 ],
 "in": true
 },
 {
 "t": "Versace Dylan Blue Pour Homme Gift Set with Eau de Toilette 100ml Shower Gel 150ml and Eau de Toilette 5ml",
 "u": "https://daouk.com/products/versace-dylan-blue-pour-homme-set-edt-100ml-shower-gel-150ml-edt-5ml",
-"p": 129.0,
-"c": null,
+"p": 109.65,
+"c": 129.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/versace-dylan-blue-edt-100ml-gift-set-izzat-daouk-1.jpg?v=1797404653&width=400",
 "type": "Perfume Gift Sets",
@@ -505,23 +543,25 @@
 "kb-rewritten",
 "Perfume",
 "perfume for him",
+"sale-badge",
 "seo-rewritten",
-"Versace",
-"xmas him"
+"Versace"
 ],
 "in": true
 },
 {
 "t": "Versace Eros Gift Set with Eau de Toilette 100ml Shower Gel 150ml and Eau de Toilette 5ml",
 "u": "https://daouk.com/products/versace-eros-pour-homme-edt-100ml-set-shower-gel-150ml-edt-5ml",
-"p": 169.0,
-"c": null,
+"p": 143.65,
+"c": 169.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/versace-eros-set-contents.jpg?v=1798108861&width=400",
 "type": "Perfume Gift Sets",
 "tags": [
+"gift set for him",
 "image-upgraded",
 "kb-rewritten",
+"sale-badge",
 "seo-rewritten"
 ],
 "in": true
@@ -1578,6 +1618,7 @@
 "tags": [
 "Gift Set",
 "IDC Institute",
+"image-upgraded",
 "kb-rewritten",
 "seo-rewritten"
 ],
@@ -1774,7 +1815,7 @@
 "kb-rewritten",
 "seo-rewritten"
 ],
-"in": false
+"in": true
 },
 {
 "t": "IDC Institute Gentleman's Set 2 Pieces",
@@ -2038,10 +2079,11 @@
 "p": 169.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lancome-poeme-leau-de-parfum-100ml-izzat-daouk-1.jpg?v=1796886647&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lancome-poeme-leau-de-parfum-100ml-izzat-daouk-1.webp?v=1798434964&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
@@ -2073,10 +2115,11 @@
 "p": 139.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/yves-saint-laurent-opium-eau-de-toilette-90ml-izzat-daouk-1.jpg?v=1796972714&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/yves-saint-laurent-opium-eau-de-toilette-90ml-izzat-daouk-1.webp?v=1798434965&width=400",
 "type": "Gift Sets",
 "tags": [
 "eau de toilette for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for her",
@@ -2091,10 +2134,11 @@
 "p": 18.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-ejaazi-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1796886647&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-ejaazi-eau-de-parfum-100ml-izzat-daouk-1_2da2d1f4-07f6-44ec-8533-537b6fed64cc.webp?v=1798391019&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -2113,12 +2157,12 @@
 "tags": [
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
 "perfume for him",
-"seo-rewritten",
-"unisex"
+"seo-rewritten"
 ],
 "in": true
 },
@@ -2128,10 +2172,11 @@
 "p": 40.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-the-kingdom-mamlaka-for-men-eau-de-parfum-100ml-izzat-daouk-1.jpg?v=1796886647&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-the-kingdom-mamlaka-for-men-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1798391019&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -2150,12 +2195,12 @@
 "tags": [
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
 "perfume for him",
-"seo-rewritten",
-"unisex"
+"seo-rewritten"
 ],
 "in": true
 },
@@ -2165,17 +2210,17 @@
 "p": 35.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-pride-al-areeq-gold-eau-de-parfum-100ml-izzat-daouk-1.jpg?v=1796886647&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-pride-al-areeq-gold-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1798412669&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
 "perfume for him",
-"seo-rewritten",
-"unisex"
+"seo-rewritten"
 ],
 "in": true
 },
@@ -2228,6 +2273,7 @@
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Kenzo",
 "Perfume",
@@ -2266,12 +2312,12 @@
 "tags": [
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Montale",
 "Perfume",
 "perfume for her",
-"perfume for him",
-"seo-rewritten"
+"perfume for him"
 ],
 "in": true
 },
@@ -2281,17 +2327,17 @@
 "p": 135.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/montale-starry-nights-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1796886675&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/montale-starry-nights-eau-de-parfum-100ml-izzat-daouk-1_4e1f15ff-b494-4380-a223-ff3fd2a893c8.webp?v=1798434964&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Montale",
 "Perfume",
 "perfume for her",
-"perfume for him",
-"seo-rewritten"
+"perfume for him"
 ],
 "in": true
 },
@@ -2342,6 +2388,7 @@
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -2356,17 +2403,17 @@
 "p": 135.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/dolce-and-gabbana-k-gift-set-eau-de-toilette-100ml-after-shave-balm-50ml-and-shower-gel-50ml-izzat-daouk-1.webp?v=1796714085&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/dolce-and-gabbana-k-gift-set-with-eau-de-toilette-100ml-after-shave-balm-50ml-and-shower-gel-50ml-izzat-daouk-1.webp?v=1798434964&width=400",
 "type": "Gift Set",
 "tags": [
 "Dolce & Gabbana",
 "Gift Set",
 "gift set for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
-"seo-rewritten",
-"xmas him"
+"seo-rewritten"
 ],
 "in": true
 },
@@ -2376,17 +2423,17 @@
 "p": 149.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/paco-rabanne-lady-million-eau-de-parfum-80ml-gift-set-with-5ml-travel-spray-and-body-lotion-100ml-izzat-daouk-1.webp?v=1796886706&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/paco-rabanne-lady-million-gift-set-with-eau-de-parfum-80ml-travel-spray-5ml-and-body-lotion-100ml-izzat-daouk-1.webp?v=1798434964&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
 "gift set for her",
+"image-upgraded",
 "kb-rewritten",
 "Paco Rabanne",
 "Perfume",
 "perfume for her",
-"seo-rewritten",
-"xmas her"
+"seo-rewritten"
 ],
 "in": true
 },
@@ -2396,17 +2443,17 @@
 "p": 119.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/issey-miyake-le-sel-dissey-eau-de-toilette-100ml-gift-set-with-shower-gel-izzat-daouk-1.webp?v=1796800245&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/issey-miyake-le-sel-dissey-gift-set-with-eau-de-toilette-100ml-and-shower-gel-50ml-izzat-daouk-1.webp?v=1798434964&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
 "gift set for him",
+"image-upgraded",
 "Issey Miyake",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
-"seo-rewritten",
-"xmas him"
+"seo-rewritten"
 ],
 "in": true
 },
@@ -2420,6 +2467,7 @@
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Lalique",
 "Perfume",
@@ -2439,6 +2487,7 @@
 "tags": [
 "Carolina Herrera",
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -2457,6 +2506,7 @@
 "tags": [
 "Calvin Klein",
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -2470,10 +2520,11 @@
 "p": 103.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/narciso-rodriguez-bleu-noir-eau-de-toilette-extreme-100ml-izzat-daouk-1.webp?v=1796886706&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/narciso-rodriguez-bleu-noir-eau-de-toilette-extreme-100ml-izzat-daouk-1_ce2127ae-99fd-42b6-b5a4-30e3e1328926.webp?v=1798434963&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "Narciso Rodriguez",
 "Perfume",
@@ -2492,6 +2543,7 @@
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "Jean Paul Gaultier",
 "kb-rewritten",
 "Perfume",
@@ -2510,6 +2562,7 @@
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "Narciso Rodriguez",
 "Perfume",
@@ -2547,6 +2600,7 @@
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
+"image-upgraded",
 "Jean Paul Gaultier",
 "kb-rewritten",
 "Perfume",
@@ -2586,6 +2640,7 @@
 "tags": [
 "Gift Set",
 "gift set for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -2600,17 +2655,17 @@
 "p": 86.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/dolce-and-gabbana-king-eau-de-toilette-gift-set-izzat-daouk-1.webp?v=1796714043&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/dolce-and-gabbana-k-gift-set-with-eau-de-toilette-50ml-and-after-shave-balm-50ml-izzat-daouk-1.webp?v=1798412671&width=400",
 "type": "Perfume Gift Sets",
 "tags": [
 "check1",
 "D&G GIFT SET",
 "Gift Set",
 "gift set for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
-"perfume for him",
-"seo-rewritten"
+"perfume for him"
 ],
 "in": true
 },
@@ -2645,11 +2700,11 @@
 "eau de perfume for her",
 "Gift Set",
 "gift set for her",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
-"seo-rewritten",
-"xmas her"
+"seo-rewritten"
 ],
 "in": true
 },
@@ -2663,6 +2718,7 @@
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -2680,6 +2736,7 @@
 "type": "Eau De Toilette",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -2717,6 +2774,7 @@
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for her",
@@ -2730,10 +2788,11 @@
 "p": 169.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/giorgio-armani-si-passione-eclat-eau-de-parfum-100ml-izzat-daouk-1.jpg?v=1796714137&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/giorgio-armani-si-passione-eclat-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1798423624&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
@@ -2747,12 +2806,13 @@
 "p": 8.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/delites-body-splash-japanese-cherry-blossom-izzat-daouk-1.webp?v=1796714043&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/delites-body-splash-japanese-cherry-blossom-izzat-daouk-1_5dba522a-1bd1-426e-aece-e5f1a86cbc97.webp?v=1798423624&width=400",
 "type": "Skin Care",
 "tags": [
 "Body Mist",
 "body scents",
 "body scents for her",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
@@ -2847,6 +2907,7 @@
 "tags": [
 "Bentley",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -2884,6 +2945,7 @@
 "tags": [
 "eau de toilette for him",
 "Guerlain",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -2897,11 +2959,12 @@
 "p": 179.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/hermes-twilly-dhermes-eau-de-parfum-85ml-izzat-daouk-1.webp?v=1796800236&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/hermes-twilly-dhermes-eau-de-parfum-85ml-izzat-daouk-1_da2db27c-4275-414b-9c9f-14f6bf3aa6f3.webp?v=1798434965&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
 "Hermes",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
@@ -2920,6 +2983,7 @@
 "tags": [
 "Carolina Herrera",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -2951,11 +3015,12 @@
 "p": 129.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/dolce-and-gabbana-intenso-eau-de-parfum-pour-homme-125ml-izzat-daouk-1.webp?v=1796714043&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/dolce-and-gabbana-intenso-eau-de-parfum-pour-homme-125ml-izzat-daouk-1_c9167bf2-d506-413f-adfe-fe6b59832e0f.webp?v=1798434963&width=400",
 "type": "Perfume",
 "tags": [
 "Dolce & Gabbana",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -2973,6 +3038,7 @@
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -2987,10 +3053,11 @@
 "p": 135.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/versace-eros-energy-pour-homme-100ml-izzat-daouk-1.webp?v=1796972714&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/versace-eros-energy-pour-homme-100ml-izzat-daouk-1_569187d5-34f4-4095-81ba-154516ff6a13.webp?v=1798434965&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -3005,10 +3072,11 @@
 "p": 115.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/ralph-lauren-polo-eau-de-toilette-118ml-izzat-daouk-1.webp?v=1796886707&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/ralph-lauren-polo-eau-de-toilette-118ml-izzat-daouk-1_c428ef10-acc2-4c86-95fa-39f66ccf78a6.webp?v=1798434963&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -3029,11 +3097,11 @@
 "eau de perfume for her",
 "eau de perfume for him",
 "Essential Parfums",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
-"perfume for him",
-"seo-rewritten"
+"perfume for him"
 ],
 "in": true
 },
@@ -3043,17 +3111,17 @@
 "p": 180.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/mancera-french-riviera-eau-de-parfum-120ml-izzat-daouk-1.webp?v=1796886647&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/mancera-french-riviera-eau-de-parfum-120ml-izzat-daouk-1_442fafd9-8526-44d4-9d31-8ef60eb27ec4.webp?v=1798434963&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Mancera",
 "Perfume",
 "perfume for her",
-"perfume for him",
-"seo-rewritten"
+"perfume for him"
 ],
 "in": true
 },
@@ -3088,6 +3156,7 @@
 "tags": [
 "Carner Barcelona",
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
@@ -3101,17 +3170,17 @@
 "p": 230.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/thomas-kosmala-no-4-apres-lamour-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1796972714&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/thomas-kosmala-no-4-apres-lamour-eau-de-parfum-100ml-izzat-daouk-1_36129643-dd9f-4fd6-a9b0-777824c9f7a7.webp?v=1798434964&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
 "perfume for him",
-"seo-rewritten",
-"Thomas Kosmala"
+"seo-rewritten"
 ],
 "in": true
 },
@@ -3121,10 +3190,11 @@
 "p": 410.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/parfums-de-marly-paris-althair-homme-eau-de-parfum-125ml-izzat-daouk-1.webp?v=1796886707&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/parfums-de-marly-althair-eau-de-parfum-125ml-izzat-daouk-1.webp?v=1798423643&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Parfums de Marly",
 "Perfume",
@@ -3139,10 +3209,11 @@
 "p": 410.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/parfums-de-marly-paris-castley-homme-eau-de-parfum-125ml-izzat-daouk-1.webp?v=1796886707&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/parfums-de-marly-castley-eau-de-parfum-125ml-izzat-daouk-1.webp?v=1798423643&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Parfums de Marly",
 "Perfume",
@@ -3161,6 +3232,7 @@
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Parfums de Marly",
 "Perfume",
@@ -3180,12 +3252,12 @@
 "tags": [
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Narciso Rodriguez",
 "Perfume",
 "perfume for her",
-"perfume for him",
-"seo-rewritten"
+"perfume for him"
 ],
 "in": true
 },
@@ -3195,17 +3267,17 @@
 "p": 111.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-make-a-bright-entrance-gift-set-izzat-daouk-1.webp?v=1796972714&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-make-a-bright-entrance-gift-set-izzat-daouk-1_e7fe4198-1230-4f3b-a514-89a3927597c9.webp?v=1798423643&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
 "perfume for him",
 "seo-rewritten",
-"Sol de Janeiro",
-"unisex"
+"Sol de Janeiro"
 ],
 "in": true
 },
@@ -3215,17 +3287,17 @@
 "p": 129.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-limited-edition-sol-tote-and-body-essentials-set-izzat-daouk-1.webp?v=1796972714&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-limited-edition-sol-tote-and-body-essentials-set-izzat-daouk-1_9bc73f35-6c25-44c8-ba2e-d72dbbbf7da1.webp?v=1798423625&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
 "perfume for him",
 "seo-rewritten",
-"Sol de Janeiro",
-"unisex"
+"Sol de Janeiro"
 ],
 "in": true
 },
@@ -3266,7 +3338,7 @@
 "seo-rewritten",
 "Tabac"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Issey Miyake L'Eau d'Issey pour Homme Gift Set with Eau de Toilette 125ml Shower Gel 75ml and After Shave Balm 50ml",
@@ -3312,10 +3384,11 @@
 "p": 55.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/nautica-voyage-eau-de-toilette-100ml-for-him-izzat-daouk-1.webp?v=1796886706&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/nautica-voyage-eau-de-toilette-100ml-izzat-daouk-1.webp?v=1798423625&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "Nautica",
 "Perfume",
@@ -3330,10 +3403,11 @@
 "p": 189.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/prada-paradoxe-for-her-eau-de-parfum-90ml-refillable-spray-izzat-daouk-1.webp?v=1796886707&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/prada-paradoxe-eau-de-parfum-refillable-90ml-izzat-daouk-1.webp?v=1798423625&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
@@ -3348,10 +3422,11 @@
 "p": 139.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/versace-yellow-diamond-eau-de-toilette-90ml-izzat-daouk-1.webp?v=1796972714&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/versace-yellow-diamond-eau-de-toilette-90ml-izzat-daouk-1_a582515f-e6c1-4496-b942-58481f84760c.webp?v=1798423625&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for her",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
@@ -3366,17 +3441,17 @@
 "p": 99.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lacoste-l-12-12-blanc-eau-de-toilette-100ml-gift-set-with-7-5ml-travel-spray-and-shower-gel-100ml-izzat-daouk-1.webp?v=1796814415&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lacoste-l-12-12-blanc-gift-set-with-eau-de-toilette-100ml-travel-spray-7-5ml-and-shower-gel-100ml-izzat-daouk-1.webp?v=1798423625&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
 "gift set for him",
+"image-upgraded",
 "kb-rewritten",
 "Lacoste",
 "Perfume",
 "perfume for him",
-"seo-rewritten",
-"xmas him"
+"seo-rewritten"
 ],
 "in": true
 },
@@ -3386,17 +3461,17 @@
 "p": 139.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/bvlgari-omnia-crystalline-gift-set-eau-de-toilette-65ml-body-lotion-75ml-and-shower-gel-75ml-izzat-daouk-1.webp?v=1796714031&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/bvlgari-omnia-crystalline-gift-set-with-eau-de-toilette-65ml-body-lotion-75ml-and-shower-gel-75ml-izzat-daouk-1.webp?v=1798423625&width=400",
 "type": "Gift Set",
 "tags": [
 "Bvlgari",
 "Gift Set",
 "gift set for her",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
-"seo-rewritten",
-"xmas her"
+"seo-rewritten"
 ],
 "in": true
 },
@@ -3406,17 +3481,17 @@
 "p": 149.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/givenchy-gentleman-eau-de-parfum-100ml-gift-set-with-travel-spray-and-shower-gel-izzat-daouk-1.webp?v=1796800235&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/givenchy-gentleman-gift-set-with-eau-de-parfum-100ml-travel-spray-12-5ml-and-shower-gel-75ml-izzat-daouk-1.webp?v=1798423625&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
 "gift set for him",
 "Givenchy",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
-"seo-rewritten",
-"xmas him"
+"seo-rewritten"
 ],
 "in": true
 },
@@ -3426,17 +3501,17 @@
 "p": 175.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/giorgio-armani-acqua-di-gio-parfum-100ml-gift-set-with-15ml-travel-spray-izzat-daouk-1.webp?v=1796800235&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/giorgio-armani-acqua-di-gio-gift-set-with-parfum-100ml-and-travel-spray-15ml-izzat-daouk-1.webp?v=1798423625&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
 "gift set for him",
 "Giorgio Armani",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
-"seo-rewritten",
-"xmas him"
+"seo-rewritten"
 ],
 "in": true
 },
@@ -3484,11 +3559,12 @@
 "p": 149.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/dolce-and-gabbana-light-blue-summer-vibes-pour-homme-eau-de-toilette-125ml-izzat-daouk-1.webp?v=1796714043&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/dolce-and-gabbana-light-blue-summer-vibes-pour-homme-eau-de-toilette-125ml-izzat-daouk-1_d94cd8cb-2de1-41ce-ab3b-600e177be0ee.webp?v=1798423625&width=400",
 "type": "Perfume",
 "tags": [
 "Dolce & Gabbana",
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -3521,10 +3597,11 @@
 "p": 138.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lacoste-lhomme-intense-eau-de-toilette-spray-100ml-izzat-daouk-1.webp?v=1796814415&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lacoste-lhomme-intense-eau-de-toilette-100ml-izzat-daouk-1.webp?v=1798423625&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "Lacoste",
 "Perfume",
@@ -3539,17 +3616,17 @@
 "p": 179.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/narciso-rodriguez-all-of-me-eau-de-parfum-100ml-gift-set-with-10ml-travel-spray-and-body-lotion-50ml-izzat-daouk-1.webp?v=1796886676&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/narciso-rodriguez-all-of-me-gift-set-with-eau-de-parfum-100ml-travel-spray-10ml-and-body-lotion-50ml-izzat-daouk-1.webp?v=1798423625&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
 "gift set for her",
+"image-upgraded",
 "kb-rewritten",
 "Narciso Rodriguez",
 "Perfume",
 "perfume for her",
-"seo-rewritten",
-"xmas her"
+"seo-rewritten"
 ],
 "in": true
 },
@@ -3559,17 +3636,17 @@
 "p": 179.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/narciso-rodriguez-for-her-pure-musc-eau-de-parfum-100ml-gift-set-with-10ml-travel-spray-and-body-lotion-50ml-izzat-daouk-1.webp?v=1796886676&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/narciso-rodriguez-for-her-pure-musc-gift-set-with-eau-de-parfum-100ml-travel-spray-10ml-and-body-lotion-50ml-izzat-daouk-1.webp?v=1798423624&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
 "gift set for her",
+"image-upgraded",
 "kb-rewritten",
 "Narciso Rodriguez",
 "Perfume",
 "perfume for her",
-"seo-rewritten",
-"xmas her"
+"seo-rewritten"
 ],
 "in": true
 },
@@ -3579,17 +3656,17 @@
 "p": 116.41,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/emporio-armani-eau-de-toilette-100ml-izzat-daouk-1.webp?v=1796714085&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/emporio-armani-eau-de-toilette-100ml-izzat-daouk-1_71f25673-33ea-4b4d-8c96-54be7f7cc307.webp?v=1798423624&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for her",
 "eau de toilette for him",
 "Emporio Armani",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
-"perfume for him",
-"seo-rewritten"
+"perfume for him"
 ],
 "in": true
 },
@@ -3599,17 +3676,17 @@
 "p": 199.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/prada-paradoxe-eau-de-parfum-90ml-gift-set-with-10ml-travel-spray-and-body-lotion-50ml-izzat-daouk-1.webp?v=1796886707&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/prada-paradoxe-gift-set-with-eau-de-parfum-90ml-travel-spray-10ml-and-body-lotion-50ml-izzat-daouk-1.webp?v=1798423624&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
 "gift set for her",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
 "Prada",
-"seo-rewritten",
-"xmas her"
+"seo-rewritten"
 ],
 "in": true
 },
@@ -3619,10 +3696,11 @@
 "p": 99.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lolita-lempicka-eau-de-parfum-pour-femme-100ml-izzat-daouk-1.webp?v=1796886647&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lolita-lempicka-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1798423624&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "Lolita Lempicka",
 "Perfume",
@@ -3641,6 +3719,7 @@
 "type": "Perfume",
 "tags": [
 "eau de toilette for her",
+"image-upgraded",
 "kb-rewritten",
 "Nina Ricci",
 "Perfume",
@@ -3655,10 +3734,11 @@
 "p": 135.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/jean-paul-gaultier-le-male-eau-de-toilette-125ml-izzat-daouk-1.webp?v=1796800245&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/jean-paul-gaultier-le-male-eau-de-toilette-125ml-izzat-daouk-1_cd306dc8-f51b-448d-84a9-a950fdd8fcae.webp?v=1798423624&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "Jean Paul Gaultier",
 "kb-rewritten",
 "Perfume",
@@ -3677,6 +3757,7 @@
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "Jean Paul Gaultier",
 "kb-rewritten",
 "Perfume",
@@ -3695,6 +3776,7 @@
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
+"image-upgraded",
 "Jean Paul Gaultier",
 "kb-rewritten",
 "Perfume",
@@ -3709,10 +3791,11 @@
 "p": 39.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/jacques-bogart-silver-scent-eau-de-toilette-for-men-100ml-izzat-daouk-1.webp?v=1796800245&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/jacques-bogart-silver-scent-eau-de-toilette-100ml-izzat-daouk-1.webp?v=1798423624&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "Jacques Bogart",
 "kb-rewritten",
 "Perfume",
@@ -3727,11 +3810,12 @@
 "p": 79.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/azzaro-pour-homme-eau-de-toilette-100ml-izzat-daouk-2.webp?v=1796713980&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/azzaro-pour-homme-eau-de-toilette-100ml-izzat-daouk-1.webp?v=1798423624&width=400",
 "type": "Perfume",
 "tags": [
 "Azzaro",
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -4359,7 +4443,7 @@
 "p": 79.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/davidoff-cool-water-for-men-izzat-daouk-1.jpg?v=1796714043&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/davidoff-cool-water-gift-set-with-eau-de-toilette-125ml-shower-gel-75ml-and-after-shave-balm-75ml-izzat-daouk-1.webp?v=1798401898&width=400",
 "type": "Perfume Gift Sets",
 "tags": [
 "check1",
@@ -4368,8 +4452,8 @@
 "for men",
 "Gift Set",
 "gift set for him",
-"kb-rewritten",
-"Perfume"
+"image-upgraded",
+"kb-rewritten"
 ],
 "in": true
 },
@@ -4379,10 +4463,11 @@
 "p": 279.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/dior-sauvage-eau-de-parfum-200ml-izzat-daouk-1.jpg?v=1796800245&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/dior-sauvage-eau-de-parfum-200ml-izzat-daouk-1.webp?v=1798401898&width=400",
 "type": "",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -4400,6 +4485,7 @@
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -4413,10 +4499,11 @@
 "p": 171.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/chanel-allure-homme-eau-de-toilette-100ml-izzat-daouk-1.jpg?v=1796714043&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/chanel-allure-homme-eau-de-toilette-100ml-izzat-daouk-1.webp?v=1798412671&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -4542,10 +4629,11 @@
 "p": 125.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/emporio-armani-stronger-with-you-freeze-eau-de-toilette-100ml-izzat-daouk-1.jpg?v=1796714085&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/emporio-armani-stronger-with-you-freeze-eau-de-toilette-100ml-izzat-daouk-1.webp?v=1798423624&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -4564,12 +4652,12 @@
 "tags": [
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Montale",
 "Perfume",
 "perfume for her",
-"perfume for him",
-"seo-rewritten"
+"perfume for him"
 ],
 "in": true
 },
@@ -4583,6 +4671,7 @@
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Paco Rabanne",
 "Perfume",
@@ -4597,11 +4686,12 @@
 "p": 159.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/gucci-guilty-elixir-de-parfum-pour-homme-60ml-izzat-daouk-1.webp?v=1796800236&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/gucci-guilty-elixir-de-parfum-pour-homme-60ml-izzat-daouk-1_fdaa0f5e-91da-40bd-9249-f14d7ce08a35.webp?v=1798401899&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
 "Gucci",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -4710,17 +4800,17 @@
 "p": 30.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-riwayah-the-only-one-100ml-izzat-daouk-1.webp?v=1796814474&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-riwayah-the-only-one-100ml-izzat-daouk-1_fd1e505f-3983-46a6-9e9d-2a9e88233ab8.webp?v=1798391019&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Lattafa",
 "Perfume",
 "perfume for her",
-"perfume for him",
-"seo-rewritten"
+"perfume for him"
 ],
 "in": true
 },
@@ -4770,11 +4860,12 @@
 "p": 175.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/giorgio-armani-code-elixir-50ml-izzat-daouk-1.webp?v=1796800235&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/giorgio-armani-code-elixir-50ml-izzat-daouk-1_5f14801f-f046-4087-a336-8b9012489276.webp?v=1798401899&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
 "Giorgio Armani",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -4944,17 +5035,17 @@
 "p": 179.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-glow-ready-with-me-bum-bum-body-routine-gift-set-izzat-daouk-1.webp?v=1796886763&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-glow-ready-with-me-bum-bum-body-routine-gift-set-izzat-daouk-1_c58b4c56-7cfd-4339-8636-77a37b5b4347.webp?v=1798401899&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
 "perfume for him",
 "seo-rewritten",
-"Sol de Janeiro",
-"unisex"
+"Sol de Janeiro"
 ],
 "in": true
 },
@@ -4964,17 +5055,17 @@
 "p": 139.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-make-it-a-party-beija-flor-body-routine-3pcs-izzat-daouk-1.webp?v=1796886763&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-make-it-a-party-beija-flor-body-routine-3-pieces-izzat-daouk-1.webp?v=1798401899&width=400",
 "type": "Gift Set",
 "tags": [
 "Gift Set",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
 "perfume for him",
 "seo-rewritten",
-"Sol de Janeiro",
-"unisex"
+"Sol de Janeiro"
 ],
 "in": true
 },
@@ -4991,10 +5082,10 @@
 "body scents",
 "body scents for her",
 "Essence",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
-"perfume for her",
-"seo-rewritten"
+"perfume for her"
 ],
 "in": true
 },
@@ -5069,6 +5160,7 @@
 "tags": [
 "Burberry",
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
@@ -5160,10 +5252,11 @@
 "p": 19.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/parisis-born-in-france-flower-kiss-parfum-100ml-izzat-daouk-1.webp?v=1796886707&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/parisis-born-in-france-flower-kiss-parfum-100ml-izzat-daouk-1_88547931-8230-402f-a070-ca430090db84.webp?v=1798391019&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "Parisis",
 "Perfume",
@@ -5203,12 +5296,12 @@
 "tags": [
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Parisis",
 "Perfume",
 "perfume for her",
-"perfume for him",
-"seo-rewritten"
+"perfume for him"
 ],
 "in": true
 },
@@ -5277,17 +5370,17 @@
 "p": 85.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/calvin-klein-ck-one-eau-de-toilette-200ml-izzat-daouk-1.webp?v=1796714031&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/calvin-klein-ck-one-eau-de-toilette-200ml-izzat-daouk-1_59465016-b0f9-4a29-a4ff-cdffc227270c.webp?v=1798401899&width=400",
 "type": "Perfume",
 "tags": [
 "Calvin Klein",
 "eau de toilette for her",
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
-"perfume for him",
-"seo-rewritten"
+"perfume for him"
 ],
 "in": true
 },
@@ -5297,10 +5390,11 @@
 "p": 135.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/jean-paul-gaultier-scandal-gold-eau-de-parfum-80ml-izzat-daouk-3.webp?v=1796800245&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/jean-paul-gaultier-scandal-gold-eau-de-parfum-80ml-izzat-daouk-1_58726bea-d77f-47e4-ba8b-c3c0fcca66a0.webp?v=1798401899&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
+"image-upgraded",
 "Jean Paul Gaultier",
 "kb-rewritten",
 "Perfume",
@@ -6226,11 +6320,12 @@
 "p": 410.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/parfums-de-marly-delina-eau-de-parfum-75ml-open-box-izzat-daouk-1.webp?v=1796714043&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/parfums-de-marly-delina-eau-de-parfum-open-box-75ml-izzat-daouk-1.webp?v=1798434964&width=400",
 "type": "Perfume",
 "tags": [
 "Eau de perfume",
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for her",
@@ -6596,7 +6691,7 @@
 "p": 80.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-fierte-eau-de-parfum-80ml-izzat-daouk-1_ebef8678-504d-4be1-a25d-56e2aacbfa45.webp?v=1798337579&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-fierte-eau-de-parfum-80ml-izzat-daouk-main.webp?v=1798410031&width=400",
 "type": "Perfume",
 "tags": [
 "Arabic Perfume",
@@ -6616,17 +6711,17 @@
 "p": 55.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-zenith-vanilla-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1796814474&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-zenith-vanilla-eau-de-parfum-100ml-box-and-bottle-izzat-daouk-1.webp?v=1798410488&width=400",
 "type": "Perfume",
 "tags": [
 "Arabic Perfume",
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Lattafa",
 "Perfume",
-"perfume for her",
-"perfume for him"
+"perfume for her"
 ],
 "in": true
 },
@@ -6776,17 +6871,17 @@
 "p": 49.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-aether-extrait-de-parfum-80ml-izzat-daouk-1.webp?v=1796814441&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-aether-extrait-de-parfum-80ml-izzat-daouk-1_f22ac190-94e1-4d0a-bdd0-3cf663956b17.webp?v=1798391020&width=400",
 "type": "Perfume",
 "tags": [
 "Arabic Perfume",
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Lattafa",
 "Perfume",
-"perfume for her",
-"perfume for him"
+"perfume for her"
 ],
 "in": true
 },
@@ -6796,17 +6891,17 @@
 "p": 49.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-spectre-ghost-eau-de-parfum-80ml-izzat-daouk-1.webp?v=1796814441&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-spectre-ghost-eau-de-parfum-80ml-izzat-daouk-1_8ef82af2-2528-4d35-8bce-45250060f75e.webp?v=1798391020&width=400",
 "type": "Perfume",
 "tags": [
 "Arabic Perfume",
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Lattafa",
 "Perfume",
-"perfume for her",
-"perfume for him"
+"perfume for her"
 ],
 "in": true
 },
@@ -6902,10 +6997,10 @@
 "Ard Al Zaafaran",
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Lattafa",
-"Perfume",
-"perfume for her"
+"Perfume"
 ],
 "in": true
 },
@@ -6942,10 +7037,10 @@
 "Ard Al Zaafaran",
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Lattafa",
-"Perfume",
-"perfume for her"
+"Perfume"
 ],
 "in": true
 },
@@ -7002,10 +7097,10 @@
 "Ard Al Zaafaran",
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Lattafa",
-"Perfume",
-"perfume for her"
+"Perfume"
 ],
 "in": true
 },
@@ -7020,6 +7115,7 @@
 "tags": [
 "Arabic Perfume",
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "Lattafa",
 "Perfume",
@@ -7034,11 +7130,12 @@
 "p": 40.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-the-kingdom-mamlaka-women-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1796814440&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-the-kingdom-mamlaka-women-eau-de-parfum-100ml-izzat-daouk-1_a308c6d9-dc59-4ce8-b53f-55b9e0892b53.webp?v=1798391020&width=400",
 "type": "Perfume",
 "tags": [
 "Arabic Perfume",
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "Lattafa",
 "Perfume",
@@ -7213,11 +7310,12 @@
 "p": 30.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-rave-now-women-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1796814440&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-rave-now-women-eau-de-parfum-100ml-izzat-daouk-1_b24ca668-74a4-4df2-8d01-a882ba03849b.webp?v=1798391020&width=400",
 "type": "Perfume",
 "tags": [
 "Arabic Perfume",
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "Lattafa",
 "Perfume",
@@ -7258,11 +7356,11 @@
 "Arabic Perfume",
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "Lattafa",
 "Perfume",
-"perfume for her",
-"perfume for him"
+"perfume for her"
 ],
 "in": true
 },
@@ -7408,11 +7506,12 @@
 "p": 89.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/davidoff-champion-eau-de-toilette-90ml-izzat-daouk-1.webp?v=1796714043&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/davidoff-champion-eau-de-toilette-90ml-izzat-daouk-1_182037fa-6024-4f04-b5f8-3d6d7a72363c.webp?v=1798391020&width=400",
 "type": "Perfume",
 "tags": [
 "Davidoff",
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
@@ -7431,6 +7530,7 @@
 "tags": [
 "eau de perfume for her",
 "Hugo Boss",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
@@ -7486,6 +7586,7 @@
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "Michael Kors",
 "Perfume",
@@ -7537,10 +7638,11 @@
 "p": 59.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/jaguar-classic-blue-eau-de-toilette-100ml-izzat-daouk-1.jpg?v=1796800245&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/jaguar-classic-blue-eau-de-toilette-100ml-izzat-daouk-1.webp?v=1798391020&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "Jaguar",
 "kb-rewritten",
 "Perfume",
@@ -7593,11 +7695,12 @@
 "p": 69.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/chopard-wish-eau-de-parfum-75ml-izzat-daouk-1.webp?v=1796714043&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/chopard-wish-eau-de-parfum-75ml-izzat-daouk-1_582fc919-4306-4087-8aff-f3a4ca640d1f.webp?v=1798412670&width=400",
 "type": "Perfume",
 "tags": [
 "Chopard",
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
@@ -7616,6 +7719,7 @@
 "tags": [
 "Calvin Klein",
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
@@ -7667,11 +7771,12 @@
 "p": 99.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/escada-especially-eau-de-parfum-75ml-izzat-daouk-1.webp?v=1796714085&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/escada-especially-eau-de-parfum-75ml-izzat-daouk-1_e6f0136c-25c9-44f0-a239-b42e16612a7e.webp?v=1798412669&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
 "Escada",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
@@ -7690,6 +7795,7 @@
 "tags": [
 "eau de perfume for her",
 "Escada",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for her",
@@ -7737,10 +7843,10 @@
 {
 "t": "Narciso Rodriguez for Her Gift Set with Eau de Toilette 100ml Travel Spray 10ml and Body Lotion 50ml",
 "u": "https://daouk.com/products/narciso-rodriguez-edt-for-women-100ml-3pcs-set",
-"p": 169.0,
-"c": null,
+"p": 143.65,
+"c": 169.0,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/narciso-rodriguez-for-her-eau-de-toilette-100ml-gift-set-with-10ml-travel-spray-and-body-lotion-50ml-izzat-daouk-1.webp?v=1796886676&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/6b0b69ad-1b76-4de8-b76d-540061dc378e.png?v=1798421121&width=400",
 "type": "Gift Sets",
 "tags": [
 "Beauty",
@@ -7749,8 +7855,8 @@
 "gift sets",
 "Giftpack",
 "Giftset",
-"kb-rewritten",
-"perfume"
+"image-upgraded",
+"kb-rewritten"
 ],
 "in": true
 },
@@ -7760,10 +7866,11 @@
 "p": 185.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/dior-sauvage-eau-de-parfum-100ml-izzat-daouk-2.jpg?v=1796714043&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/dior-sauvage-eau-de-parfum-100ml-izzat-daouk-1_429cdfde-58b6-4d4b-9c04-5b0221cdb567.webp?v=1798401898&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -7777,11 +7884,12 @@
 "p": 69.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/ferrari-scuderia-black-eau-de-toilette-125ml-izzat-daouk-1.jpg?v=1796714137&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/ferrari-scuderia-black-eau-de-toilette-125ml-izzat-daouk-1.webp?v=1798412669&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
 "FERRARI RED",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "SCUDERIA FERRARIO RED EAU DE TOILETTE",
@@ -7795,11 +7903,12 @@
 "p": 69.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/ferrari-scuderia-red-eau-de-toilette-125ml-izzat-daouk-1.jpg?v=1796714137&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/ferrari-scuderia-red-eau-de-toilette-125ml-izzat-daouk-1.webp?v=1798401898&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
 "FERRARI RED",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "SCUDERIA FERRARIO RED EAU DE TOILETTE",
@@ -7846,30 +7955,30 @@
 {
 "t": "Paco Rabanne 1 Million Golden Oud Gift Set with Parfum Intense 100ml Travel Spray 10ml and Deodorant 150ml",
 "u": "https://daouk.com/products/paco-rabanne-1-million-golden-oud-m-set-parfum-intense",
-"p": 159.0,
-"c": null,
+"p": 135.15,
+"c": 159.0,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/paco-rabanne-1-million-golden-oud-gift-set-izzat-daouk-white.jpg?v=1796439067&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/d80f34ea-720d-431c-9a1f-fcae1144498f.png?v=1798420784&width=400",
 "type": "Perfume Gift Sets",
 "tags": [
 "1 Million",
 "check1",
 "Gift Set",
 "gift set for him",
+"image-upgraded",
 "kb-rewritten",
 "oud",
-"Paco Rabanne",
-"parfum intense"
+"Paco Rabanne"
 ],
 "in": true
 },
 {
 "t": "Lanvin Eclat d'Arpege Gift Set with Eau de Parfum 50ml and Body Lotion 100ml",
 "u": "https://daouk.com/products/lanvin-darpege-coffret-edp50-bl100ml",
-"p": 69.0,
-"c": null,
+"p": 58.65,
+"c": 69.0,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lanvin-eclat-darpege-edp-50ml-gift-set-with-body-lotion-100ml-izzat-daouk-1.png?v=1796436133&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/ae3a7c21-07d3-4781-b730-fa2b295eaf97.png?v=1798420489&width=400",
 "type": "Perfume Gift Sets",
 "tags": [
 "eau de parfum",
@@ -7886,8 +7995,8 @@
 {
 "t": "Azzaro The Most Wanted Gift Set with Parfum 100ml Travel Spray 10ml and Shampoo 75ml",
 "u": "https://daouk.com/products/azzaro-the-most-wanted-set-spray-parfum-100ml-spray-parfum-10ml-shampoo-75ml",
-"p": 139.0,
-"c": null,
+"p": 118.15,
+"c": 139.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/azzaro-the-most-wanted-parfum-100ml-gift-set-with-parfum-10ml-and-shampoo-75ml-izzat-daouk-1.webp?v=1796368212&width=400",
 "type": "Perfume",
@@ -7899,15 +8008,15 @@
 "kb-rewritten",
 "Perfume",
 "perfume for him",
-"seo-rewritten"
+"sale-badge"
 ],
 "in": true
 },
 {
 "t": "Azzaro The Most Wanted Gift Set with Eau de Parfum Intense 100ml Travel Spray 10ml and Shampoo 75ml",
 "u": "https://daouk.com/products/azzaro-spray-edp-intense-100ml-edp-intense-10ml-shampoo-75ml",
-"p": 139.0,
-"c": null,
+"p": 118.15,
+"c": 139.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/azzaro-the-most-wanted-gift-set-with-eau-de-parfum-intense-100ml-travel-spray-10ml-and-shampoo-75ml-izzat-daouk-1.webp?v=1798348196&width=400",
 "type": "Perfume",
@@ -7919,15 +8028,15 @@
 "kb-rewritten",
 "Perfume",
 "perfume for him",
-"seo-rewritten"
+"sale-badge"
 ],
 "in": true
 },
 {
 "t": "Hugo Boss The Scent Gift Set with Eau de Toilette 100ml Travel Spray 10ml and Shower Gel 100ml",
 "u": "https://daouk.com/products/boss-the-scent-edt-100ml-edt-10ml-shower-gel-100ml",
-"p": 119.0,
-"c": null,
+"p": 101.15,
+"c": 119.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/boss-the-scent-edt-gift-set-izzat-daouk-white.jpg?v=1796439066&width=400",
 "type": "Perfume",
@@ -7946,8 +8055,8 @@
 {
 "t": "Jean Paul Gaultier Le Male Elixir Gift Set with Parfum 125ml and Shower Gel 75ml",
 "u": "https://daouk.com/products/jean-paul-gaultier-le-male-elixir-set-parfum-125ml-shower-gel-75ml",
-"p": 175.0,
-"c": null,
+"p": 148.75,
+"c": 175.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/jean-paul-gaultier-le-male-elixir-gift-set-with-parfum-125ml-and-shower-gel-75ml-izzat-daouk-1.webp?v=1798348196&width=400",
 "type": "Perfume",
@@ -7959,15 +8068,15 @@
 "kb-rewritten",
 "Perfume",
 "perfume for him",
-"seo-rewritten"
+"sale-badge"
 ],
 "in": true
 },
 {
 "t": "Azzaro Forever Wanted Elixir Gift Set with Eau de Parfum 100ml Travel Spray 10ml and Shampoo 75ml",
 "u": "https://daouk.com/products/azzaro-wanted-spray-elixir-100ml-spray-elixir-10ml-shampoo-75ml",
-"p": 145.0,
-"c": null,
+"p": 123.25,
+"c": 145.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/azzaro-wanted-elixir-100ml-gift-set-with-elixir-10ml-and-shampoo-75ml-izzat-daouk-1.webp?v=1796368210&width=400",
 "type": "Perfume",
@@ -7979,15 +8088,15 @@
 "kb-rewritten",
 "Perfume",
 "perfume for him",
-"seo-rewritten"
+"sale-badge"
 ],
 "in": true
 },
 {
 "t": "Bvlgari Man in Black Gift Set with Eau de Parfum 100ml and Travel Spray 15ml",
 "u": "https://daouk.com/products/bvlgari-man-in-black-edp-100ml-edp-15ml",
-"p": 139.0,
-"c": null,
+"p": 118.15,
+"c": 139.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/bvl-284420_1.webp?v=1796757935&width=400",
 "type": "Perfume",
@@ -7999,15 +8108,15 @@
 "kb-rewritten",
 "Perfume",
 "perfume for him",
-"seo-rewritten"
+"sale-badge"
 ],
 "in": true
 },
 {
 "t": "Narciso Rodriguez Bleu Noir Gift Set with Eau de Parfum 100ml Travel Spray 10ml and Shower Gel 50ml",
 "u": "https://daouk.com/products/narciso-rodriguez-bleu-noir-edp-100ml-edp-10ml-gel-douche-50ml",
-"p": 169.0,
-"c": null,
+"p": 143.65,
+"c": 169.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/narciso-rodriguez-bleu-noir-edp-gift-set-izzat-daouk-white.jpg?v=1796439067&width=400",
 "type": "Perfume",
@@ -8016,18 +8125,18 @@
 "eau de parfum",
 "Gift Set",
 "gift set for him",
+"image-upgraded",
 "kb-rewritten",
 "Narciso Rodriguez",
-"Perfume",
-"perfume for him"
+"Perfume"
 ],
 "in": true
 },
 {
 "t": "Montblanc Legend Red Gift Set with Eau de Parfum 100ml Travel Spray 7.5ml and Shower Gel 100ml",
 "u": "https://daouk.com/products/montblanc-legend-red-set-pour-homme-edp-100ml-edp-7-5ml-gel-douche-100ml",
-"p": 99.0,
-"c": null,
+"p": 84.15,
+"c": 99.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/montblanc-legend-red-1-set-closed-and-open-box.jpg?v=1796937132&width=400",
 "type": "Perfume",
@@ -8066,28 +8175,28 @@
 {
 "t": "Versace Eros Najim Gift Set with Parfum 100ml Pouch and Travel Spray 10ml",
 "u": "https://daouk.com/products/versace-eros-najim-set-parfum-100ml-parfum-10ml-pouch",
-"p": 169.0,
-"c": null,
+"p": 143.65,
+"c": 169.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/6CE2862A-5D7A-4FF2-A65A-ED20222EA832.png?v=1796760274&width=400",
 "type": "Perfume",
 "tags": [
 "Gift Set",
 "gift set for him",
+"image-upgraded",
 "kb-rewritten",
 "Perfume",
 "perfume for him",
-"seo-rewritten",
-"Versace",
-"xmas him"
+"sale-badge",
+"seo-rewritten"
 ],
 "in": true
 },
 {
 "t": "Narciso Rodriguez for Her Gift Set with Eau de Parfum 100ml Travel Spray 10ml and Body Lotion 50ml",
 "u": "https://daouk.com/products/narciso-rodriguez-for-her-edp-100ml-edp-10ml-body-lotion-50ml",
-"p": 179.0,
-"c": null,
+"p": 152.15,
+"c": 179.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/narciso-rodriguez-for-her-edp-gift-set-izzat-daouk-white.jpg?v=1796439067&width=400",
 "type": "Perfume",
@@ -8096,38 +8205,38 @@
 "For Her",
 "Gift Set",
 "gift set for her",
+"image-upgraded",
 "kb-rewritten",
 "Narciso Rodriguez",
-"Perfume",
-"perfume for her"
+"Perfume"
 ],
 "in": true
 },
 {
 "t": "Montblanc Legend Elixir Gift Set with Parfum 100ml Travel Sprays 2 x 7.5ml and Shower Gel 100ml",
 "u": "https://daouk.com/products/montblanc-legend-explorer-elixir-parfum-100ml-shower-gel-100ml-2-parfum-7-5ml",
-"p": 129.0,
-"c": null,
+"p": 109.65,
+"c": 129.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/montblanc-legend-elixir-set-box-with-products-in-front.jpg?v=1796937814&width=400",
 "type": "Perfume",
 "tags": [
 "Gift Set",
 "gift set for him",
+"image-upgraded",
 "kb-rewritten",
 "Montblanc",
 "Perfume",
 "perfume for him",
-"seo-rewritten",
-"xmas him"
+"sale-badge"
 ],
 "in": true
 },
 {
 "t": "Issey Miyake Le Sel d'Issey Gift Set with Eau de Parfum 100ml Travel Spray 10ml and Shower Gel 50ml",
 "u": "https://daouk.com/products/issey-miyake-le-sel-dissey-edp100ml-gel-douche-50ml-edp-10ml",
-"p": 159.0,
-"c": null,
+"p": 135.15,
+"c": 159.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/issey-miyake-le-sel-dissey-gift-set-with-eau-de-parfum-100ml-travel-spray-10ml-and-shower-gel-50ml-izzat-daouk-1.webp?v=1798348196&width=400",
 "type": "Perfume",
@@ -8139,15 +8248,15 @@
 "kb-rewritten",
 "Perfume",
 "perfume for him",
-"seo-rewritten"
+"sale-badge"
 ],
 "in": true
 },
 {
 "t": "Jean Paul Gaultier Divine Gift Set with Eau de Parfum 100ml and Travel Spray 10ml",
 "u": "https://daouk.com/products/jean-paul-gaultier-gaultier-divine-set-edp100ml-edp10ml",
-"p": 189.0,
-"c": null,
+"p": 160.65,
+"c": 189.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/jean-paul-gaultier-divine-edp-100ml-and-10ml-gift-set-izzat-daouk-1.webp?v=1796368209&width=400",
 "type": "Perfume",
@@ -8159,7 +8268,7 @@
 "kb-rewritten",
 "Perfume",
 "perfume for her",
-"seo-rewritten"
+"sale-badge"
 ],
 "in": true
 },
@@ -8186,20 +8295,20 @@
 {
 "t": "Montblanc Legend Blue Gift Set with Eau de Parfum 100ml Travel Spray 7.5ml and Shower Gel 100ml",
 "u": "https://daouk.com/products/montblanc-legend-blue-edp-100ml-edp-7-5ml-gel-douche-100ml",
-"p": 99.0,
-"c": null,
+"p": 84.15,
+"c": 99.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/montblanc-legend-blue-set-box-with-products-in-front.jpg?v=1796937813&width=400",
 "type": "Perfume",
 "tags": [
 "Gift Set",
 "gift set for him",
+"image-upgraded",
 "kb-rewritten",
 "Montblanc",
 "Perfume",
 "perfume for him",
-"seo-rewritten",
-"xmas him"
+"sale-badge"
 ],
 "in": true
 },
@@ -8266,8 +8375,8 @@
 {
 "t": "Jean Paul Gaultier Scandal pour Homme Gift Set with Eau de Toilette 100ml Travel Spray 10ml and Deodorant 150ml",
 "u": "https://daouk.com/products/scandal-jean-paul-gaultier-coffret-eau-de-toilette-pour-homme-100ml-eau-de-toilette-10ml-deordorant-150ml",
-"p": 159.0,
-"c": null,
+"p": 135.15,
+"c": 159.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/jean-paul-gaultier-scandal-pour-homme-gift-set-izzat-daouk-white.jpg?v=1796439067&width=400",
 "type": "Perfume",
@@ -9290,7 +9399,7 @@
 "p": 11.1,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/proraso-moustache-wax-izzat-daouk-1.jpg?v=1796281694&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/e91ffdfc-3632-4dea-9af5-9efc9b6777d5.png?v=1798458022&width=400",
 "type": "Mustache & Beard",
 "tags": [
 "kb-rewritten",
@@ -12675,17 +12784,17 @@
 "p": 199.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/kayali-dreamy-obsessions-miniature-set-izzat-daouk-1.png?v=1794899562&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/kayali-dreamy-obsessions-eau-de-parfum-miniature-gift-set-4-x-10ml-izzat-daouk-1.webp?v=1798434964&width=400",
 "type": "Gift Set",
 "tags": [
 "2026",
 "Fragrance",
 "Gift Set",
 "gift set for her",
+"image-upgraded",
 "Kayali",
 "kb-rewritten",
-"Miniature Set",
-"Perfume"
+"Miniature Set"
 ],
 "in": true
 },
@@ -13055,7 +13164,7 @@
 "p": 69.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-rosa-and-shine-dewy-body-cream-and-fragrance-duo-izzat-daouk-1.png?v=1794899550&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-rosa-and-shine-gift-set-with-rosa-charmosa-dewy-cream-75ml-and-cheirosa-91-mist-30ml-izzat-daouk-1.webp?v=1798434964&width=400",
 "type": "Gift Set",
 "tags": [
 "2026",
@@ -13075,7 +13184,7 @@
 "p": 119.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-splash-of-sol-body-lotion-and-body-mist-duo-izzat-daouk-1.png?v=1794899550&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-splash-of-sol-gift-set-with-body-lotion-400ml-and-cheirosa-48-perfume-mist-90ml-izzat-daouk-1.webp?v=1798434964&width=400",
 "type": "Gift Set",
 "tags": [
 "2026",
@@ -13115,7 +13224,7 @@
 "p": 99.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-spritz-and-sol-cheirosa-mini-perfume-mist-gift-set-izzat-daouk-1.png?v=1794899550&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-spritz-and-sol-cheirosa-mini-perfume-mist-gift-set-5-x-30ml-izzat-daouk-1.webp?v=1798434964&width=400",
 "type": "Gift Set",
 "tags": [
 "2026",
@@ -13646,26 +13755,6 @@
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/babyliss-pro-bab2273tte-digital-titanium-tourmaline-curling-iron-izzat-daouk-1.webp?v=1798376424&width=400",
-"type": "Hair Curler",
-"tags": [
-"11.11 Sale",
-"Hair",
-"Hair Curler",
-"image-upgraded",
-"kb-rewritten",
-"New",
-"seo-rewritten",
-"Women"
-],
-"in": false
-},
-{
-"t": "BaBylissPRO BAB2174TTE Program Iron 32mm",
-"u": "https://daouk.com/products/babyliss-pro-bab2174tte-program-iron-32mm",
-"p": 89.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/babyliss-pro-program-iron-bab2174tte-32mm-izzat-daouk-1.webp?v=1798376424&width=400",
 "type": "Hair Curler",
 "tags": [
 "11.11 Sale",
@@ -14817,10 +14906,11 @@
 "p": 132.09,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/hugo-boss-hugo-just-different-eau-de-toilette-200ml-izzat-daouk-1.jpg?v=1790540876&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/hugo-boss-hugo-just-different-eau-de-toilette-200ml-izzat-daouk-1.webp?v=1798412669&width=400",
 "type": "",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -15760,7 +15850,7 @@
 "seo-rewritten",
 "WAHL"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Wahl Extreme Grip Advanced Multigroomer",
@@ -15950,26 +16040,6 @@
 "in": true
 },
 {
-"t": "Just For Men M40 Medium Dark Brown Beard Color",
-"u": "https://daouk.com/products/just-for-men-m40-medium-dark-brown-e1112-moustache-beard",
-"p": 20.66,
-"c": 24.31,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/just-for-men-m40-medium-dark-brown-beard-color-izzat-daouk-1.webp?v=1792877635&width=400",
-"type": "Hair Coloration",
-"tags": [
-"Beard",
-"beard dye",
-"Beauty",
-"BF_15",
-"Black_Friday_2026",
-"COVER GREY",
-"grey beard",
-"grey hair"
-],
-"in": true
-},
-{
 "t": "Just For Men H35 Medium Brown Hair Color",
 "u": "https://daouk.com/products/just-for-men-h35-medium-brown-e1010-hair-color",
 "p": 20.66,
@@ -16026,26 +16096,6 @@
 "Hair Care",
 "Hair Coloration",
 "hair dye"
-],
-"in": true
-},
-{
-"t": "Just For Men M45 Dark Brown Beard Color",
-"u": "https://daouk.com/products/just-for-men-m45-dark-brown-e1115-moustache-beard",
-"p": 20.66,
-"c": 24.31,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/just-for-men-m45-dark-brown-beard-color-izzat-daouk-1.webp?v=1792877635&width=400",
-"type": "Hair Coloration",
-"tags": [
-"Beard",
-"beard coloration",
-"BF_15",
-"Black_Friday_2026",
-"coloration",
-"DARK BROWN",
-"Hair",
-"Hair Care"
 ],
 "in": true
 },
@@ -17416,7 +17466,7 @@
 "p": 25.52,
 "c": 28.35,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/skin1004-centella-poremizing-fresh-ampoule-izzat-daouk-1.webp?v=1790801724&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/e06ceb25-6980-4dd5-adf4-92be08f153f1.png?v=1798420133&width=400",
 "type": "Face Serums",
 "tags": [
 "BF_10",
@@ -17728,7 +17778,7 @@
 "p": 17.01,
 "c": 18.9,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/cosrx-ultra-light-invisible-sunscreen-spf50-50ml-izzat-daouk-1.jpg?v=1790540683&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/WTCTH-316058-side-zoom.avif?v=1798460864&width=400",
 "type": "Sunscreens",
 "tags": [
 "BF_10",
@@ -18521,6 +18571,7 @@
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume for her",
 "seo-rewritten"
@@ -18903,10 +18954,11 @@
 "p": 151.48,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/burberry-hero-gift-set-eau-de-parfum-100ml-plus-10ml-izzat-daouk-1.jpg?v=1790752341&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/burberry-hero-gift-set-with-eau-de-parfum-100ml-and-travel-spray-10ml-izzat-daouk-1.webp?v=1798455616&width=400",
 "type": "Perfume Gift Sets",
 "tags": [
 "gift set for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "seo-rewritten",
@@ -23484,10 +23536,11 @@
 "p": 154.29,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/dolce-and-gabbana-pour-femme-eau-de-toilette-100ml-izzat-daouk-1.png?v=1790927048&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/dolce-and-gabbana-pour-femme-eau-de-toilette-100ml-izzat-daouk-1.webp?v=1798391019&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume for her",
 "seo-rewritten"
@@ -23638,8 +23691,8 @@
 {
 "t": "Caron Pour Un Homme Gift Set with Eau de Toilette 125ml Hair and Body Wash 75ml and Minis 2 x 5ml",
 "u": "https://daouk.com/products/caron-pour-un-homme-gift-set-mens-fragrances",
-"p": 159.0,
-"c": null,
+"p": 135.15,
+"c": 159.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/caron-pour-un-homme-gift-set-izzat-daouk-1.png?v=1790801694&width=400",
 "type": "Perfume Gift Sets",
@@ -23647,10 +23700,11 @@
 "caron",
 "check1",
 "gift set for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
-"seo-rewritten",
-"xmas him"
+"sale-badge",
+"seo-rewritten"
 ],
 "in": true
 },
@@ -24248,23 +24302,6 @@
 "in": true
 },
 {
-"t": "Arkemusa Hair Kolor Mask Pink 150ml",
-"u": "https://daouk.com/products/arkemusa-hair-kolor-mask-pink-150ml",
-"p": 21.08,
-"c": 23.61,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/arkemusa-hair-kolor-mask-pink-150ml-izzat-daouk-1.jpg?v=1790541316&width=400",
-"type": "HAIR CARE",
-"tags": [
-"arkemusa",
-"Hair Care",
-"HAIR MASK",
-"kb-rewritten",
-"seo-rewritten"
-],
-"in": true
-},
-{
 "t": "Vitality Fascinelle Professional Lacquer 500ml",
 "u": "https://daouk.com/products/vitality-fascinelle-prof-lacquer-500-ml",
 "p": 21.0,
@@ -24342,7 +24379,7 @@
 "p": 2.78,
 "c": 3.11,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/top-fashion-moustache-white-comb-izzat-daouk-1.png?v=1792177389&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/380365c1-baa6-42fd-972c-446a7969eeb9.png?v=1798457915&width=400",
 "type": "Combs",
 "tags": [
 "kb-rewritten",
@@ -24482,20 +24519,6 @@
 "kb-rewritten",
 "Krystal",
 "Mask",
-"seo-rewritten"
-],
-"in": true
-},
-{
-"t": "Majirel Mix Green Hair Color Intensifier 50ml",
-"u": "https://daouk.com/products/majirel-hair-color-vert",
-"p": 14.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/majirel-mix-green-hair-color-intensifier-50ml-izzat-daouk-1.jpg?v=1790541019&width=400",
-"type": "Hair Coloration",
-"tags": [
-"kb-rewritten",
 "seo-rewritten"
 ],
 "in": true
@@ -25537,6 +25560,7 @@
 "type": "Perfume",
 "tags": [
 "eau de cologne for him",
+"image-upgraded",
 "kb-rewritten",
 "seo-rewritten"
 ],
@@ -25574,7 +25598,7 @@
 "t": "Beesline Express Facial Lifting Mask 25g",
 "u": "https://daouk.com/products/beesline-express-facial-lifting-25g",
 "p": 1.65,
-"c": 2.31,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/beesline-express-facial-lifting-mask-25g-izzat-daouk-1.jpg?v=1790665336&width=400",
 "type": "Face Wash & Cleansers",
@@ -25627,7 +25651,7 @@
 "t": "Beesline Express Hair 9 Oils Mask 25g",
 "u": "https://daouk.com/products/beesline-express-hair-9-oils-mask-25g",
 "p": 1.7,
-"c": 2.31,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/beesline-express-hair-9-oils-mask-25g-izzat-daouk-1.jpg?v=1790665336&width=400",
 "type": "Hair Treatment",
@@ -25644,7 +25668,7 @@
 "t": "Beesline Express Eye Contour Whitening Mask 25g",
 "u": "https://daouk.com/products/beesline-express-eye-contour-whitening-mask-25g",
 "p": 1.7,
-"c": 2.31,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/beesline-express-eye-contour-whitening-mask-25g-izzat-daouk-1.jpg?v=1790665336&width=400",
 "type": "Face Masks",
@@ -25680,7 +25704,7 @@
 "t": "Beesline Kids Sunscreen Cream SPF 50 60ml",
 "u": "https://daouk.com/products/beesline-kids-sunscreen-cream-spf50-60ml",
 "p": 8.77,
-"c": 9.83,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/beesline-kids-sunscreen-cream-spf-50-60ml-izzat-daouk-1.jpg?v=1790665366&width=400",
 "type": "Sunscreens",
@@ -26168,32 +26192,16 @@
 "in": true
 },
 {
-"t": "Babyliss Pro Program Iron BAB2174TTE 32mm",
-"u": "https://daouk.com/products/babyliss-pro-titanium-tourmaline-hair-curling-iron-32mm",
-"p": 89.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/babyliss-pro-program-iron-bab2174tte-32mm-izzat-daouk-1.webp?v=1798376424&width=400",
-"type": "HAIR CURLER",
-"tags": [
-"image-upgraded",
-"kb-rewritten",
-"New",
-"new arrival",
-"seo-rewritten"
-],
-"in": true
-},
-{
 "t": "Bleu de Chanel Eau de Parfum 100ml",
 "u": "https://daouk.com/products/bleu-de-chanel-eau-de-parfum-100ml",
 "p": 199.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/bleu-de-chanel-eau-de-parfum-100ml-izzat-daouk-1.jpg?v=1790541000&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/bleu-de-chanel-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1798401899&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "seo-rewritten"
@@ -26544,10 +26552,11 @@
 "p": 56.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/joop-homme-eau-de-toilette-200ml-izzat-daouk-1.jpg?v=1790522959&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/joop-homme-eau-de-toilette-200ml-izzat-daouk-1.webp?v=1798455616&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "seo-rewritten"
@@ -26598,13 +26607,14 @@
 "p": 177.6,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/dior-homme-intense-eau-de-parfum-100ml-izzat-daouk-1.jpg?v=1790837970&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/dior-homme-intense-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1798455616&width=400",
 "type": "Perfume",
 "tags": [
 "100ml",
 "Dior",
 "eau de perfume for him",
 "Homme",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "seo-rewritten"
@@ -26738,10 +26748,11 @@
 "p": 69.93,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/mont-blanc-legend-blue-eau-de-parfum-for-him-100ml-izzat-daouk-1.jpg?v=1790535357&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/mont-blanc-legend-blue-eau-de-parfum-for-him-100ml-izzat-daouk-1.webp?v=1798401899&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "seo-rewritten"
@@ -27579,10 +27590,11 @@
 "p": 79.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/escada-magnetism-eau-de-parfum-75ml-izzat-daouk-1.jpg?v=1790540665&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/escada-magnetism-eau-de-parfum-75ml-izzat-daouk-1.webp?v=1798445023&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for her",
@@ -28476,7 +28488,7 @@
 "t": "Beesline Anti Wrinkle and Radiance Serum 30ml",
 "u": "https://daouk.com/products/beesline-anti-wrinkle-radiance-serum-30ml",
 "p": 23.31,
-"c": 26.11,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/beesline-anti-wrinkle-and-radiance-serum-30ml-izzat-daouk-1.jpg?v=1791055382&width=400",
 "type": "SERUM",
@@ -28492,7 +28504,7 @@
 "t": "Beesline Super Hydrating Serum 30ml",
 "u": "https://daouk.com/products/beesline-super-hydrating-serum30ml",
 "p": 23.31,
-"c": 26.11,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/beesline-super-hydrating-serum-30ml-izzat-daouk-1.jpg?v=1790665396&width=400",
 "type": "SERUM",
@@ -28508,7 +28520,7 @@
 "t": "Beesline Everyone Barrier Cream 200ml",
 "u": "https://daouk.com/products/beesline-everyone-barier-cream",
 "p": 19.87,
-"c": 22.26,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/beesline-everyone-barrier-cream-200ml-izzat-daouk-1.webp?v=1790665396&width=400",
 "type": "Body Cream",
@@ -28737,20 +28749,6 @@
 "summer nail polish"
 ],
 "in": true
-},
-{
-"t": "Beesline Suntan Jelly 150ml",
-"u": "https://daouk.com/products/beesline-suntan-jelly-150ml",
-"p": 8.61,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/beesline-suntan-jelly-150ml-izzat-daouk-1.jpg?v=1790665366&width=400",
-"type": "Skin Care",
-"tags": [
-"kb-rewritten",
-"seo-rewritten"
-],
-"in": false
 },
 {
 "t": "Samoa Nail en Force Strengthener for Soft and Weak Nails 6ml",
@@ -29339,11 +29337,12 @@
 "p": 634.05,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/mfk-baccarat-rouge-540-eau-de-parfum-70ml-izzat-daouk-1.webp?v=1791959536&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/mfk-baccarat-rouge-540-eau-de-parfum-70ml-izzat-daouk-1_c1fba41a-376a-4d9a-a498-ab209470c26f.webp?v=1798401899&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume for her",
 "perfume for him",
@@ -29358,10 +29357,11 @@
 "p": 445.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/parfums-de-marly-delina-exclusive-eau-de-parfum-75ml-izzat-daouk-1.webp?v=1790540859&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/parfums-de-marly-delina-exclusive-eau-de-parfum-75ml-izzat-daouk-1_4cfe5d79-fbf3-4a0e-9ea6-c4ecad5de0ca.webp?v=1798401899&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume for her",
 "seo-rewritten",
@@ -29375,17 +29375,17 @@
 "p": 489.85,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/parfums-de-marly-layton-eau-de-parfum-125ml-izzat-daouk-1.webp?v=1790837820&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/parfums-de-marly-layton-eau-de-parfum-125ml-izzat-daouk-1_1766e155-cd2f-4ed6-a1c2-0f2cf02b14b9.webp?v=1798391019&width=400",
 "type": "Perfume",
 "tags": [
 "Eau de perfume",
 "eau de perfume for him",
 "Eau De Perfume Natural",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
-"seo-rewritten",
-"top perfumes"
+"seo-rewritten"
 ],
 "in": true
 },
@@ -29473,11 +29473,12 @@
 "p": 528.98,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/amouage-search-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1790541227&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/amouage-search-eau-de-parfum-100ml-izzat-daouk-1_7a2600e2-7be3-4e36-b290-cad7564cc602.webp?v=1798391019&width=400",
 "type": "Perfume",
 "tags": [
 "Eau de perfume",
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for her",
@@ -29743,7 +29744,7 @@
 "t": "Beesline Suntan Jelly 150ml",
 "u": "https://daouk.com/products/beesline-suntan-jelly-150ml-1",
 "p": 8.61,
-"c": 14.92,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/beesline-suntan-jelly-150ml-izzat-daouk-2.jpg?v=1790665396&width=400",
 "type": "Tanning Cream",
@@ -29760,7 +29761,7 @@
 "t": "Beesline Suntan Jelly Gold 150ml",
 "u": "https://daouk.com/products/beesline-suntan-jelly-gold",
 "p": 12.17,
-"c": 13.63,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/beesline-suntan-jelly-gold-150ml-izzat-daouk-1.jpg?v=1790665367&width=400",
 "type": "SUN SCREEN",
@@ -31033,11 +31034,12 @@
 "p": 65.49,
 "c": 73.38,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-carioca-crush-perfume-mist-90ml-izzat-daouk-1.webp?v=1792171493&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-carioca-crush-perfume-mist-90ml-izzat-daouk-1_4a0af8b2-0e49-4acc-992f-11649b55df69.webp?v=1798391019&width=400",
 "type": "Body Mist",
 "tags": [
 "body scents",
 "body scents for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "seo-rewritten"
@@ -31050,11 +31052,12 @@
 "p": 72.45,
 "c": 77.11,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-beijos-del-sol-perfume-mist-90ml-izzat-daouk-1.jpg?v=1792171493&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-beijos-del-sol-perfume-mist-90ml-izzat-daouk-1.webp?v=1798391019&width=400",
 "type": "body mist",
 "tags": [
 "body scents",
 "body scents for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "seo-rewritten"
@@ -31297,10 +31300,11 @@
 "p": 158.73,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/viktor-and-rolf-spicebomb-eau-de-parfum-90ml-izzat-daouk-1.jpg?v=1792177733&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/viktor-and-rolf-spicebomb-eau-de-parfum-90ml-izzat-daouk-1.webp?v=1798434964&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -31374,11 +31378,12 @@
 "p": 149.85,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/hugo-boss-boss-bottled-elixir-parfum-100ml-izzat-daouk-1.jpg?v=1791467170&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/hugo-boss-boss-bottled-elixir-parfum-100ml-izzat-daouk-1.webp?v=1798401899&width=400",
 "type": "Perfume",
 "tags": [
 "Eau de perfume",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -31413,10 +31418,11 @@
 "p": 149.85,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/viktor-and-rolf-spicebomb-dark-leather-eau-de-parfum-izzat-daouk-1.jpg?v=1792177733&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/viktor-and-rolf-spicebomb-dark-leather-eau-de-parfum-izzat-daouk-1.webp?v=1798401899&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -31430,10 +31436,11 @@
 "p": 33.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-maahir-legacy-eau-de-parfum-100ml-izzat-daouk-1.jpg?v=1791873116&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lattafa-maahir-legacy-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1798445024&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -32117,10 +32124,11 @@
 "p": 19.03,
 "c": 21.32,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/omega-shaving-brush-10048-izzat-daouk-1.jpg?v=1791963788&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/omega-shaving-brush-10048-izzat-daouk-1.webp?v=1798411469&width=400",
 "type": "BRUSHES& COMBS",
 "tags": [
 "barber",
+"image-upgraded",
 "kb-rewritten",
 "Omega Shaving Brush",
 "seo-rewritten"
@@ -32515,8 +32523,8 @@
 {
 "t": "Carolina Herrera Good Girl Gift Set with Eau de Parfum 80ml and Travel Spray 10ml",
 "u": "https://daouk.com/products/carolina-herrera-good-girl-80ml-10ml",
-"p": 169.0,
-"c": null,
+"p": 143.65,
+"c": 169.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/carolina-herrera-good-girl-edp-gift-set-izzat-daouk-white.jpg?v=1796439067&width=400",
 "type": "Perfume",
@@ -32985,7 +32993,7 @@
 "p": 143.19,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/carolina-herrera-212-vip-black-gift-set-with-eau-de-parfum-100ml-shower-gel-100ml-and-travel-spray-10ml-izzat-daouk-1.webp?v=1798336087&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/carolina-herrera-212-vip-black-gift-set-izzat-daouk-main.webp?v=1798409882&width=400",
 "type": "Perfume Gift Sets",
 "tags": [
 "gift set for him",
@@ -33510,6 +33518,7 @@
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "seo-rewritten"
@@ -33634,6 +33643,7 @@
 "type": "Gift Sets",
 "tags": [
 "gift set for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for her",
@@ -36789,6 +36799,7 @@
 "type": "Hair Mists",
 "tags": [
 "HAIR MIST",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "seo-rewritten"
@@ -36801,10 +36812,11 @@
 "p": 216.45,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/chanel-no-5-eau-de-parfum-for-women-izzat-daouk-1.webp?v=1790541018&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/chanel-n5-eau-de-parfum-for-women-izzat-daouk-1.webp?v=1798412671&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume for her",
 "seo-rewritten"
@@ -37498,12 +37510,13 @@
 "p": 109.89,
 "c": 123.13,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-cheirosa-62-hair-and-body-fragrance-mist-240ml-izzat-daouk-1.jpg?v=1792171492&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/sol-de-janeiro-cheirosa-62-hair-and-body-fragrance-mist-240ml-izzat-daouk-1.webp?v=1798401898&width=400",
 "type": "Body Scents",
 "tags": [
 "body scents",
 "body scents for her",
 "HAIR MIST",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "seo-rewritten"
@@ -37599,6 +37612,7 @@
 "type": "Perfume Gift Sets",
 "tags": [
 "gift set for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume for her",
 "seo-rewritten",
@@ -37628,17 +37642,17 @@
 "p": 194.25,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/emporio-armani-stronger-with-you-eau-de-toilette-150ml-izzat-daouk-1.jpg?v=1791272269&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/emporio-armani-stronger-with-you-eau-de-toilette-150ml-izzat-daouk-1.webp?v=1798401898&width=400",
 "type": "Perfume",
 "tags": [
 "armani",
 "eau de toilette for him",
 "emporio",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "seo-rewritten",
-"stronger",
-"STRONGER WITH YOU"
+"stronger"
 ],
 "in": true
 },
@@ -38467,174 +38481,6 @@
 "Hair Care",
 "hair color",
 "Hair Coloration",
-"kb-rewritten",
-"seo-rewritten"
-],
-"in": true
-},
-{
-"t": "Majirel 4.71 Hair Color 50ml",
-"u": "https://daouk.com/products/majirel-hight-lift-copy-12",
-"p": 14.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/majirel-4-71-hair-color-50ml-izzat-daouk-1.png?v=1791922283&width=400",
-"type": "Hair Coloration",
-"tags": [
-"kb-rewritten",
-"seo-rewritten"
-],
-"in": true
-},
-{
-"t": "Majirel 2.10 Darkest Ash Brown Hair Color 50ml",
-"u": "https://daouk.com/products/majirel-hight-lift-copy-10",
-"p": 14.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/majirel-2-10-darkest-ash-brown-hair-color-50ml-izzat-daouk-1.png?v=1791922282&width=400",
-"type": "Hair Coloration",
-"tags": [
-"kb-rewritten",
-"seo-rewritten"
-],
-"in": true
-},
-{
-"t": "Majirel 4.52 Mahogany Iridescent Brown Hair Color 50ml",
-"u": "https://daouk.com/products/majirel-hight-lift-copy-9",
-"p": 14.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/majirel-4-52-mahogany-iridescent-brown-hair-color-50ml-izzat-daouk-1.png?v=1791922282&width=400",
-"type": "Hair Coloration",
-"tags": [
-"kb-rewritten",
-"seo-rewritten"
-],
-"in": true
-},
-{
-"t": "Majirel 5.35 Light Golden Mahogany Brown Hair Color 50ml",
-"u": "https://daouk.com/products/majirel-hight-lift-copy-8",
-"p": 14.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/majirel-5-35-light-golden-mahogany-brown-hair-color-50ml-izzat-daouk-1.png?v=1790521105&width=400",
-"type": "Hair Coloration",
-"tags": [
-"kb-rewritten",
-"seo-rewritten"
-],
-"in": true
-},
-{
-"t": "Majirel 4.15 Ash Mahogany Brown Hair Color 50ml",
-"u": "https://daouk.com/products/majirel-hight-lift-copy-7",
-"p": 14.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/majirel-4-15-ash-mahogany-brown-hair-color-50ml-izzat-daouk-1.png?v=1790537614&width=400",
-"type": "Hair Coloration",
-"tags": [
-"kb-rewritten",
-"seo-rewritten"
-],
-"in": true
-},
-{
-"t": "Majirel 5.07 Hair Color 50ml",
-"u": "https://daouk.com/products/majirel-hight-lift-copy-6",
-"p": 14.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/majirel-5-07-hair-color-50ml-izzat-daouk-1.png?v=1791922254&width=400",
-"type": "Hair Coloration",
-"tags": [
-"kb-rewritten",
-"seo-rewritten"
-],
-"in": true
-},
-{
-"t": "Majirel 7.24 Iridescent Copper Blonde Hair Color 50ml",
-"u": "https://daouk.com/products/majirel-hight-lift-copy-5",
-"p": 14.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/majirel-7-24-iridescent-copper-blonde-hair-color-50ml-izzat-daouk-1.png?v=1791922254&width=400",
-"type": "Hair Coloration",
-"tags": [
-"kb-rewritten",
-"seo-rewritten"
-],
-"in": true
-},
-{
-"t": "Majirel Cool Cover 7.88 Deep Mocha Blonde Hair Color 50ml",
-"u": "https://daouk.com/products/majirel-hight-lift-copy-4",
-"p": 14.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/majirel-cool-cover-7-88-deep-mocha-blonde-hair-color-50ml-izzat-daouk-1.png?v=1791922254&width=400",
-"type": "Hair Coloration",
-"tags": [
-"kb-rewritten",
-"seo-rewritten"
-],
-"in": true
-},
-{
-"t": "Majirel 7.52 Mahogany Iridescent Blonde Hair Color 50ml",
-"u": "https://daouk.com/products/majirel-hight-lift-copy-3",
-"p": 14.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/majirel-7-52-mahogany-iridescent-blonde-hair-color-50ml-izzat-daouk-1.png?v=1791922254&width=400",
-"type": "Hair Coloration",
-"tags": [
-"kb-rewritten",
-"seo-rewritten"
-],
-"in": true
-},
-{
-"t": "Majirel 7.44 Deep Copper Blonde Hair Color 50ml",
-"u": "https://daouk.com/products/majirel-hight-lift-copy-2",
-"p": 14.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/majirel-7-44-deep-copper-blonde-hair-color-50ml-izzat-daouk-1.png?v=1791056535&width=400",
-"type": "Hair Coloration",
-"tags": [
-"kb-rewritten",
-"seo-rewritten"
-],
-"in": false
-},
-{
-"t": "Majirel 7.07 Hair Color 50ml",
-"u": "https://daouk.com/products/majirel-hight-lift-copy-1",
-"p": 14.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/majirel-7-07-hair-color-50ml-izzat-daouk-1.png?v=1790535222&width=400",
-"type": "Hair Coloration",
-"tags": [
-"kb-rewritten",
-"seo-rewritten"
-],
-"in": true
-},
-{
-"t": "Majirel 6.13 Dark Beige Blonde Hair Color 50ml",
-"u": "https://daouk.com/products/majirel-hight-lift-copy",
-"p": 14.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/majirel-6-13-dark-beige-blonde-hair-color-50ml-izzat-daouk-1.png?v=1790511998&width=400",
-"type": "Hair Coloration",
-"tags": [
 "kb-rewritten",
 "seo-rewritten"
 ],
@@ -39779,11 +39625,11 @@
 "80",
 "eau de perfume for her",
 "EDP",
+"image-upgraded",
 "kb-rewritten",
 "parfum",
 "perfume for her",
-"seo-rewritten",
-"Valentino"
+"seo-rewritten"
 ],
 "in": true
 },
@@ -40041,6 +39887,7 @@
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "seo-rewritten"
@@ -41604,9 +41451,10 @@
 "p": 69.3,
 "c": 79.6,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/narciso-rodriguez-for-her-hair-mist-30ml-izzat-daouk-1.jpg?v=1791959526&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/narciso-rodriguez-for-her-hair-mist-30ml-izzat-daouk-1.webp?v=1798455616&width=400",
 "type": "Hair Mists",
 "tags": [
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "seo-rewritten"
@@ -42696,6 +42544,7 @@
 "type": "Eau De Parfum",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -43047,10 +42896,11 @@
 "p": 143.19,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/yves-saint-laurent-y-live-eau-de-toilette-intense-100ml-izzat-daouk-1.jpg?v=1790540948&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/yves-saint-laurent-y-live-eau-de-toilette-intense-100ml-izzat-daouk-1.webp?v=1798434964&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -43301,6 +43151,7 @@
 "type": "Eau De Toilette",
 "tags": [
 "eau de toilette for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for her",
@@ -43504,7 +43355,7 @@
 "t": "Beesline Sunscreen Lotion SPF 30 200ml",
 "u": "https://daouk.com/products/beesline-sunscreen-lotion-spf-30-200ml",
 "p": 3.56,
-"c": 3.99,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/beesline-sunscreen-lotion-spf-30-200ml-izzat-daouk-1.jpg?v=1790665367&width=400",
 "type": "Body Lotion",
@@ -43519,7 +43370,7 @@
 "t": "Beesline Ultrascreen Active Protection SPF 50 60ml",
 "u": "https://daouk.com/products/beesline-ultrascreen-cream-active-protection-spf50-60ml",
 "p": 9.24,
-"c": 12.32,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/beesline-ultrascreen-active-protection-spf-50-60ml-izzat-daouk-1.png?v=1790665367&width=400",
 "type": "SPF",
@@ -43534,7 +43385,7 @@
 "t": "Beesline Age Defense Facial Fluid Sunscreen SPF 50 40ml",
 "u": "https://daouk.com/products/beesline-age-defense-facial-fluid-sunscreen-spf-50-40ml-1",
 "p": 13.55,
-"c": 12.32,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/beesline-age-defense-facial-fluid-sunscreen-spf-50-40ml-izzat-daouk-1.webp?v=1790665366&width=400",
 "type": "SPF",
@@ -43552,7 +43403,7 @@
 "t": "Beesline After Sun Cooling Lotion 200ml",
 "u": "https://daouk.com/products/beesline-after-sun-cooling-lotion-200ml",
 "p": 8.13,
-"c": 6.84,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/beesline-after-sun-cooling-lotion-200ml-izzat-daouk-1.webp?v=1790665366&width=400",
 "type": "after sun",
@@ -43599,7 +43450,7 @@
 "t": "Beesline Ultrascreen Cream Invisible Sunfilter SPF 50 60ml",
 "u": "https://daouk.com/products/beesline-ultrascreen-cream-invisible-sunfilter-with-spf-50-60-ml",
 "p": 12.14,
-"c": 8.19,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/beesline-ultrascreen-cream-invisible-sunfilter-spf-50-60ml-izzat-daouk-1.jpg?v=1790665336&width=400",
 "type": "Skin Care",
@@ -43850,6 +43701,7 @@
 "tags": [
 "eau de perfume for her",
 "Elie Saab Girl of Now Lovely Eau De Parfum",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for her",
@@ -43886,6 +43738,7 @@
 "type": "Eau De Parfum",
 "tags": [
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for her",
@@ -45864,10 +45717,11 @@
 "p": 87.69,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/montblanc-explorer-ultra-blue-eau-de-parfum-100ml-izzat-daouk-1.png?v=1790521456&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/montblanc-explorer-ultra-blue-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1798445024&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "seo-rewritten"
@@ -46116,11 +45970,12 @@
 "p": 133.2,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/estee-lauder-modern-muse-eau-de-parfum-100ml-izzat-daouk-1.jpg?v=1791445129&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/estee-lauder-modern-muse-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1798445023&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
 "ESTESS LAUDER PERFUME",
+"image-upgraded",
 "kb-rewritten",
 "perfume for her",
 "seo-rewritten"
@@ -46203,6 +46058,7 @@
 "type": "Gift Sets",
 "tags": [
 "gift set for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -46285,11 +46141,12 @@
 "p": 8.88,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/delites-body-splash-lust-236ml-izzat-daouk-1.jpg?v=1790837820&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/delites-body-splash-lust-236ml-izzat-daouk-1.webp?v=1798455616&width=400",
 "type": "Skin Care",
 "tags": [
 "body scents",
 "body scents for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "seo-rewritten"
@@ -46319,11 +46176,12 @@
 "p": 8.88,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/delites-body-splash-tropical-mood-236ml-izzat-daouk-1.jpg?v=1790837820&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/delites-body-splash-tropical-mood-236ml-izzat-daouk-1.webp?v=1798455616&width=400",
 "type": "Skin Care",
 "tags": [
 "body scents",
 "body scents for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "seo-rewritten"
@@ -46501,11 +46359,11 @@
 "CALVIN KLEIN ONE SET",
 "gift set for her",
 "gift set for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for her",
-"perfume for him",
-"seo-rewritten"
+"perfume for him"
 ],
 "in": true
 },
@@ -46634,6 +46492,7 @@
 "type": "Gift Sets",
 "tags": [
 "gift set for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -46648,12 +46507,13 @@
 "p": 143.19,
 "c": 160.44,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/carolina-herrera-212-vip-men-eau-de-toilette-200ml-izzat-daouk-1.jpg?v=1790801664&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/carolina-herrera-212-vip-men-eau-de-toilette-200ml-izzat-daouk-1.webp?v=1798401898&width=400",
 "type": "Eau De Toilette",
 "tags": [
 "212 VIP",
 "CAROLINA HERRERA",
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -47012,6 +46872,7 @@
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -47025,7 +46886,7 @@
 "p": 109.89,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/montblanc-legend-night-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1798337528&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/montblanc-legend-night-eau-de-parfum-100ml-izzat-daouk-1.jpg?v=1790540948&width=400",
 "type": "Perfume",
 "tags": [
 "eau de perfume for him",
@@ -47047,6 +46908,7 @@
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "seo-rewritten"
@@ -47156,10 +47018,11 @@
 "p": 65.49,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/azzaro-pour-homme-eau-de-toilette-100ml-izzat-daouk-1.jpg?v=1790541348&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/azzaro-pour-homme-eau-de-toilette-100ml-izzat-daouk-1_fb77fa39-86d5-4e14-9b2a-45a5c0f74ce9.webp?v=1798445023&width=400",
 "type": "Eau De Toilette",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -47173,10 +47036,11 @@
 "p": 68.82,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/paco-rabanne-xs-eau-de-toilette-for-men-100ml-izzat-daouk-1.jpg?v=1791963802&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/paco-rabanne-xs-eau-de-toilette-for-men-100ml-izzat-daouk-1.webp?v=1798412669&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "seo-rewritten"
@@ -47210,6 +47074,7 @@
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "seo-rewritten"
@@ -47222,10 +47087,11 @@
 "p": 76.59,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/lacoste-eau-de-lacoste-l-12-12-blanc-eau-de-toilette-100ml-izzat-daouk-1.jpg?v=1791873042&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/lacoste-eau-de-lacoste-l-12-12-blanc-eau-de-toilette-100ml-izzat-daouk-1.webp?v=1798445023&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "seo-rewritten"
@@ -47295,6 +47161,7 @@
 "type": "Perfume Gift Sets",
 "tags": [
 "gift set for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -47309,10 +47176,11 @@
 "p": 188.7,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/carolina-herrera-bad-boy-le-parfum-100ml-izzat-daouk-1.jpg?v=1790801664&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/carolina-herrera-bad-boy-le-parfum-eau-de-parfum-100ml-izzat-daouk-1.webp?v=1798401898&width=400",
 "type": "Eau De Parfum",
 "tags": [
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -47348,6 +47216,7 @@
 "type": "Perfume Gift Sets",
 "tags": [
 "gift set for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -47384,6 +47253,7 @@
 "tags": [
 "eau de perfume for her",
 "eau de perfume for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume for her",
 "perfume for him",
@@ -47452,10 +47322,11 @@
 "p": 66.6,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/hugo-boss-bottled-night-eau-de-toilette-100ml-izzat-daouk-1.jpg?v=1790540859&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/hugo-boss-bottled-night-eau-de-toilette-100ml-izzat-daouk-1.webp?v=1798401898&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
@@ -47487,10 +47358,11 @@
 "p": 114.33,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/paco-rabanne-phantom-eau-de-toilette-100ml-izzat-daouk-1.jpg?v=1791963802&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/paco-rabanne-phantom-eau-de-toilette-100ml-izzat-daouk-1.webp?v=1798401898&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "seo-rewritten"
@@ -47503,10 +47375,11 @@
 "p": 68.82,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/paco-rabanne-xs-pour-homme-eau-de-toilette-100ml-izzat-daouk-1.webp?v=1791963802&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/paco-rabanne-xs-pour-homme-eau-de-toilette-100ml-izzat-daouk-1_4c163c4d-7a62-4d36-9d03-33dd473c179a.webp?v=1798412669&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "seo-rewritten"
@@ -47537,17 +47410,17 @@
 "p": 275.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/caron-pour-un-homme-eau-de-toilette-750ml-izzat-daouk-1.jpg?v=1790801693&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/caron-pour-un-homme-eau-de-toilette-750ml-izzat-daouk-1.webp?v=1798445023&width=400",
 "type": "Perfume",
 "tags": [
 "caron",
 "eau de toilette for him",
 "for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume",
 "perfume for him",
-"seo-rewritten",
-"un homme de caron"
+"seo-rewritten"
 ],
 "in": false
 },
@@ -47557,10 +47430,11 @@
 "p": 65.49,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/ted-lapidus-cabotine-de-gres-gift-set-for-women-izzat-daouk-1.jpg?v=1792177193&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/cabotine-de-gres-gift-set-with-eau-de-toilette-100ml-and-body-lotion-200ml-izzat-daouk-1.webp?v=1798412669&width=400",
 "type": "Perfume Gift Sets",
 "tags": [
 "gift set for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume for her",
 "seo-rewritten",
@@ -48678,6 +48552,7 @@
 "type": "Perfume",
 "tags": [
 "eau de perfume for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume for her",
 "seo-rewritten"
@@ -48707,10 +48582,11 @@
 "p": 91.02,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/versace-crystal-noir-eau-de-toilette-90ml-izzat-daouk-1.jpg?v=1790537385&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/versace-crystal-noir-eau-de-toilette-90ml-izzat-daouk-1.webp?v=1798445023&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for her",
+"image-upgraded",
 "kb-rewritten",
 "perfume for her",
 "seo-rewritten"
@@ -48743,10 +48619,11 @@
 "p": 143.19,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/versace-pour-homme-dylan-blue-eau-de-toilette-100ml-izzat-daouk-1.jpg?v=1792177733&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/versace-pour-homme-dylan-blue-eau-de-toilette-100ml-izzat-daouk-1.webp?v=1798412669&width=400",
 "type": "Perfume",
 "tags": [
 "eau de toilette for him",
+"image-upgraded",
 "kb-rewritten",
 "perfume for him",
 "seo-rewritten"
@@ -50445,6 +50322,7 @@
 "type": "Perfume",
 "tags": [
 "HAIR MIST",
+"image-upgraded",
 "kb-rewritten",
 "seo-rewritten"
 ],
@@ -50686,6 +50564,312 @@
 "Nail",
 "nail care",
 "Nail Polish",
+"seo-rewritten"
+],
+"in": true
+},
+{
+"t": "Essie Angora Cardi Nail Polish",
+"u": "https://daouk.com/products/essie-nail-polish-color-42-angora-cardi",
+"p": 7.9,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/essie-angora-cardi-nail-polish-izzat-daouk-1.jpg?v=1791272482&width=400",
+"type": "nail polish",
+"tags": [
+"essie",
+"kb-rewritten",
+"Nail",
+"nail care",
+"Nail Polish",
+"seo-rewritten"
+],
+"in": true
+},
+{
+"t": "Hair Majesty Crocodile Sectioning Hair Clips 6 Pieces",
+"u": "https://daouk.com/products/hair-majesty-crocodile-anti-slip-sectioning-hair-styling-clips-6pcs",
+"p": 1.05,
+"c": 1.24,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/hair-majesty-crocodile-sectioning-hair-clips-6-pieces-izzat-daouk-1.jpg?v=1791467072&width=400",
+"type": "",
+"tags": [
+"HAIR ACCESORIES",
+"HAIR ACCESSORIES",
+"kb-rewritten",
+"seo-rewritten"
+],
+"in": false
+},
+{
+"t": "Style Coloration Color Cream 6.3 Dark Golden Blonde 100ml",
+"u": "https://daouk.com/products/style-coloration-style-color-cream-6-3-100ml",
+"p": 1.66,
+"c": 1.87,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/style-coloration-color-cream-6-3-dark-golden-blonde-100ml-izzat-daouk-1.png?v=1792177098&width=400",
+"type": "Hair Coloration",
+"tags": [
+"Hair",
+"Hair Care",
+"hair color",
+"Hair Coloration",
+"Hair Styling",
+"kb-rewritten",
+"seo-rewritten",
+"Women"
+],
+"in": true
+},
+{
+"t": "Beauty Glam Superior MR0726 727 728 Acrylic Mirror with Pouch 5x",
+"u": "https://daouk.com/products/beauty-glam-superior-mr0726-727-728-mirror-5-sac-acrylic",
+"p": 13.61,
+"c": 15.25,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/beauty-glam-superior-mr0726-727-728-acrylic-mirror-with-pouch-5x-izzat-daouk-1.jpg?v=1790541456&width=400",
+"type": "Accessory Mirrors",
+"tags": [
+"acc mrr",
+"Handheld Mirrors",
+"kb-rewritten",
+"light mirror",
+"magnifying mirror",
+"seo-rewritten"
+],
+"in": true
+},
+{
+"t": "Beauty Glam Superior MR0728 Oval Acrylic Mirror with Pouch 5x",
+"u": "https://daouk.com/products/beauty-glam-superior-mr0728-mirror-5-oval-sac-acrylic",
+"p": 15.13,
+"c": 16.95,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/beauty-glam-superior-mr0728-oval-acrylic-mirror-with-pouch-5x-izzat-daouk-1.jpg?v=1790541457&width=400",
+"type": "Accessory Mirrors",
+"tags": [
+"acc mrr",
+"Handheld Mirrors",
+"kb-rewritten",
+"light mirror",
+"magnifying mirror",
+"seo-rewritten"
+],
+"in": true
+},
+{
+"t": "Beauty Glam Superior Professional Makeup Brushes",
+"u": "https://daouk.com/products/beauty-glam-superior-professional-make-up-brushes",
+"p": 14.33,
+"c": 16.05,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/beauty-glam-superior-professional-makeup-brushes-izzat-daouk-1.jpg?v=1790541466&width=400",
+"type": "Face Brush",
+"tags": [
+"face brush",
+"kb-rewritten",
+"seo-rewritten"
+],
+"in": true
+},
+{
+"t": "Maybelline Super Stay Active Wear 30H Foundation",
+"u": "https://daouk.com/products/maybelline-super-stay-active-wear-30h-foundation-1",
+"p": 13.92,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/maybelline-super-stay-active-wear-30h-foundation-izzat-daouk-1.jpg?v=1790541056&width=400",
+"type": "Face",
+"tags": [
+"Face",
+"Foundation",
+"kb-rewritten",
+"Makeup",
+"maybelline",
+"seo-rewritten"
+],
+"in": false
+},
+{
+"t": "Maybelline Color Sensational Shaping Lip Liner",
+"u": "https://daouk.com/products/maybelline-color-sensational-shaping-lip-liner-1",
+"p": 7.11,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/files/maybelline-color-sensational-shaping-lip-liner-izzat-daouk-1.webp?v=1790541115&width=400",
+"type": "Lip Care",
+"tags": [
+"kb-rewritten",
+"Lip",
+"lipliner",
+"Makeup",
+"maybelline",
+"seo-rewritten"
+],
+"in": true
+},
+{
+"t": "Signature Scents You Again Eau de Parfum 100ml",
+"u": "https://daouk.com/products/signature-scents-you-again-eau-de-parfum-100ml",
+"p": 36.08,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/signature-scents-you-again-eau-de-parfum-100ml-izzat-daouk-1.jpg?v=1792171299&width=400",
+"type": "Perfume",
+"tags": [
+"body scents",
+"body scents for her",
+"eau de perfume for her",
+"kb-rewritten",
+"perfume for her",
+"seo-rewritten"
+],
+"in": true
+},
+{
+"t": "Signature Scents Oud Spirit Eau de Parfum 100ml",
+"u": "https://daouk.com/products/signature-scents-oud-spirit-eau-de-parfum-100ml",
+"p": 50.5,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/signature-scents-oud-spirit-eau-de-parfum-100ml-izzat-daouk-1.jpg?v=1792171299&width=400",
+"type": "Perfume",
+"tags": [
+"body scents",
+"body scents for him",
+"eau de perfume for him",
+"kb-rewritten",
+"perfume",
+"perfume for him",
+"seo-rewritten"
+],
+"in": false
+},
+{
+"t": "Signature Scents Dark Night Eau de Parfum 100ml",
+"u": "https://daouk.com/products/signature-scents-dark-night-eau-de-parfum-100ml",
+"p": 43.29,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/signature-scents-dark-night-eau-de-parfum-100ml-izzat-daouk-1.jpg?v=1790540966&width=400",
+"type": "Perfume",
+"tags": [
+"body scents",
+"body scents for him",
+"eau de perfume for him",
+"kb-rewritten",
+"perfume",
+"perfume for him",
+"seo-rewritten"
+],
+"in": true
+},
+{
+"t": "Signature Scents Shams Beirut Eau de Parfum 100ml",
+"u": "https://daouk.com/products/signature-scents-shames-beirut-eau-de-parfum-100ml",
+"p": 50.5,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/signature-scents-shames-beirut-eau-de-parfum-100ml-izzat-daouk-1.jpg?v=1792171299&width=400",
+"type": "Perfume",
+"tags": [
+"body scents",
+"body scents for him",
+"eau de perfume for him",
+"kb-rewritten",
+"perfume",
+"perfume for him",
+"seo-rewritten"
+],
+"in": true
+},
+{
+"t": "Signature Scents Leader Eau de Parfum 100ml",
+"u": "https://daouk.com/products/signature-scents-leader-eau-de-parfum-100ml",
+"p": 27.75,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/signature-scents-leader-eau-de-parfum-100ml-izzat-daouk-1.jpg?v=1792171299&width=400",
+"type": "Perfume",
+"tags": [
+"body scents",
+"body scents for him",
+"eau de perfume for him",
+"kb-rewritten",
+"perfume for him",
+"seo-rewritten"
+],
+"in": true
+},
+{
+"t": "Signature Scents Victory Eau de Parfum 100ml",
+"u": "https://daouk.com/products/signature-scents-victory-eau-de-parfum-100ml",
+"p": 32.19,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/signature-scents-victory-eau-de-parfum-100ml-izzat-daouk-1.jpg?v=1792171299&width=400",
+"type": "Perfume",
+"tags": [
+"body scents",
+"body scents for her",
+"eau de perfume for her",
+"kb-rewritten",
+"perfume for her",
+"seo-rewritten"
+],
+"in": true
+},
+{
+"t": "Signature Scents True Love Eau de Parfum 80ml",
+"u": "https://daouk.com/products/signature-scents-true-love-eau-de-parfum-80ml",
+"p": 36.08,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/signature-scents-true-love-eau-de-parfum-80ml-izzat-daouk-1.jpg?v=1792171299&width=400",
+"type": "Perfume",
+"tags": [
+"body scents",
+"body scents for her",
+"eau de perfume for her",
+"kb-rewritten",
+"perfume for her",
+"seo-rewritten"
+],
+"in": true
+},
+{
+"t": "Signature Scents My Soul Eau de Parfum 80ml",
+"u": "https://daouk.com/products/signature-scents-my-soul-eau-de-parfum-80ml",
+"p": 36.08,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/signature-scents-my-soul-eau-de-parfum-80ml-izzat-daouk-1.jpg?v=1792171299&width=400",
+"type": "Perfume",
+"tags": [
+"body scents",
+"body scents for her",
+"eau de perfume for her",
+"kb-rewritten",
+"perfume for her",
+"seo-rewritten"
+],
+"in": true
+},
+{
+"t": "Signature Scents A la Folie Eau de Parfum 80ml",
+"u": "https://daouk.com/products/signature-scents-a-la-folie-eau-de-parfum-80ml",
+"p": 36.08,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0718/5524/3546/products/signature-scents-a-la-folie-eau-de-parfum-80ml-izzat-daouk-1.jpg?v=1792171299&width=400",
+"type": "Perfume",
+"tags": [
+"body scents",
+"body scents for her",
+"eau de perfume for her",
+"kb-rewritten",
+"perfume for her",
 "seo-rewritten"
 ],
 "in": true
