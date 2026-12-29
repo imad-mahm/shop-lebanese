@@ -469,7 +469,8 @@
 "tags": [
 "All_Set",
 "Electric Shaver",
-"Remington"
+"Remington",
+"remington-opstock-dec26"
 ],
 "in": false
 },
@@ -485,7 +486,8 @@
 "All_Set",
 "Hair Clippers&Trimmers",
 "Hair Trimmer",
-"Remington"
+"Remington",
+"remington-opstock-dec26"
 ],
 "in": false
 },
@@ -501,7 +503,8 @@
 "All_Set",
 "Hair Clipper",
 "Hair Clippers&Trimmers",
-"Remington"
+"Remington",
+"remington-opstock-dec26"
 ],
 "in": false
 },
@@ -904,7 +907,7 @@
 "Ifran",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Nectar Pop Glassy Glow Foundation Brush",
@@ -1078,7 +1081,7 @@
 "Haircare_experience26",
 "Kérastase"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gloss Absolu Trio 27 Set",
@@ -1094,7 +1097,7 @@
 "Haircare_experience26",
 "Kérastase"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Genesis Trio Thermique 27 Set",
@@ -1243,20 +1246,20 @@
 {
 "t": "Brow Artist Micro Tattoo",
 "u": "https://looliacloset.com/products/brow-artist-micro-tattoo",
-"p": 4.98,
-"c": 6.23,
+"p": 6.23,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/products/L_Oreal_Paris_-_Brow_Artist_Micro_Tattoo_2.jpg?v=1731484638&width=400",
 "type": "Brow Pencil",
 "tags": [
 "beauty",
-"BF_NOPROMO",
 "BP_France",
 "Brow artist micro tattoo",
 "btpcat_main_135969210446",
 "btpcat_other_135969210446",
 "budget<10",
-"Casual_Makeup"
+"Casual_Makeup",
+"CPD_ALL"
 ],
 "in": true
 },
@@ -1903,7 +1906,7 @@
 "L'Oréal Paris",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Infallible Skin Ink Foundation",
@@ -2116,22 +2119,6 @@
 "All_Set",
 "Brush Cleaner",
 "Royal Cosmetics"
-],
-"in": true
-},
-{
-"t": "Collagen Booster LED Mask + FREE Vitamin A+ Serum + FREE Silver Pouch + FREE Gua Sha",
-"u": "https://looliacloset.com/products/collagen-booster-led-mask-free-vitamin-a-serum-free-silver-pouch-free-gua-sha",
-"p": 299.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/K-Beauty_Pink_Box_Kerastase_Bundles_-_Dec_2026_7.png?v=1797351187&width=400",
-"type": "Bundle",
-"tags": [
-"All_Set",
-"Bundle",
-"Factorybundle",
-"Revilin"
 ],
 "in": true
 },
@@ -3199,7 +3186,7 @@
 "Factorybundle",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Centella Probio-Cica Bakuchiol Eye Cream + Centella Ampoule + FREE Pink Eye Mask At 10% OFF",
@@ -3573,7 +3560,7 @@
 "Factorybundle",
 "LDB"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Invisible Dry Touch Fluid Sunscreen + FREE Mini Foaming Cleanser",
@@ -3624,7 +3611,7 @@
 "Factorybundle",
 "LDB"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Invisible Hydrating Fluid Sunscreen + FREE Mini Hydrating Cleanser",
@@ -4862,6 +4849,7 @@
 "tags": [
 "CeraVe",
 "Factory Sync Transfer",
+"ldb-openstock-dec26",
 "Moisturising Cream"
 ],
 "in": true
@@ -5119,7 +5107,7 @@
 "OAP_Holidays",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Triple Power Serum + Laser Retinol Serum + Laser X3 Day Cream + FREE Gifting Box",
@@ -5783,7 +5771,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/revitalift-laser-x3-day-cream-001.jpg?v=1775632468&width=400",
 "type": "GWP",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Effaclar Supramolecular Oil & Pores Mattifying Moisturizer 40ml",
@@ -5795,6 +5783,7 @@
 "type": "Moisturiser",
 "tags": [
 "La Roche-Posay",
+"ldb-openstock-dec26",
 "Moisturiser"
 ],
 "in": true
@@ -5823,7 +5812,7 @@
 "GWP",
 "Kérastase"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gift From L'Oréal Paris : Elvive Glycolic Gloss Conditioner 200ml",
@@ -6023,7 +6012,7 @@
 "Skin Care",
 "Skin Care Set"
 ],
-"in": true
+"in": false
 },
 {
 "t": "DermAbsolu Day & Night Restorative Kit",
@@ -6239,7 +6228,7 @@
 "Haircare_experience26",
 "Kérastase"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Elixir Ultime Duo Set",
@@ -6285,7 +6274,7 @@
 "Haircare_experience26",
 "Kérastase"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gift From Kérastase: Gloss Absolu Masque Creme Hydra Glaze",
@@ -6489,13 +6478,12 @@
 {
 "t": "The Brow Glue Crazy Lift Brow Lamination Gel",
 "u": "https://looliacloset.com/products/nyx-brow-glue-crazy-lift-brow-lamination-gel",
-"p": 12.0,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Crazyliftbrowglue-PDPs-NYX_1-CrazyLiftTheBrowGlue1.jpg?v=1793009715&width=400",
 "type": "Brow Gel",
 "tags": [
-"BF_NOPROMO",
 "brow gel",
 "BrowGlue_CrazyLift",
 "NYX Professional Makeup"
@@ -6696,7 +6684,7 @@
 "Halloween 2025",
 "LC Anniversary 2025"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gold Seduction Gift Set",
@@ -7085,10 +7073,11 @@
 "type": "Mascara",
 "tags": [
 "FEATURED_PRODUCTS",
+"lld-openstock-dec26",
 "Mascara",
 "YSL"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Y Eau de Parfum Intense",
@@ -7102,6 +7091,7 @@
 "All_Set",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
+"lld-openstock-dec26",
 "YSL"
 ],
 "in": true
@@ -7118,6 +7108,7 @@
 "All_Set",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
+"lld-openstock-dec26",
 "YSL"
 ],
 "in": true
@@ -7134,9 +7125,10 @@
 "All_Set",
 "Eau De Toilette",
 "FEATURED_PRODUCTS",
+"lld-openstock-dec26",
 "YSL"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Born in Roma Uomo Eau de Parfum Intense",
@@ -7166,9 +7158,10 @@
 "All_Set",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
+"lld-openstock-dec26",
 "Valentino"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Vendetta Uomo Eau de Parfum",
@@ -7198,9 +7191,10 @@
 "All_Set",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
+"lld-openstock-dec26",
 "Prada"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Paradoxe Intense Eau de Parfum",
@@ -7214,9 +7208,10 @@
 "All_Set",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
+"lld-openstock-dec26",
 "Prada"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Born in Roma Uomo Coral Fantasy Eau de Toilette",
@@ -7230,9 +7225,10 @@
 "All_Set",
 "Eau De Toilette",
 "FEATURED_PRODUCTS",
+"lld-openstock-dec26",
 "Valentino"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Born in Roma Uomo Purple Melancholia Eau de Toilette",
@@ -7246,9 +7242,10 @@
 "All_Set",
 "Eau De Toilette",
 "FEATURED_PRODUCTS",
+"lld-openstock-dec26",
 "Valentino"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Black Opium Eau de Parfum Pink Glaze",
@@ -7262,9 +7259,10 @@
 "All_Set",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
+"lld-openstock-dec26",
 "YSL"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Vendetta Donna Eau de Parfum",
@@ -7278,9 +7276,10 @@
 "All_Set",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
+"lld-openstock-dec26",
 "Valentino"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Cemenrete Calcium Multi Balm",
@@ -7344,7 +7343,7 @@
 "Eye Cream",
 "Factory Sync Transfer"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gift From Skin1004 : Centella Air-Fit Suncream Light SPF30 PA++++",
@@ -7379,9 +7378,10 @@
 "tags": [
 "All_Set",
 "Eau De Parfum",
+"lld-openstock-dec26",
 "Prada"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Paradoxe Sweet Chemistry Eau de Parfum",
@@ -7394,9 +7394,10 @@
 "tags": [
 "All_Set",
 "Eau De Parfum",
+"lld-openstock-dec26",
 "Prada"
 ],
-"in": false
+"in": true
 },
 {
 "t": "La Vie Est Belle Vanille Nude Eau De Parfum",
@@ -7409,9 +7410,10 @@
 "tags": [
 "All_Set",
 "Eau De Parfum",
-"Lancome"
+"Lancome",
+"lld-openstock-dec26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Idole Peach'N Roses Eau De Parfum",
@@ -7424,9 +7426,10 @@
 "tags": [
 "All_Set",
 "Eau De Parfum",
-"Lancome"
+"Lancome",
+"lld-openstock-dec26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Génifique Ultimate Serum Gift Set",
@@ -7440,9 +7443,10 @@
 "All_Set",
 "Gift Set",
 "giftset",
-"Lancome"
+"Lancome",
+"lld-openstock-dec26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Lash Idôle Curl Goddess Mascara",
@@ -7455,9 +7459,10 @@
 "tags": [
 "lancome_Mascaras",
 "Lancôme",
+"lld-openstock-dec26",
 "Makeup"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Stronger With You Powerfully Eau De Parfum",
@@ -7470,9 +7475,10 @@
 "tags": [
 "All_Set",
 "Armani",
-"Eau De Parfum"
+"Eau De Parfum",
+"lld-openstock-dec26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Stronger With You Spices Eau De Parfum",
@@ -7485,9 +7491,10 @@
 "tags": [
 "All_Set",
 "Armani",
-"Eau De Parfum"
+"Eau De Parfum",
+"lld-openstock-dec26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Code Le Parfum",
@@ -7515,9 +7522,10 @@
 "tags": [
 "All_Set",
 "Armani",
-"Eau De Toilette"
+"Eau De Toilette",
+"lld-openstock-dec26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Privé Iris Bleu",
@@ -7530,9 +7538,10 @@
 "tags": [
 "All_Set",
 "Armani",
-"Eau De Toilette"
+"Eau De Toilette",
+"lld-openstock-dec26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gift From Medicube : Salmon PDRN Pink Collagen Gel Mask",
@@ -8756,7 +8765,7 @@
 "Keep_GWP_2026",
 "KER_GNS"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gift From Kérastase : Travel Size",
@@ -9430,8 +9439,10 @@
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/La_Roche-Posay_Anthelios_UVMune_400_Invisible_Sunscreen_SPF50.jpg?v=1739983604&width=400",
 "type": "GWP",
-"tags": [],
-"in": false
+"tags": [
+"ldb-openstock-dec26"
+],
+"in": true
 },
 {
 "t": "Ultra Doux Honey Treasures Shampoo + Conditioner + Leave In + Serum + FREE Floral String Bag At 25% OFF",
@@ -9978,7 +9989,7 @@
 "OAP_Skin_BF",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revitalift Laser Night Serum + X3 Triple Action Anti-Aging Day Cream + FREE Gua Sha At 30% OFF",
@@ -10536,7 +10547,7 @@
 "Nyx_BF_Bundle",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lifter Serum Concealer + Lifter Liner + Lifter Stix + FREE Beauty Blender Jar At 30% OFF",
@@ -10889,9 +10900,10 @@
 "tags": [
 "Eye Serum",
 "LDB",
+"ldb-openstock-dec26",
 "Vichy"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Bell HYPOAllergenic Christmas Advent Calendar 2026",
@@ -11254,6 +11266,7 @@
 "FEATURED_PRODUCTS",
 "Hair Clippers&Trimmers",
 "Remington",
+"remington-opstock-dec26",
 "Remington_November26"
 ],
 "in": false
@@ -11288,6 +11301,7 @@
 "FEATURED_PRODUCTS",
 "Hair Clippers&Trimmers",
 "Remington",
+"remington-opstock-dec26",
 "Remington_November26"
 ],
 "in": false
@@ -11305,6 +11319,7 @@
 "FEATURED_PRODUCTS",
 "Hair Clippers&Trimmers",
 "Remington",
+"remington-opstock-dec26",
 "Remington_November26"
 ],
 "in": false
@@ -11322,6 +11337,7 @@
 "FEATURED_PRODUCTS",
 "Hair Straightener",
 "Remington",
+"remington-opstock-dec26",
 "Remington_November26"
 ],
 "in": true
@@ -11339,6 +11355,7 @@
 "FEATURED_PRODUCTS",
 "Hair Curler",
 "Remington",
+"remington-opstock-dec26",
 "Remington_November26"
 ],
 "in": false
@@ -11356,6 +11373,7 @@
 "FEATURED_PRODUCTS",
 "Hair Curler",
 "Remington",
+"remington-opstock-dec26",
 "Remington_November26"
 ],
 "in": false
@@ -11373,6 +11391,7 @@
 "FEATURED_PRODUCTS",
 "Hair Styling Set",
 "Remington",
+"remington-opstock-dec26",
 "Remington_November26"
 ],
 "in": false
@@ -11390,6 +11409,7 @@
 "FEATURED_PRODUCTS",
 "Hair Dryer",
 "Remington",
+"remington-opstock-dec26",
 "Remington_November26"
 ],
 "in": false
@@ -11407,6 +11427,7 @@
 "FEATURED_PRODUCTS",
 "Hair Dryer",
 "Remington",
+"remington-opstock-dec26",
 "Remington_November26"
 ],
 "in": false
@@ -11441,6 +11462,7 @@
 "FEATURED_PRODUCTS",
 "Hair Straightener",
 "Remington",
+"remington-opstock-dec26",
 "Remington_November26"
 ],
 "in": false
@@ -11458,9 +11480,10 @@
 "FEATURED_PRODUCTS",
 "Hair Straightener",
 "Remington",
+"remington-opstock-dec26",
 "Remington_November26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "AIRvive 2-in-1 Air Styler",
@@ -11475,6 +11498,7 @@
 "FEATURED_PRODUCTS",
 "Hair Straightener",
 "Remington",
+"remington-opstock-dec26",
 "Remington_November26"
 ],
 "in": false
@@ -11529,7 +11553,7 @@
 "got2b",
 "Hair Styling"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Glued 4 Brows & Edges 2in1 Styling Gel 16ml",
@@ -11639,7 +11663,7 @@
 "MNY_Fall_Era",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sky High Mascara Brown + Lifter Liner Lip Pencil + Lifter Gloss At 20% OFF",
@@ -11657,7 +11681,7 @@
 "MNY_Fall_Era",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sky High Mascara Burgundy + Any Sky High Mascara At 20% OFF",
@@ -11675,7 +11699,7 @@
 "MNY_Fall_Era",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sky High Mascara Brown + Any Sky High Mascara At 20% OFF",
@@ -11693,7 +11717,7 @@
 "MNY_Fall_Era",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sky High Mascara Burgundy Haze + Sky High Mascara Brown At 20% OFF",
@@ -11712,7 +11736,7 @@
 "MNY_Fall_Era",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gift From Avène : Dermabsolu Night Cream 10ml",
@@ -12074,9 +12098,10 @@
 "tags": [
 "All_Set",
 "Lancôme",
+"lld-openstock-dec26",
 "Skin Care Set"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Renergie Eye Set",
@@ -12220,7 +12245,7 @@
 "Ifran",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gift From Anastasia Beverly Hills: Pink Pouch",
@@ -12450,6 +12475,7 @@
 "FEATURED_PRODUCTS",
 "La Roche-Posay",
 "LDB",
+"ldb-openstock-dec26",
 "repairing-cream"
 ],
 "in": true
@@ -12466,6 +12492,7 @@
 "FEATURED_PRODUCTS",
 "Hair Shampoo",
 "Kérastase",
+"ppd-openingstock-dec26",
 "PPD_BF26",
 "Readytobundle"
 ],
@@ -12482,7 +12509,8 @@
 "tags": [
 "FEATURED_PRODUCTS",
 "Hair Shampoo",
-"L'Oreal Professionnel"
+"L'Oreal Professionnel",
+"ppd-openingstock-dec26"
 ],
 "in": true
 },
@@ -12813,7 +12841,7 @@
 "Ifran",
 "Valued Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Wonder Oil + Eyelash Booster At 15% OFF",
@@ -13355,9 +13383,10 @@
 "CeraVe",
 "cerave_open",
 "FEATURED_PRODUCTS",
-"LDB"
+"LDB",
+"ldb-openstock-dec26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Liftactiv Hydrating and Boosting Collagen 16 Collagel,  50ml",
@@ -13371,6 +13400,7 @@
 "Cream",
 "Factory Sync Transfer",
 "LDB",
+"ldb-openstock-dec26",
 "Vichy"
 ],
 "in": true
@@ -14015,7 +14045,8 @@
 "Body Lotion",
 "CPD_Exc_Dec26",
 "CPD_Exc_Nov26",
-"Mixa"
+"Mixa",
+"Mixa_Holiday"
 ],
 "in": true
 },
@@ -14112,8 +14143,8 @@
 {
 "t": "Brush 18 - Precise Conceal Brush",
 "u": "https://looliacloset.com/products/brush-18-precise-conceal-brush",
-"p": 27.69,
-"c": null,
+"p": 19.38,
+"c": 27.69,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Anastasia_Beverly_Hills_-_Brush_18_-_Precise_Conceal_Brush.jpg?v=1734457317&width=400",
 "type": "Eye Brush",
@@ -14124,8 +14155,8 @@
 "Anastasia Beverly Hills | January Bundles 2025",
 "BF_2025",
 "BF_ABH_30",
-"Black Friday Offers",
-"Black Friday OffersMAKEUP"
+"BF_NOPROMO",
+"Black Friday Offers"
 ],
 "in": false
 },
@@ -14176,8 +14207,8 @@
 {
 "t": "Dipbrow Gel",
 "u": "https://looliacloset.com/products/dipbrow-gel",
-"p": 28.37,
-"c": null,
+"p": 19.86,
+"c": 28.37,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Anastasia_Beverly_Hills_Dipbrow_Gel.jpg?v=1722499217&width=400",
 "type": "Brow Gel",
@@ -14992,9 +15023,10 @@
 "Balm",
 "Factory Sync Transfer",
 "La Roche-Posay",
-"LDB"
+"LDB",
+"ldb-openstock-dec26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Anthelios UVAIR Daily SPF50+ 50ml",
@@ -15008,9 +15040,10 @@
 "Factory Sync Transfer",
 "La Roche-Posay",
 "LDB",
+"ldb-openstock-dec26",
 "Sunscreen"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Stardust Brush Bag",
@@ -15192,7 +15225,7 @@
 "Maybelline New York",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Instant Age Rewind Concealer + Lifter Gel Oil-in-Gel Lip Gloss + FREE Metal Keychain",
@@ -15598,7 +15631,7 @@
 "Factorybundle",
 "NYX Professional Makeup"
 ],
-"in": true
+"in": false
 },
 {
 "t": "2x Buttermelt Glow Boosting Highlighter Stix + FREE Shiny Pouch",
@@ -16068,20 +16101,20 @@
 {
 "t": "Voluminous Panorama Mascara, Volumizing and Lengthening",
 "u": "https://looliacloset.com/products/voluminous-panorama-mascara-volumizing-and-lengthening",
-"p": 11.92,
-"c": 14.9,
+"p": 14.9,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/L_Oreal_Paris_-_Voluminous_Panorama_Mascara_Volumizing_and_Lengthening_1.jpg?v=1776420551&width=400",
 "type": "Mascara",
 "tags": [
-"BF_NOPROMO",
 "Birthday26",
 "BP_France",
 "budget20",
 "budget<10",
 "Casual_Makeup",
 "CPD-exc-0326",
-"cpd-exc-0426"
+"cpd-exc-0426",
+"CPD_ALL"
 ],
 "in": true
 },
@@ -16159,7 +16192,7 @@
 "check-sets",
 "day24giftramadan"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gift From Maybelline : Metal Keychain",
@@ -16229,6 +16262,7 @@
 "cerave_open",
 "FEATURED_PRODUCTS",
 "LDB",
+"ldb-openstock-dec26",
 "SUNSCREEN"
 ],
 "in": true
@@ -16247,6 +16281,7 @@
 "cerave_open",
 "FEATURED_PRODUCTS",
 "LDB",
+"ldb-openstock-dec26",
 "rmv_dsc",
 "SUNSCREEN"
 ],
@@ -16266,7 +16301,8 @@
 "CeraVe",
 "cerave_open",
 "FEATURED_PRODUCTS",
-"LDB"
+"LDB",
+"ldb-openstock-dec26"
 ],
 "in": true
 },
@@ -16284,7 +16320,8 @@
 "CeraVe",
 "cerave_open",
 "FEATURED_PRODUCTS",
-"LDB"
+"LDB",
+"ldb-openstock-dec26"
 ],
 "in": true
 },
@@ -16317,9 +16354,10 @@
 "BP_France",
 "FEATURED_PRODUCTS",
 "Hair Treatment",
-"L'Oréal Professionnel"
+"L'Oréal Professionnel",
+"ppd-openingstock-dec26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Keratin Alpha Sleek Professional Hair Mask 250ML",
@@ -16333,9 +16371,10 @@
 "BP_France",
 "FEATURED_PRODUCTS",
 "hair mask",
-"L'Oréal Professionnel"
+"L'Oréal Professionnel",
+"ppd-openingstock-dec26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Intensive Care Cocoa Radiant Body Oil",
@@ -16952,20 +16991,20 @@
 {
 "t": "Lifter Gel Oil-in-Gel Lip Gloss with Hyaluronic Acid",
 "u": "https://looliacloset.com/products/maybelline-lifter-gel-lip-gloss-hyaluronic-acid",
-"p": 8.8,
-"c": 11.0,
+"p": 11.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-Mintini-LifterGel-3600531720971_1.jpg?v=1784192349&width=400",
 "type": "Lip Gloss",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "Featured Products",
 "Lifter_Gel_Launch",
 "lip gloss",
-"Maybelline New York"
+"Maybelline New York",
+"Viral_26"
 ],
 "in": true
 },
@@ -17877,20 +17916,20 @@
 {
 "t": "Buttermelt Glow Boosting Highlighter Stix",
 "u": "https://looliacloset.com/products/nyx-buttermelt-glow-boosting-highlighter-stix",
-"p": 14.69,
-"c": 18.36,
+"p": 18.36,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3-NYX-BUTTERMELTGLAZESTIX-202605XX_1.jpg?v=1783506066&width=400",
 "type": "Highlighter",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "buttermeltstix_bun",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "FEATURED_PRODUCTS",
 "Highlighter",
-"NYX Professional Makeup"
+"NYX Professional Makeup",
+"Nyx_>10$"
 ],
 "in": true
 },
@@ -18596,6 +18635,7 @@
 "FEATURED_PRODUCTS",
 "La Roche-Posay",
 "LDB",
+"ldb-openstock-dec26",
 "serum",
 "Skin Glow Edit"
 ],
@@ -18629,7 +18669,8 @@
 "BP_France",
 "FEATURED_PRODUCTS",
 "Hair Cream",
-"kerastase"
+"kerastase",
+"ppd-openingstock-dec26"
 ],
 "in": true
 },
@@ -18646,6 +18687,7 @@
 "FEATURED_PRODUCTS",
 "Hair Shampoo",
 "kerastase",
+"ppd-openingstock-dec26",
 "Readytobundle"
 ],
 "in": true
@@ -18962,7 +19004,7 @@
 "Maybelline New York",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Instant Age Rewind Concealer + True Brown Sky High Mascara At 20% OFF",
@@ -18981,7 +19023,7 @@
 "Maybelline New York",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Sky High Mascara Brown + Any Sky High Mascara At 15% OFF",
@@ -19000,7 +19042,7 @@
 "Maybelline New York",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Wonder Snatch Powder + Fat Oil Lip Drip + Epic Ink Liner + Wonder Snatch Concealer + FREE Brush Set",
@@ -19293,40 +19335,40 @@
 {
 "t": "Wonder Snatch Concealer",
 "u": "https://looliacloset.com/products/nyx-wonder-snatch-concealer",
-"p": 8.98,
-"c": 11.22,
+"p": 11.22,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-Wonder_snatch-Golden-800897271718-33.jpg?v=1781522413&width=400",
 "type": "Concealer",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "buttermeltstix_bun",
 "Concealer",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "CPD_Exc_Nov26",
-"NYX Professional Makeup"
+"NYX Professional Makeup",
+"Nyx_>10$"
 ],
 "in": true
 },
 {
 "t": "Make ‘Em Wonder Soft Matte Buildable Foundation",
 "u": "https://looliacloset.com/products/nyx-make-em-wonder-soft-matte-foundation",
-"p": 19.18,
-"c": 23.97,
+"p": 23.97,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-Make_em_wonder-Vanilla--800897275204.jpg?v=1781518684&width=400",
 "type": "Foundation",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "CPD_Exc_Nov26",
 "FEATURED_PRODUCTS",
 "Foundation",
-"NYX Professional Makeup"
+"NYX Professional Makeup",
+"Nyx_>10$"
 ],
 "in": true
 },
@@ -20300,9 +20342,9 @@
 "FEATURED_PRODUCTS",
 "La Roche-Posay",
 "LDB",
+"ldb-openstock-dec26",
 "Skin Glow Edit",
-"SM_LDB_25",
-"SM_Suncare"
+"SM_LDB_25"
 ],
 "in": true
 },
@@ -20435,6 +20477,7 @@
 "cpd_ex_oct26",
 "FEATURED_PRODUCTS",
 "Mixa",
+"Mixa_Holiday",
 "Repairing Cream",
 "Skin Glow Edit",
 "skincare must"
@@ -22730,20 +22773,20 @@
 {
 "t": "Cloudtopia Blush for Cheeks and Lip Mousse, Ultra-Vivid, Pigmented Formula for Up to 14HR",
 "u": "https://looliacloset.com/products/maybelline-cloudtopia-cheek-lip-mousse-blush-14hr",
-"p": 8.0,
-"c": 10.0,
+"p": 10.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Cloudtopia-PDPS_1-Cloudtopia-Divine_Crimson-3600531717193.jpg?v=1779100147&width=400",
 "type": "Blush",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "CPD_EXMay26",
 "CPD_FS26",
 "Discount_26",
-"FEATURED_PRODUCTS"
+"FEATURED_PRODUCTS",
+"Maybeline New York"
 ],
 "in": true
 },
@@ -22810,20 +22853,20 @@
 {
 "t": "Hyaluron Tint Lip Stain Serum Long Lasting, Hydrating Lip Makeup Infused with Hyaluronic Acid 5ml",
 "u": "https://looliacloset.com/products/loreal-paris-hyaluron-tint-lip-stain-serum-5ml",
-"p": 11.04,
-"c": 13.8,
+"p": 13.8,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3600524242794-HATint-1-Lerougeparis420.png?v=1778755732&width=400",
 "type": "Lip Tint",
 "tags": [
-"BF_NOPROMO",
 "BP_France",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "CPD_EXMay26",
 "CPD_FS26",
 "Discount_26",
-"FEATURED_PRODUCTS"
+"FEATURED_PRODUCTS",
+"L'Oréal Paris"
 ],
 "in": true
 },
@@ -22968,7 +23011,7 @@
 "Foundation",
 "Trop"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lip Stain Masque 4 mL",
@@ -23543,40 +23586,40 @@
 {
 "t": "Lip Lingerie Lip Liner Stain",
 "u": "https://looliacloset.com/products/lip-lingerie-lip-liner-stain",
-"p": 13.46,
-"c": 16.82,
+"p": 16.82,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/TeaseULater.jpg?v=1777967447&width=400",
 "type": "Lip Liner",
 "tags": [
-"BF_NOPROMO",
 "Blush_Crush_Nyx",
 "BP_US",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "FEATURED_PRODUCTS",
 "lip liner",
-"NYX Professional Makeup"
+"NYX Professional Makeup",
+"Nyx_>10$"
 ],
 "in": true
 },
 {
 "t": "Jelly Job Full-Bodied High Shine Gloss",
 "u": "https://looliacloset.com/products/jelly-job-full-bodied-high-shine-gloss",
-"p": 13.88,
-"c": 17.35,
+"p": 17.35,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/4-NYX-JELLY-JOB-JUST-JELLY.jpg?v=1777963701&width=400",
 "type": "Lip Gloss",
 "tags": [
-"BF_NOPROMO",
 "Blush_Crush_Nyx",
 "BP_US",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "FEATURED_PRODUCTS",
 "lip gloss",
-"NYX Professional Makeup"
+"NYX Professional Makeup",
+"Nyx_>10$"
 ],
 "in": true
 },
@@ -24186,20 +24229,20 @@
 {
 "t": "Lifter Serum Concealer",
 "u": "https://looliacloset.com/products/maybelline-lifter-concealer-hydrating-full-coverage",
-"p": 7.6,
-"c": 9.5,
+"p": 9.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Maybelline_New_York_Lifter_Concealer.png?v=1777301629&width=400",
 "type": "Concealer",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "Concealer",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "CPD_EXMay26",
 "CPD_FS26",
-"Discount_26"
+"Discount_26",
+"FEATURED_PRODUCTS"
 ],
 "in": true
 },
@@ -24221,20 +24264,20 @@
 {
 "t": "Super Stay Teddy Tint Liquid Lip Tint",
 "u": "https://looliacloset.com/products/teddy-tint",
-"p": 8.8,
-"c": 11.0,
+"p": 11.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Current_Mood_1.jpg?v=1772031384&width=400",
 "type": "Lip Tint",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "budget<10",
 "CPD-exc-0326",
 "cpd-exc-0426",
 "CPD_ALL",
-"CPD_EXC_17March"
+"CPD_EXC_17March",
+"CPD_EXMay26"
 ],
 "in": true
 },
@@ -24373,20 +24416,20 @@
 {
 "t": "Maybelline Moisturizing Serum Lipstick",
 "u": "https://looliacloset.com/products/maybelline-hydrating-lipstick-hyaluronic-acid",
-"p": 8.0,
-"c": 10.0,
+"p": 10.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/001-CropTop.png?v=1777290969&width=400",
 "type": "Lipstick",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "CPD_EXMay26",
 "CPD_FS26",
 "Discount_26",
-"FEATURED_PRODUCTS"
+"FEATURED_PRODUCTS",
+"Lip Stick"
 ],
 "in": true
 },
@@ -24523,20 +24566,20 @@
 {
 "t": "Infaillible 24H Power Glow Loose Powder in Mesh, Pore Blurring, Radiant Glow, and Hydrating Formula 9.5g",
 "u": "https://looliacloset.com/products/loreal-infaillible-24h-glow-loose-powder",
-"p": 14.4,
-"c": 18.0,
+"p": 18.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/infaillible-24h-power-glow-loose-powder-001.jpg?v=1776252925&width=400",
 "type": "Powder",
 "tags": [
-"BF_NOPROMO",
 "BP_France",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "CPD_EXMay26",
 "CPD_FS26",
 "Discount_26",
-"FEATURED_PRODUCTS"
+"FEATURED_PRODUCTS",
+"L'Oréal Paris"
 ],
 "in": true
 },
@@ -24598,7 +24641,7 @@
 "Glycolic_Bright",
 "L'Oréal Paris"
 ],
-"in": false
+"in": true
 },
 {
 "t": "L’Oréal Revitalift Retinol Serum & Day Cream SPF25 Bundle + FREE Pouch At 15% OFF",
@@ -25514,7 +25557,7 @@
 "serum",
 "Skin Glow Edit"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Axis-Y Vegan Collagen Eye Serum 10 mL",
@@ -25576,20 +25619,20 @@
 {
 "t": "Buttermelt Highlighter, Powder Highlighter, 12 HR Wear, Fade & Transfer Resistant",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-buttermelt-highlighter-powder-highlighter-12-hr-wear-fade-transfer-resistant",
-"p": 12.24,
-"c": 15.3,
+"p": 15.3,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-_NYX-_BUTTERMELT_HIGHLIGHTER-_10_GLAZE_IT_BUTTA.jpg?v=1761049508&width=400",
 "type": "Highlighter",
 "tags": [
-"BF_NOPROMO",
 "Blush_Crush_Nyx",
 "BP_US",
 "budget20",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "FEATURED_PRODUCTS",
-"for-her"
+"for-her",
+"highlighter"
 ],
 "in": false
 },
@@ -25794,20 +25837,20 @@
 {
 "t": "Maybelline Colossal Bubble Washable Mascara for Bold Volume",
 "u": "https://looliacloset.com/products/maybelline-colossal-bubble-washable-mascara",
-"p": 8.4,
-"c": 10.5,
+"p": 10.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-ColossalBubble-BlackestBlack-5283038003990.jpg?v=1773833941&width=400",
 "type": "Mascara",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "cpd-exc-0426",
 "CPD_ex_april26",
 "cpd_ex_oct26",
 "CPD_FS26",
 "Discount_26",
-"extra20"
+"extra20",
+"FEATURED_PRODUCTS"
 ],
 "in": true
 },
@@ -27263,9 +27306,10 @@
 "FEATURED_PRODUCTS",
 "Hair Mist",
 "Kerastase_styling",
-"Kérastase"
+"Kérastase",
+"ppd-openingstock-dec26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gloss Absolu Fondant Holidays 25 Set",
@@ -27313,6 +27357,7 @@
 "BP_France",
 "Kérastase",
 "oil&serum",
+"ppd-openingstock-dec26",
 "PPD_BF26"
 ],
 "in": true
@@ -27644,20 +27689,20 @@
 {
 "t": "Telescopic Extensionist Mascara for 24H Long-Lasting Curl, Volume, and Exceptional Length",
 "u": "https://looliacloset.com/products/telescopic-extensionist-mascara-for-24h-long-lasting-curl-volume-and-exceptional-length",
-"p": 11.6,
-"c": 14.5,
+"p": 14.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-ExtensionistMascara3600524229092.jpg?v=1771924381&width=400",
 "type": "Mascara",
 "tags": [
-"BF_NOPROMO",
 "BP_France",
 "CPD-exc-0326",
 "cpd-exc-0426",
 "CPD_ex_626",
 "CPD_ex_april26",
 "cpd_ex_oct26",
-"CPD_EXC_17March"
+"CPD_EXC_17March",
+"CPD_FS26"
 ],
 "in": true
 },
@@ -27872,14 +27917,14 @@
 "tags": [
 "All_Set",
 "Babyliss",
+"bbliss-opstock-dec26",
 "BP_France",
 "do not continue",
 "for-him",
 "grooming",
-"Hair Clippers&Trimmers",
-"Hair Tools"
+"Hair Clippers&Trimmers"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Multi Groomer MT725E",
@@ -27912,14 +27957,14 @@
 "tags": [
 "All_Set",
 "Babyliss",
+"bbliss-opstock-dec26",
 "BP_France",
 "do not continue",
 "for-him",
 "grooming",
-"Hair Clippers&Trimmers",
-"Hair Tools"
+"Hair Clippers&Trimmers"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Super-X Metal Grooming Kit",
@@ -27932,14 +27977,14 @@
 "tags": [
 "All_Set",
 "Babyliss",
+"bbliss-opstock-dec26",
 "BP_France",
 "do not continue",
 "for-him",
 "Groomer Kit",
-"grooming",
-"Hair Tools"
+"grooming"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Precision 2 Blade E650E",
@@ -27952,14 +27997,14 @@
 "tags": [
 "All_Set",
 "Babyliss",
+"bbliss-opstock-dec26",
 "BP_France",
 "budget20",
 "Continue Selling When out of stock",
 "for-her",
-"grooming",
-"Hair Clippers&Trimmers"
+"grooming"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Style Pro 1000 AS965E",
@@ -27991,12 +28036,13 @@
 "tags": [
 "All_Set",
 "Babyliss",
+"bbliss-opstock-dec26",
 "BP_France",
 "do not continue",
 "Hair Styler",
 "Hair Tools"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Big Hair Dual AS950E",
@@ -28009,12 +28055,13 @@
 "tags": [
 "All_Set",
 "Babyliss",
+"bbliss-opstock-dec26",
 "BP_France",
 "Continue Selling When out of stock",
 "Hair Styler",
 "Hair Tools"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Perfect Finish Air Styler AS126E",
@@ -28027,13 +28074,14 @@
 "tags": [
 "All_Set",
 "Babyliss",
+"bbliss-opstock-dec26",
 "BP_France",
 "Continue Selling When out of stock",
 "Day17_Ramadan",
 "Hair Multi-Styler",
 "Hair Tools"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Easy Waves C260E",
@@ -28046,12 +28094,13 @@
 "tags": [
 "All_Set",
 "Babyliss",
+"bbliss-opstock-dec26",
 "BP_France",
 "do not continue",
 "Hair Curler",
 "Hair Tools"
 ],
-"in": false
+"in": true
 },
 {
 "t": "25 mm Curling Tong C451E",
@@ -28101,12 +28150,13 @@
 "tags": [
 "All_Set",
 "Babyliss",
+"bbliss-opstock-dec26",
 "BP_France",
 "do not continue",
 "Hair Curler",
 "Hair Tools"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Smooth Control 235",
@@ -28137,12 +28187,13 @@
 "tags": [
 "All_Set",
 "Babyliss",
+"bbliss-opstock-dec26",
 "BP_France",
 "Continue Selling When out of stock",
 "Hair Straightener",
 "Hair Tools"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Smooth Ceramic 230",
@@ -28193,12 +28244,13 @@
 "tags": [
 "All_Set",
 "Babyliss",
+"bbliss-opstock-dec26",
 "BP_France",
 "do not continue",
 "Hair Styler",
 "Hair Tools"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Smooth Pro 2100 Hair Dryer",
@@ -28211,12 +28263,13 @@
 "tags": [
 "All_Set",
 "Babyliss",
+"bbliss-opstock-dec26",
 "BP_France",
 "do not continue",
 "Hair Dryer",
 "Hair Tools"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Turbo Smooth Hair Dryer 2200W",
@@ -28229,13 +28282,14 @@
 "tags": [
 "All_Set",
 "Babyliss",
+"bbliss-opstock-dec26",
 "BP_France",
 "Day17_Ramadan",
 "do not continue",
 "Hair Dryer",
 "Hair Tools"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Proluxe You Adaptive Straightener",
@@ -28280,20 +28334,20 @@
 {
 "t": "Lifter Glaze Lip Balm",
 "u": "https://looliacloset.com/products/lifter-glaze-lip-balm",
-"p": 8.4,
-"c": 10.5,
+"p": 10.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/rosebite.png?v=1769416638&width=400",
 "type": "Lip Balm",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD-exc-0326",
 "cpd-exc-0426",
 "CPD_ex_626",
 "CPD_ex_april26",
-"CPD_EXC_17March"
+"CPD_EXC_17March",
+"CPD_Exclude"
 ],
 "in": true
 },
@@ -28480,7 +28534,7 @@
 "CPD_EXC_17March",
 "CPD_EXMay26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Urea Cica Repair+ Body Lotion For Keratosis Pilaris, Dry, Flaky, Strawberry, Rough, & Fragile Skin & Tiny Reddish Bumps 400 mL",
@@ -30458,40 +30512,40 @@
 {
 "t": "Lifter Stix Multi-Use Face Stick",
 "u": "https://looliacloset.com/products/lifter-stix-multi-use-face-stick",
-"p": 10.0,
-"c": 12.5,
+"p": 12.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-Lifter_stix_30.jpg?v=1768242094&width=400",
 "type": "Bronzer",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "Bronzer Stick",
 "budget20",
 "CPD-exc-0326",
 "cpd-exc-0426",
 "CPD_ex_626",
-"CPD_ex_april26"
+"CPD_ex_april26",
+"CPD_EXC_17March"
 ],
 "in": true
 },
 {
 "t": "Vinyl Ink Lipstick",
 "u": "https://looliacloset.com/products/super-stay-vinyl-ink-long-lasting-liquid-lipcolor-lipstick",
-"p": 10.34,
-"c": 12.93,
+"p": 12.93,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Lippy_Vinyl_ink_Pdp-01.jpg?v=1767775014&width=400",
 "type": "Lipstick",
 "tags": [
 "ALL_PRODUCTS",
-"BF_NOPROMO",
 "Birthday26",
 "BP_US",
 "budget20",
 "budget<10",
 "Casual_Makeup",
-"CPD_ALL"
+"CPD_ALL",
+"CPD_CS"
 ],
 "in": true
 },
@@ -30510,8 +30564,8 @@
 "for-her",
 "glow-night",
 "LDB",
-"serum",
-"shop50_100"
+"ldb-openstock-dec26",
+"serum"
 ],
 "in": true
 },
@@ -30553,7 +30607,7 @@
 "La Roche-Posay",
 "LDB"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Ceramide Oil Control Hydrating Toner",
@@ -31484,10 +31538,10 @@
 "cerave_open",
 "dermo must",
 "LDB",
-"Lotion",
-"ramadan-body-rituals"
+"ldb-openstock-dec26",
+"Lotion"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Libre Absolu Platine",
@@ -32130,20 +32184,20 @@
 {
 "t": "Blade & Shade, Dual Edged Brow Pencil, Up To 16Hr Wear, Smooth-Glide Pigment",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-blade-shade-dual-edged-brow-pencil-up-to-16hr-wear-smooth-glide-pigment",
-"p": 10.61,
-"c": 13.26,
+"p": 13.26,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Blade_Shade_PDPS_1_Ash_Brown.jpg?v=1759151671&width=400",
 "type": "Brow Pencil",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "brows",
 "budget20",
 "CPD_FS26",
 "Epic_Inky",
 "for-her",
-"NYX"
+"NYX",
+"NYX Professional Makeup"
 ],
 "in": true
 },
@@ -33785,40 +33839,40 @@
 {
 "t": "The Face Glue Primer, Gripping Primer, Up To 24 Hour Hydration",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-the-face-glue-primer-gripping-primer-up-to-24-hour-hydration-up-to-24-hour-makeup-wear-35ml",
-"p": 10.61,
-"c": 13.26,
+"p": 13.26,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-THEFACEGLUEGRIPPINGPRIMER.jpg?v=1760443408&width=400",
 "type": "Primer",
 "tags": [
-"BF_NOPROMO",
 "Blush_Crush_Nyx",
 "BP_US",
 "BrowGlue_CrazyLift",
 "budget20",
 "CPD_FS26",
 "extra20",
-"FEATURED_PRODUCTS"
+"FEATURED_PRODUCTS",
+"for-her"
 ],
 "in": true
 },
 {
 "t": "Slim Lip Liner Pencil",
 "u": "https://looliacloset.com/products/professional-nyx-makeup-nyx-slim-lip-liner-pencil",
-"p": 4.08,
-"c": 5.1,
+"p": 5.1,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/2-NYX-SLIMLIPPENCIL-855NUDETRUFFLE.jpg?v=1759413752&width=400",
 "type": "Lip Liner",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "extra20",
 "for-her",
 "lip liner",
-"NYX"
+"NYX",
+"NYX Professional Makeup"
 ],
 "in": true
 },
@@ -33845,97 +33899,177 @@
 {
 "t": "The Face Glue Setting Spray",
 "u": "https://looliacloset.com/products/the-face-glue-setting-spray",
-"p": 10.61,
-"c": 13.26,
+"p": 13.26,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/TheFaceGlueSettingSpray_1settingspray.jpg?v=1762773606&width=400",
 "type": "Setting Spray",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "BrowGlue_CrazyLift",
 "buttermeltstix_bun",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "CPD_FS26",
-"extra20"
+"extra20",
+"NYX Professional Makeup"
 ],
 "in": false
 },
 {
 "t": "Liquid Lipstick, Creamy And Matte Finish, Highly Pigmented Colour",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-liquid-lipstick-creamy-and-matte-finish-highly-pigmented-colour-long-lasting-vegan-formula-soft-matte-lip-cream",
-"p": 7.34,
-"c": 9.18,
+"p": 9.18,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/rome.jpg?v=1760955814&width=400",
 "type": "Lipstick",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "extra20",
 "FEATURED_PRODUCTS",
 "for-her",
-"lipstick"
+"lipstick",
+"New In Makeup"
 ],
 "in": true
 },
 {
 "t": "Smooth Whip Matte Lip Cream, Vegan Liquid Lipstick",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-smooth-whip-matte-lip-cream-vegan-liquid-lipstick",
-"p": 7.34,
-"c": 9.18,
+"p": 9.18,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/LIP_WHIP_LIP_CREAM__1_latte_foam.jpg?v=1760955029&width=400",
 "type": "Lipstick",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "FEATURED_PRODUCTS",
 "for-her",
 "lipstick",
-"New In Makeup"
+"New In Makeup",
+"NYX Professional Makeup"
 ],
 "in": false
 },
 {
 "t": "Lip IV Hydrating Gloss Stain, Lip Gloss, Up to 12HR Hydration",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-lip-iv-hydrating-gloss-stain-lip-gloss-up-to-12hr-hydration-high-pigment-wet-shine-finish",
-"p": 11.42,
-"c": 14.28,
+"p": 14.28,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_62.png?v=1771925103&width=400",
 "type": "Lip Gloss",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "FEATURED_PRODUCTS",
 "for-her",
-"lip gloss"
+"lip gloss",
+"LIP IV"
 ],
 "in": true
 },
 {
 "t": "Makeup Setting Spray - Matte Finish, Lightweight, Long-Lasting 60ml",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-makeup-setting-spray-matte-finish-lightweight-long-lasting-extends-makeup-wear-up-to-16-hours-vegan-and-cruelty-free-formula-60ml",
-"p": 8.98,
-"c": 11.22,
+"p": 11.22,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-MAKEUPSETTINGSPRAY-MATTE.jpg?v=1761050449&width=400",
 "type": "Setting Spray",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "extra20",
+"FEATURED_PRODUCTS",
+"for-her",
+"New In Makeup",
+"NYX Professional Makeup"
+],
+"in": false
+},
+{
+"t": "Pore Filler, Makeup Primer Base, Minimised Pores, Even Complexion",
+"u": "https://looliacloset.com/products/nyx-professional-makeup-pore-filler-makeup-primer-base-minimised-pores-even-complexion-light-formula-vegan-formula",
+"p": 18.36,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-POREFILLERPRIMER.jpg?v=1761050704&width=400",
+"type": "Primer",
+"tags": [
+"BP_US",
+"budget20",
+"CPD_FS26",
+"FEATURED_PRODUCTS",
+"for-her",
+"New In Makeup",
+"NYX Professional Makeup",
+"NYX2609"
+],
+"in": true
+},
+{
+"t": "Buttermelt Bronzer, Powder Bronzer, 12 HR Wear, Fade Resistant & Transfer Resistant",
+"u": "https://looliacloset.com/products/nyx-professional-makeup-buttermelt-bronzer-powder-bronzer-12-hr-wear-fade-resistant-transfer-resistant-buildable-vegan",
+"p": 13.26,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Artboard_2_copy_2-100.jpg?v=1761047953&width=400",
+"type": "Bronzer",
+"tags": [
+"Blush_Crush_Nyx",
+"BP_US",
+"bronzer",
+"budget20",
+"buttermeltstix_bun",
+"CPD_ex_626",
+"cpd_ex_oct26",
+"FEATURED_PRODUCTS"
+],
+"in": false
+},
+{
+"t": "Pro Fix Stick Correcting Concealer",
+"u": "https://looliacloset.com/products/nyx-professional-makeup-pro-fix-stick-correcting-concealer",
+"p": 11.22,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Pro_Fix_Stick_1_Dark_Peach_0.4.jpg?v=1760949841&width=400",
+"type": "Concealer",
+"tags": [
+"BP_US",
+"budget20",
+"concealer",
+"CPD_ex_626",
+"cpd_ex_oct26",
+"FEATURED_PRODUCTS",
+"for-her",
+"Mascara_Concealer"
+],
+"in": true
+},
+{
+"t": "Fat Cheeks Juicy Blush, Liquid Blush, 12 HR Wear",
+"u": "https://looliacloset.com/products/nyx-professional-makeup-fat-cheeks-juicy-blush-liquid-blush-12-hr-wear-product-does-not-fade",
+"p": 12.24,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/2-NYX-FAT_BLUSH-02-FIG_FIZZ.jpg?v=1760952551&width=400",
+"type": "Blush",
+"tags": [
+"blush",
+"Blush_Crush_Nyx",
+"BP_US",
+"budget20",
+"CPD_FS26",
 "FEATURED_PRODUCTS",
 "for-her",
 "New In Makeup"
@@ -33943,279 +34077,139 @@
 "in": false
 },
 {
-"t": "Pore Filler, Makeup Primer Base, Minimised Pores, Even Complexion",
-"u": "https://looliacloset.com/products/nyx-professional-makeup-pore-filler-makeup-primer-base-minimised-pores-even-complexion-light-formula-vegan-formula",
-"p": 14.69,
-"c": 18.36,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-POREFILLERPRIMER.jpg?v=1761050704&width=400",
-"type": "Primer",
-"tags": [
-"BF_NOPROMO",
-"BP_US",
-"budget20",
-"CPD_FS26",
-"FEATURED_PRODUCTS",
-"for-her",
-"New In Makeup",
-"NYX Professional Makeup"
-],
-"in": true
-},
-{
-"t": "Buttermelt Bronzer, Powder Bronzer, 12 HR Wear, Fade Resistant & Transfer Resistant",
-"u": "https://looliacloset.com/products/nyx-professional-makeup-buttermelt-bronzer-powder-bronzer-12-hr-wear-fade-resistant-transfer-resistant-buildable-vegan",
-"p": 10.61,
-"c": 13.26,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Artboard_2_copy_2-100.jpg?v=1761047953&width=400",
-"type": "Bronzer",
-"tags": [
-"BF_NOPROMO",
-"Blush_Crush_Nyx",
-"BP_US",
-"bronzer",
-"budget20",
-"buttermeltstix_bun",
-"CPD_ex_626",
-"cpd_ex_oct26"
-],
-"in": true
-},
-{
-"t": "Pro Fix Stick Correcting Concealer",
-"u": "https://looliacloset.com/products/nyx-professional-makeup-pro-fix-stick-correcting-concealer",
-"p": 8.98,
-"c": 11.22,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Pro_Fix_Stick_1_Dark_Peach_0.4.jpg?v=1760949841&width=400",
-"type": "Concealer",
-"tags": [
-"BF_NOPROMO",
-"BP_US",
-"budget20",
-"concealer",
-"CPD_ex_626",
-"cpd_ex_oct26",
-"FEATURED_PRODUCTS",
-"for-her"
-],
-"in": true
-},
-{
-"t": "Fat Cheeks Juicy Blush, Liquid Blush, 12 HR Wear",
-"u": "https://looliacloset.com/products/nyx-professional-makeup-fat-cheeks-juicy-blush-liquid-blush-12-hr-wear-product-does-not-fade",
-"p": 9.79,
-"c": 12.24,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/2-NYX-FAT_BLUSH-02-FIG_FIZZ.jpg?v=1760952551&width=400",
-"type": "Blush",
-"tags": [
-"BF_NOPROMO",
-"blush",
-"Blush_Crush_Nyx",
-"BP_US",
-"budget20",
-"CPD_FS26",
-"FEATURED_PRODUCTS",
-"for-her"
-],
-"in": false
-},
-{
 "t": "Lift & Snatch! Brow Tint Pen",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-lift-snatch-brow-tint-pen",
-"p": 10.61,
-"c": 13.26,
+"p": 13.26,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Lift_Snatch_PDPS_1_gray_black.jpg?v=1761045515&width=400",
 "type": "Brow Pencil",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "brows",
 "budget20",
 "CPD_FS26",
 "Day1_Ramadan",
 "FEATURED_PRODUCTS",
-"for-her"
+"for-her",
+"New In Makeup"
 ],
 "in": true
 },
 {
 "t": "Smushy Matte Lip Balm, Soft Diffused Color, Matte Finish",
 "u": "https://looliacloset.com/products/smushy-matte-lip-balm-soft-diffused-color-matte-finish",
-"p": 10.61,
-"c": 13.26,
+"p": 13.26,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-NYX-SMUSHYMATTELIPBALM-SASSYSTUFF_70212e70-ecb0-4deb-bb6f-6b50f36e9725.jpg?v=1759141629&width=400",
 "type": "Lip Balm",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "CPD_FS26",
 "FEATURED_PRODUCTS",
-"for-her"
+"for-her",
+"lip balm"
 ],
 "in": true
 },
 {
 "t": "Fat Oil Slick Click Shiny Lip Balm",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-fat-oil-slick-click-shiny-lip-balm",
-"p": 10.61,
-"c": 13.26,
+"p": 13.26,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/2-Fat_Oil_Slick_Click-Going_Viral.jpg?v=1759147208&width=400",
 "type": "Lip Balm",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "for-her",
 "Lip Balm",
 "NYX",
-"NYX Professional Makeup"
+"NYX Professional Makeup",
+"NYX2609"
 ],
 "in": true
 },
 {
 "t": "Line Loud Lip Liner Pencil, Magic Maker",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-line-loud-lip-liner-pencil-magic-maker",
-"p": 8.16,
-"c": 10.2,
+"p": 10.2,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/LineLoud_1totalballer.jpg?v=1759923945&width=400",
 "type": "Lip Liner",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "for-her",
 "lip liner",
 "NYX",
-"NYX Professional Makeup"
+"NYX Professional Makeup",
+"NYX2609"
 ],
 "in": true
 },
 {
 "t": "Duck Plump Plumping Lip Liner, Up To 10 HR Wear, Matte Finish",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-duck-plump-plumping-lip-liner-lip-liner-up-to-10-hr-wear-matte-finish",
-"p": 9.79,
-"c": 12.24,
+"p": 12.24,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/2-DuckPlumpLinerNyx-SwollenSpice.jpg?v=1759926307&width=400",
 "type": "lip liner",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "for-her",
 "lip liner",
 "NYX",
-"NYX Professional Makeup"
+"NYX Professional Makeup",
+"NYX2609"
 ],
 "in": true
 },
 {
 "t": "Fat Oil Lip Drip, Moisturizing, Shiny, Vegan Tinted Lip Gloss, Non-Sticky Finish, 12H Hydration",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-fat-oil-lip-drip-moisturizing-shiny-vegan-tinted-lip-gloss-non-sticky-finish-12h-hydration-squalane-raspberry-and-cloudberry-oils",
-"p": 8.98,
-"c": 11.22,
+"p": 11.22,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Fat_Oil_Lip_drip_1_My_main_01.jpg?v=1759929384&width=400",
 "type": "Lip Oil",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "extra20",
 "for-her",
 "lip oil",
-"NYX"
+"NYX",
+"NYX Professional Makeup"
 ],
 "in": true
 },
 {
 "t": "Control Freak Eyebrow Gel, 01",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-control-freak-eyebrow-gel-01",
-"p": 6.53,
-"c": 8.16,
+"p": 8.16,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/ControlFreakPDPS_1.jpg?v=1760101300&width=400",
 "type": "Brow Gel",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "brows",
 "CPD_FS26",
 "Epic_Inky",
 "eyebrow gel",
-"NYX",
-"NYX Professional Makeup"
-],
-"in": false
-},
-{
-"t": "Duck Plump Lip Plumping Lacquer, High Pigment, High Shine, High Sparkle Lip Gloss",
-"u": "https://looliacloset.com/products/nyx-professional-makeup-duck-plump-lip-plumping-lacquer-high-pigment-high-shine-high-sparkle-lip-gloss",
-"p": 12.24,
-"c": 15.3,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/2-DUCKPLUMPLIPPLUMPING-CLEARLYSPICY.jpg?v=1759755799&width=400",
-"type": "Lip Gloss",
-"tags": [
-"BF_NOPROMO",
-"BP_US",
-"budget20",
-"CPD_FS26",
-"for-her",
-"lip gloss",
-"lip plumper",
-"NYX Professional Makeup"
-],
-"in": true
-},
-{
-"t": "Butter Gloss, Non-Sticky Lip Gloss, Buttery Soft, Silky Smooth And Creamy, Sheer To Medium Coverage",
-"u": "https://looliacloset.com/products/nyx-professional-makeup-butter-gloss-non-sticky-lip-gloss-buttery-soft-silky-smooth-and-creamy-sheer-to-medium-coverage",
-"p": 6.53,
-"c": 8.16,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/ButterGloss_1praline16.jpg?v=1759839324&width=400",
-"type": "Lip Gloss",
-"tags": [
-"BF_NOPROMO",
-"BP_US",
-"budget20",
-"CPD_FS26",
-"extra20",
-"for-her",
-"lip gloss",
-"NYX"
-],
-"in": true
-},
-{
-"t": "Marshmellow Setting Spray - No Fading, Sweeping Or Dispensing Fixing Spray",
-"u": "https://looliacloset.com/products/nyx-professional-makeup-marshmellow-setting-spray-no-fading-sweeping-or-dispensing-fixing-spray-60ml",
-"p": 9.79,
-"c": 12.24,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Marshmellow_Setting_Spray_-_No_Fading_Sweeping_Or_Dispensing_Fixing_Spray.png?v=1759151056&width=400",
-"type": "Setting Spray",
-"tags": [
-"BF_NOPROMO",
-"BP_US",
-"budget20",
-"CPD_FS26",
-"for-her",
 "NYX",
 "NYX Professional Makeup",
 "NYX2609"
@@ -34223,562 +34217,622 @@
 "in": false
 },
 {
-"t": "Dewy Finish, Lightweight And Extends Makeup Wear Up To 16 Hours",
-"u": "https://looliacloset.com/products/nyx-professional-makeup-dewy-finish-lightweight-and-extends-makeup-wear-up-to-16-hours-makeup-long-lasting-setting-spray-02-dewy-finish-60-ml",
-"p": 8.98,
-"c": 11.22,
+"t": "Duck Plump Lip Plumping Lacquer, High Pigment, High Shine, High Sparkle Lip Gloss",
+"u": "https://looliacloset.com/products/nyx-professional-makeup-duck-plump-lip-plumping-lacquer-high-pigment-high-shine-high-sparkle-lip-gloss",
+"p": 15.3,
+"c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-MAKEUPSETTINGSPRAY-DEWY.jpg?v=1760442050&width=400",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/2-DUCKPLUMPLIPPLUMPING-CLEARLYSPICY.jpg?v=1759755799&width=400",
+"type": "Lip Gloss",
+"tags": [
+"BP_US",
+"budget20",
+"CPD_FS26",
+"for-her",
+"lip gloss",
+"lip plumper",
+"NYX Professional Makeup",
+"NYX2609"
+],
+"in": true
+},
+{
+"t": "Butter Gloss, Non-Sticky Lip Gloss, Buttery Soft, Silky Smooth And Creamy, Sheer To Medium Coverage",
+"u": "https://looliacloset.com/products/nyx-professional-makeup-butter-gloss-non-sticky-lip-gloss-buttery-soft-silky-smooth-and-creamy-sheer-to-medium-coverage",
+"p": 8.16,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/ButterGloss_1praline16.jpg?v=1759839324&width=400",
+"type": "Lip Gloss",
+"tags": [
+"BP_US",
+"budget20",
+"CPD_FS26",
+"extra20",
+"for-her",
+"lip gloss",
+"NYX",
+"NYX Professional Makeup"
+],
+"in": true
+},
+{
+"t": "Marshmellow Setting Spray - No Fading, Sweeping Or Dispensing Fixing Spray",
+"u": "https://looliacloset.com/products/nyx-professional-makeup-marshmellow-setting-spray-no-fading-sweeping-or-dispensing-fixing-spray-60ml",
+"p": 12.24,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Marshmellow_Setting_Spray_-_No_Fading_Sweeping_Or_Dispensing_Fixing_Spray.png?v=1759151056&width=400",
 "type": "Setting Spray",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
+"budget20",
 "CPD_FS26",
-"FEATURED_PRODUCTS",
-"New In Makeup",
+"for-her",
 "NYX",
+"NYX Professional Makeup",
 "NYX2609",
 "Nyx_>10$"
 ],
 "in": false
 },
 {
+"t": "Dewy Finish, Lightweight And Extends Makeup Wear Up To 16 Hours",
+"u": "https://looliacloset.com/products/nyx-professional-makeup-dewy-finish-lightweight-and-extends-makeup-wear-up-to-16-hours-makeup-long-lasting-setting-spray-02-dewy-finish-60-ml",
+"p": 11.22,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-MAKEUPSETTINGSPRAY-DEWY.jpg?v=1760442050&width=400",
+"type": "Setting Spray",
+"tags": [
+"BP_US",
+"CPD_FS26",
+"FEATURED_PRODUCTS",
+"New In Makeup",
+"NYX",
+"NYX2609",
+"Nyx_>10$",
+"NYX_SINGLE_SKU"
+],
+"in": false
+},
+{
 "t": "Nyx Professional Makeup Blurring Pore Filler, Face Primer Stick, Vitamin E Infused, Clear",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-blurring-pore-filler-face-primer-stick-vitamin-e-infused-clear",
-"p": 8.98,
-"c": 11.22,
+"p": 11.22,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-POREFILLERSTICK.jpg?v=1760443960&width=400",
 "type": "Primer",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "FEATURED_PRODUCTS",
 "for-her",
 "New In Makeup",
-"NYX"
+"NYX",
+"NYX2609"
 ],
 "in": true
 },
 {
 "t": "Plump Right Back Serum And Primer",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-plump-right-back-serum-and-primer",
-"p": 16.32,
-"c": 20.4,
+"p": 20.4,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-PLUMRIGHTBACKPRIMER.jpg?v=1760444317&width=400",
 "type": "Primer",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "budget20-40",
 "CPD_FS26",
 "FEATURED_PRODUCTS",
 "for-her",
-"New In Makeup"
+"New In Makeup",
+"NYX"
 ],
 "in": true
 },
 {
 "t": "The Marshmellow Primer Set, Skin-Focused Primer For Smooth & Even Complexion",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-the-marshmellow-primer-set-makeup-primer-base-skin-focused-primer-for-smooth-even-complexion-marshmallow-root-vegan-formula",
-"p": 16.32,
-"c": 20.4,
+"p": 20.4,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-THEMARSHMELLOWPRIMER.jpg?v=1760697617&width=400",
 "type": "Primer",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "budget20-40",
 "CPD_FS26",
 "FEATURED_PRODUCTS",
 "for-her",
-"New In Makeup"
+"New In Makeup",
+"NYX"
 ],
 "in": true
 },
 {
 "t": "Can'T Stop Won'T Stop Mattifying Pressed Powder",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-cant-stop-wont-stop-mattifying-pressed-powder",
-"p": 9.79,
-"c": 12.24,
+"p": 12.24,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Can_t_Stop_Won_t_Stop_1_light_02_75d46d47-7541-4413-b6de-210e9e32efae.jpg?v=1760445739&width=400",
 "type": "Powder",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "FEATURED_PRODUCTS",
 "for-her",
 "New In Makeup",
-"NYX"
+"NYX",
+"NYX2609"
 ],
 "in": true
 },
 {
 "t": "Jumbo Multi-Use Face Stick Highlighter",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-jumbo-multi-use-face-stick-highlighter",
-"p": 8.16,
-"c": 10.2,
+"p": 10.2,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-JUMBO_ARTISTRY_FACE_STICK_-_COCONUT_CAKE.jpg?v=1760446758&width=400",
 "type": "Highlighter",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "contour",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "CPD_FS26",
-"FEATURED_PRODUCTS"
+"FEATURED_PRODUCTS",
+"for-her"
 ],
 "in": true
 },
 {
 "t": "Buttermelt Glaze Soft Glow Skin Tint  SPF30, Foundation, 12H Wear",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-buttermelt-glaze-soft-glow-skin-tint-spf-fps-30-foundation-12h-wear",
-"p": 14.69,
-"c": 18.36,
+"p": 18.36,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-NYX-BUTTERMELT_GLAZE_TINT-03_CASHEW_BUTTA.jpg?v=1759756888&width=400",
 "type": "Foundation",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "for-her",
 "Foundation",
 "New In Makeup",
-"NYX"
+"NYX",
+"NYX Professional Makeup"
 ],
 "in": true
 },
 {
 "t": "Bare with Me Blur Tint Foundation, Medium Coverage, 12 Hours Hydrating",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-blurring-tint-foundation-medium-coverage-matte-finish-with-niacinamide-matcha-and-glycerin-12-hours-hydrating",
-"p": 11.83,
-"c": 14.79,
+"p": 14.79,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-NYX-BAREWITHMEBLURTINTFOUNDATION-05VANILLA.jpg?v=1759832080&width=400",
 "type": "Foundation",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "for-her",
 "Foundation",
 "NYX",
-"NYX Professional Makeup"
+"NYX Professional Makeup",
+"NYX2609"
 ],
 "in": false
 },
 {
 "t": "Can't Stop Won't Stop Contour Concealer, 24H Full Coverage Matte Finish",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-cant-stop-wont-stop-contour-concealer-24h-full-coverage-matte-finish",
-"p": 9.79,
-"c": 12.24,
+"p": 12.24,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/2-_NYX-_CAN_T_STOP_WON_T_STOP_CONCEALER-_04_LIGHT_IVORY.jpg?v=1759838021&width=400",
 "type": "Concealer",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "Concealer",
 "CPD_FS26",
 "for-her",
 "Mascara_Concealer",
-"NYX"
+"NYX",
+"NYX Professional Makeup"
 ],
 "in": true
 },
 {
 "t": "Bare With Me Concealer Serum, For Face & Body, Up to 24HR Hydration For Skin",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-bare-with-me-concealer-serum-hydrating-natural-medium-coverage-concealer-for-face-body-upto-24hr-hydration-for-skin",
-"p": 11.42,
-"c": 14.28,
+"p": 14.28,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3-_NYX-_BARE_WITH_ME_SERUM_CONCEALER-_02_LIGHT.jpg?v=1759762970&width=400",
 "type": "Concealer",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "Concealer",
 "CPD_FS26",
 "for-her",
 "Mascara_Concealer",
-"NYX"
+"NYX",
+"NYX Professional Makeup"
 ],
 "in": true
 },
 {
 "t": "Wonder Stick Blush, With Hyaluronic Acid For Hydration, Blendable Texture, Vegan",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-blush-with-hyaluronic-acid-for-hydration-blendable-texture-vegan-wonder-stick",
-"p": 13.06,
-"c": 16.32,
+"p": 16.32,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Wonder_Stick_Blush_9_Coral_N_Deep_peach_03.jpg?v=1760615113&width=400",
 "type": "Blush",
 "tags": [
-"BF_NOPROMO",
 "blush",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "for-her",
 "Loolia Closet",
-"NYX"
+"NYX",
+"NYX2609"
 ],
 "in": true
 },
 {
 "t": "Buttermelt Blush, Powder Blush, Up To 12 H Wear, Fade & Transfer Resistant",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-buttermelt-blush-powder-blush-up-to-12-h-wear-fade-transfer-resistant",
-"p": 10.61,
-"c": 13.26,
+"p": 13.26,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-NYX-BUTTERMELT_BLUSH-04_u_know_butta.jpg?v=1760616965&width=400",
 "type": "Blush",
 "tags": [
-"BF_NOPROMO",
 "blush",
 "Blush_Crush_Nyx",
 "BP_US",
 "budget20",
 "buttermeltstix_bun",
 "CPD_ex_626",
-"cpd_ex_oct26"
+"cpd_ex_oct26",
+"CPD_FS26"
 ],
 "in": false
 },
 {
 "t": "On The Rise Volume Liftscara Mascara",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-on-the-rise-volume-liftscara-mascara",
-"p": 12.24,
-"c": 15.3,
+"p": 15.3,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/OnTheRiseVolume_1ontherise.jpg?v=1760620460&width=400",
 "type": "Mascara",
 "tags": [
-"BF_NOPROMO",
 "Blush_Crush_Nyx",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "Epic_Inky",
 "for-her",
-"mascara"
+"mascara",
+"Mascara_Concealer"
 ],
 "in": true
 },
 {
 "t": "Ultimate Shadow Palette",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-ultimate-shadow-palette",
-"p": 24.48,
-"c": 30.6,
+"p": 30.6,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3-_NYX_-_ULTIMATE_SHADOW_PALETTE_-_01_VINTAGE_JEAN_BABY.jpg?v=1760621100&width=400",
 "type": "Eyeshadow",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20-40",
 "CPD_FS26",
 "Epic_Inky",
 "eyeshadow",
 "for-her",
-"NYX"
+"NYX",
+"NYX Professional Makeup"
 ],
 "in": true
 },
 {
 "t": "Ultimate Glow Shots, Brightening Liquid Eyeshadow",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-ultimate-glow-shots-brightening-liquid-eyeshadow",
-"p": 9.79,
-"c": 12.24,
+"p": 12.24,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Glow_Shots_Liquid_Eyeshadow_1_pear_15.jpg?v=1760686957&width=400",
 "type": "Eyeshadow",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "eyeshadow",
 "for-her",
 "NYX",
-"NYX Professional Makeup"
+"NYX Professional Makeup",
+"NYX2609"
 ],
 "in": true
 },
 {
 "t": "Vivid Matte Liquid Liner",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-vivid-matte-liquid-liner",
-"p": 8.16,
-"c": 10.2,
+"p": 10.2,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/VividMatteEyeliner_1VividMatte.jpg?v=1760688428&width=400",
 "type": "Eyeliner",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "CPD_FS26",
 "Eyeliner",
-"FEATURED_PRODUCTS"
+"FEATURED_PRODUCTS",
+"for-her"
 ],
 "in": false
 },
 {
 "t": "Vivid Brights Colored Liquid Eyeliner",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-vivid-brights-colored-liquid-eyeliner",
-"p": 8.16,
-"c": 10.2,
+"p": 10.2,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vivid_Bright_1_cyan_simp_01.jpg?v=1760689317&width=400",
 "type": "Eyeliner",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "Eyeliner",
 "FEATURED_PRODUCTS",
 "for-her",
-"New In Makeup"
+"New In Makeup",
+"NYX"
 ],
 "in": true
 },
 {
 "t": "Jumbo Eye Pencil, Eyeshadow & Eyeliner Pencil",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-jumbo-eye-pencil-eyeshadow-eyeliner-pencil",
-"p": 6.53,
-"c": 8.16,
+"p": 8.16,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/JumboEyePencil_1yogurt611.jpg?v=1759829418&width=400",
 "type": "Eye Pencil",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_ex_626",
 "cpd_ex_oct26",
 "CPD_FS26",
 "extra20",
-"eyeliner"
+"eyeliner",
+"for-her"
 ],
 "in": true
 },
 {
 "t": "Epic Wear Liquid Liner, Long-Lasting Waterproof Eyeliner",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-epic-wear-liquid-liner-long-lasting-waterproof-eyeliner",
-"p": 10.2,
-"c": 12.75,
+"p": 12.75,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-Epic_Wear_Liquid_Liners-Black.jpg?v=1760691736&width=400",
 "type": "Eyeliner",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "Eyeliner",
 "FEATURED_PRODUCTS",
 "for-her",
-"New In Makeup"
+"New In Makeup",
+"NYX"
 ],
 "in": false
 },
 {
 "t": "Epic Wear Liner Stick, Long-Lasting Eyeliner Pencil",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-epic-wear-liner-stick-long-lasting-eyeliner-pencil",
-"p": 7.75,
-"c": 9.69,
+"p": 9.69,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-EpicWearLinerStick-AllTimeOlive.jpg?v=1760103686&width=400",
 "type": "Eyeliner",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "CPD_FS26",
 "eyeliner",
 "for-her",
 "Loolia Closet",
-"NYX"
-],
-"in": true
-},
-{
-"t": "Epic Smoke Liner Blendable Eyeliner Stick, Vegan Formula",
-"u": "https://looliacloset.com/products/nyx-professional-makeup-epic-smoke-liner-blendable-eyeliner-stick-vegan-formula",
-"p": 10.2,
-"c": 12.75,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3-Epic_Smoke_Liner-Black_Smoke.jpg?v=1760692302&width=400",
-"type": "Eyeliner",
-"tags": [
-"BF_NOPROMO",
-"BP_US",
-"budget20",
-"CPD_FS26",
-"eyeliner",
-"FEATURED_PRODUCTS",
-"for-her",
-"New In Makeup"
-],
-"in": true
-},
-{
-"t": "Epic Ink Liner, Waterproof Liquid Eyeliner, Vegan Formula, Intense Pigment",
-"u": "https://looliacloset.com/products/nyx-professional-makeup-epic-ink-liner-waterproof-liquid-eyeliner-vegan-formula-intense-pigment",
-"p": 10.2,
-"c": 12.75,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3-Epic_Ink_Eyeliner-Black.jpg?v=1760693546&width=400",
-"type": "Eyeliner",
-"tags": [
-"BF_NOPROMO",
-"BP_US",
-"budget20",
-"CPD_FS26",
-"eyeliner",
-"FEATURED_PRODUCTS",
-"for-her",
-"New In Makeup"
-],
-"in": true
-},
-{
-"t": "Zero To Brow Longwear Brow Gel, Transfer-Resistant, Fade-Resistant",
-"u": "https://looliacloset.com/products/nyx-professional-makeup-zero-to-brow-longwear-brow-gel-transfer-resistant-fade-resistant-and-smudge-resistant-vegan",
-"p": 10.61,
-"c": 13.26,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/2-NYX-_ZERO_TO_BROW_GEL_-_TAUPE.jpg?v=1760694367&width=400",
-"type": "Brow Gel",
-"tags": [
-"BF_NOPROMO",
-"BP_US",
-"brows",
-"budget20",
-"CPD_FS26",
-"Day1_Ramadan",
-"FEATURED_PRODUCTS",
-"for-her"
-],
-"in": true
-},
-{
-"t": "Thick It Stick It! Brow Gel",
-"u": "https://looliacloset.com/products/nyx-professional-makeup-thick-it-stick-it-brow-gel",
-"p": 10.61,
-"c": 13.26,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3-_NYX_-_THICK_IT_STICK_IT_BROW_MASCARA_-_01_TAUPE.jpg?v=1760695552&width=400",
-"type": "Brow Gel",
-"tags": [
-"BF_NOPROMO",
-"BP_US",
-"brows",
-"budget20",
-"CPD_FS26",
-"Day1_Ramadan",
-"FEATURED_PRODUCTS",
-"for-her"
-],
-"in": true
-},
-{
-"t": "The Brow Glue Instant Brow Styler",
-"u": "https://looliacloset.com/products/nyx-professional-makeup-the-brow-glue-instant-brow-styler",
-"p": 8.16,
-"c": 10.2,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/4-_NYX-_THE_BROW_GLUE_STICK_-_01.jpg?v=1760696582&width=400",
-"type": "Brow Gel",
-"tags": [
-"BF_NOPROMO",
-"Blush_Crush_Nyx",
-"BP_US",
-"brows",
-"budget20",
-"CPD_ex_626",
-"cpd_ex_oct26",
-"CPD_FS26"
-],
-"in": true
-},
-{
-"t": "Powder Louder, Brow Pencil, 12Hr Wear, Buildable Micro-Fibers",
-"u": "https://looliacloset.com/products/nyx-professional-makeup-powder-louder-brow-pencil-12hr-wear-buildable-micro-fibers",
-"p": 8.16,
-"c": 10.2,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/2-POWDERLOUDER-SOFTBROWN.jpg?v=1760101815&width=400",
-"type": "Brow Pencil",
-"tags": [
-"BF_NOPROMO",
-"BP_US",
-"brows",
-"budget20",
-"CPD_ex_626",
-"cpd_ex_oct26",
-"CPD_FS26",
-"eyebrow pencil"
-],
-"in": true
-},
-{
-"t": "Micro Brow Pencil, Ultra-Fine, Dual-Ended, Precise Eyebrow Pencil",
-"u": "https://looliacloset.com/products/nyx-professional-makeup-micro-brow-pencil-ultra-fine-dual-ended-precise-eyebrow-pencil-with-retractable-tip-and-spoolie-brush",
-"p": 8.98,
-"c": 11.22,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-MICROBROWPENCIL-ESPRESSO_1e08166c-d9f5-4be1-aace-86bbb373e9f9.jpg?v=1759831032&width=400",
-"type": "Brow Pencil",
-"tags": [
-"BF_NOPROMO",
-"BP_US",
-"budget20",
-"CPD_FS26",
-"eyebrow pencil",
-"for-her",
 "NYX",
 "NYX Professional Makeup"
 ],
 "in": true
 },
 {
+"t": "Epic Smoke Liner Blendable Eyeliner Stick, Vegan Formula",
+"u": "https://looliacloset.com/products/nyx-professional-makeup-epic-smoke-liner-blendable-eyeliner-stick-vegan-formula",
+"p": 12.75,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3-Epic_Smoke_Liner-Black_Smoke.jpg?v=1760692302&width=400",
+"type": "Eyeliner",
+"tags": [
+"BP_US",
+"budget20",
+"CPD_FS26",
+"eyeliner",
+"FEATURED_PRODUCTS",
+"for-her",
+"New In Makeup",
+"NYX"
+],
+"in": true
+},
+{
+"t": "Epic Ink Liner, Waterproof Liquid Eyeliner, Vegan Formula, Intense Pigment",
+"u": "https://looliacloset.com/products/nyx-professional-makeup-epic-ink-liner-waterproof-liquid-eyeliner-vegan-formula-intense-pigment",
+"p": 12.75,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3-Epic_Ink_Eyeliner-Black.jpg?v=1760693546&width=400",
+"type": "Eyeliner",
+"tags": [
+"BP_US",
+"budget20",
+"CPD_FS26",
+"eyeliner",
+"FEATURED_PRODUCTS",
+"for-her",
+"New In Makeup",
+"NYX"
+],
+"in": true
+},
+{
+"t": "Zero To Brow Longwear Brow Gel, Transfer-Resistant, Fade-Resistant",
+"u": "https://looliacloset.com/products/nyx-professional-makeup-zero-to-brow-longwear-brow-gel-transfer-resistant-fade-resistant-and-smudge-resistant-vegan",
+"p": 13.26,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/2-NYX-_ZERO_TO_BROW_GEL_-_TAUPE.jpg?v=1760694367&width=400",
+"type": "Brow Gel",
+"tags": [
+"BP_US",
+"brows",
+"budget20",
+"CPD_FS26",
+"Day1_Ramadan",
+"FEATURED_PRODUCTS",
+"for-her",
+"New In Makeup"
+],
+"in": true
+},
+{
+"t": "Thick It Stick It! Brow Gel",
+"u": "https://looliacloset.com/products/nyx-professional-makeup-thick-it-stick-it-brow-gel",
+"p": 13.26,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3-_NYX_-_THICK_IT_STICK_IT_BROW_MASCARA_-_01_TAUPE.jpg?v=1760695552&width=400",
+"type": "Brow Gel",
+"tags": [
+"BP_US",
+"brows",
+"budget20",
+"CPD_FS26",
+"Day1_Ramadan",
+"FEATURED_PRODUCTS",
+"for-her",
+"NYX"
+],
+"in": true
+},
+{
+"t": "The Brow Glue Instant Brow Styler",
+"u": "https://looliacloset.com/products/nyx-professional-makeup-the-brow-glue-instant-brow-styler",
+"p": 10.2,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/4-_NYX-_THE_BROW_GLUE_STICK_-_01.jpg?v=1760696582&width=400",
+"type": "Brow Gel",
+"tags": [
+"Blush_Crush_Nyx",
+"BP_US",
+"brows",
+"budget20",
+"CPD_ex_626",
+"cpd_ex_oct26",
+"CPD_FS26",
+"Epic_Inky"
+],
+"in": true
+},
+{
+"t": "Powder Louder, Brow Pencil, 12Hr Wear, Buildable Micro-Fibers",
+"u": "https://looliacloset.com/products/nyx-professional-makeup-powder-louder-brow-pencil-12hr-wear-buildable-micro-fibers",
+"p": 10.2,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/2-POWDERLOUDER-SOFTBROWN.jpg?v=1760101815&width=400",
+"type": "Brow Pencil",
+"tags": [
+"BP_US",
+"brows",
+"budget20",
+"CPD_ex_626",
+"cpd_ex_oct26",
+"CPD_FS26",
+"eyebrow pencil",
+"for-her"
+],
+"in": true
+},
+{
+"t": "Micro Brow Pencil, Ultra-Fine, Dual-Ended, Precise Eyebrow Pencil",
+"u": "https://looliacloset.com/products/nyx-professional-makeup-micro-brow-pencil-ultra-fine-dual-ended-precise-eyebrow-pencil-with-retractable-tip-and-spoolie-brush",
+"p": 11.22,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-MICROBROWPENCIL-ESPRESSO_1e08166c-d9f5-4be1-aace-86bbb373e9f9.jpg?v=1759831032&width=400",
+"type": "Brow Pencil",
+"tags": [
+"BP_US",
+"budget20",
+"CPD_FS26",
+"eyebrow pencil",
+"for-her",
+"NYX",
+"NYX Professional Makeup",
+"NYX2609"
+],
+"in": true
+},
+{
 "t": "Fill & Fluff Eyebrow Pomade Pencil",
 "u": "https://looliacloset.com/products/nyx-professional-makeup-fill-fluff-eyebrow-pomade-pencil",
-"p": 10.61,
-"c": 13.26,
+"p": 13.26,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3-_NYX-_FILL_FLUFF_EYEBROW-04_CHOCOLATE.jpg?v=1759932832&width=400",
 "type": "Brow Pencil",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "brows",
 "budget20",
 "CPD_FS26",
 "Day1_Ramadan",
 "for-her",
-"Loolia Closet"
+"Loolia Closet",
+"NYX"
 ],
 "in": true
 },
@@ -36554,7 +36608,7 @@
 "Day17_Ramadan",
 "discount-20-to-30"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Compact Hairdryer",
@@ -36754,7 +36808,7 @@
 "Day17_Ramadan",
 "discount-20-to-30"
 ],
-"in": false
+"in": true
 },
 {
 "t": "PRO-Ceramic Extra Wide Plate Hair Straightener",
@@ -37052,7 +37106,7 @@
 "discount-20-and-under",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
-"New_Price_cj"
+"lld-openstock-dec26"
 ],
 "in": true
 },
@@ -37265,7 +37319,7 @@
 "FEATURED_PRODUCTS",
 "for-her"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Quickliner™ For Brows Eyebrow Pencil",
@@ -37850,20 +37904,20 @@
 {
 "t": "Lifter Gloss Lip Gloss Makeup with Hyaluronic Acid for smooth and hydrated lips",
 "u": "https://looliacloset.com/products/maybelline-lifter-lip-gloss",
-"p": 8.0,
-"c": 10.0,
+"p": 10.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Maybelline_New_York_-_Lifter_Gloss_Lip_Gloss_Makeup_with_Hyaluronic_Acid_for_smooth_and_hydrated_lips_-_Ice.jpg?v=1752477827&width=400",
 "type": "Lip Gloss",
 "tags": [
 "ALL_PRODUCTS",
 "Beach Day Essentials",
-"BF_NOPROMO",
 "Birthday26",
 "BP_US",
 "budget20",
 "budget<10",
-"Casual_Makeup"
+"Casual_Makeup",
+"CPD-exc-0326"
 ],
 "in": true
 },
@@ -38765,7 +38819,7 @@
 "discount-20-and-under",
 "eid-offers-1"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Ana Abiyedh Rouge All Over Spray",
@@ -38805,7 +38859,7 @@
 "lid-lld-26",
 "LID_LLD_26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Acqua Di Giò Profondo Eau De Toilette",
@@ -38865,7 +38919,7 @@
 "Eau De Parfum",
 "for-her"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Oil Control Moisturising Gel-Cream For Oily Skin",
@@ -38925,7 +38979,7 @@
 "check-sets",
 "discount-20-and-under"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Idôle Café Crush Maxi Palette",
@@ -39954,7 +40008,7 @@
 "discount-20-to-30",
 "first_in_collection"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Anthelios UVMune 400 Oil Control Invisible Fluid Sunscreen SPF 50+ for Oily Skin",
@@ -40891,7 +40945,7 @@
 "The_Ordinary",
 "TREAT"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Multi-Peptide Serum for Hair Density",
@@ -42873,8 +42927,8 @@
 {
 "t": "L’Oréal Paris Makeup Infaillible 32H Freshwear Liquid Foundation, Vitamin C,  SPF25",
 "u": "https://looliacloset.com/products/loreal-paris-infaillible-32h-fresh-wear-foundation",
-"p": 13.7,
-"c": 17.12,
+"p": 17.12,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/15_c17431a9-65b6-4132-afd6-8835de6d8a81.png?v=1756283435&width=400",
 "type": "Foundation",
@@ -42882,11 +42936,11 @@
 "[Other]",
 "ALL_PRODUCTS",
 "beauty",
-"BF_NOPROMO",
 "Birthday26",
 "BP_France",
 "btpcat_main_57806585934",
-"btpcat_main_57806848078"
+"btpcat_main_57806848078",
+"btpcat_main_57857671246"
 ],
 "in": true
 },
@@ -44598,20 +44652,20 @@
 {
 "t": "Infallible Laque Resistance Liquid Lipstick",
 "u": "https://looliacloset.com/products/infallible-laque-resistance-liquid-lipstick",
-"p": 11.6,
-"c": 14.5,
+"p": 14.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/InfallibleLaqueResistance420.jpg?v=1754555020&width=400",
 "type": "Lipstick",
 "tags": [
-"BF_NOPROMO",
 "BP_France",
 "budget20",
 "budget<10",
 "CPD-exc-0326",
 "cpd-exc-0426",
 "CPD_ALL",
-"CPD_ex_626"
+"CPD_ex_626",
+"CPD_EXC_17March"
 ],
 "in": true
 },
@@ -45888,7 +45942,7 @@
 "check-sets",
 "discount-20-to-30"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Hydra Zen Cream Hydrating & Soothing",
@@ -46208,20 +46262,20 @@
 {
 "t": "Lumi Le Liquid Blush with a Glowy Radiant Natural Blush Finish, Weightless and Buildable",
 "u": "https://looliacloset.com/products/lumi-le-liquid-blush-with-a-glowy-radiant-natural-blush-finish-weightless-and-buildable",
-"p": 10.8,
-"c": 13.5,
+"p": 13.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/L_Oreal_Paris_Lumi_Blush_625.png?v=1752135463&width=400",
 "type": "Blush",
 "tags": [
-"BF_NOPROMO",
 "Blush",
 "BP_France",
 "budget20",
 "budget<10",
 "CPD_ALL",
 "CPD_CS",
-"CPD_Exc_Nov26"
+"CPD_Exc_Nov26",
+"CPD_FS26"
 ],
 "in": true
 },
@@ -46543,7 +46597,7 @@
 "face&body",
 "first_in_collection"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Shock Plump",
@@ -48884,20 +48938,20 @@
 {
 "t": "Sunkisser 12H Longwear Multi-use Matte Liquid Blush, Bronzer, Blendable, Buildable",
 "u": "https://looliacloset.com/products/sunkisser-12h-longwear-multi-use-matte-liquid-blush-bronzer-blendable-buildable",
-"p": 8.64,
-"c": 10.8,
+"p": 10.8,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/30PinkMirageHazyMatteSunkisserArtboard1-100.jpg?v=1750418470&width=400",
 "type": "Blush",
 "tags": [
-"BF_NOPROMO",
 "blush",
 "BP_US",
 "budget20",
 "budget<10",
 "CPD_ALL",
 "CPD_CS",
-"CPD_FS26"
+"CPD_FS26",
+"Day13_ramadan"
 ],
 "in": true
 },
@@ -49304,20 +49358,20 @@
 {
 "t": "Sunkisser Multi-Use Liquid Blush And Bronzer",
 "u": "https://looliacloset.com/products/sunkisser-multi-use-liquid-blush-and-bronzer",
-"p": 8.64,
-"c": 10.8,
+"p": 10.8,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Maybelline_New_York_-_Sunkisser_Multi-Use_Liquid_Blush_And_Bronzer_-_02_Uptown_Glow.jpg?v=1747299032&width=400",
 "type": "Blush",
 "tags": [
-"BF_NOPROMO",
 "blush",
 "BP_US",
 "budget20",
 "budget<10",
 "CPD_ALL",
 "CPD_CS",
-"CPD_FS26"
+"CPD_FS26",
+"Day13_ramadan"
 ],
 "in": true
 },
@@ -51309,10 +51363,10 @@
 "Anastasia Beverly Hills",
 "BF_2025",
 "BF_ABH_30",
+"BF_NOPROMO",
 "Blue_Monday26",
 "BP_US",
-"budget20_50",
-"check-sets"
+"budget20_50"
 ],
 "in": true
 },
@@ -51394,7 +51448,7 @@
 "check-sets",
 "discount-20-and-under"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Double Wear Stay In Place Concealer",
@@ -53117,20 +53171,20 @@
 {
 "t": "Plump Ambition Hyaluron Lip Oil, 24HR Hydration and Volumizing Shine",
 "u": "https://looliacloset.com/products/oap-plump-ambition",
-"p": 11.04,
-"c": 13.8,
+"p": 13.8,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/PA_worth_it.jpg?v=1746425045&width=400",
 "type": "Lip Oil",
 "tags": [
 "Beach Day Essentials",
-"BF_NOPROMO",
 "BP_France",
 "budget20",
 "budget<10",
 "CPD_ALL",
 "CPD_CS",
-"CPD_FS26"
+"CPD_FS26",
+"Day13_ramadan"
 ],
 "in": true
 },
@@ -53712,7 +53766,7 @@
 "discount-20-and-under",
 "Kiehl Sampling Campaign"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Idôle Power Eau De Parfum",
@@ -53817,20 +53871,20 @@
 {
 "t": "Super Stay Lumi-Matte, Light As Air Foundation - 30H Longwear",
 "u": "https://looliacloset.com/products/super-stay-lumi-matte-light-as-air-foundation-30h-longwear-1",
-"p": 11.2,
-"c": 14.0,
+"p": 14.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Maybelline_New_York_-_Super_Stay_Lumi-Matte_Light_As_Air_Foundation_-_30H_Longwear_-_128.jpg?v=1747240406&width=400",
 "type": "Foundation",
 "tags": [
-"BF_NOPROMO",
 "BP_US",
 "budget20",
 "budget<10",
 "CPD_ALL",
 "CPD_FS26",
 "Discount_26",
-"ENDOFSUMMER"
+"ENDOFSUMMER",
+"EX_CPD"
 ],
 "in": true
 },
@@ -55111,7 +55165,7 @@
 "eye cream",
 "Kiehl Sampling Campaign"
 ],
-"in": false
+"in": true
 },
 {
 "t": "3-in-1 Refreshing and Moisturizing Micellar Water, Cleanse, Remove Makeup and Soothe, for Sensitive and Normal to Dry Skin, 400ml",
@@ -55251,7 +55305,7 @@
 "CeraVe",
 "cerave_open"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Moisturising Cream for Dry to Very Dry Skin",
@@ -55311,7 +55365,7 @@
 "check-sets",
 "Dermocosmetics"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Eye Repair Cream for Dark Circles and Puffiness",
@@ -55451,7 +55505,7 @@
 "cerave_open",
 "check-sets"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Super UV Invisible Serum Sunscreen",
@@ -55671,7 +55725,7 @@
 "deodorant roll-on",
 "discount-20-to-30"
 ],
-"in": false
+"in": true
 },
 {
 "t": "48 Hour No Marks Anti-Perspirant Spray Deodorant",
@@ -55731,7 +55785,7 @@
 "dermo must",
 "discount-20-to-30"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Liftactiv Supreme HA Filler Hyaluronic Acid Serum To Reduce Wrinkles, Plump, & Smooth",
@@ -55791,7 +55845,7 @@
 "discount-20-to-30",
 "first_in_collection"
 ],
-"in": false
+"in": true
 },
 {
 "t": "48 Hours Anti Perspirant Beauty Deodorant for Women",
@@ -55871,7 +55925,7 @@
 "Deodorant",
 "dermo must"
 ],
-"in": false
+"in": true
 },
 {
 "t": "72 Hours Stress Resist Excessive Perspiration Deodorant",
@@ -55911,7 +55965,7 @@
 "Deodorant",
 "discount-20-to-30"
 ],
-"in": false
+"in": true
 },
 {
 "t": "96 Hour Clinical Control Deodorant for Women",
@@ -55971,7 +56025,7 @@
 "ENDOFSUMMER",
 "first_in_collection"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Capital Soleil BB Anti Shine Tinted Sunscreen for Combination to Oily Skin SPF 50+",
@@ -56071,7 +56125,7 @@
 "discount-20-to-30",
 "first_in_collection"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Dercos Anti Dandruff Shampoo for Dry hair",
@@ -56311,7 +56365,7 @@
 "discount-20-to-30",
 "first_in_collection"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Liftactiv Collagen Specialist Day Cream Anti Aging Face Moisturizer",
@@ -56331,7 +56385,7 @@
 "discount-20-to-30",
 "first_in_collection"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Liftactiv Collagen Specialist Night Cream Anti Aging Face Moisturizer",
@@ -56351,7 +56405,7 @@
 "cream",
 "discount-20-to-30"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Liftactiv Supreme Anti Aging Face Moisturizer Day Cream",
@@ -56411,7 +56465,7 @@
 "dermo must",
 "discount-20-to-30"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Normaderm Phytosolution Face Cleanser Gel for Oily/Acne Skin",
@@ -56451,7 +56505,7 @@
 "cleanser",
 "Day4_Ramadan"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Normaderm Pore Tightening Toner for Oily/Acne Skin with Salicylic and Glycolic acid",
@@ -56470,6 +56524,26 @@
 "discount-20-to-30",
 "first_in_collection",
 "LDB"
+],
+"in": false
+},
+{
+"t": "Mineralizing Thermal Water, Hydrating Face Mist with Natural Antioxidants",
+"u": "https://looliacloset.com/products/vichy-mineralizing-thermal-water-hydrating-face-mist-with-natural-antioxidants-150ml",
+"p": 11.58,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Mineralizing_Thermal_Water_Hydrating_Face_Mist_with_Natural_Antioxidants_150ml.jpg?v=1741867712&width=400",
+"type": "Face Mist",
+"tags": [
+"Beach Day Essentials",
+"BF_2025",
+"Blue_Monday26",
+"BP_France",
+"budget<10",
+"check-sets",
+"discount-20-to-30",
+"Face Mist"
 ],
 "in": false
 }

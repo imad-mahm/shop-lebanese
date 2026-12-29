@@ -74,7 +74,7 @@
 {
 "t": "Custom Order",
 "u": "https://exotica.com/products/custom-order-2",
-"p": 26.0,
+"p": 400.0,
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/0000_produced_at_exotica.jpg?v=1744022321&width=400",
@@ -182,7 +182,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/SesobelChocolate-DippedOrangeSlices.png?v=1796287967&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Pink Poinsettias Box",
@@ -262,7 +262,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Fiery Tulips",
@@ -302,7 +302,7 @@
 "For Her",
 "For Him"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Poinsettia Velvet",
@@ -362,7 +362,7 @@
 "For Him",
 "For Mom"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Slice of Joy",
@@ -532,7 +532,7 @@
 "Housewarming",
 "Indoor Plants"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Garden Reverie",
@@ -721,7 +721,7 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Winter Cottage",
@@ -1132,7 +1132,7 @@
 "tags": [
 "preorder"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Medium Dracaena Fragrans",
@@ -1143,7 +1143,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Dracaena_M.jpg?v=1791201271&width=400",
 "type": "Plants",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Small Peace Lily",
@@ -1178,7 +1178,7 @@
 "Indoor Plants",
 "Plants"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Blush Memories",
@@ -1217,7 +1217,7 @@
 "Love & Romance",
 "Red"
 ],
-"in": true
+"in": false
 },
 {
 "t": "White Majesty",
@@ -1232,7 +1232,7 @@
 "Flower Boxes",
 "WHITE"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Heavenly White",
@@ -1296,7 +1296,7 @@
 "Love & Romance",
 "Red"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Pink Harmony",
@@ -1335,7 +1335,7 @@
 "Pink",
 "Roses"
 ],
-"in": true
+"in": false
 },
 {
 "t": "50 Pink Roses",
@@ -2001,7 +2001,7 @@
 "For Teta",
 "Fuschia"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Nature's Legacy",
@@ -2138,7 +2138,7 @@
 "Pink",
 "Roses"
 ],
-"in": false
+"in": true
 },
 {
 "t": "12 White Roses",
@@ -2564,7 +2564,7 @@
 "p": 148.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/success_sparkle.png?v=1798024884&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Success_Sparkles_58bf5823-3680-47ba-83df-e1e7a793674f.png?v=1798465458&width=400",
 "type": "Flowers",
 "tags": [
 "Congratulations",
@@ -2622,7 +2622,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Love_Balloons.jpg?v=1779105858&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Get Well Soon Balloon",
@@ -2892,7 +2892,7 @@
 "For Him",
 "For Mom"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Delicate Dance",
@@ -3134,7 +3134,7 @@
 "Mixed Colors",
 "Mixed Flowers"
 ],
-"in": false
+"in": true
 },
 {
 "t": "S-Shape Elm Bonsai",
@@ -3324,7 +3324,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Catch My Heart",
@@ -3338,7 +3338,7 @@
 "Indoor Plants",
 "Plants"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Optistar Spears",
@@ -3376,7 +3376,7 @@
 "For Teta",
 "Indoor Plants"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Purple Radiance",
@@ -3440,7 +3440,7 @@
 "Plants",
 "Thank You"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Ruby Reds",
@@ -3520,7 +3520,7 @@
 "Graduation",
 "Love & Romance"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Pink Paradise",
@@ -3528,7 +3528,7 @@
 "p": 76.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/PinkParadise.png?v=1796028273&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/pink_paradise.png?v=1798444675&width=400",
 "type": "Flowers",
 "tags": [
 "Birthdays",
@@ -3628,7 +3628,7 @@
 "Housewarming",
 "Indoor Plants"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Rooted Love",
@@ -3698,7 +3698,7 @@
 "For Teta",
 "Housewarming"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Red Lips",
@@ -3718,7 +3718,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Shining Orchid",
@@ -3769,7 +3769,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/LuxurySablesGourmetsChocolateBox.png?v=1796048579&width=400",
 "type": "Add-Ons",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "White Nobile",
@@ -3895,7 +3895,7 @@
 "Indoor Plants",
 "Plants"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Optistar Asian",
@@ -3915,7 +3915,7 @@
 "Get Well Soon",
 "Housewarming"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Grand Christmas Star",
@@ -3935,7 +3935,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Centerpiece Magic",
@@ -3970,7 +3970,7 @@
 "Indoor Plants",
 "Plants"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Blushing Orchid",
@@ -4381,7 +4381,7 @@
 "For Friends",
 "For Her"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Drappier Champagne",
@@ -4402,14 +4402,14 @@
 "p": 49.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Inner_Peace1.jpg?v=1796126799&width=400",
+"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Inner_Peace.png?v=1798443055&width=400",
 "type": "Flowers",
 "tags": [
 "contains-roses",
 "Flower Boxes",
 "WHITE"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Coffea Arabica",
@@ -4465,7 +4465,7 @@
 "For Him",
 "For Kids"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Love, Actually",
@@ -4582,7 +4582,7 @@
 "Red",
 "Roses"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Petal Poise",
@@ -4722,7 +4722,7 @@
 "For Friends",
 "For Her"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Colorful Sprinkles",
@@ -5056,7 +5056,7 @@
 "New Born",
 "Teddy Bears"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Add Large Vase",
@@ -5164,7 +5164,7 @@
 "Handheld Bouquets",
 "poly-rose-bouquet"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Sablés Gourmets Small Box",
@@ -5215,7 +5215,7 @@
 "Fuschia",
 "Graduation"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Bonsai Essence",
@@ -5409,7 +5409,7 @@
 "Indoor Plants",
 "Medium"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Love",
@@ -5629,7 +5629,7 @@
 "For Him",
 "For Kids"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Blush Elegance",
@@ -5700,7 +5700,7 @@
 "For Teta",
 "Housewarming"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Wines & Spirits",
@@ -6082,7 +6082,7 @@
 "Love & Romance",
 "Red"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Desert Giant",
@@ -6115,7 +6115,7 @@
 "Red",
 "Roses"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Tender Feeling",
@@ -6131,7 +6131,7 @@
 "Mixed Flowers",
 "Pink"
 ],
-"in": false
+"in": true
 },
 {
 "t": "50 White Roses",
@@ -6235,7 +6235,7 @@
 "Red",
 "Roses"
 ],
-"in": true
+"in": false
 },
 {
 "t": "I'm Yours",
@@ -6255,7 +6255,7 @@
 "Red",
 "Roses"
 ],
-"in": true
+"in": false
 },
 {
 "t": "EL IXSIR Red Lebanon",
@@ -6461,7 +6461,7 @@
 "Love & Romance",
 "Red"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Moulin Rouge",
@@ -6480,7 +6480,7 @@
 "Love & Romance",
 "Red"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Ma Vie",
@@ -6539,6 +6539,6 @@
 "New Born",
 "Pink"
 ],
-"in": false
+"in": true
 }
 ]
