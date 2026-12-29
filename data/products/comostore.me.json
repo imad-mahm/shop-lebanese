@@ -1180,8 +1180,8 @@
 {
 "t": "LOVE MOSCHINO LOGO FURRY BOOTS",
 "u": "https://comostore.me/products/love-moschino-logo-furry-boots",
-"p": 250.0,
-"c": null,
+"p": 200.0,
+"c": 250.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-12-11T163743.260.png?v=1796999965&width=400",
 "type": "Boots",
@@ -1200,8 +1200,8 @@
 {
 "t": "LOVE MOSCHINO LOGO POCKET BOOTS",
 "u": "https://comostore.me/products/love-moschino-logo-pocket-boots",
-"p": 240.0,
-"c": null,
+"p": 192.0,
+"c": 240.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-12-11T162705.004.png?v=1796999695&width=400",
 "type": "Boots",
@@ -1220,7 +1220,7 @@
 {
 "t": "LOVE MOSCHINO SHORT  BLACK RUBBER BOOTS",
 "u": "https://comostore.me/products/love-moschino-short-black-rubber-boots",
-"p": 330.0,
+"p": 264.0,
 "c": 330.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-12-11T161025.454.png?v=1796998266&width=400",
@@ -1240,7 +1240,7 @@
 {
 "t": "LOVE MOSCHINO BLACK RUBBER BOOTS",
 "u": "https://comostore.me/products/love-moschino-black-rubber-boots",
-"p": 380.0,
+"p": 304.0,
 "c": 380.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-12-11T160654.069.png?v=1796998072&width=400",
@@ -1260,7 +1260,7 @@
 {
 "t": "LOVE MOSCHINO DECOLLETE HEELS",
 "u": "https://comostore.me/products/love-moschino-decollete-heels",
-"p": 325.0,
+"p": 260.0,
 "c": 325.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-12-11T145423.948.png?v=1796993862&width=400",
@@ -2136,7 +2136,7 @@
 "nada-hidden",
 "new mario valentino"
 ],
-"in": true
+"in": false
 },
 {
 "t": "LUISA WANG LARGE LEATHER BLACK HANDLE BAG",
@@ -2360,7 +2360,7 @@
 {
 "t": "LOVE MOSCHINO FAUX-FUR BOOTS",
 "u": "https://comostore.me/products/love-moschino-faux-fur-boots",
-"p": 330.0,
+"p": 264.0,
 "c": 330.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-11-19T230423.681.png?v=1795122335&width=400",
@@ -2380,7 +2380,7 @@
 {
 "t": "LOVE MOSCHINO SLINGBACK NUDE HIGH HEELS",
 "u": "https://comostore.me/products/love-moschino-slingback-nude-high-heels",
-"p": 310.0,
+"p": 248.0,
 "c": 310.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-11-19T225618.059.png?v=1795121791&width=400",
@@ -2400,7 +2400,7 @@
 {
 "t": "LOVE MOSCHINO SLINGBACK HIGH HEELS",
 "u": "https://comostore.me/products/love-moschino-slingback-high-heels",
-"p": 310.0,
+"p": 248.0,
 "c": 310.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-11-19T221439.960.png?v=1795119306&width=400",
@@ -4687,7 +4687,7 @@
 "pinko in lebanon",
 "pinko in lebanon online"
 ],
-"in": true
+"in": false
 },
 {
 "t": "GOLDEN GOOSE SUPERSTAR CLASSIC STAR SNEAKERS",
@@ -4707,7 +4707,7 @@
 "golden goose lebanon",
 "Golden Goose love by como"
 ],
-"in": true
+"in": false
 },
 {
 "t": "GOLDEN GOOSE SUPERSTAR NATURAL SUEDE SABOT SNEAKERS",
@@ -4810,11 +4810,11 @@
 {
 "t": "KARL LAGERFELD 105MM SARABANDE STUDDED PUMP",
 "u": "https://comostore.me/products/karl-lagerfeld-105mm-sarabande-studded-pump",
-"p": 272.0,
+"p": 224.0,
 "c": 320.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/73D12DC4-00E2-4158-B9F3-57D0C9E8B06A.png?v=1793352644&width=400",
-"type": "HEELS",
+"type": "Heels",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -4890,7 +4890,7 @@
 {
 "t": "EMPORIO ARMANI LEATHER WITH TOP HANDLE HANDBAG",
 "u": "https://comostore.me/products/emporio-armani-leather-with-top-handle-handbag-1",
-"p": 345.0,
+"p": 324.0,
 "c": 405.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/79.png?v=1794179363&width=400",
@@ -4910,7 +4910,7 @@
 {
 "t": "EMPORIO ARMANI LEATHER WITH TOP HANDLE HANDBAG",
 "u": "https://comostore.me/products/emporio-armani-leather-with-top-handle-handbag",
-"p": 345.0,
+"p": 324.0,
 "c": 405.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/81.png?v=1794179420&width=400",
@@ -4930,7 +4930,7 @@
 {
 "t": "EMPORIO ARMANI LARGE SHOPPER BAG WITH PALMELLATO FINISH",
 "u": "https://comostore.me/products/emporio-armani-large-shopper-bag-with-palmellato-finish-1",
-"p": 357.0,
+"p": 336.0,
 "c": 420.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/83.png?v=1794179474&width=400",
@@ -4950,7 +4950,7 @@
 {
 "t": "EMPORIO ARMANI MEDIUM SHOPPER BAG WITH PALMELLATO FINISH",
 "u": "https://comostore.me/products/emporio-armani-medium-shopper-bag-with-palmellato-finish",
-"p": 335.0,
+"p": 316.0,
 "c": 395.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/85.png?v=1794179550&width=400",
@@ -4970,7 +4970,7 @@
 {
 "t": "EMPORIO ARMANI MEDIUM SHOPPER BAG WITH PALMELLATO FINISH",
 "u": "https://comostore.me/products/emporio-armani-medium-shopper-bag-with-palmellato-finish-copy",
-"p": 335.0,
+"p": 316.0,
 "c": 395.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/87.png?v=1794179589&width=400",
@@ -5010,7 +5010,7 @@
 {
 "t": "EMPORIO ARMANI MY EA IMITATION LEATHER BAG",
 "u": "https://comostore.me/products/emporio-armani-my-ea-imitation-leather-bag",
-"p": 298.0,
+"p": 280.0,
 "c": 350.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/90.png?v=1794179749&width=400",
@@ -5110,11 +5110,11 @@
 {
 "t": "KARL LAGERFELD K/SIGNATURE CARAMEL LOGO BELT",
 "u": "https://comostore.me/products/karl-lagerfeld-k-signature-caramel-logo-belt",
-"p": 135.0,
-"c": null,
+"p": 114.0,
+"c": 135.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/7673A0DB-064B-4A15-81B4-2187BE91A53B.png?v=1793352538&width=400",
-"type": "BELTS",
+"type": "Belt",
 "tags": [
 "buy KARL in lebanon",
 "buy karl lagerfeld in lebanon",
@@ -5190,7 +5190,7 @@
 {
 "t": "LOVE MOSCHINO LOGO LETTERING BLACK SHOULDER BAG",
 "u": "https://comostore.me/products/love-moschino-logo-lettering-black-shoulder-bag",
-"p": 234.0,
+"p": 220.0,
 "c": 275.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/79B19387-D6B0-4635-8AF7-023693A44A94.png?v=1793352516&width=400",
@@ -5390,7 +5390,7 @@
 {
 "t": "LOVE MOSCHINO LOGO LETTERING BLACK SMALL BAG",
 "u": "https://comostore.me/products/love-moschino-logo-lettering-black-small-bag",
-"p": 251.0,
+"p": 236.0,
 "c": 295.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/92929B0D-44E1-47F3-AAF7-467CED94F9EB.png?v=1793352454&width=400",
@@ -5410,7 +5410,7 @@
 {
 "t": "LOVE MOSCHINO LOGO LETTERING BLACK TOTE BAG",
 "u": "https://comostore.me/products/love-moschino-logo-lettering-black-tote-bag",
-"p": 255.0,
+"p": 240.0,
 "c": 300.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/EB6A3551-0022-45CA-BA45-0E101C56A591.png?v=1793352448&width=400",
@@ -5430,7 +5430,7 @@
 {
 "t": "LOVE MOSCHINO LEATHER BROWN TOTE BAG",
 "u": "https://comostore.me/products/love-moschino-leather-brown-tote-bag",
-"p": 255.0,
+"p": 240.0,
 "c": 300.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/D14DEDEA-9CA0-4A67-9D2E-110061947E2B.png?v=1793352441&width=400",
@@ -5590,7 +5590,7 @@
 {
 "t": "LOVE MOSCHINO GOLD HEART SKI BOOTS",
 "u": "https://comostore.me/products/love-moschino-gold-heart-ski-boots",
-"p": 149.0,
+"p": 140.0,
 "c": 175.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/671C974C-C352-4960-9C20-0292C03C82C8.png?v=1793352391&width=400",
@@ -5610,7 +5610,7 @@
 {
 "t": "LOVE MOSCHINO LOGO HEART SNOW BOOTS",
 "u": "https://comostore.me/products/love-moschino-logo-heart-snow-boots",
-"p": 183.0,
+"p": 172.0,
 "c": 215.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/69D4F108-F725-4205-ABB6-65825975538A.png?v=1793352385&width=400",
@@ -6850,7 +6850,7 @@
 {
 "t": "EMPORIO ARMANI LOGO SMALL NUDE TOTE BAG",
 "u": "https://comostore.me/products/emporio-armani-logo-small-nude-tote-bag",
-"p": 276.0,
+"p": 260.0,
 "c": 325.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/92.png?v=1794179806&width=400",
@@ -7503,7 +7503,7 @@
 {
 "t": "EMPORIO ARMANI LILLY CROSSBODY STRAP BAG",
 "u": "https://comostore.me/products/emporio-armani-lilly-crossbody-strap-bag",
-"p": 217.0,
+"p": 204.0,
 "c": 255.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/94.png?v=1794179869&width=400",
@@ -7523,7 +7523,7 @@
 {
 "t": "EMPORIO ARMANI TAUPE SHOULDER STRAP BAG",
 "u": "https://comostore.me/products/emporio-armani-taupe-shoulder-strap-bag",
-"p": 217.0,
+"p": 204.0,
 "c": 255.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/96.png?v=1794179930&width=400",
@@ -7543,7 +7543,7 @@
 {
 "t": "EMPORIO ARMANI NAVY SHOULDER STRAP BAG",
 "u": "https://comostore.me/products/emporio-armani-navy-shoulder-strap-bag",
-"p": 217.0,
+"p": 204.0,
 "c": 255.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/98.png?v=1794179992&width=400",
@@ -8608,7 +8608,7 @@
 "c": 135.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/sandslidebeige1.jpg?v=1793350672&width=400",
-"type": "SLIDES",
+"type": "Slides",
 "tags": [
 "buy KARL in lebanon",
 "buy karl lagerfeld in lebanon",
@@ -8728,7 +8728,7 @@
 "c": 240.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/68431B13-93A2-4C7A-A68D-9E3B131E2741.png?v=1793350608&width=400",
-"type": "BOOTS",
+"type": "Boots",
 "tags": [
 "buy karl lagerfeld in lebanon",
 "karl lagerfeld",
@@ -8968,7 +8968,7 @@
 "c": 365.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/1_a6a5b88c-b355-49ad-b98c-e7d7addc1059.png?v=1793350495&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy KARL in lebanon",
 "KARL",
@@ -9008,7 +9008,7 @@
 "c": 345.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/8AAFCE81-397B-42CE-A827-6A45A7226EFF.png?v=1793350475&width=400",
-"type": "BAGS",
+"type": "Bags",
 "tags": [
 "buy karl lagerfeld in lebanon",
 "KARL LAGERFELD in Lebanon available at Love by Como",
@@ -9593,7 +9593,7 @@
 {
 "t": "INUIKII CLASSIC BLACK LOW BOOTS",
 "u": "https://comostore.me/products/inuikii-classic-black-low-boots",
-"p": 255.0,
+"p": 179.0,
 "c": 255.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/C482017D-3249-4728-AA85-7597D14E0692.png?v=1793350269&width=400",
@@ -9613,7 +9613,7 @@
 {
 "t": "INUIKII CLASSIC GREY LOW BOOTS",
 "u": "https://comostore.me/products/inuikii-classic-grey-low-boots-1",
-"p": 295.0,
+"p": 207.0,
 "c": 295.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/12D4C75D-1AEB-4684-A4DA-4637750746D1.png?v=1793350262&width=400",
@@ -9633,7 +9633,7 @@
 {
 "t": "INUIKII CLASSIC PANNA LOW BOOTS",
 "u": "https://comostore.me/products/inuikii-classic-grey-low-boots",
-"p": 295.0,
+"p": 207.0,
 "c": 295.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/2168372D-9064-4FDD-89DE-D8B47BB44DDB.png?v=1793350254&width=400",
@@ -9653,7 +9653,7 @@
 {
 "t": "INUIKII CLASSIC FULL LEATHER LOW BOOTS",
 "u": "https://comostore.me/products/inuikii-classic-panna-low-boots",
-"p": 335.0,
+"p": 235.0,
 "c": 335.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/EE43810B-DAB7-43DB-A7DF-01F9E1812C48.png?v=1793350248&width=400",
@@ -9673,7 +9673,7 @@
 {
 "t": "INUIKII ENDURANCE COZY BLACK TALL BOOTS",
 "u": "https://comostore.me/products/inuikii-endurance-cozy-black-tall-boots",
-"p": 425.0,
+"p": 298.0,
 "c": 425.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/92EA3B64-3735-437C-A4FB-E752CA93DDD6.png?v=1793350231&width=400",
@@ -9933,7 +9933,7 @@
 {
 "t": "EMPORIO ARMANI BLACK SHOULDER STRAP BAG",
 "u": "https://comostore.me/products/emporio-armani-black-shoulder-strap-bag",
-"p": 217.0,
+"p": 204.0,
 "c": 255.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/100.png?v=1794180053&width=400",
@@ -9953,7 +9953,7 @@
 {
 "t": "EMPORIO ARMANI BROWN SHOULDER STRAP BAG",
 "u": "https://comostore.me/products/copy-emporio-armani-green-shoulder-strap-bag",
-"p": 217.0,
+"p": 204.0,
 "c": 255.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/102.png?v=1794180104&width=400",
@@ -10293,7 +10293,7 @@
 {
 "t": "INUIKII CLASSIC LOW BOOTS",
 "u": "https://comostore.me/products/inuikii-classic-low-boots",
-"p": 295.0,
+"p": 207.0,
 "c": 295.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/1_efbed868-091b-409f-aeed-db5f7ec09ea1.png?v=1793349881&width=400",
@@ -10513,7 +10513,7 @@
 {
 "t": "INUIKII TECHNICAL CLASSIC WHITE BOOTS",
 "u": "https://comostore.me/products/copy-of-inuikii-black-low-00000-001",
-"p": 360.0,
+"p": 252.0,
 "c": 360.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/WHITEHIGHB1ps2.jpg?v=1793349790&width=400",
@@ -12288,7 +12288,7 @@
 {
 "t": "JEFFREY CAMPBELL TAKEOFF CALF BLACK",
 "u": "https://comostore.me/products/jeffrey-campbell-takeoff-calf-black",
-"p": 116.0,
+"p": 102.0,
 "c": 145.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-10-01T095708.784.png?v=1790837870&width=400",
@@ -12499,7 +12499,7 @@
 {
 "t": "HUNTER NEOPRENE BLACK BOOTS",
 "u": "https://comostore.me/products/hunter-neoprene-black-boots",
-"p": 221.0,
+"p": 208.0,
 "c": 260.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-09-18T141501.931.png?v=1789734165&width=400",
@@ -12579,7 +12579,7 @@
 {
 "t": "DR. MARTENS SINCLAIR FLORAL BOOTS",
 "u": "https://comostore.me/products/dr-martens-sinclair-floral-boots",
-"p": 238.0,
+"p": 224.0,
 "c": 280.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-09-18T135455.800.png?v=1789728916&width=400",
@@ -12619,8 +12619,8 @@
 {
 "t": "HUNTER DOWNPOUR DARK GREEN CHELSEA BOOTS",
 "u": "https://comostore.me/products/hunter-downpour-dark-green-chelsea-boots",
-"p": 257.0,
-"c": 185.0,
+"p": 180.0,
+"c": 257.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-09-18T133856.043.png?v=1789728016&width=400",
 "type": "Boots",
@@ -12820,7 +12820,7 @@
 {
 "t": "JEFFREY CAMPBELL RANCHER-K BOOTS",
 "u": "https://comostore.me/products/jeffrey-campbell-rancher-k-boots",
-"p": 152.0,
+"p": 133.0,
 "c": 190.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-09-10T155041.143.png?v=1789044729&width=400",
@@ -12840,7 +12840,7 @@
 {
 "t": "JEFFREY CAMPBELL HOKEYPOKEY BLACK BOOTS",
 "u": "https://comostore.me/products/jeffrey-campbell-hokeypokey-black-boots",
-"p": 168.0,
+"p": 147.0,
 "c": 210.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-09-10T123810.413.png?v=1789033319&width=400",
@@ -12975,7 +12975,7 @@
 {
 "t": "JEFFREY CAMPBELL TRAIPSE BLACK BOOTS",
 "u": "https://comostore.me/products/jeffrey-campbell-traipse-black-boots",
-"p": 119.0,
+"p": 98.0,
 "c": 140.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-09-09T154509.510.png?v=1788957936&width=400",
@@ -13095,7 +13095,7 @@
 {
 "t": "JEFFREY CAMPBELL COW-POKE BLACK BOOTS",
 "u": "https://comostore.me/products/jeffrey-campbell-rancher-k-black-boots-1",
-"p": 176.0,
+"p": 154.0,
 "c": 220.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-09-09T154011.369_8e4813db-3a28-417e-ab4b-de41eae1c0a0.png?v=1788957807&width=400",
@@ -13115,7 +13115,7 @@
 {
 "t": "JEFFREY CAMPBELL DAGGET LIGHT BROWN BOOTS",
 "u": "https://comostore.me/products/jeffrey-campbell-rancher-black-boots",
-"p": 160.0,
+"p": 140.0,
 "c": 200.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-09-09T153413.903.png?v=1788957416&width=400",
@@ -13135,7 +13135,7 @@
 {
 "t": "JEFFREY CAMPBELL VEXX BLACK BOOTS",
 "u": "https://comostore.me/products/jeffrey-campbell-vexx-black-boots",
-"p": 144.0,
+"p": 126.0,
 "c": 180.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-09-09T151729.699.png?v=1788956255&width=400",
@@ -13155,7 +13155,7 @@
 {
 "t": "JEFFREY CAMPBELL SHROUD HEELS",
 "u": "https://comostore.me/products/jeffrey-campbell-shroud-heels",
-"p": 136.0,
+"p": 119.0,
 "c": 170.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-09-09T151359.586.png?v=1788956130&width=400",
@@ -13573,7 +13573,7 @@
 {
 "t": "DR. MARTENS 1B99 BLACK BOOTS",
 "u": "https://comostore.me/products/dr-martens-1b99-black-boots",
-"p": 251.0,
+"p": 212.0,
 "c": 295.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-08-20T143533.608.png?v=1787225826&width=400",
@@ -13593,7 +13593,7 @@
 {
 "t": "DR. MARTENS SINCLAIR DARK BROWN BOOTS",
 "u": "https://comostore.me/products/dr-martens-sinclair-dark-brown-boots",
-"p": 238.0,
+"p": 224.0,
 "c": 280.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-08-20T143158.486.png?v=1787225619&width=400",
@@ -14002,7 +14002,7 @@
 "crime London Sneakers",
 "crime London Sneakers lebanon"
 ],
-"in": true
+"in": false
 },
 {
 "t": "CRIME LONDON SK8 DELUXE OLIVE SNEAKERS",
@@ -20575,7 +20575,7 @@
 "online shopping",
 "Original UGGs"
 ],
-"in": false
+"in": true
 },
 {
 "t": "ON RUNNING MEN CLOUD TILT BLACK SNEAKERS",
@@ -20695,7 +20695,7 @@
 "online shopping",
 "Original UGGs"
 ],
-"in": false
+"in": true
 },
 {
 "t": "VERSACE JEANS COUTURE FONDO FLIP BLACK SLIDES",
@@ -23599,7 +23599,7 @@
 "online shopping",
 "Original UGGs"
 ],
-"in": false
+"in": true
 },
 {
 "t": "UGG GOLDENGLAZE CHESTNUT SANDALS",
@@ -24349,7 +24349,7 @@
 "online shopping",
 "Original UGGs"
 ],
-"in": false
+"in": true
 },
 {
 "t": "UGG GOLDENGLOW BROWN SANDALS",
@@ -24409,7 +24409,7 @@
 "online shopping",
 "Original UGGs"
 ],
-"in": false
+"in": true
 },
 {
 "t": "UGG GOLDENSTAR GLIDE CHESTNUT SANDALS",
@@ -27534,7 +27534,7 @@
 {
 "t": "JEFFREY CAMPBELL BE-BOLD BOOTS",
 "u": "https://comostore.me/products/jeffrey-campbell-be-bold-boots",
-"p": 115.0,
+"p": 158.0,
 "c": 225.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign_78.png?v=1767963644&width=400",
@@ -27574,7 +27574,7 @@
 {
 "t": "JEFFREY CAMPBELL KRUM BLACK BOOTS",
 "u": "https://comostore.me/products/jeffrey-campbell-krum-black-boots",
-"p": 150.0,
+"p": 147.0,
 "c": 210.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign_73.png?v=1767962438&width=400",
@@ -27614,7 +27614,7 @@
 {
 "t": "JEFFREY CAMPBELL SYBILL BLACK BOOTS",
 "u": "https://comostore.me/products/jeffrey-campbell-sybill-black-boots",
-"p": 170.0,
+"p": 175.0,
 "c": 250.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign_66_e42afc2f-9137-46e0-8fcb-f2e7dcdb13a4.png?v=1767960252&width=400",
@@ -29468,7 +29468,7 @@
 {
 "t": "LEMON JELLY PEACHY RUST",
 "u": "https://comostore.me/products/lemon-jelly-peachy-rust",
-"p": 90.0,
+"p": 77.0,
 "c": 110.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-12-02T120640.901.png?v=1764670018&width=400",
@@ -29508,7 +29508,7 @@
 {
 "t": "LEMON JELLY HALLIE BLACK",
 "u": "https://comostore.me/products/lemon-jelly-hallie-black",
-"p": 90.0,
+"p": 84.0,
 "c": 120.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-12-02T120024.276.png?v=1764669650&width=400",
@@ -29528,7 +29528,7 @@
 {
 "t": "LEMON JELLY GUIDA DUSTY NUDE",
 "u": "https://comostore.me/products/lemon-jelly-guida-dusty-nude",
-"p": 90.0,
+"p": 77.0,
 "c": 110.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-12-02T115323.167.png?v=1764669219&width=400",
@@ -29568,7 +29568,7 @@
 {
 "t": "LEMON JELLY HALLIE DUSTY NUDE",
 "u": "https://comostore.me/products/lemon-jelly-hallie-dusty-nude",
-"p": 90.0,
+"p": 84.0,
 "c": 120.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-12-02T114654.591.png?v=1764668827&width=400",
@@ -29728,7 +29728,7 @@
 {
 "t": "LEMON JELLY SADIE DUSTY NUDE",
 "u": "https://comostore.me/products/lemon-jelly-sadie-dusty-nude",
-"p": 100.0,
+"p": 95.0,
 "c": 135.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-12-02T112729.921.png?v=1764667695&width=400",
@@ -29768,7 +29768,7 @@
 {
 "t": "LEMON JELLY PEACHY WOODLAND",
 "u": "https://comostore.me/products/lemon-jelly-peachy-woodland",
-"p": 80.0,
+"p": 77.0,
 "c": 110.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-12-02T145102.214_edfc7469-1635-4bb6-98d7-29abdc6ea9c1.png?v=1764679901&width=400",
@@ -29788,7 +29788,7 @@
 {
 "t": "LEMON JELLY EIRWEN NAVAL",
 "u": "https://comostore.me/products/lemon-jelly-eirwen-naval",
-"p": 100.0,
+"p": 95.0,
 "c": 135.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-02-02T155036.534.png?v=1770040270&width=400",
@@ -29908,7 +29908,7 @@
 {
 "t": "DR. MARTENS JESY BLACK BOOTS",
 "u": "https://comostore.me/products/dr-martens-jesy-black-boots",
-"p": 204.0,
+"p": 192.0,
 "c": 240.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-11T151451.860.png?v=1762866900&width=400",
@@ -29948,7 +29948,7 @@
 {
 "t": "LEMON JELLY FRAN WOODLAND",
 "u": "https://comostore.me/products/lemon-jelly-fran-woodland",
-"p": 140.0,
+"p": 123.0,
 "c": 175.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-29T140739.150.png?v=1764418066&width=400",
@@ -29988,7 +29988,7 @@
 {
 "t": "LEMON JELLY COLDEN GREEN",
 "u": "https://comostore.me/products/lemon-jelly-colden-green",
-"p": 100.0,
+"p": 91.0,
 "c": 130.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-29T140150.107.png?v=1764417718&width=400",
@@ -30008,7 +30008,7 @@
 {
 "t": "LEMON JELLY EIRWEN DARK CHERRY",
 "u": "https://comostore.me/products/lemon-jelly-eirwen-dark-cherry",
-"p": 100.0,
+"p": 95.0,
 "c": 135.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-29T135411.260.png?v=1764417282&width=400",
@@ -30028,7 +30028,7 @@
 {
 "t": "LEMON JELLY KAIAH WOODLAND",
 "u": "https://comostore.me/products/lemon-jelly-kaiah-dusty-woodland",
-"p": 120.0,
+"p": 84.0,
 "c": 150.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-29T135049.683.png?v=1764417065&width=400",
@@ -30048,7 +30048,7 @@
 {
 "t": "LEMON JELLY EIRWEN DUSTY NUDE",
 "u": "https://comostore.me/products/lemon-jelly-eirwen-dusty-nude",
-"p": 100.0,
+"p": 95.0,
 "c": 135.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-29T134725.707.png?v=1764416895&width=400",
@@ -30088,7 +30088,7 @@
 {
 "t": "LEMON JELLY KAIAH DUSTY NUDE",
 "u": "https://comostore.me/products/lemon-jelly-kaiah-dusty-nude",
-"p": 120.0,
+"p": 84.0,
 "c": 150.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-29T133113.081.png?v=1764415884&width=400",
@@ -30108,7 +30108,7 @@
 {
 "t": "LEMON JELLY KAIAH BLACK",
 "u": "https://comostore.me/products/lemon-jelly-kaiah-black",
-"p": 120.0,
+"p": 84.0,
 "c": 150.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-29T132658.301.png?v=1764415647&width=400",
@@ -30128,7 +30128,7 @@
 {
 "t": "LEMON JELLY SELENA DUSTY BLACK",
 "u": "https://comostore.me/products/lemon-jelly-selena-dusty-black",
-"p": 100.0,
+"p": 95.0,
 "c": 135.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-29T132401.188.png?v=1764415457&width=400",
@@ -30168,7 +30168,7 @@
 {
 "t": "LEMON JELLY SELENA DUSTY NUDE",
 "u": "https://comostore.me/products/lemon-jelly-selena-susty-nude",
-"p": 100.0,
+"p": 95.0,
 "c": 135.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-28T124143.541_548dd4cc-c33c-460d-ad37-c88a2a0c3893.png?v=1764326946&width=400",
@@ -30688,7 +30688,7 @@
 {
 "t": "HUNTER DOWNPOOR SHORT BLACK BOOTS",
 "u": "https://comostore.me/products/hunter-downpoor-short-black-boots",
-"p": 153.0,
+"p": 126.0,
 "c": 180.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-18T101207.130.png?v=1790599913&width=400",
@@ -30708,7 +30708,7 @@
 {
 "t": "HUNTER DOWNPOOR SHORT BURGUNDY BOOTS",
 "u": "https://comostore.me/products/hunter-downpoor-short-burgundy-boots",
-"p": 153.0,
+"p": 126.0,
 "c": 180.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-18T100659.051.png?v=1763453226&width=400",
@@ -30727,7 +30727,7 @@
 {
 "t": "HUNTER ELASTIC ELEMENTS BOOTS",
 "u": "https://comostore.me/products/hunter-elastic-elements-boots",
-"p": 191.0,
+"p": 158.0,
 "c": 225.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-09-28T132537.775_c54721be-13a5-445d-ab39-66e6ac751b99.png?v=1790591184&width=400",
@@ -30784,7 +30784,7 @@
 {
 "t": "HUNTER COMANDO CHELSEA BOOTS",
 "u": "https://comostore.me/products/hunter-comando-chelsea-boots",
-"p": 191.0,
+"p": 158.0,
 "c": 225.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-18T095008.165.png?v=1763452239&width=400",
@@ -30803,7 +30803,7 @@
 {
 "t": "HUNTER KNEE-HIGH RAIN BOOTS",
 "u": "https://comostore.me/products/hunter-knee-high-rain-boots",
-"p": 207.0,
+"p": 161.0,
 "c": 230.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-18T094155.468.png?v=1763451869&width=400",
@@ -31322,7 +31322,7 @@
 {
 "t": "DR. MARTENS 1460 PATENT LAMPER BOOTS",
 "u": "https://comostore.me/products/dr-martens-1460-patent-lamper-boots",
-"p": 196.0,
+"p": 184.0,
 "c": 230.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-12T141933.145.png?v=1762950064&width=400",
@@ -31402,7 +31402,7 @@
 {
 "t": "DR. MARTENS 1461 BLACK LOAFERS",
 "u": "https://comostore.me/products/dr-martens-1460-black-loafers",
-"p": 187.0,
+"p": 176.0,
 "c": 220.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-12T105856.272.png?v=1762937975&width=400",
@@ -31442,7 +31442,7 @@
 {
 "t": "DR. MARTENS 1460 PASCAL FRONT ZIP BOOTS",
 "u": "https://comostore.me/products/dr-martens-1460-pascal-front-zip-boots",
-"p": 204.0,
+"p": 192.0,
 "c": 240.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-11T161144.354.png?v=1762937753&width=400",
@@ -31482,7 +31482,7 @@
 {
 "t": "DR. MARTENS 1460 VONDA TF BOOTS",
 "u": "https://comostore.me/products/dr-martens-1460-vonda-boots",
-"p": 230.0,
+"p": 216.0,
 "c": 270.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-11-11T151804.881.png?v=1762867201&width=400",
@@ -31762,7 +31762,7 @@
 {
 "t": "CRIME LONDON SK8 DELUXE WEDGE SHE'S GOLDEN",
 "u": "https://comostore.me/products/crime-london-sk8-deluxe-wedge-shes-golden",
-"p": 221.0,
+"p": 182.0,
 "c": 260.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign_90_b824c9ba-dbf7-4eae-b679-26cc59cd920a.png?v=1762861716&width=400",
@@ -31777,7 +31777,7 @@
 "crime London Sneakers",
 "crime London Sneakers lebanon"
 ],
-"in": true
+"in": false
 },
 {
 "t": "CRIME LONDON DISTRESSED SPARK SNEAKERS",
@@ -31942,7 +31942,7 @@
 {
 "t": "WINDSOR SMITH GIVEME BLACK BOOTS",
 "u": "https://comostore.me/products/windsor-smith-giveme-brown-boots",
-"p": 140.0,
+"p": 118.0,
 "c": 235.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign_78_f1fe101d-b749-4e68-a2af-eafc62ca6e51.png?v=1762858856&width=400",
@@ -31982,7 +31982,7 @@
 {
 "t": "WINDSOR SMITH GIVEME BURNT BROWN BOOTS",
 "u": "https://comostore.me/products/windsor-smith-giveme-burnt-brown-boots",
-"p": 140.0,
+"p": 118.0,
 "c": 235.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign_76_5dafc340-796f-46e1-ba30-c6c98b1b2146.png?v=1762858537&width=400",
@@ -32281,7 +32281,7 @@
 {
 "t": "WINDSOR SMITH GOTCHA BLACK BOOTS",
 "u": "https://comostore.me/products/windsor-smith-gotcha-black-boots",
-"p": 140.0,
+"p": 118.0,
 "c": 235.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign_56_0a970993-ab77-469c-aadd-6c01d619e42c.png?v=1762773322&width=400",
@@ -32341,7 +32341,7 @@
 {
 "t": "WINDSOR SMITH DOPAMINE BLACK BOOTS",
 "u": "https://comostore.me/products/windsor-smith-dopamine-black-boots",
-"p": 130.0,
+"p": 118.0,
 "c": 235.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign_50_45fe7474-f3a9-4701-8eff-51c5389737b2.png?v=1762675098&width=400",
@@ -32381,7 +32381,7 @@
 {
 "t": "WINDSOR SMITH GOODLUCK BROWN OIL SUEDE BOOTS",
 "u": "https://comostore.me/products/windsor-smith-goodluck-brown-oil-suede-boots",
-"p": 130.0,
+"p": 118.0,
 "c": 235.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign_46_c652aca7-fcc8-4ac3-9314-642fd941ad4b.png?v=1762673290&width=400",
@@ -32401,7 +32401,7 @@
 {
 "t": "WINDSOR SMITH GOODLUCK BLACK OIL SUEDE BOOTS",
 "u": "https://comostore.me/products/windsor-smith-goodluck-black-oil-suede-boots",
-"p": 130.0,
+"p": 118.0,
 "c": 235.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign_43_5901632e-d59e-412a-9514-11d096bd613b.png?v=1762672929&width=400",
@@ -34477,7 +34477,7 @@
 {
 "t": "CRIME LONDON SK8 BLACK MEN SNEAKERS",
 "u": "https://comostore.me/products/crime-london-sk8-black-men-sneakers",
-"p": 208.0,
+"p": 172.0,
 "c": 245.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-08-27T134434.922.png?v=1756291522&width=400",
@@ -34497,7 +34497,7 @@
 {
 "t": "DR. MARTENS 1460 PASCAL MAX BOOTS",
 "u": "https://comostore.me/products/dr-martens-1460-pascal-max-boots",
-"p": 238.0,
+"p": 224.0,
 "c": 280.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-08-27T110817.873.png?v=1756282116&width=400",
@@ -34517,7 +34517,7 @@
 {
 "t": "DR. MARTENS SINCLAIR VEGAN PATENT BOOTS",
 "u": "https://comostore.me/products/dr-martens-sinclair-vegan-patent-boots",
-"p": 230.0,
+"p": 216.0,
 "c": 270.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-08-27T110022.556_95cadefc-c98a-442c-acc6-f64438c3b5ae.png?v=1756281921&width=400",
@@ -34537,7 +34537,7 @@
 {
 "t": "DR. MARTENS 2976 BEX SMOOTH CHELSEA BOOTS",
 "u": "https://comostore.me/products/dr-martens-2976-bex-smooth-chelsea-boots",
-"p": 225.0,
+"p": 212.0,
 "c": 265.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-08-27T104634.191.png?v=1756280822&width=400",
@@ -34577,7 +34577,7 @@
 {
 "t": "DR. MARTENS BUTTERO MOLLY BLACK BOOTS",
 "u": "https://comostore.me/products/dr-martens-buttero-molly-black-boots",
-"p": 213.0,
+"p": 200.0,
 "c": 250.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-08-26T162509.505.png?v=1756214718&width=400",
@@ -34637,7 +34637,7 @@
 {
 "t": "DR. MARTENS 1460 VONDA BLACK BOOTS",
 "u": "https://comostore.me/products/dr-martens-1460-vonda-black-boots",
-"p": 230.0,
+"p": 216.0,
 "c": 270.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-08-26T161747.477.png?v=1756214325&width=400",
@@ -34657,7 +34657,7 @@
 {
 "t": "DR. MARTENS SINCLAIR DECYAED ROSES TUMBLED BOOTS",
 "u": "https://comostore.me/products/dr-martens-sinclair-decyaed-roses-tumbled-boots",
-"p": 238.0,
+"p": 224.0,
 "c": 280.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-08-26T161644.504.png?v=1756214279&width=400",
@@ -34677,7 +34677,7 @@
 {
 "t": "DR. MARTENS SINCLAIR CHERRY RED BOOTS",
 "u": "https://comostore.me/products/dr-martens-sinclair-cherry-red-boots",
-"p": 238.0,
+"p": 224.0,
 "c": 280.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-08-26T161231.468.png?v=1756213976&width=400",
@@ -34717,7 +34717,7 @@
 {
 "t": "CRIME LONDON IVORY OPEN SNEAKERS",
 "u": "https://comostore.me/products/crime-london-ivory-open-sneakers",
-"p": 208.0,
+"p": 182.0,
 "c": 260.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/Untitleddesign-2025-08-27T140730.723.png?v=1756292890&width=400",
@@ -35689,7 +35689,7 @@
 "jeffrey campbell in USA",
 "jeffrey campbell lebanon"
 ],
-"in": true
+"in": false
 },
 {
 "t": "JEFFREY CAMPBELL REFLECT-TN RED BOOTS",
@@ -37468,7 +37468,7 @@
 "Kurt Geiger bags in lebanon",
 "Kurt Geiger lebanon"
 ],
-"in": true
+"in": false
 },
 {
 "t": "KURT GEIGER THE KENSIGNTON GOLD SMALL BAG",
@@ -38359,7 +38359,7 @@
 {
 "t": "WINDSOR SMITH TRUE BLACK LOAFERS",
 "u": "https://comostore.me/products/windsor-smith-true-black-loafers",
-"p": 105.0,
+"p": 95.0,
 "c": 185.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/throne_black_1-web.png?v=1748260425&width=400",
@@ -45173,7 +45173,7 @@
 {
 "t": "CRIME LONDON DISTRESSED UNDER THE SEA Sneakers",
 "u": "https://comostore.me/products/crime-london-distressed-under-the-sea-sneakers",
-"p": 196.0,
+"p": 172.0,
 "c": 245.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/underthesea1.jpg?v=1740999474&width=400",
@@ -45273,7 +45273,7 @@
 {
 "t": "CRIME LONDON CHELSEA LUNAR GLAZE SNEAKERS",
 "u": "https://comostore.me/products/crime-london-chelsea-lunar-glaze-sneakers",
-"p": 200.0,
+"p": 175.0,
 "c": 250.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/LUNARGLAZE1.jpg?v=1741245893&width=400",
@@ -45353,7 +45353,7 @@
 {
 "t": "DR. MARTENS SPENCE BLACK BOOTS",
 "u": "https://comostore.me/products/dr-martens-spence-black-boots",
-"p": 225.0,
+"p": 212.0,
 "c": 265.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/SPENCEBLACK3.jpg?v=1741168526&width=400",
@@ -45373,7 +45373,7 @@
 {
 "t": "DR. MARTENS ADRIAN SNAFFLE LOAFERS",
 "u": "https://comostore.me/products/dr-martens-adrian-snaffle-loafers",
-"p": 204.0,
+"p": 192.0,
 "c": 240.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/adriansnaffle3.jpg?v=1741168061&width=400",
@@ -45973,7 +45973,7 @@
 {
 "t": "INUIKII ENDURANCE TREKKING TAUPE BOOTS",
 "u": "https://comostore.me/products/inuikii-endurance-trekking-taupe-boots",
-"p": 360.0,
+"p": 252.0,
 "c": 360.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/endurancetaupe1.jpg?v=1792491044&width=400",
@@ -46033,7 +46033,7 @@
 {
 "t": "INUIKII ENDURANCE TREKKING CREAM BOOTS",
 "u": "https://comostore.me/products/inuikii-endurance-trekking-cream-boots",
-"p": 360.0,
+"p": 252.0,
 "c": 360.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/937C6E18-C9CA-4D24-A103-938F03B9.jpg?v=1739264590&width=400",

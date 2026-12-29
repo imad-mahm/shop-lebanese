@@ -1,5 +1,62 @@
 [
 {
+"t": "Kelly Jacket",
+"u": "https://www.jujule-lemonie.com/products/new-jacket",
+"p": 295.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/PHOTO-2026-12-29-15-17-14_2.jpg?v=1798550313&width=400",
+"type": "",
+"tags": [
+"collecting moments",
+"fall",
+"jacket",
+"new in",
+"outerwear",
+"upperwear",
+"winter"
+],
+"in": true
+},
+{
+"t": "Floravie Gilet",
+"u": "https://www.jujule-lemonie.com/products/floravie-gilet",
+"p": 225.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/PHOTO-2026-12-29-15-13-36.jpg?v=1798550158&width=400",
+"type": "",
+"tags": [
+"collecting moments",
+"evening",
+"fall",
+"gilets",
+"new in",
+"outerwear",
+"upperwear"
+],
+"in": true
+},
+{
+"t": "Morai Gilet",
+"u": "https://www.jujule-lemonie.com/products/morai-gilet",
+"p": 225.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/PHOTO-2026-12-29-15-07-17_2.jpg?v=1798549790&width=400",
+"type": "",
+"tags": [
+"collecting moments",
+"evening",
+"fall",
+"gilets",
+"new in",
+"outerwear",
+"upperwear"
+],
+"in": true
+},
+{
 "t": "Aphrodite Dress - Petrol Blue",
 "u": "https://www.jujule-lemonie.com/products/aphrodite-dress-petrol-blue",
 "p": 295.0,
@@ -3266,19 +3323,6 @@
 "in": true
 },
 {
-"t": "Fabric Belt - Green",
-"u": "https://www.jujule-lemonie.com/products/fabric-belt-green",
-"p": 75.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0620/6980/1212/files/FabricBelt-Green.jpg?v=1788515394&width=400",
-"type": "",
-"tags": [
-"accessories"
-],
-"in": true
-},
-{
 "t": "Fabric Belt - Red",
 "u": "https://www.jujule-lemonie.com/products/fabric-belt-red",
 "p": 75.0,
@@ -4769,7 +4813,7 @@
 "in": true
 },
 {
-"t": "Oriana Jacket - Brocade Pink",
+"t": "Roxanne Bolero - Brocade Pink",
 "u": "https://www.jujule-lemonie.com/products/snow-jacket-1",
 "p": 265.0,
 "c": null,
@@ -5612,7 +5656,7 @@
 "tags": [
 "knitwear"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Jujule Peacock Cardigan - Off White",
@@ -6431,7 +6475,7 @@
 "Scuba",
 "winter"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Lillian Dress - Bordeaux",
@@ -8300,7 +8344,7 @@
 "in": true
 },
 {
-"t": "Scuba Badge Hooded Jacket - Green",
+"t": "Scuba Badge Hooded Jacket - Dark Green",
 "u": "https://www.jujule-lemonie.com/products/scuba-hoodie-green",
 "p": 145.0,
 "c": null,
@@ -9295,7 +9339,7 @@
 "tags": [
 "accessories"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Double Sided Leather Belt - Blue & Green Round",
@@ -9308,7 +9352,7 @@
 "tags": [
 "accessories"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Double Sided Leather Belt - Black & Navy Blue Round",
@@ -9334,7 +9378,7 @@
 "tags": [
 "accessories"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Double Sided Leather Belt - Black & Navy Blue Arcade",
@@ -9857,7 +9901,7 @@
 "The Lebanese Project",
 "upperwear"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Liam Dress - Rose Gold",
