@@ -5,7 +5,7 @@
 "p": 20.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/51apUQJn7oL._AC_SL1080.jpg?v=1797883148&width=400",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Dejuvent_UV_Defense_Tone_Up_Sun_Cream_SPF50_PA.avif?v=1798482561&width=400",
 "type": "Sunscreen",
 "tags": [
 "Dejuvent",
@@ -23,7 +23,7 @@
 "p": 25.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/61RMYJPNlqL._AC_SL1500.jpg?v=1797883281&width=400",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/16_9b6251b2-4851-432a-8f09-998d495bf223.avif?v=1798482470&width=400",
 "type": "Serum",
 "tags": [
 "Dejuvent",
@@ -168,7 +168,7 @@
 "p": 42.0,
 "c": null,
 "cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/61mRV2NjjSL._AC_SL1500.jpg?v=1797930247&width=400",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/61mRV2NjjSL._AC_SL1500_0486b2e3-8e16-401d-92b6-7bf4aaa4839c.jpg?v=1798553445&width=400",
 "type": "Scar Care",
 "tags": [
 "Biodermis",
@@ -286,7 +286,7 @@
 "p": 1.0,
 "c": null,
 "cur": "USD",
-"img": "",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/New_Year_1_Offer_Packshot.jpg?v=1798543722&width=400",
 "type": "GWP",
 "tags": [],
 "in": true
@@ -1351,7 +1351,7 @@
 "SEARCHANISE_IGNORE",
 "wizzy-ignore"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L’Oréal Paris Blurfiller Lip Liner Pencil Blurred Effect",
@@ -1575,7 +1575,7 @@
 "Giftset",
 "revuele_set_dec26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Collistar Collagen+ Malachite Cream Set",
@@ -1817,7 +1817,7 @@
 "tags": [
 "Christmas_dec26_coffret"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Buy Ducray Keracnyl PP+ Cream & Regulating Serum for Fewer Pimples, Marks & Excess Oil",
@@ -3320,7 +3320,7 @@
 "tags": [
 "essence_15_dec26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Micellar Cleansing Water 475ML",
@@ -13928,7 +13928,7 @@
 "glassskin-collection",
 "to-exclude-dec26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L'Oréal Paris Revitalift Filler Glass Skin Liquid Cream 50 ml",
@@ -16589,7 +16589,7 @@
 "p": 0.0,
 "c": 0.0,
 "cur": "USD",
-"img": "",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/3_-_Copy.png?v=1798552149&width=400",
 "type": "GWP",
 "tags": [
 "_appmaker_disable_purchase",
@@ -16609,7 +16609,7 @@
 "p": 0.0,
 "c": null,
 "cur": "USD",
-"img": "",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/5_-_Copy.png?v=1798552119&width=400",
 "type": "GWP",
 "tags": [
 "_appmaker_disable_purchase",
@@ -20304,7 +20304,7 @@
 "cpd_20_dec26",
 "exclude_flash26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Mixa Panthenol Comfort Body Lotion - Anti-Scratching Cream - For Dry Skin, Atopy Prone Skin and Eczema",
@@ -32507,7 +32507,7 @@
 "Cleanse & Tone",
 "Exfoliating Toner"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Mediterranean Eye Cream",

@@ -1243,7 +1243,7 @@
 "meat",
 "pork"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Château Picard Saint-Estèphe 2020",
@@ -1460,7 +1460,7 @@
 "red",
 "red meat"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Bodega Chacra, ROKA Patagonis, Malbec 2024",
@@ -3407,7 +3407,7 @@
 "Premium Deals 25",
 "Premium Picks"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Château La Croix Saint-Vincent",
