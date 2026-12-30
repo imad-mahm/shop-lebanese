@@ -22,26 +22,6 @@
 "in": true
 },
 {
-"t": "Panettone Celebrations",
-"u": "https://exotica.com/products/panettone-celebrations",
-"p": 147.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/Exotica_x_Rami_Kadi_x_Maison_M.png?v=1797590366&width=400",
-"type": "Flowers",
-"tags": [
-"Birthdays",
-"Flowers",
-"For Colleagues",
-"For Dad",
-"For Friends",
-"For Her",
-"For Him",
-"For Mom"
-],
-"in": false
-},
-{
 "t": "24 Red Tulips",
 "u": "https://exotica.com/products/24-red-tulips",
 "p": 96.0,
@@ -641,7 +621,7 @@
 "For Her",
 "For Him"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Christmas Cheers!",
@@ -721,7 +701,7 @@
 "For Teta",
 "Gift Bundles"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Winter Cottage",
@@ -752,7 +732,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/HolidayForest.png?v=1795598460&width=400",
 "type": "Plants",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Fantastic Orchid",
@@ -792,7 +772,7 @@
 "For Mom",
 "For Teta"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Winter Wonderland",
@@ -1217,7 +1197,7 @@
 "Love & Romance",
 "Red"
 ],
-"in": false
+"in": true
 },
 {
 "t": "White Majesty",
@@ -1296,7 +1276,7 @@
 "Love & Romance",
 "Red"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Pink Harmony",
@@ -2405,24 +2385,6 @@
 "in": true
 },
 {
-"t": "Tiny Dreams",
-"u": "https://exotica.com/products/tiny-dreams",
-"p": 135.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0707/0856/0131/files/New_Baby_Boy_Arrangement.png?v=1790749971&width=400",
-"type": "Flowers",
-"tags": [
-"Congratulations",
-"Flower Boxes",
-"Flowers",
-"For Kids",
-"Mixed Flowers",
-"New Born"
-],
-"in": false
-},
-{
 "t": "Little Princess",
 "u": "https://exotica.com/products/little-princess",
 "p": 97.0,
@@ -2872,7 +2834,7 @@
 "Handheld Bouquets",
 "mixedflowers-bouquet"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Vanilla Roses",
@@ -3134,7 +3096,7 @@
 "Mixed Colors",
 "Mixed Flowers"
 ],
-"in": true
+"in": false
 },
 {
 "t": "S-Shape Elm Bonsai",
@@ -3915,7 +3877,7 @@
 "Get Well Soon",
 "Housewarming"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Grand Christmas Star",
@@ -3970,7 +3932,7 @@
 "Indoor Plants",
 "Plants"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Blushing Orchid",
@@ -4409,7 +4371,7 @@
 "Flower Boxes",
 "WHITE"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Coffea Arabica",
@@ -4482,7 +4444,7 @@
 "Red",
 "Roses"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Serene Clouds",
@@ -4722,7 +4684,7 @@
 "For Friends",
 "For Her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Colorful Sprinkles",
@@ -4893,7 +4855,7 @@
 "Thank You",
 "tulips"
 ],
-"in": true
+"in": false
 },
 {
 "t": "12 Mixed Peonies",
@@ -5572,7 +5534,7 @@
 "For Him",
 "For Kids"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Champagne Drappier Brut Magnum",
@@ -6082,7 +6044,7 @@
 "Love & Romance",
 "Red"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Desert Giant",
@@ -6115,7 +6077,7 @@
 "Red",
 "Roses"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Tender Feeling",
@@ -6216,7 +6178,7 @@
 "Love & Romance",
 "Red"
 ],
-"in": false
+"in": true
 },
 {
 "t": "12 Red Roses",
@@ -6255,7 +6217,7 @@
 "Red",
 "Roses"
 ],
-"in": false
+"in": true
 },
 {
 "t": "EL IXSIR Red Lebanon",
@@ -6430,7 +6392,7 @@
 "Red",
 "Roses"
 ],
-"in": false
+"in": true
 },
 {
 "t": "IXSIR Grande Réserve Red Lebanon",
@@ -6461,7 +6423,7 @@
 "Love & Romance",
 "Red"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Moulin Rouge",
@@ -6480,7 +6442,7 @@
 "Love & Romance",
 "Red"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Ma Vie",
@@ -6499,7 +6461,7 @@
 "Red",
 "Roses"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Joyful Box",

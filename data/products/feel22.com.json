@@ -1,5 +1,31 @@
 [
 {
+"t": "Colgate Optic White Oxygen Whitening Toothpaste",
+"u": "https://feel22.com/products/colgate-optic-white-oxygen-whitening-toothpaste",
+"p": 12.95,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/1291/3633/files/ColgateOpticWhiteOxygenWhiteningToothpaste_63fbf0d0-2c2b-4fcc-8f50-5b86f3df28ef.png?v=1797845559&width=400",
+"type": "Toothpaste",
+"tags": [
+"DECSKU26"
+],
+"in": true
+},
+{
+"t": "Women'Secret Peach of Desire Eau de Parfum",
+"u": "https://feel22.com/products/womensecret-peach-of-desire-eau-de-parfum",
+"p": 38.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/1291/3633/files/Women_SecretPeachofDesireEaudeParfum2.png?v=1797608279&width=400",
+"type": "Perfume For Her",
+"tags": [
+"DECSKU26"
+],
+"in": true
+},
+{
 "t": "Oils Of Nature Earthy Hair and Body Spray 100 ml",
 "u": "https://feel22.com/products/oils-of-nature-earthy-hair-and-body-spray-100-ml",
 "p": 11.0,
@@ -543,7 +569,7 @@
 "DECSKU26",
 "PHARMAALL"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga Pro-Collagen Micro-Growth Factor Cream",
@@ -557,7 +583,7 @@
 "DECSKU26",
 "PHARMAALL"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga Pro-Collagen Micro-Growth Factor Serum",
@@ -571,7 +597,7 @@
 "DECSKU26",
 "PHARMAALL"
 ],
-"in": true
+"in": false
 },
 {
 "t": "The Ordinary Hyaluronic Set",
@@ -954,7 +980,7 @@
 "PHARMAALL",
 "PHARMAALL2.0"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga Time-Filler Gel Cream + Free Mini Time-Filler Intensive & Maxi Pouch Bundle",
@@ -968,7 +994,7 @@
 "DEC26",
 "PHARMAALL"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Le Petit Marseillais Shampoo Buy One Get One Bundle",
@@ -1048,9 +1074,10 @@
 "CPDALLOFALL",
 "CPDBF26",
 "CPDBND1226",
+"CPDBND127",
 "LESH1226",
 "OAPBF26",
-"OAPMUP1126"
+"OAPBO26"
 ],
 "in": true
 },
@@ -1159,7 +1186,7 @@
 "tags": [
 "DECSKU26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Essence Club Soleil Gradient Highlighter",
@@ -1412,7 +1439,7 @@
 "DECSKU26",
 "PHARMAALL"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Maybelline New York Lifter Concealer, Hyper Easy Liner & Burgundy Bar Bundle",
@@ -1546,7 +1573,7 @@
 "tags": [
 "DEC26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga Skin Prep Aha Cleansing Gel + Free Maxi Pouch Gift Bundle",
@@ -1559,7 +1586,7 @@
 "tags": [
 "DEC26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Etiaxil Men 48H Control Aerosol & Roll-On Protection Bundle At 20% Off",
@@ -2146,10 +2173,10 @@
 "CPDALLOFALL",
 "CPDBF26",
 "CPDBND1226",
+"CPDBND127",
 "HAIRCAREXMAS25",
 "HAIRCRST",
-"nogiftinc",
-"OAPBF26"
+"nogiftinc"
 ],
 "in": false
 },
@@ -2394,8 +2421,8 @@
 "CPDALLOFALL",
 "CPDBF26",
 "CPDBND1226",
-"CPDBTS926",
-"nogiftinc"
+"CPDBND127",
+"CPDBTS926"
 ],
 "in": true
 },
@@ -2987,10 +3014,10 @@
 "CPDALLOFALL",
 "CPDBF26",
 "CPDBND1226",
+"CPDBND127",
 "MAKEC",
 "MAKEUPCRST",
-"OAPBF26",
-"OAPMUP1126"
+"OAPBF26"
 ],
 "in": true
 },
@@ -3178,7 +3205,7 @@
 "PHARMAALL",
 "XMASSETS26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga Global-Repair Advanced Cream Gift Set",
@@ -3193,7 +3220,7 @@
 "PHARMAALL",
 "XMASSETS26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga Time-Filler 5XP Cream Gift Set",
@@ -3208,7 +3235,7 @@
 "PHARMAALL",
 "XMASSETS26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga Hyalu-Filler Cream Gift Set",
@@ -3223,7 +3250,7 @@
 "PHARMAALL",
 "XMASSETS26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga Hydra-AOX Gift Set",
@@ -3238,7 +3265,7 @@
 "PHARMAALL",
 "XMASSETS26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lancôme Rénergie H.P.N. 300-Peptide + Eye Cream Set",
@@ -3797,7 +3824,7 @@
 "LUXEALL",
 "XMASSETS26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "SkinCeuticals 8% Glycolic Acid Anti-Aging Renewal Cleanser",
@@ -4582,7 +4609,7 @@
 "LUXEALL",
 "NOVSKU26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Yves Saint Laurent Libre Eau De Parfum + Lash Clash Mascara Gift Set",
@@ -5235,7 +5262,7 @@
 "NOVSKU26",
 "XMASSALE26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "MAC Living Legends Lip Trio - Holiday 2026 Limited Edition Gift Set",
@@ -12116,7 +12143,7 @@
 "PMUP1126",
 "SAMOAMUP1126"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Maybelline New York Fit Me Matte Face Base Trio Bundle At 25% Off",
@@ -16342,7 +16369,7 @@
 "AUGSKU26",
 "ROSY1126"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Rosy The Panda Bridal Cream Blush Brush",
@@ -18194,8 +18221,8 @@
 {
 "t": "Essie Muchi Muchi 17 Nail Polish",
 "u": "https://feel22.com/products/essie-muchi-muchi-586-nail-polish",
-"p": 5.99,
-"c": 7.49,
+"p": 7.49,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/products/30095199.jpg?v=1599656265&width=400",
 "type": "Nail Polish",
@@ -18797,7 +18824,7 @@
 "MUPSKINALL926",
 "SC15"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Pupa Angled Blusher Brush",
@@ -19469,7 +19496,7 @@
 "PHARMAALL",
 "UPO1126"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Uriage Hyseac 3 Regul+ Global Anti-Blemish Care Spf50+ Sunscreen",
@@ -19485,7 +19512,7 @@
 "PHARMAALL",
 "UPO1126"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Uriage Bebe 1st Cleansing Cream",
@@ -20580,7 +20607,7 @@
 "vegan2022",
 "veganhaircare"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Pupa Milano My Crush Irresistible Softness Lip & Cheek Blush",
@@ -22187,7 +22214,7 @@
 "BTSPHARMA26",
 "ceramidespharma"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Wibo Powder 3 Steps Contouring Palette",
@@ -23046,8 +23073,8 @@
 {
 "t": "Maybelline New York Lifter Oil-in-Gel Lip Gloss with Hyaluronic Acid",
 "u": "https://feel22.com/products/maybelline-new-york-oil-in-gel-lip-gloss",
-"p": 8.8,
-"c": 11.0,
+"p": 11.0,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/1_1c91ce1d-5a5d-4ef4-9c12-b0bc7b58a8a0.png?v=1783700070&width=400",
 "type": "Lip Gloss and Lip Tint",
@@ -23059,7 +23086,7 @@
 "CPDALLOFALL",
 "cpdb1g1126",
 "CPDBF1126",
-"DEC26"
+"JULYSKU26"
 ],
 "in": true
 },
@@ -23125,7 +23152,7 @@
 "PHARMAALL2.0",
 "PHARMAW/OLDB"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Collistar Magic Drops Self-Tanning Concentrate 50ml",
@@ -23356,8 +23383,8 @@
 {
 "t": "NYX Professional Makeup Buttermelt Glaze Stix Glow Boosting Highlighter",
 "u": "https://feel22.com/products/nyx-professional-makeup-buttermelt-glaze-stix-glow-boosting-highlighter",
-"p": 14.69,
-"c": 18.36,
+"p": 18.36,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/NYX_Professional_Makeup_Buttermelt_Glaze_Stix_Glow_Boosting_Highlighter.png?v=1783675591&width=400",
 "type": "Highlighter",
@@ -23366,10 +23393,10 @@
 "CPD1226",
 "CPDALLOFALL",
 "cpdb1g1126",
-"DEC26",
 "JULYSKU26",
 "NYX1126",
-"NYXBF1126"
+"NYXBF1126",
+"PMUP1126"
 ],
 "in": true
 },
@@ -30155,7 +30182,7 @@
 "COLPUB",
 "JULYSKU26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Forreal Hair & Body Mist and Lip Serum Bundle + Free Pouch",
@@ -32411,8 +32438,8 @@
 {
 "t": "NYX Professional Makeup Wonder Snatch Concealer, Liquid Concealer, Up to 24h Hydration, Waterproof Wear",
 "u": "https://feel22.com/products/nyx-professional-makeup-wonder-snatch-concealer",
-"p": 8.98,
-"c": 11.22,
+"p": 11.22,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/packshottemplate-aleen_f609a7d8-886e-4b03-8bbf-94e2326c5b7b.png?v=1781697992&width=400",
 "type": "Concealer and Corrector",
@@ -32422,9 +32449,9 @@
 "BESTOF26",
 "CPD1226",
 "CPDALLOFALL",
-"DEC26",
 "JUNESKU26",
-"MUPSKINALL926"
+"MUPSKINALL926",
+"PMUP1126"
 ],
 "in": true
 },
@@ -32450,8 +32477,8 @@
 {
 "t": "NYX Professional Makeup Make 'Em Wonder Liquid Foundation, 24HR Foundation Makeup With A Soft Matte Finish, Buildable Full Coverage",
 "u": "https://feel22.com/products/nyx-professional-makeup-make-em-wonder-foundation",
-"p": 19.18,
-"c": 23.97,
+"p": 23.97,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/packshot_template_-_aleen_2.png?v=1781696926&width=400",
 "type": "Foundation",
@@ -32461,9 +32488,9 @@
 "BESTOF26",
 "CPD1226",
 "CPDALLOFALL",
-"DEC26",
 "JUNESKU26",
-"MUPSKINALL926"
+"MUPSKINALL926",
+"PMUP1126"
 ],
 "in": true
 },
@@ -35266,7 +35293,7 @@
 "HC15",
 "leavein"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Oral-B iO Series 9 Electric Rechargable Toothbbrush Black",
@@ -35704,7 +35731,7 @@
 "BTSPHARMA26",
 "JUNESKU26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Phyto Phytolaque Botanical Hairspray Medium Hold",
@@ -36231,8 +36258,8 @@
 {
 "t": "Garnier Ultra Doux Hair Food Kiwi Hydrating Hair Mask for Oily Roots & Dry Hair 390ml",
 "u": "https://feel22.com/products/garnier-ultra-doux-hair-food-mask-kiwi",
-"p": 4.62,
-"c": 5.77,
+"p": 5.77,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/GarnierUltraDouxHairFoodMaskKiwi.png?v=1780474503&width=400",
 "type": "Hair Mask",
@@ -36242,9 +36269,9 @@
 "CPDALL1126",
 "CPDALLOFALL",
 "cpdb1g1126",
-"DEC26",
 "GUD1126",
-"hairfoodmask"
+"hairfoodmask",
+"kiwijar"
 ],
 "in": true
 },
@@ -36373,7 +36400,7 @@
 "ALLexcldVERTICALS",
 "JUNESKU26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "K18 Peptide Prep Detox Shampoo 250ml",
@@ -37371,7 +37398,7 @@
 "pharmaage",
 "REFRE826"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Revox B77 Just Squalane  30ml",
@@ -37391,7 +37418,7 @@
 "pharma",
 "pharmaage"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Revox B77 Just Vitamin C 20% 30ml",
@@ -37451,7 +37478,7 @@
 "MISFILO826",
 "MUPSKINALL926"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga NCEF Revitalize Mask 20ml",
@@ -37491,7 +37518,7 @@
 "dermocosmetics",
 "EIDSALE2026"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga Sleep & Peel Micro Peeling Night Cream 4.5/40ml",
@@ -37511,7 +37538,7 @@
 "CATCH2025PHARMA",
 "CYBER26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga Oxygen-Glow CC Cream Spf30 40ml",
@@ -37531,7 +37558,7 @@
 "FILO525",
 "FILOZA325"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga Universal Cream 100ml",
@@ -37551,7 +37578,7 @@
 "EIDSALE2026",
 "EVERYTHING"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga Age Purify Intensive Serum",
@@ -37571,7 +37598,7 @@
 "EVERYTHING",
 "FB"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga Lift-Mask - Ultra-Lifting Face Mask",
@@ -37591,7 +37618,7 @@
 "EIDSALE2026",
 "EVERYTHING"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga Lift-Structure Radiance 50ml",
@@ -37611,7 +37638,7 @@
 "EIDSALE2026",
 "EVERYTHING"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga Sleep & Lift Ultra-Lifting Night Cream",
@@ -37671,7 +37698,7 @@
 "CYBER26",
 "dermocosmetics"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga MesoMask AntiWrinkle Lightening Mask 50ml",
@@ -37751,7 +37778,7 @@
 "LAZA525",
 "OCT25PHARMA"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lazartigue Extra-Gentle Shampoo 250ml",
@@ -37771,7 +37798,7 @@
 "LAZA1025",
 "LAZA525"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Frezyderm Sensitive Red Skin Tinted Spf 30 Cream 30ml",
@@ -37811,7 +37838,7 @@
 "UPO526",
 "UPO826"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Filorga UV Cellular-Protect After-sun Tan Boosting Gel",
@@ -37831,7 +37858,7 @@
 "MUPSKINALL926",
 "NOV26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga UV Cellular-Protect Face And Body Anti-aging Sunscreen",
@@ -37851,7 +37878,7 @@
 "MUPSKINALL926",
 "NOV26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Filorga UV Cellular-Protect Face Anti-aging Face Sunscreen",
@@ -38720,8 +38747,8 @@
 {
 "t": "L’Oréal Paris Hyaluron Tint Lip Stain Serum Long Lasting, Hydrating Lip Makeup Infused with Hyaluronic Acid 5ml",
 "u": "https://feel22.com/products/loreal-paris-hyaluron-tint-lip-stain-serum",
-"p": 11.04,
-"c": 13.8,
+"p": 13.8,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/berry_jolie_490_-_L_Oreal_Paris_Hyaluron_Tint_Lip_Stain_Serum_Long_Lasting_Hydrating_Lip_Makeup_Infused_with_Hyaluronic_Acid_5ml.png?v=1779092156&width=400",
 "type": "Lip Gloss and Lip Tint",
@@ -38732,8 +38759,8 @@
 "CPDALL1126",
 "CPDALLOFALL",
 "CPDBF1126",
-"DEC26",
-"HATINT"
+"HATINT",
+"lorealmakeupnew"
 ],
 "in": true
 },
@@ -39388,8 +39415,8 @@
 {
 "t": "Maybelline Cloudtopia Blush for Cheeks and Lip Mousse, Ultra-Vivid, Pigmented Formula for Up to 14HR of Blush and Lip Makeup Color",
 "u": "https://feel22.com/products/maybelline-cloudtopia-lip-cheek-tint",
-"p": 8.0,
-"c": 10.0,
+"p": 10.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/Maybelline_Cloudtopia_Blush_for_Cheeks_and_Lip_Mousse_Ultra-Vivid_Pigmented_Formula_for_Up_to_14HR_of_Blush_and_Lip_Makeup_Color.png?v=1778493145&width=400",
 "type": "Blush",
@@ -39401,7 +39428,7 @@
 "CPDALLOFALL",
 "cpdb1g1126",
 "CPDBF1126",
-"DEC26"
+"MAYSKU26"
 ],
 "in": true
 },
@@ -39468,8 +39495,8 @@
 {
 "t": "Garnier Super UV Cooling Water Gel Sunscreen",
 "u": "https://feel22.com/products/garnier-super-uv-cooling-water-gel-sunscreen",
-"p": 11.19,
-"c": 13.99,
+"p": 13.99,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/GarnierSuperUVCoolingWaterGelSunscreen.png?v=1778493434&width=400",
 "type": "Sun Protection",
@@ -39477,11 +39504,11 @@
 "ALLexcldVERTICALS",
 "CPD1226",
 "CPDALLOFALL",
-"DEC26",
 "FBNEX626",
 "garnierskin",
 "garniersun",
-"garniersuperuv"
+"garniersuperuv",
+"GARSKIN726"
 ],
 "in": true
 },
@@ -40235,8 +40262,8 @@
 {
 "t": "NYX Professional Makeup Lip Lingerie Liner Stain, Seamless Make Up With All-day Stain, Waterproof Lip Stain Finish",
 "u": "https://feel22.com/products/nyx-professional-makeup-lip-lingerie-liner-stain-seamless-make-up-with-all-day-stain-waterproof-lip-stain-finish",
-"p": 13.46,
-"c": 16.82,
+"p": 16.82,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/NYXProfessionalMakeupLipLingerieLinerStain_SeamlessMakeUpWithAll-dayStain_WaterproofLipStainFinish.png?v=1777892290&width=400",
 "type": "Lip Liner",
@@ -40247,16 +40274,16 @@
 "CPD1226",
 "CPDALLOFALL",
 "cpdb1g1126",
-"DEC26",
-"IYNYK726"
+"IYNYK726",
+"MAYSKU26"
 ],
 "in": true
 },
 {
 "t": "NYX Professional Makeup Jelly Job Lip Gloss, Lip Tint Gloss With Full-Bodied, Smoothing, And Hyper-Glossy Shine",
 "u": "https://feel22.com/products/nyx-professional-makeup-jelly-job-lip-gloss-lip-tint-gloss-with-full-bodied-smoothing-and-hyper-glossy-shine",
-"p": 13.88,
-"c": 17.35,
+"p": 17.35,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/NYXProfessionalMakeupJellyJobLipGloss_LipTintGlossWithFull-Bodied_Smoothing_AndHyper-GlossyShine.png?v=1777890153&width=400",
 "type": "Lip Gloss and Lip Tint",
@@ -40267,8 +40294,8 @@
 "CPD1226",
 "CPDALLOFALL",
 "cpdb1g1126",
-"DEC26",
-"IYNYK726"
+"IYNYK726",
+"MAYSKU26"
 ],
 "in": true
 },
@@ -40312,8 +40339,8 @@
 {
 "t": "Maybelline Serum Lipstick, Hydrating Lip Makeup with 8HRs of Lip Plumping Moisture with Hyaluronic Acid + Oil Blend",
 "u": "https://feel22.com/products/maybelline-serum-lipstick-hydrating-lip-makeup-with-8hrs-of-lip-plumping-moisture-with-hyaluronic-acid-oil-blend",
-"p": 8.0,
-"c": 10.0,
+"p": 10.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/Maybelline_Serum_Lipstick_Hydrating_Lip_Makeup_with_8HRs_of_Lip_Plumping_Moisture_with_Hyaluronic_Acid_Oil_Blend_5fa7912a-07e5-4db8-b029-6e069ca93929.png?v=1777300596&width=400",
 "type": "Lipstick",
@@ -40352,8 +40379,8 @@
 {
 "t": "Maybelline Lifter Serum Concealer, Full Coverage, Includes 2% Peptides + Caffeine to Hydrate & Brighten Under Eyes",
 "u": "https://feel22.com/products/maybelline-lifter-serum-concealer-full-coverage-includes-2-peptides-caffeine-to-hydrate-brighten-under-eyes",
-"p": 7.6,
-"c": 9.5,
+"p": 9.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/Maybelline_Serum_Lipstick_Hydrating_Lip_Makeup_with_8HRs_of_Lip_Plumping_Moisture_with_Hyaluronic_Acid_Oil_Blend_64ae6163-2be1-4811-8bc9-2fc5d7f862cc.png?v=1777299132&width=400",
 "type": "Concealer and Corrector",
@@ -40372,8 +40399,8 @@
 {
 "t": "L’Oréal Paris Infaillible 24H Power Glow Loose Powder in Mesh, Pore Blurring, Radiant Glow, and Hydrating Formula",
 "u": "https://feel22.com/products/loreal-paris-infallible-24h-power-glow-loose-powder-in-mech",
-"p": 14.4,
-"c": 18.0,
+"p": 18.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/L_OrealParisInfaillible24HPowerGlowLoosePowderinMesh_PoreBlurring_RadiantGlow_andHydratingFormula.png?v=1776329467&width=400",
 "type": "Powder",
@@ -41240,7 +41267,7 @@
 "MUPSKINALL926",
 "NOV26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Frezyderm Sun Screen Color Velvet Face Cream Spf 50+ 50ml",
@@ -41260,7 +41287,7 @@
 "EVERYTHING",
 "MUPSKINALL926"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Dyson Airwrap Co-anda2x™ multi-styler and dryer Straight+Wavy - Jasper Plum",
@@ -45779,7 +45806,7 @@
 "NOV26",
 "XMASSALE26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Dyson Airwrap Co-anda2x™ Multi-Styler And Dryer Straight+Wavy - Ceramic Pink",
@@ -47521,7 +47548,7 @@
 "lagoonsh",
 "MARCHSKU26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lagoon Kids 2in1 Chamomile Shampoo And Shower Gel",
@@ -48532,7 +48559,7 @@
 "FB",
 "FILOZA325"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Revox B77 Help Anti Dark Spot Serum 30ml",
@@ -50011,8 +50038,8 @@
 {
 "t": "Maybelline New York Colossal Bubble Mascara Buildable Sleek Volume and Long Lasting 24HR Wear Mascara| Inflator Comb Brush to Separate Lashes",
 "u": "https://feel22.com/products/maybelline-new-york-colossal-bubble-mascara-buildable-sleek-volume-and-long-lasting-24hr-wear-mascara",
-"p": 8.4,
-"c": 10.5,
+"p": 10.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/MaybellineNewYorkColossalBubbleMascaraBuildableSleekVolumeandLongLasting24HRWearMascara_InflatorCombBrushtoSeparateLashes_2.png?v=1773838507&width=400",
 "type": "Mascara",
@@ -50783,7 +50810,7 @@
 "lagoonshamp",
 "MARCHSKU26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Lagoon Almond Extract And Pro Vitamin B5 For Normal Hair Conditioner",
@@ -51404,7 +51431,7 @@
 "july22",
 "movemberw"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Babyliss Hair Straightner ST397E",
@@ -51825,46 +51852,6 @@
 "LUXEALL",
 "luxeanniv8",
 "luxuryskincare"
-],
-"in": true
-},
-{
-"t": "Collistar Cleansing Scrub Face & Beard 100ml",
-"u": "https://feel22.com/products/collistar-cleansing-scrub-face-beard-100ml",
-"p": 40.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/1291/3633/files/productwhitebg-lynn_4_f7a1879b-d990-42b4-9def-ed6a6bb7308f.png?v=1698306481&width=400",
-"type": "Cleanser and Face Soap",
-"tags": [
-"COLL1226",
-"EVERYTHING",
-"giftid-8341750251658",
-"LUXEALL",
-"luxeanniv8",
-"luxuryskincare",
-"MUPSKINALL926",
-"papaday"
-],
-"in": true
-},
-{
-"t": "Collistar Not Ordinary Treatment Butter Mask 10ml",
-"u": "https://feel22.com/products/collistar-not-ordinary-treatment-butter-mask-10ml",
-"p": 38.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/1291/3633/files/2_1ba06eb0-bfd2-4825-9482-bf204469eaa4.png?v=1698312746&width=400",
-"type": "Face Mask",
-"tags": [
-"COLL1226",
-"COLLI725",
-"COLLIS325",
-"EVERYTHING",
-"giftid-8341750251658",
-"giftid-8597337964682",
-"luxeadha25",
-"LUXEALL"
 ],
 "in": true
 }
