@@ -1,5 +1,68 @@
 [
 {
+"t": "Maybelline Lifter Liner Lip Liner Pencil with Hyaluronic Acid and Jojoba Oil USA Version",
+"u": "https://zedstorelb.com/products/maybelline-lifter-liner-lip-liner-pencil-with-hyaluronic-acid-and-jojoba-oil-usa-version",
+"p": 7.56,
+"c": 8.4,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/Maybelline-Lifter-Liner-12-CROP-TOP-Packshot.webp?v=1798732316&width=400",
+"type": "Lip Liner",
+"tags": [
+"1212/2025",
+"B1G12026"
+],
+"in": false
+},
+{
+"t": "Dali Beauty On The Glow Blush Palette 3 x 4g",
+"u": "https://zedstorelb.com/products/dali-beauty-on-the-glow-blush-palette-3-x-4g",
+"p": 6.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/On-the-Glow-Blush-Palette-3.webp?v=1798730364&width=400",
+"type": "Blush palette",
+"tags": [
+"Blush",
+"Blush Palette",
+"Dali",
+"Dali Beauty",
+"Face Makeup",
+"Made in Lebanon",
+"New Releases"
+],
+"in": true
+},
+{
+"t": "Dali Beauty Eyebrow Gel 6ml",
+"u": "https://zedstorelb.com/products/dali-beauty-eyebrow-gel-6ml",
+"p": 4.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/images_f2fd1c77-201e-49b1-8811-1a2b58e9d188.jpg?v=1798730113&width=400",
+"type": "Eyebrow gel",
+"tags": [
+"Brows",
+"Dali",
+"Dali Beauty",
+"Eye Makeup",
+"Eyebrow Gel",
+"Made in Lebanon",
+"New Releases"
+],
+"in": true
+},
+{
+"t": "Essence Kajal Pencil 32 Burgundy",
+"u": "https://zedstorelb.com/products/essence-kajal-pencil-32",
+"p": 1.45,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/images_39cca7e9-ce0d-4be8-91cf-f59e27c53071.png?v=1798729912&width=400",
+"type": "Eyeliner",
+"tags": [],
+"in": true
+},
+{
 "t": "Free Gift Mystery Ruby Beauty M Box 35$",
 "u": "https://zedstorelb.com/products/free-gift-mystery-ruby-beauty-box-50",
 "p": 0.0,
@@ -670,7 +733,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/606238.jpg?v=1797524139&width=400",
 "type": "eyelashes magnetic",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Sara And Oliver Magnetic Eyelashes 025",
@@ -692,7 +755,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/606226.jpg?v=1797523550&width=400",
 "type": "lashes",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Sara And Oliver Lashes Glue Free Self-Adhesive So-2663",
@@ -703,7 +766,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/606227.jpg?v=1797523511&width=400",
 "type": "lashes",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Sara And Oliver Glue Free False Eyelashes Self-Adhesive Mix 2",
@@ -725,7 +788,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/606223.jpg?v=1797523315&width=400",
 "type": "Eyelashes glue",
 "tags": [],
-"in": false
+"in": true
 },
 {
 "t": "Medicube Zero Pore Pad 2.0 2 pads",
@@ -1537,7 +1600,7 @@
 "freegift",
 "giftcollection"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Free Gift Avene Cleanance Cleansing Gel 15 ml",
@@ -2299,7 +2362,7 @@
 "freegift",
 "giftcollection"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Elephant Round Makeup Sponge – Beige 1pc",
@@ -3560,7 +3623,7 @@
 "freegift",
 "giftcollection"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Free Gift L'Oreal Beauty Blender Jar (Color will be chosen randomly)",
@@ -3913,7 +3976,7 @@
 "Revolution",
 "sephoracollection"
 ],
-"in": true
+"in": false
 },
 {
 "t": "KIKO Milano Full Coverage 2-in-1 Foundation & Concealer",
@@ -6993,7 +7056,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/rn-image_picker_lib_temp_1770cdbf-56ca-4658-89a6-5da809f2ea0f.png?v=1790185609&width=400",
 "type": "musk",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Musk Soapy - 2",
@@ -8473,7 +8536,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/RB-202VICTORIA.webp?v=1787900408&width=400",
 "type": "Eyelashes",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Ruby Beauty Luxury 3D Faux Mink Lashes - Anna (RB-203)",
@@ -11288,7 +11351,7 @@
 "PDRN",
 "Skincare"
 ],
-"in": true
+"in": false
 },
 {
 "t": "KUNDAL Texture Hair Spray, 36H Curl Hold & Heat Protection, Vanilla Pistachio, 195ml",
@@ -12441,7 +12504,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/esxnlhrpvxbv.jpg?v=1782890895&width=400",
 "type": "Cream",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Avon Care Cherry Hand Cream With Antioxidants 75ml",
@@ -14956,7 +15019,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/rn-image_picker_lib_temp_3c009c21-2d26-4d06-9847-75583f7d3987.jpg?v=1778313267&width=400",
 "type": "nail pusher",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Elephant Nail File 100/180 ELNF111 (Random Color)",
@@ -15779,7 +15842,7 @@
 "tags": [
 "l'orealskincare"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L'Oreal Paris Infaillible 24H Power Glow Loose Powder",
@@ -20818,7 +20881,7 @@
 "tags": [
 "lattafagourmand"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lattafa Whipped Pleasure Give Me Gourmand Perfume 75ml",
@@ -23118,7 +23181,7 @@
 "koreancollection",
 "Sensitiveskincollection"
 ],
-"in": true
+"in": false
 },
 {
 "t": "NYX Pro Makeup Buttermelt Glaze Soft Glow Skin Tint SPF30 30ml",
@@ -24536,7 +24599,7 @@
 {
 "t": "L.A. Girl Cosmetics Moon Double Ended Tattoo Pen",
 "u": "https://zedstorelb.com/products/l-a-girl-cosmetics-moon-double-ended-tattoo-pen",
-"p": 6.4,
+"p": 5.0,
 "c": 8.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/large_f1d258c1-c88f-4def-80b3-6c8f364888a1.webp?v=1758630048&width=400",
@@ -25282,7 +25345,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/images_507b97a6-ff20-4ce3-abc6-b6c6a2f0f100.jpg?v=1758359434&width=400",
 "type": "Body mist",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Victoria's Secret Bare Vanilla Starlit Fragnance Mist 250ml",
@@ -26504,7 +26567,7 @@
 "tags": [
 "sephoracollection"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Maybelline Super Stay Up to 24HR Skin Tint Foundation 30ml USA VERSION",
@@ -28373,7 +28436,7 @@
 "tags": [
 "sephoracollection"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Old Spice Thickening 2in1 Shampoo & Conditioner with Biotin and Menthol, All Hair Types, 17.9 fl oz",
@@ -28977,7 +29040,7 @@
 {
 "t": "Morphe Hot Honeys Plumping Lip Oil 4.5ML",
 "u": "https://zedstorelb.com/products/morphe-hot-honeys-plumping-lip-oil-4-5ml",
-"p": 14.4,
+"p": 12.0,
 "c": 18.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/M_HotHoneys_PlumpingLipOil_PDP_Open_HeatSwarm_e2a426e0-245a-4c4e-bbc7-9fd2ada3c832.webp?v=1751229124&width=400",
@@ -30415,8 +30478,8 @@
 {
 "t": "Fmgt Hydro Cushion Blusher And Highlighter",
 "u": "https://zedstorelb.com/products/hydro-cushion-blusher-and-highlighter",
-"p": 23.0,
-"c": null,
+"p": 17.0,
+"c": 23.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/Hydro-Cushion-Blusher-The-Face-shop-6.webp?v=1746002776&width=400",
 "type": "Blush",
@@ -33539,7 +33602,7 @@
 {
 "t": "India Hicks Lovely Lips Lip Balm Lipstick",
 "u": "https://zedstorelb.com/products/india-hicks-lovely-lips-lip-balm",
-"p": 4.4,
+"p": 3.5,
 "c": 5.5,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/16e0b429be8718d641c8403115a2976b.jpg?v=1738943714&width=400",
@@ -33710,7 +33773,7 @@
 {
 "t": "Pixi By Petra Endless Silky Eye Pencil",
 "u": "https://zedstorelb.com/products/pixi-by-petra-endless-silky-eye-pen",
-"p": 6.4,
+"p": 5.5,
 "c": 8.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/ESEP-600x600.webp?v=1738841653&width=400",
@@ -33720,12 +33783,12 @@
 "sephora1",
 "sephoracollection"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Bare Minerals Mineralist Eyeshsadow Palette",
 "u": "https://zedstorelb.com/products/bare-minerals-mineralist-eyeshsadow-palette",
-"p": 27.2,
+"p": 23.0,
 "c": 34.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/Studio-Project-2025-02-06T131653.833.jpg?v=1738840643&width=400",
@@ -34952,7 +35015,7 @@
 {
 "t": "NARS Powermatte High Intensity Lip Pencil - 2.6 GR / 186 Born To Be Wild",
 "u": "https://zedstorelb.com/products/nars-powermatte-high-intensity-lip-pencil-2-6-gr-186-born-to-be-wild",
-"p": 28.8,
+"p": 25.0,
 "c": 36.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/nars-lip-liner-nars-powermatte-high-intensity-lip-pencil-2-6-gr-186-born-to-be-wild-brick-red-41152369590490.webp?v=1737238077&width=400",
@@ -36658,7 +36721,7 @@
 {
 "t": "Sephora Moving Lights Set Of 3 To-Go Brushes (Holiday Limited Edition) 3pc",
 "u": "https://zedstorelb.com/products/sephora-moving-lights-set-of-3-to-go-brushes-holiday-limited-edition-3pc",
-"p": 20.0,
+"p": 18.0,
 "c": 25.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/4DmAcA2sU1-000000000494434570-2.jpg?v=1734025886&width=400",
@@ -36674,8 +36737,8 @@
 {
 "t": "Sephore Moving Lights x3 Lip Plumpers Set Lipstick",
 "u": "https://zedstorelb.com/products/sephore-moving-lights-lip-plumpers-set",
-"p": 40.0,
-"c": null,
+"p": 30.0,
+"c": 40.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/Capture_6dc5ecb0-64b5-4064-86d2-9e86cedd8a37.png?v=1734016789&width=400",
 "type": "Lipstick",
@@ -36684,7 +36747,7 @@
 "Sephore Moving Lights Lip Plumpers Set",
 "xmasgift"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Sephora x3 Glossed Set Lipstick",
@@ -37648,7 +37711,7 @@
 {
 "t": "Urban Decay Naked 2 Mini Eyeshadow Palette",
 "u": "https://zedstorelb.com/products/urban-decay-naked-3-mini-eyeshadow-palette",
-"p": 36.0,
+"p": 30.0,
 "c": 45.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/Urban_Decay_-_Naked_2_Basics_Eyeshadow_Palette_Mini_1.webp?v=1738841220&width=400",
@@ -37659,7 +37722,7 @@
 "sephora1",
 "sephoracollection"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Anua Heartleaf Quercetinol Pore Deep Cleansing Foam",
@@ -38247,50 +38310,6 @@
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/Studio-Project-2024-10-30T122233.078.jpg?v=1730283777&width=400",
 "type": "Eyeliner",
-"tags": [],
-"in": false
-},
-{
-"t": "Essence Colour It ! Liquid Eyeliner 02 White",
-"u": "https://zedstorelb.com/products/essence-colour-it-liquid-eyeliner-02-white",
-"p": 4.1,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/Studio-Project-2024-10-30T121704.451.jpg?v=1730283436&width=400",
-"type": "liquid liner",
-"tags": [],
-"in": true
-},
-{
-"t": "Essence Colour It ! Liquid Eyeliner 01 Royal Blue",
-"u": "https://zedstorelb.com/products/essence-colour-it-liquid-eyeliner-01-royal-blue",
-"p": 4.1,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/Studio-Project-2024-10-30T121148.167.jpg?v=1730283144&width=400",
-"type": "liquid liner",
-"tags": [],
-"in": true
-},
-{
-"t": "Essence Eyeshadow Brush 01",
-"u": "https://zedstorelb.com/products/essence-eyeshadow-brush-01",
-"p": 2.93,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/Studio-Project-2024-10-30T120122.640.jpg?v=1730282551&width=400",
-"type": "brush",
-"tags": [],
-"in": false
-},
-{
-"t": "Essence Soft Touch Eyeshadow 06-pitch black",
-"u": "https://zedstorelb.com/products/essence-soft-touch-eyeshadow-06-pitch-black",
-"p": 2.5,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0103/2080/5988/files/Studio-Project-2024-10-30T115255.788.jpg?v=1730282175&width=400",
-"type": "Eyeshadow",
 "tags": [],
 "in": false
 }

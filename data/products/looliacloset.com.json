@@ -1,5 +1,23 @@
 [
 {
+"t": "Gift From Loolia : Eye Mask",
+"u": "https://looliacloset.com/products/gift-from-loolia-eye-mask",
+"p": 0.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Screenshot_2026-11-04_134359.png?v=1793792693&width=400",
+"type": "GWP",
+"tags": [
+"_appmaker_disable_purchase",
+"GWP",
+"Hidden recommendation",
+"hide_product_status",
+"Loolia Closet",
+"SEARCHANISE_IGNORE"
+],
+"in": true
+},
+{
 "t": "Cat Eye look Lashes",
 "u": "https://looliacloset.com/products/cat-eye-lashes",
 "p": 14.0,
@@ -2705,7 +2723,7 @@
 "Loolia Closet",
 "SEARCHANISE_IGNORE"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lady Tenderness Gift Set",
@@ -3339,7 +3357,7 @@
 "Kérastase",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Any Kérastase Shampoo 250ml + FREE Furry Hair Clip + FREE Red Bag At 10% OFF",
@@ -3357,7 +3375,7 @@
 "Kérastase",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Dark Spot Correcting Glow Serum + Complete No Stress Physical Sunscreen + FREE Pink Eye Mask At 10% OFF",
@@ -5106,8 +5124,8 @@
 {
 "t": "Washwasha",
 "u": "https://looliacloset.com/products/lattafa-washwashah-womens-perfume-100ml",
-"p": 12.75,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/ANY2_30.png?v=1792415127&width=400",
 "type": "Eau De Parfum",
@@ -5118,16 +5136,16 @@
 "budget20",
 "discount-20-to-30",
 "for-her",
-"Frag_Xmas_Promo",
-"Halloween 2025"
+"Halloween 2025",
+"LATTAFA"
 ],
 "in": false
 },
 {
 "t": "Uomo Men Eau De Toilette",
 "u": "https://looliacloset.com/products/uomo-men-eau-de-toilette",
-"p": 82.45,
-"c": 97.0,
+"p": 97.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Roberto_Cavalli_1.jpg?v=1744969678&width=400",
 "type": "Eau De Toilette",
@@ -5146,8 +5164,8 @@
 {
 "t": "Intimate Eau de Parfum",
 "u": "https://looliacloset.com/products/intimate-eau-de-parfum",
-"p": 28.05,
-"c": 33.0,
+"p": 33.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_20_7e2397b0-4307-492d-a247-6b0cc55c9f8b.jpg?v=1742377301&width=400",
 "type": "Eau De Parfum",
@@ -5157,9 +5175,9 @@
 "budget10_20",
 "check-sets",
 "Eau De Parfum",
-"Frag_Xmas_Promo",
 "Fragrances",
-"Halloween 2025"
+"Halloween 2025",
+"LC Anniversary 2025"
 ],
 "in": true
 },
@@ -5296,7 +5314,7 @@
 "OAP_Holidays",
 "Valued Bundles"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Triple Power Serum + Laser Retinol Serum + Laser X3 Day Cream + FREE Gifting Box",
@@ -5960,7 +5978,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/revitalift-laser-x3-day-cream-001.jpg?v=1775632468&width=400",
 "type": "GWP",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Effaclar Supramolecular Oil & Pores Mattifying Moisturizer 40ml",
@@ -6417,7 +6435,7 @@
 "Haircare_experience26",
 "Kérastase"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Elixir Ultime Duo Set",
@@ -6675,9 +6693,10 @@
 "tags": [
 "brow gel",
 "BrowGlue_CrazyLift",
-"NYX Professional Makeup"
+"NYX Professional Makeup",
+"opstock-30bestsellerscpd-dec26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gift From K-Beauty: Benton Fermentation Eye Cream",
@@ -6778,8 +6797,8 @@
 {
 "t": "Intimate Eau De Parfum",
 "u": "https://looliacloset.com/products/intimate-eau-de-parfum-1",
-"p": 28.05,
-"c": 33.0,
+"p": 33.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Women_secret_5.jpg?v=1742565665&width=400",
 "type": "Eau De Parfum",
@@ -6789,9 +6808,9 @@
 "budget10_20",
 "check-sets",
 "Eau De Parfum",
-"Frag_Xmas_Promo",
 "Halloween 2025",
-"LC Anniversary 2025"
+"LC Anniversary 2025",
+"New In Fragrances"
 ],
 "in": true
 },
@@ -6998,8 +7017,8 @@
 {
 "t": "Intimate Daydream Eau De Parfum",
 "u": "https://looliacloset.com/products/intimate-daydream-eau-de-parfum",
-"p": 28.05,
-"c": 33.0,
+"p": 33.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Women_secret_6.jpg?v=1742566831&width=400",
 "type": "Eau De Parfum",
@@ -7018,8 +7037,8 @@
 {
 "t": "Rouge Seduction Eau de Parfum",
 "u": "https://looliacloset.com/products/rouge-seduction-eau-de-parfum",
-"p": 28.05,
-"c": 33.0,
+"p": 33.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Women_secret_8.jpg?v=1742569400&width=400",
 "type": "Eau De Parfum",
@@ -7031,15 +7050,15 @@
 "check-sets",
 "Eau de Parfum",
 "for-her",
-"Frag_Xmas_Promo"
+"Fragrance for Women"
 ],
 "in": true
 },
 {
 "t": "Rose Seduction Eau De Parfum",
 "u": "https://looliacloset.com/products/rose-seduction-eau-de-parfum",
-"p": 28.05,
-"c": 33.0,
+"p": 33.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Women_secret_9.jpg?v=1742569757&width=400",
 "type": "Eau De Parfum",
@@ -7051,15 +7070,15 @@
 "check-sets",
 "Eau De Parfum",
 "for-her",
-"Frag_Xmas_Promo"
+"Halloween 2025"
 ],
 "in": true
 },
 {
 "t": "Gold Seduction Eau de Parfum",
 "u": "https://looliacloset.com/products/gold-seduction-eau-de-parfum",
-"p": 28.05,
-"c": 33.0,
+"p": 33.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/61dgBX94JqL._SL1000.jpg?v=1742570006&width=400",
 "type": "Eau De Parfum",
@@ -7071,15 +7090,15 @@
 "check-sets",
 "Eau De Parfum",
 "for-her",
-"Frag_Xmas_Promo"
+"Halloween 2025"
 ],
 "in": false
 },
 {
 "t": "Eau My Secret Eau de Toilette",
 "u": "https://looliacloset.com/products/eau-my-secret-eau-de-toilette",
-"p": 23.81,
-"c": 28.01,
+"p": 28.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/51oqKVQvr4L._SL1000__1.jpg?v=1742565185&width=400",
 "type": "Eau De Toilette",
@@ -10403,8 +10422,8 @@
 {
 "t": "Eau it's Fresh Eau de Toilette",
 "u": "https://looliacloset.com/products/eau-its-fresh-eau-de-toilette",
-"p": 23.81,
-"c": 28.01,
+"p": 28.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/41xMW1xaaML._SL1000.jpg?v=1742564520&width=400",
 "type": "Eau De Toilette",
@@ -10423,8 +10442,8 @@
 {
 "t": "Eau My Delice Eau de Toilette",
 "u": "https://looliacloset.com/products/eau-my-delice-eau-de-toilette",
-"p": 23.81,
-"c": 28.01,
+"p": 28.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/51UlQfPQ2eL._SL1000.jpg?v=1742564342&width=400",
 "type": "Eau De Toilette",
@@ -12350,15 +12369,14 @@
 {
 "t": "Musamam White Intense",
 "u": "https://looliacloset.com/products/lattafa-musamam-white-intense-perfume-100ml",
-"p": 40.65,
-"c": 47.82,
+"p": 47.82,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Lattafa_Musamam_White_Intense_unisex_perfume_100ml_bottle.png?v=1792412755&width=400",
 "type": "Eau De Parfum",
 "tags": [
 "All_Set",
 "Eau De Parfum",
-"Frag_Xmas_Promo",
 "LATTAFA"
 ],
 "in": true
@@ -14203,7 +14221,7 @@
 "Mixa",
 "Mixa_Holiday"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Metal Detox Co-Pack Set - 4 pcs",
@@ -14411,15 +14429,14 @@
 {
 "t": "Khamrah Dukhan 100ml",
 "u": "https://looliacloset.com/products/khamrah-dukhan-100ml",
-"p": 30.19,
-"c": 35.52,
+"p": 35.52,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/got2b_7.png?v=1790588950&width=400",
 "type": "Eau De Parfum",
 "tags": [
 "All_Set",
 "Eau De Parfum",
-"Frag_Xmas_Promo",
 "LATTAFA"
 ],
 "in": true
@@ -15481,7 +15498,7 @@
 "Max 3 per SKU (Hadi)",
 "max3_per_order"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Elvive Collagen Lifter Hair Fibers Thickening Conditioner for Fine Involutionary Hair 200ml",
@@ -17611,8 +17628,8 @@
 {
 "t": "Match Point Eau de Parfum",
 "u": "https://looliacloset.com/products/lacoste-match-point-for-him",
-"p": 86.28,
-"c": 101.51,
+"p": 101.51,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Lacoste_Match_Point_Eau_de_Parfum.png?v=1744366764&width=400",
 "type": "Eau De Parfum",
@@ -17631,8 +17648,8 @@
 {
 "t": "Uomo Men Eau De Toilette",
 "u": "https://looliacloset.com/products/man-eau-de-toilette",
-"p": 103.78,
-"c": 122.1,
+"p": 122.1,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Uomo_Men_Eau_De_Toilette.png?v=1744992810&width=400",
 "type": "Eau De Toilette",
@@ -17759,8 +17776,8 @@
 {
 "t": "Ana Abiyedh Scarlet",
 "u": "https://looliacloset.com/products/ana-abiyedh-scarlet",
-"p": 17.85,
-"c": 21.0,
+"p": 21.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-11-03T112748.959.png?v=1762162082&width=400",
 "type": "Eau De Parfum",
@@ -17769,7 +17786,6 @@
 "BP_UAE",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
-"Frag_Xmas_Promo",
 "LATTAFA",
 "LFA_Frag",
 "New In Fragrances"
@@ -30346,8 +30362,8 @@
 {
 "t": "Nafaeis Al Shaghaf Pour Femme Eau de Parfum",
 "u": "https://looliacloset.com/products/nafaeis-al-shaghaf-pour-femme-eau-de-parfum",
-"p": 30.21,
-"c": 35.54,
+"p": 35.54,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Rasasi_Nafaeis_Al_Shaghaf_Pour_Femme_Eau_de_Parfum_100_ML_1.jpg?v=1765465332&width=400",
 "type": "Eau De Parfum",
@@ -30357,17 +30373,17 @@
 "budget20-40",
 "Eau De Parfum",
 "for-her",
-"Frag_Xmas_Promo",
 "New In Fragrances",
-"Rasasi"
+"Rasasi",
+"shop20-40"
 ],
 "in": false
 },
 {
 "t": "Nafaeis Al Shaghaf Pour Homme Eau de Parfum",
 "u": "https://looliacloset.com/products/nafaeis-al-shaghaf-pour-homme-eau-de-parfum",
-"p": 30.21,
-"c": 35.54,
+"p": 35.54,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Rasasi_Nafaeis_Al_Shaghaf_Pour_Homme_Eau_de_Parfum_100_ML.jpg?v=1765463781&width=400",
 "type": "Eau De Parfum",
@@ -30386,8 +30402,8 @@
 {
 "t": "Shuhrah Elixir Pour Homme Eau de Parfum",
 "u": "https://looliacloset.com/products/shuhrah-elixir-pour-homme-eau-de-parfum",
-"p": 30.21,
-"c": 35.54,
+"p": 35.54,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Rasasi_Shuhrah_Elixir_Pour_Homme_Eau_de_Parfum_90_ML.jpg?v=1765462287&width=400",
 "type": "Eau De Parfum",
@@ -30398,16 +30414,16 @@
 "Eau De Parfum",
 "for-her",
 "for-him",
-"Frag_Xmas_Promo",
-"fragrances must"
+"fragrances must",
+"LFA_Frag"
 ],
 "in": true
 },
 {
 "t": "Shuhrah Pour Femme Eau de Parfum",
 "u": "https://looliacloset.com/products/shuhrah-pour-femme-eau-de-parfum",
-"p": 27.33,
-"c": 32.15,
+"p": 32.15,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Rasasi_Shuhrah_Pour_Femme_Eau_de_Parfum_90_ML.jpg?v=1765458990&width=400",
 "type": "Eau De Parfum",
@@ -30418,16 +30434,16 @@
 "Eau De Parfum",
 "Eid_offer26",
 "for-her",
-"Frag_Xmas_Promo",
-"LFA_Frag"
+"LFA_Frag",
+"New In Fragrances"
 ],
 "in": false
 },
 {
 "t": "Shuhrah Pour Homme Eau de Parfum",
 "u": "https://looliacloset.com/products/shuhrah-pour-homme-eau-de-parfum",
-"p": 27.33,
-"c": 32.15,
+"p": 32.15,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/RasasiShuhrahPourHommeEaudeParfum90ML_2.jpg?v=1765457912&width=400",
 "type": "Eau De Parfum",
@@ -30438,16 +30454,16 @@
 "Eau De Parfum",
 "for-her",
 "for-him",
-"Frag_Xmas_Promo",
-"LFA_Frag"
+"LFA_Frag",
+"New In Fragrances"
 ],
 "in": true
 },
 {
 "t": "Rumz Al Rasasi 9325 Pour Elle",
 "u": "https://looliacloset.com/products/rumz-al-rasasi-9325-pour-elle",
-"p": 32.73,
-"c": 38.5,
+"p": 38.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Rasasi_Rumz_Al_Rasasi_9325_Pour_Elle_50_ML.jpg?v=1770322629&width=400",
 "type": "Eau De Parfum",
@@ -30459,15 +30475,15 @@
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
 "for-her",
-"Frag_Xmas_Promo"
+"fragrances must"
 ],
 "in": false
 },
 {
 "t": "Rumz Al Rasasi 9325 Pour Lui",
 "u": "https://looliacloset.com/products/rumz-al-rasasi-pour-elle-zeb-eau-de-parfum",
-"p": 32.73,
-"c": 38.5,
+"p": 38.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Rasasi_Rumz_Al_Rasasi_9325_Pour_Lui_50_ML.jpg?v=1765456145&width=400",
 "type": "Eau De Parfum",
@@ -30478,16 +30494,16 @@
 "Eau De Parfum",
 "for-her",
 "for-him",
-"Frag_Xmas_Promo",
-"New In Fragrances"
+"New In Fragrances",
+"Rasasi"
 ],
 "in": false
 },
 {
 "t": "Daarej Women Eau de Parfum",
 "u": "https://looliacloset.com/products/dareej-women-eau-de-parfum",
-"p": 18.7,
-"c": 22.0,
+"p": 22.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Rasasi_Daarej_Women_Eau_de_Parfum_100_ML_1.jpg?v=1768048051&width=400",
 "type": "Eau De Parfum",
@@ -30497,17 +30513,17 @@
 "budget20-40",
 "Eau De Parfum",
 "for-her",
-"Frag_Xmas_Promo",
 "fragrances must",
-"LFA_Frag"
+"LFA_Frag",
+"New In Fragrances"
 ],
 "in": false
 },
 {
 "t": "Daarej Men Eau de Parfum 100 ML",
 "u": "https://looliacloset.com/products/daarej-men-eau-de-parfum-100-ml",
-"p": 18.7,
-"c": 22.0,
+"p": 22.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Rasasi_Daarej_Men_Eau_de_Parfum_100_ML.jpg?v=1765449036&width=400",
 "type": "Eau De Parfum",
@@ -30518,16 +30534,16 @@
 "Eau De Parfum",
 "for-her",
 "for-him",
-"Frag_Xmas_Promo",
-"LFA_Frag"
+"LFA_Frag",
+"New In Fragrances"
 ],
 "in": false
 },
 {
 "t": "Al Wisam Day / White Men Eau de Parfum",
 "u": "https://looliacloset.com/products/al-wisam-day-white-eau-de-parfum",
-"p": 37.4,
-"c": 44.0,
+"p": 44.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Rasasi_Wisam_Day_White_Men_Eau_de_Parfum_100_ML.jpg?v=1765447004&width=400",
 "type": "Eau De Parfum",
@@ -30546,8 +30562,8 @@
 {
 "t": "Hawas For Her Éclat Eau de Parfum",
 "u": "https://looliacloset.com/products/hawas-for-her-eclat-eau-de-parfum",
-"p": 44.59,
-"c": 52.46,
+"p": 52.46,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Rasasi_Hawas_For_Her_clat_Eau_de_Parfum_100_ML.jpg?v=1765408675&width=400",
 "type": "Eau De Parfum",
@@ -30558,16 +30574,16 @@
 "budget40-60",
 "Eau De Parfum",
 "for-her",
-"Frag_Xmas_Promo",
-"LFA_Frag"
+"LFA_Frag",
+"New In Fragrances"
 ],
 "in": false
 },
 {
 "t": "Hawas For Her Eau de Parfum",
 "u": "https://looliacloset.com/products/hawas-for-her-eau-de-parfum",
-"p": 32.73,
-"c": 38.5,
+"p": 38.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Rasasi_Hawas_For_Her_Eau_de_Parfum_100ML.jpg?v=1765407629&width=400",
 "type": "Eau De Parfum",
@@ -30578,16 +30594,16 @@
 "budget20-40",
 "Eau De Parfum",
 "for-her",
-"Frag_Xmas_Promo",
-"LFA_Frag"
+"LFA_Frag",
+"New In Fragrances"
 ],
 "in": false
 },
 {
 "t": "Hawas Elixir Eau de Parfum",
 "u": "https://looliacloset.com/products/hawas-elixir-eau-de-parfum",
-"p": 32.73,
-"c": 38.5,
+"p": 38.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Rasasi_Hawas_Elixir_Eau_de_Parfum_100ML_1.jpg?v=1765403222&width=400",
 "type": "Eau De Parfum",
@@ -30595,7 +30611,6 @@
 "All_Set",
 "BP_UAE",
 "Eau De Parfum",
-"Frag_Xmas_Promo",
 "LFA_Frag",
 "New In Fragrances",
 "Rasasi"
@@ -30605,8 +30620,8 @@
 {
 "t": "Hawas Black Eau de Parfum",
 "u": "https://looliacloset.com/products/hawas-black-eau-de-parfum",
-"p": 32.73,
-"c": 38.5,
+"p": 38.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Rasasi_Hawas_Black_EDP_100_ML_7.jpg?v=1765404600&width=400",
 "type": "Eau De Parfum",
@@ -30617,16 +30632,16 @@
 "Eau De Parfum",
 "for-her",
 "for-him",
-"Frag_Xmas_Promo",
-"LFA_Frag"
+"LFA_Frag",
+"New In Fragrances"
 ],
 "in": false
 },
 {
 "t": "Hawas Ice for Men Eau de Parfum",
 "u": "https://looliacloset.com/products/hawas-ice-for-men-eau-de-parfum",
-"p": 32.73,
-"c": 38.5,
+"p": 38.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Hawas_Ice_for_Men_Eau_de_Parfum_100ML_1.jpg?v=1765405311&width=400",
 "type": "Eau De Parfum",
@@ -30637,16 +30652,16 @@
 "Eau De Parfum",
 "for-her",
 "for-him",
-"Frag_Xmas_Promo",
-"LFA_Frag"
+"LFA_Frag",
+"New In Fragrances"
 ],
 "in": false
 },
 {
 "t": "Hawas For Men Eau de Parfum",
 "u": "https://looliacloset.com/products/hawas-for-men-eau-de-parfum",
-"p": 32.73,
-"c": 38.5,
+"p": 38.5,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Hawas_For_Men_Eau_de_Parfum_100ML.jpg?v=1765405981&width=400",
 "type": "Eau De Parfum",
@@ -30657,8 +30672,8 @@
 "Eau De Parfum",
 "for-her",
 "for-him",
-"Frag_Xmas_Promo",
-"LFA_Frag"
+"LFA_Frag",
+"New In Fragrances"
 ],
 "in": false
 },
@@ -31759,8 +31774,8 @@
 {
 "t": "White Linen Eau de Parfum Sp 60 mL / 2 Floz",
 "u": "https://looliacloset.com/products/whiteln-eau-de-parfum-sp-60-ml-2-floz",
-"p": 117.3,
-"c": 138.0,
+"p": 138.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Estee_Lauder_White_Linen_Eau_de_Parfum_Sp_60_Ml_2_Floz.jpg?v=1724241853&width=400",
 "type": "Eau De Parfum",
@@ -32137,8 +32152,8 @@
 {
 "t": "Vanilla Freak",
 "u": "https://looliacloset.com/products/vanilla-freak",
-"p": 33.02,
-"c": 38.85,
+"p": 38.85,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/VanillaFreak.png?v=1764237629&width=400",
 "type": "Eau De Parfum",
@@ -32148,17 +32163,17 @@
 "budget20-40",
 "Eau De Parfum",
 "for-her",
-"Frag_Xmas_Promo",
 "Lattafa",
-"LFA_Frag"
+"LFA_Frag",
+"shop20-40"
 ],
 "in": true
 },
 {
 "t": "Mallow Madness",
 "u": "https://looliacloset.com/products/mallow-madness",
-"p": 33.02,
-"c": 38.85,
+"p": 38.85,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/VanillaFreak_1.png?v=1764238527&width=400",
 "type": "Eau De Parfum",
@@ -32168,17 +32183,17 @@
 "budget20-40",
 "Eau De Parfum",
 "for-her",
-"Frag_Xmas_Promo",
 "Lattafa",
-"LFA_Frag"
+"LFA_Frag",
+"shop20-40"
 ],
 "in": false
 },
 {
 "t": "Choco Crave",
 "u": "https://looliacloset.com/products/choco-crave",
-"p": 33.02,
-"c": 38.85,
+"p": 38.85,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/CookieCrave.png?v=1764249362&width=400",
 "type": "Eau De Parfum",
@@ -32189,16 +32204,16 @@
 "Eau De Parfum",
 "eid-offers-1",
 "for-her",
-"Frag_Xmas_Promo",
-"Lattafa"
+"Lattafa",
+"shop20-40"
 ],
 "in": false
 },
 {
 "t": "Whipped Pleasure",
 "u": "https://looliacloset.com/products/whipped-pleasure",
-"p": 33.02,
-"c": 38.85,
+"p": 38.85,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/WhippedPleasure.png?v=1764249885&width=400",
 "type": "Eau De Parfum",
@@ -32208,17 +32223,17 @@
 "budget20-40",
 "eid-offers-1",
 "for-her",
-"Frag_Xmas_Promo",
 "Lattafa",
-"shop20-40"
+"shop20-40",
+"shop20_50"
 ],
 "in": false
 },
 {
 "t": "Choco Overdose",
 "u": "https://looliacloset.com/products/choco-overdse",
-"p": 33.02,
-"c": 38.85,
+"p": 38.85,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/ChocoOverdose.png?v=1764250547&width=400",
 "type": "Eau De Parfum",
@@ -32229,16 +32244,16 @@
 "Eau De Parfum",
 "eid-offers-1",
 "for-her",
-"Frag_Xmas_Promo",
-"Lattafa"
+"Lattafa",
+"shop20-40"
 ],
 "in": false
 },
 {
 "t": "Berry On Top",
 "u": "https://looliacloset.com/products/berry-on-top",
-"p": 33.02,
-"c": 38.85,
+"p": 38.85,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/ChocoOverdose_1.png?v=1764251039&width=400",
 "type": "Eau De Parfum",
@@ -32248,9 +32263,9 @@
 "budget20-40",
 "Eau De Parfum",
 "for-her",
-"Frag_Xmas_Promo",
 "fragrances must",
-"Lattafa"
+"Lattafa",
+"shop20-40"
 ],
 "in": false
 },
@@ -34051,8 +34066,8 @@
 {
 "t": "Yara",
 "u": "https://looliacloset.com/products/yara",
-"p": 21.05,
-"c": 24.76,
+"p": 24.76,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/34_260776b9-5cf3-475a-a6f9-c45d01621375.png?v=1762253018&width=400",
 "type": "Eau De Parfum",
@@ -34206,7 +34221,7 @@
 "cpd_ex_oct26",
 "FEATURED_PRODUCTS"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Pro Fix Stick Correcting Concealer",
@@ -35051,8 +35066,8 @@
 {
 "t": "Sakeena",
 "u": "https://looliacloset.com/products/sakeena",
-"p": 26.13,
-"c": 30.74,
+"p": 30.74,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/oud_bf198c7c-1c52-4051-a370-15832d880bc8.png?v=1762253976&width=400",
 "type": "Eau De Parfum",
@@ -35063,16 +35078,16 @@
 "discount-20-to-30",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
-"Frag_Xmas_Promo",
-"LATTAFA"
+"LATTAFA",
+"lattafa_CS"
 ],
 "in": false
 },
 {
 "t": "Ramz Lattafa Gold",
 "u": "https://looliacloset.com/products/ramz-lattafa-gold",
-"p": 14.52,
-"c": 17.08,
+"p": 17.08,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/oud.png?v=1762253470&width=400",
 "type": "Eau De Parfum",
@@ -35150,8 +35165,8 @@
 {
 "t": "Oud Mood",
 "u": "https://looliacloset.com/products/oud-mood",
-"p": 17.42,
-"c": 20.49,
+"p": 20.49,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/oud_3.png?v=1762250479&width=400",
 "type": "Eau De Parfum",
@@ -35170,8 +35185,8 @@
 {
 "t": "Opulent Oud",
 "u": "https://looliacloset.com/products/opulent-oud",
-"p": 14.52,
-"c": 17.08,
+"p": 17.08,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/oud_1_-Copy.png?v=1762250141&width=400",
 "type": "Eau De Parfum",
@@ -35180,18 +35195,18 @@
 "BP_UAE",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
-"Frag_Xmas_Promo",
 "LATTAFA",
 "Men Fragrances",
-"New In Fragrances"
+"New In Fragrances",
+"Unisex"
 ],
 "in": false
 },
 {
 "t": "Musk Mood",
 "u": "https://looliacloset.com/products/musk-mood",
-"p": 17.42,
-"c": 20.49,
+"p": 20.49,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/mayar.png?v=1762249142&width=400",
 "type": "Eau De Parfum",
@@ -35230,8 +35245,8 @@
 {
 "t": "Mayar",
 "u": "https://looliacloset.com/products/mayar",
-"p": 21.78,
-"c": 25.62,
+"p": 25.62,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/2-7.jpg?v=1762248509&width=400",
 "type": "Eau De Parfum",
@@ -35250,8 +35265,8 @@
 {
 "t": "Khaltaat Al Arabia Silver",
 "u": "https://looliacloset.com/products/khaltaat-al-arabia-silver",
-"p": 14.52,
-"c": 17.08,
+"p": 17.08,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Siteweb-KhaltaatAlArabiaRoyalRoyalDelight.webp?v=1762248044&width=400",
 "type": "Eau De Parfum",
@@ -35270,8 +35285,8 @@
 {
 "t": "Lail Maleki Moroccan Blue",
 "u": "https://looliacloset.com/products/lail-maleki-moroccon-blue",
-"p": 13.06,
-"c": 15.37,
+"p": 15.37,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/24_0470dc43-b212-469a-ab9a-4294206e2763.png?v=1762248633&width=400",
 "type": "Eau De Parfum",
@@ -35290,8 +35305,8 @@
 {
 "t": "Haya",
 "u": "https://looliacloset.com/products/haya",
-"p": 14.52,
-"c": 17.08,
+"p": 17.08,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_65_d8090403-5e52-4d97-a400-b58bdad8031e.png?v=1762247810&width=400",
 "type": "Eau De Parfum",
@@ -35310,8 +35325,8 @@
 {
 "t": "Fakhar Lattafa Extrait",
 "u": "https://looliacloset.com/products/fakhar-lattafa-extrait",
-"p": 20.32,
-"c": 23.91,
+"p": 23.91,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/extrait.png?v=1762247218&width=400",
 "type": "Eau De Parfum",
@@ -35330,8 +35345,8 @@
 {
 "t": "Hayaati Al Maleky",
 "u": "https://looliacloset.com/products/hayaati-al-maleky",
-"p": 14.52,
-"c": 17.08,
+"p": 17.08,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/18_6d3c2305-22ba-4c9b-9333-5023f9984563.png?v=1762247268&width=400",
 "type": "Eau De Parfum",
@@ -35350,8 +35365,8 @@
 {
 "t": "Ejaazi",
 "u": "https://looliacloset.com/products/ejaazi",
-"p": 13.06,
-"c": 15.37,
+"p": 15.37,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/ejaazi.png?v=1762246736&width=400",
 "type": "Eau De Parfum",
@@ -35370,8 +35385,8 @@
 {
 "t": "Hayaati Florence",
 "u": "https://looliacloset.com/products/hayaati-florence",
-"p": 14.52,
-"c": 17.08,
+"p": 17.08,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/15_876c8634-88b4-486e-878b-3fe2c46710f9.png?v=1762246828&width=400",
 "type": "Eau De Parfum",
@@ -35390,8 +35405,8 @@
 {
 "t": "Atlas",
 "u": "https://looliacloset.com/products/atlas",
-"p": 29.03,
-"c": 34.15,
+"p": 34.15,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_7670dc2e-dbd2-4468-816f-313678d39f0d.png?v=1762245759&width=400",
 "type": "Eau De Parfum",
@@ -35402,16 +35417,16 @@
 "discount-20-to-30",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
-"Frag_Xmas_Promo",
-"LATTAFA"
+"LATTAFA",
+"lattafa_CS"
 ],
 "in": false
 },
 {
 "t": "Ajwad",
 "u": "https://looliacloset.com/products/ajwad",
-"p": 17.85,
-"c": 21.0,
+"p": 21.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_cba9ff70-678f-44ee-8cbe-4e2045e005aa.png?v=1762180453&width=400",
 "type": "Eau De Parfum",
@@ -35421,17 +35436,17 @@
 "BP_UAE",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
-"Frag_Xmas_Promo",
 "LATTAFA",
-"lattafa_CS"
+"lattafa_CS",
+"LFA_Frag"
 ],
 "in": false
 },
 {
 "t": "Her Confession",
 "u": "https://looliacloset.com/products/her-confession",
-"p": 31.93,
-"c": 37.57,
+"p": 37.57,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/12_d69c882d-f82f-4711-88b8-4fd7d9d17ae8.png?v=1762180474&width=400",
 "type": "Eau De Parfum",
@@ -35439,7 +35454,6 @@
 "All_Set",
 "BP_UAE",
 "Eau De Parfum",
-"Frag_Xmas_Promo",
 "LATTAFA",
 "lattafa_CS",
 "LFA_Frag"
@@ -35469,8 +35483,8 @@
 {
 "t": "Afeef",
 "u": "https://looliacloset.com/products/afeef",
-"p": 31.93,
-"c": 37.57,
+"p": 37.57,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/9_eb86733a-95cb-4562-894c-4cfb581b110e.png?v=1762179818&width=400",
 "type": "Eau De Parfum",
@@ -35478,7 +35492,6 @@
 "All_Set",
 "BP_UAE",
 "Eau De Parfum",
-"Frag_Xmas_Promo",
 "LATTAFA",
 "lattafa_CS"
 ],
@@ -35487,8 +35500,8 @@
 {
 "t": "Taureau De Combat",
 "u": "https://looliacloset.com/products/taureau-de-combat",
-"p": 43.55,
-"c": 51.23,
+"p": 51.23,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3_e5c397c7-75b8-41ac-a4af-c78174e7f8a6.png?v=1762177699&width=400",
 "type": "Eau De Parfum",
@@ -35498,17 +35511,17 @@
 "Eau De Parfum",
 "eid-offers-1",
 "FEATURED_PRODUCTS",
-"Frag_Xmas_Promo",
 "LATTAFA",
-"lattafa_CS"
+"lattafa_CS",
+"LFA_Frag"
 ],
 "in": true
 },
 {
 "t": "Habik for Women",
 "u": "https://looliacloset.com/products/habik-for-women",
-"p": 21.78,
-"c": 25.62,
+"p": 25.62,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_63_75fefc77-32b6-4783-bd60-45144664eb07.png?v=1762178084&width=400",
 "type": "Eau De Parfum",
@@ -35517,7 +35530,6 @@
 "All_Set",
 "BP_UAE",
 "Eau De Parfum",
-"Frag_Xmas_Promo",
 "LATTAFA",
 "lattafa_CS",
 "LFA_Frag"
@@ -35527,8 +35539,8 @@
 {
 "t": "Habik Men",
 "u": "https://looliacloset.com/products/habik-men",
-"p": 21.78,
-"c": 25.62,
+"p": 25.62,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3_f95ab593-aba3-4f32-8d73-b427795c686f.png?v=1762167119&width=400",
 "type": "Eau De Parfum",
@@ -35537,18 +35549,18 @@
 "BP_UAE",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
-"Frag_Xmas_Promo",
 "LATTAFA",
 "lattafa_CS",
-"LFA_Frag"
+"LFA_Frag",
+"New In Fragrances"
 ],
 "in": true
 },
 {
 "t": "Fire On Ice",
 "u": "https://looliacloset.com/products/fire-on-ice",
-"p": 29.03,
-"c": 34.15,
+"p": 34.15,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3_b06174b9-0242-4a78-a6ac-afc9aa67a010.png?v=1762166227&width=400",
 "type": "Eau De Parfum",
@@ -35559,16 +35571,16 @@
 "discount-20-to-30",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
-"Frag_Xmas_Promo",
-"LATTAFA"
+"LATTAFA",
+"lattafa_CS"
 ],
 "in": false
 },
 {
 "t": "Eclaire Pistache",
 "u": "https://looliacloset.com/products/eclaire-pistache",
-"p": 26.13,
-"c": 30.74,
+"p": 30.74,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-11-03T122654.562.png?v=1762165634&width=400",
 "type": "Eau De Parfum",
@@ -35577,18 +35589,18 @@
 "BP_UAE",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
-"Frag_Xmas_Promo",
 "LATTAFA",
 "lattafa_CS",
-"LFA_Frag"
+"LFA_Frag",
+"New In Fragrances"
 ],
 "in": true
 },
 {
 "t": "Eclaire Banoffi",
 "u": "https://looliacloset.com/products/eclaire-banoffi",
-"p": 26.13,
-"c": 30.74,
+"p": 30.74,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign-2025-11-03T121854.133.png?v=1762165152&width=400",
 "type": "Eau De Parfum",
@@ -35597,18 +35609,18 @@
 "BP_UAE",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
-"Frag_Xmas_Promo",
 "LATTAFA",
 "lattafa_CS",
-"LFA_Frag"
+"LFA_Frag",
+"New In Fragrances"
 ],
 "in": true
 },
 {
 "t": "Angham",
 "u": "https://looliacloset.com/products/angham",
-"p": 21.78,
-"c": 25.62,
+"p": 25.62,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/2_964a9b6d-1c90-42d8-b330-44006ed264d2.png?v=1770322195&width=400",
 "type": "Eau De Parfum",
@@ -35627,8 +35639,8 @@
 {
 "t": "Dynasty",
 "u": "https://looliacloset.com/products/dynasty",
-"p": 23.22,
-"c": 27.32,
+"p": 27.32,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/2_7714f136-87cb-41a0-89e3-cf567d0487dd.png?v=1762163864&width=400",
 "type": "Eau De Parfum",
@@ -38896,28 +38908,28 @@
 {
 "t": "Yara Concentrated Perfume Oil",
 "u": "https://looliacloset.com/products/yara-concentrated-perfume-oil",
-"p": 16.98,
-"c": 19.98,
+"p": 19.98,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/8_c64a0bd9-fc97-4304-951f-d72738012755.png?v=1758714222&width=400",
 "type": "Perfumed oil",
 "tags": [
 "All_Set",
 "BP_UAE",
-"Frag_Xmas_Promo",
 "Halloween 2025",
 "LATTAFA",
 "lattafa_CS",
 "LFA_Frag",
-"Loolia Closet"
+"Loolia Closet",
+"New in Fragrances"
 ],
 "in": false
 },
 {
 "t": "Yara Moi Concentrated Perfume Oil",
 "u": "https://looliacloset.com/products/yara-moi-concentrated-perfume-oil",
-"p": 16.98,
-"c": 19.98,
+"p": 19.98,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/7_1851cc23-c681-4016-a322-0719e310cdb1.png?v=1758714218&width=400",
 "type": "Perfumed oil",
@@ -38928,36 +38940,36 @@
 "budget20",
 "discount-20-to-30",
 "for-her",
-"Frag_Xmas_Promo",
-"Halloween 2025"
+"Halloween 2025",
+"LATTAFA"
 ],
 "in": false
 },
 {
 "t": "Yara Tous Concentrated Perfume Oil",
 "u": "https://looliacloset.com/products/yara-tous-concentrated-perfume-oil",
-"p": 16.98,
-"c": 19.98,
+"p": 19.98,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/5_12a33d54-5151-401d-9d80-c6f058ed0822.png?v=1758714211&width=400",
 "type": "Perfumed oil",
 "tags": [
 "All_Set",
 "BP_UAE",
-"Frag_Xmas_Promo",
 "fragrances must",
 "Halloween 2025",
 "LATTAFA",
 "lattafa_CS",
-"LFA_Frag"
+"LFA_Frag",
+"Loolia Closet"
 ],
 "in": false
 },
 {
 "t": "Fakhar Women All Over Spray",
 "u": "https://looliacloset.com/products/all-over-spray-fakhar-women",
-"p": 15.1,
-"c": 17.76,
+"p": 17.76,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/3_c13b5855-7105-4192-995e-79ac23efa878.png?v=1758714207&width=400",
 "type": "Perfumed oil",
@@ -38968,8 +38980,8 @@
 "budget20",
 "discount-20-to-30",
 "for-her",
-"Frag_Xmas_Promo",
-"Halloween 2025"
+"Halloween 2025",
+"LATTAFA"
 ],
 "in": false
 },
@@ -38996,8 +39008,8 @@
 {
 "t": "Ana Abiyedh Rouge All Over Spray",
 "u": "https://looliacloset.com/products/all-over-spray-ana-abiyedh-rouge",
-"p": 15.1,
-"c": 17.76,
+"p": 17.76,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1_62ba9285-6852-4b65-92e4-26cef8c9ce13.png?v=1758714303&width=400",
 "type": "Perfumed oil",
@@ -39009,7 +39021,7 @@
 "discount-20-to-30",
 "for-her",
 "for-him",
-"Frag_Xmas_Promo"
+"Fragrances"
 ],
 "in": false
 },
@@ -39056,8 +39068,8 @@
 {
 "t": "Yara Candy Concentrated Perfume Oil",
 "u": "https://looliacloset.com/products/yara-candy-concentrated-perfume-oil",
-"p": 16.98,
-"c": 19.98,
+"p": 19.98,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/6_87866a4c-0bbd-4bf8-b2f5-3df70a4103a4.png?v=1758714215&width=400",
 "type": "Perfumed oil",
@@ -39068,8 +39080,8 @@
 "budget20",
 "discount-20-to-30",
 "for-her",
-"Frag_Xmas_Promo",
-"Fragrances"
+"Fragrances",
+"Halloween 2025"
 ],
 "in": false
 },
@@ -41905,8 +41917,8 @@
 {
 "t": "Raghba For Men",
 "u": "https://looliacloset.com/products/raghba-men",
-"p": 12.75,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Raghba.png?v=1756127045&width=400",
 "type": "Eau De Parfum",
@@ -42503,8 +42515,8 @@
 {
 "t": "Art of Nature I",
 "u": "https://looliacloset.com/products/art-of-nature-i",
-"p": 49.3,
-"c": 58.0,
+"p": 58.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/artofnature.png?v=1756735606&width=400",
 "type": "Eau De Parfum",
@@ -42523,8 +42535,8 @@
 {
 "t": "His Confession",
 "u": "https://looliacloset.com/products/his-confession",
-"p": 35.7,
-"c": 42.0,
+"p": 42.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/hisconfession.png?v=1756479558&width=400",
 "type": "Eau De Parfum",
@@ -42543,8 +42555,8 @@
 {
 "t": "Khamrah Qahwa",
 "u": "https://looliacloset.com/products/khamrah-qahwa",
-"p": 28.9,
-"c": 34.0,
+"p": 34.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/khamraqahwa.png?v=1756385433&width=400",
 "type": "Eau De Parfum",
@@ -42555,16 +42567,16 @@
 "discount-20-to-30",
 "Eau De Parfum",
 "FEATURED_PRODUCTS",
-"Frag_Xmas_Promo",
-"Halloween 2025"
+"Halloween 2025",
+"LATTAFA"
 ],
 "in": false
 },
 {
 "t": "Shaheen Silver",
 "u": "https://looliacloset.com/products/shaheen-silver",
-"p": 18.7,
-"c": 22.0,
+"p": 22.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Shaheensilver.png?v=1756384912&width=400",
 "type": "Eau De Parfum",
@@ -42583,8 +42595,8 @@
 {
 "t": "Leen",
 "u": "https://looliacloset.com/products/leen",
-"p": 49.3,
-"c": 58.0,
+"p": 58.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Leen.png?v=1756384095&width=400",
 "type": "Eau De Parfum",
@@ -42603,8 +42615,8 @@
 {
 "t": "Pisa",
 "u": "https://looliacloset.com/products/pisa",
-"p": 49.3,
-"c": 58.0,
+"p": 58.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Pisa.png?v=1756372748&width=400",
 "type": "Eau De Parfum",
@@ -42623,8 +42635,8 @@
 {
 "t": "Art of Arabia I",
 "u": "https://looliacloset.com/products/art-of-arabia-i",
-"p": 49.3,
-"c": 58.0,
+"p": 58.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/artofarabia.png?v=1756371864&width=400",
 "type": "Eau De Parfum",
@@ -42643,8 +42655,8 @@
 {
 "t": "Yara Moii",
 "u": "https://looliacloset.com/products/yara-moi",
-"p": 22.95,
-"c": 27.0,
+"p": 27.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/yaramoii.png?v=1756196820&width=400",
 "type": "Eau De Parfum",
@@ -42656,15 +42668,15 @@
 "discount-20-to-30",
 "FEATURED_PRODUCTS",
 "for-her",
-"Frag_Xmas_Promo"
+"Halloween 2025"
 ],
 "in": false
 },
 {
 "t": "Yara Candy",
 "u": "https://looliacloset.com/products/yara-candy",
-"p": 22.95,
-"c": 27.0,
+"p": 27.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/yaracandy.png?v=1756195418&width=400",
 "type": "Eau De Parfum",
@@ -42676,15 +42688,15 @@
 "discount-20-to-30",
 "FEATURED_PRODUCTS",
 "for-her",
-"Frag_Xmas_Promo"
+"fragrances must"
 ],
 "in": false
 },
 {
 "t": "Victoria",
 "u": "https://looliacloset.com/products/victoria",
-"p": 29.75,
-"c": 35.0,
+"p": 35.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/victoria.png?v=1756133222&width=400",
 "type": "Eau De Parfum",
@@ -42696,15 +42708,15 @@
 "discount-20-to-30",
 "FEATURED_PRODUCTS",
 "for-her",
-"Frag_Xmas_Promo"
+"Halloween 2025"
 ],
 "in": true
 },
 {
 "t": "Kingdom Women",
 "u": "https://looliacloset.com/products/the-kingdom-women",
-"p": 28.05,
-"c": 33.0,
+"p": 33.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/thekingdomewomen.png?v=1756132778&width=400",
 "type": "Eau De Parfum",
@@ -42716,15 +42728,15 @@
 "discount-20-to-30",
 "Eau De Parfum",
 "for-her",
-"Frag_Xmas_Promo"
+"fragrances must"
 ],
 "in": false
 },
 {
 "t": "Teriaq Intense",
 "u": "https://looliacloset.com/products/teriaq-intense",
-"p": 32.3,
-"c": 38.0,
+"p": 38.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Teriaqintense.png?v=1756132039&width=400",
 "type": "Eau De Parfum",
@@ -42735,16 +42747,16 @@
 "budget20_50",
 "discount-20-to-30",
 "for-her",
-"Frag_Xmas_Promo",
-"fragrances must"
+"fragrances must",
+"Halloween 2025"
 ],
 "in": false
 },
 {
 "t": "Teriaq",
 "u": "https://looliacloset.com/products/teriaq",
-"p": 32.3,
-"c": 38.0,
+"p": 38.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Teriaq.png?v=1756131566&width=400",
 "type": "Eau De Parfum",
@@ -42755,16 +42767,16 @@
 "budget20_50",
 "discount-20-to-30",
 "for-her",
-"Frag_Xmas_Promo",
-"fragrances must"
+"fragrances must",
+"Halloween 2025"
 ],
 "in": true
 },
 {
 "t": "Sheikh Al Shuyukh Luxe Edtion",
 "u": "https://looliacloset.com/products/sheikh-shuyukh-luxe-edition",
-"p": 15.94,
-"c": 18.75,
+"p": 18.75,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Luxeedition.png?v=1756129791&width=400",
 "type": "Eau De Parfum",
@@ -42783,8 +42795,8 @@
 {
 "t": "Shahd",
 "u": "https://looliacloset.com/products/shahd",
-"p": 12.75,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/shahd.png?v=1756129319&width=400",
 "type": "Eau De Parfum",
@@ -42795,16 +42807,16 @@
 "budget20",
 "discount-20-to-30",
 "for-her",
-"Frag_Xmas_Promo",
-"Halloween 2025"
+"Halloween 2025",
+"LATTAFA"
 ],
 "in": false
 },
 {
 "t": "Ramz Lattafa Silver",
 "u": "https://looliacloset.com/products/ramz-lattafa-silver",
-"p": 14.17,
-"c": 16.67,
+"p": 16.67,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/ramzlattafasilver.png?v=1756128888&width=400",
 "type": "Eau De Parfum",
@@ -42816,15 +42828,15 @@
 "discount-20-to-30",
 "for-her",
 "for-him",
-"Frag_Xmas_Promo"
+"Halloween 2025"
 ],
 "in": false
 },
 {
 "t": "Raghba",
 "u": "https://looliacloset.com/products/raghba-women",
-"p": 12.75,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-72.jpg?v=1756128497&width=400",
 "type": "Eau De Parfum",
@@ -42835,16 +42847,16 @@
 "budget20",
 "discount-20-to-30",
 "for-her",
-"Frag_Xmas_Promo",
-"Halloween 2025"
+"Halloween 2025",
+"LATTAFA"
 ],
 "in": true
 },
 {
 "t": "Raed Oud",
 "u": "https://looliacloset.com/products/raed-gold",
-"p": 21.25,
-"c": 25.0,
+"p": 25.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/raedoud.png?v=1756126082&width=400",
 "type": "Eau De Parfum",
@@ -42856,15 +42868,15 @@
 "discount-20-to-30",
 "for-her",
 "for-him",
-"Frag_Xmas_Promo"
+"Halloween 2025"
 ],
 "in": false
 },
 {
 "t": "Pure Musk",
 "u": "https://looliacloset.com/products/pure-musk",
-"p": 12.75,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/1-20.jpg?v=1756125121&width=400",
 "type": "Eau De Parfum",
@@ -42876,15 +42888,15 @@
 "discount-20-to-30",
 "for-her",
 "for-him",
-"Frag_Xmas_Promo"
+"Halloween 2025"
 ],
 "in": false
 },
 {
 "t": "Najdia",
 "u": "https://looliacloset.com/products/najdia",
-"p": 12.75,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/najdia.png?v=1756124080&width=400",
 "type": "Eau De Parfum",
@@ -42895,16 +42907,16 @@
 "budget20",
 "discount-20-to-30",
 "for-her",
-"Frag_Xmas_Promo",
-"Halloween 2025"
+"Halloween 2025",
+"LATTAFA"
 ],
 "in": false
 },
 {
 "t": "Khamrah",
 "u": "https://looliacloset.com/products/khamrah",
-"p": 28.9,
-"c": 34.0,
+"p": 34.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/khamra.png?v=1756123496&width=400",
 "type": "Eau De Parfum",
@@ -42916,15 +42928,15 @@
 "discount-20-to-30",
 "for-her",
 "for-him",
-"Frag_Xmas_Promo"
+"fragrances must"
 ],
 "in": false
 },
 {
 "t": "Eclaire",
 "u": "https://looliacloset.com/products/eclaire",
-"p": 31.45,
-"c": 37.0,
+"p": 37.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/eclaire.png?v=1756116888&width=400",
 "type": "Eau De Parfum",
@@ -42935,16 +42947,16 @@
 "budget20_50",
 "discount-20-to-30",
 "for-her",
-"Frag_Xmas_Promo",
-"fragrances must"
+"fragrances must",
+"Halloween 2025"
 ],
 "in": false
 },
 {
 "t": "Badee Al Oud Noble Blush 100ml",
 "u": "https://looliacloset.com/products/badee-al-oud-noble-blush",
-"p": 25.5,
-"c": 30.0,
+"p": 30.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/noble_blush_1.png?v=1756116596&width=400",
 "type": "Eau De Parfum",
@@ -42956,15 +42968,15 @@
 "discount-20-to-30",
 "for-her",
 "for-him",
-"Frag_Xmas_Promo"
+"fragrances must"
 ],
 "in": false
 },
 {
 "t": "Badee Al Oud Honor and Glory",
 "u": "https://looliacloset.com/products/badee-al-oud-honor-glory",
-"p": 25.5,
-"c": 30.0,
+"p": 30.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/gloryandhonor.png?v=1756111817&width=400",
 "type": "Eau De Parfum",
@@ -42983,8 +42995,8 @@
 {
 "t": "Badee Al Oud for Glory",
 "u": "https://looliacloset.com/products/badee-al-oud-glory",
-"p": 25.5,
-"c": 30.0,
+"p": 30.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/glory.png?v=1756111082&width=400",
 "type": "Eau De Parfum",
@@ -42996,15 +43008,15 @@
 "discount-20-to-30",
 "for-her",
 "for-him",
-"Frag_Xmas_Promo"
+"Halloween 2025"
 ],
 "in": false
 },
 {
 "t": "Badee Al Oud Amethyst",
 "u": "https://looliacloset.com/products/badee-al-oud-amethyst",
-"p": 25.5,
-"c": 30.0,
+"p": 30.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_10_c3b4982b-4818-49b3-b80d-36f69c5309b8.png?v=1756109770&width=400",
 "type": "Eau De Parfum",
@@ -43023,8 +43035,8 @@
 {
 "t": "Asad",
 "u": "https://looliacloset.com/products/asad",
-"p": 22.95,
-"c": 27.0,
+"p": 27.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Asad.png?v=1755863523&width=400",
 "type": "Eau De Parfum",
@@ -43043,8 +43055,8 @@
 {
 "t": "Ana Abiyedh Rouge",
 "u": "https://looliacloset.com/products/ana-abiyedh-rouge-60ml",
-"p": 14.45,
-"c": 17.0,
+"p": 17.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ana_Abiyedh_Rouge.png?v=1756477823&width=400",
 "type": "Eau De Parfum",
@@ -43063,8 +43075,8 @@
 {
 "t": "Ana Abiyedh Poudree",
 "u": "https://looliacloset.com/products/ana-abiyedh-poudree-60ml",
-"p": 14.45,
-"c": 17.0,
+"p": 17.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Ana_Abiyedh_Poudree.png?v=1756477807&width=400",
 "type": "Eau De Parfum",
@@ -43083,8 +43095,8 @@
 {
 "t": "Ana Abiyedh",
 "u": "https://looliacloset.com/products/ana-abiyedh-60ml",
-"p": 14.45,
-"c": 17.0,
+"p": 17.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/000.png?v=1756477791&width=400",
 "type": "Eau De Parfum",
@@ -43096,7 +43108,7 @@
 "discount-20-to-30",
 "for-her",
 "for-him",
-"Frag_Xmas_Promo"
+"Halloween 2025"
 ],
 "in": false
 },
@@ -43163,8 +43175,8 @@
 {
 "t": "Away Women Eau De Parfum",
 "u": "https://looliacloset.com/products/away-women-eau-de-parfum",
-"p": 83.3,
-"c": 98.0,
+"p": 98.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_2_4da30ba6-ae86-42bb-aa85-aadf19191525.png?v=1755852128&width=400",
 "type": "Eau De Parfum",
@@ -43183,8 +43195,8 @@
 {
 "t": "Away Weekend Women Eau De Parfum",
 "u": "https://looliacloset.com/products/eau-de-parfum-away-weekend",
-"p": 83.3,
-"c": 98.0,
+"p": 98.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_3_50d22abd-6ef1-4efa-bd7b-060be8e3789d.png?v=1755853434&width=400",
 "type": "Eau De Parfum",
@@ -43203,8 +43215,8 @@
 {
 "t": "Away Tonight Men Eau De Toilette",
 "u": "https://looliacloset.com/products/men-away-eau-de-toilette",
-"p": 83.3,
-"c": 98.0,
+"p": 98.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_f326e1ab-be3a-4680-8260-3886d02030bf.png?v=1755851474&width=400",
 "type": "Eau De Toilette",
@@ -43223,8 +43235,8 @@
 {
 "t": "Naturally Fierce Women Eau De Parfum",
 "u": "https://looliacloset.com/products/naturally-fierce-women-eau-de-parfum",
-"p": 73.1,
-"c": 86.0,
+"p": 86.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_5_3114b1cb-8532-44d0-9216-3252b1c3b828.png?v=1755854145&width=400",
 "type": "Eau De Parfum",
@@ -43243,8 +43255,8 @@
 {
 "t": "First Instinct Men Eau De Toilette",
 "u": "https://looliacloset.com/products/first-instinct-men-eau-de-toilette",
-"p": 89.25,
-"c": 105.0,
+"p": 105.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_6_43726b0e-8713-4520-a2d2-d494641aa213.png?v=1755854439&width=400",
 "type": "Eau De Toilette",
@@ -43263,8 +43275,8 @@
 {
 "t": "Away Tonight Women Eau De Parfum",
 "u": "https://looliacloset.com/products/away-tonight-women-eau-de-parfum",
-"p": 83.3,
-"c": 98.0,
+"p": 98.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_1_082d77a2-a85a-4807-a98a-86de10092e92.png?v=1755851857&width=400",
 "type": "Eau De Parfum",
@@ -43274,7 +43286,6 @@
 "BF_2025",
 "Eau De Parfum",
 "fattal_sale_bf",
-"Frag_Xmas_Promo",
 "LCANIV_SMALL",
 "Women Fragrances"
 ],
@@ -43283,8 +43294,8 @@
 {
 "t": "Authentic Moment Women Eau De Parfum",
 "u": "https://looliacloset.com/products/authentic-moment-women-eau-de-parfum",
-"p": 83.3,
-"c": 98.0,
+"p": 98.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_4_de758af1-9742-4f83-9b3b-e825cb6d178d.png?v=1755853894&width=400",
 "type": "Eau De Parfum",
@@ -43295,8 +43306,8 @@
 "Eau De Parfum",
 "fattal_sale_bf",
 "Featured Products",
-"Frag_Xmas_Promo",
-"LCANIV_SMALL"
+"LCANIV_SMALL",
+"Women Fragrances"
 ],
 "in": false
 },
@@ -52947,8 +52958,8 @@
 {
 "t": "Signature Women Eau De Parfum",
 "u": "https://looliacloset.com/products/roberto-cavalli-signature-women-eau-de-parfum",
-"p": 73.95,
-"c": 87.0,
+"p": 87.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Signature_Women_Eau_De_Parfum.png?v=1744992621&width=400",
 "type": "Eau De Parfum",
@@ -52967,8 +52978,8 @@
 {
 "t": "Signature Nero Assoluto Women Eau De Parfum",
 "u": "https://looliacloset.com/products/roberto-cavalli-signature-nero-assoluto-women-eau-de-parfum",
-"p": 97.76,
-"c": 115.01,
+"p": 115.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign.png2.png?v=1744978268&width=400",
 "type": "Eau De Parfum",
@@ -52987,8 +52998,8 @@
 {
 "t": "Just Cavalli Men Eau De Toilette",
 "u": "https://looliacloset.com/products/roberto-cavalli-just-cavalli-men-eau-de-toilette",
-"p": 73.95,
-"c": 87.0,
+"p": 87.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_7e23c80a-ab39-48f2-87b7-ac36e80314f7.png?v=1744971511&width=400",
 "type": "Eau De Toilette",
@@ -53007,8 +53018,8 @@
 {
 "t": "Paradiso Women Eau De Parfum",
 "u": "https://looliacloset.com/products/paradiso-women-eau-de-parfum",
-"p": 97.76,
-"c": 115.01,
+"p": 115.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/c4033fb4-52f7-41a3-bf54-4e50b9416ea1.jpg?v=1744964506&width=400",
 "type": "Eau De Parfum",
@@ -53018,17 +53029,17 @@
 "BP_Italy",
 "Eau De Parfum",
 "fattal_sale_bf",
-"Frag_Xmas_Promo",
 "Kiehl Sampling Campaign",
-"New In Fragrances"
+"New In Fragrances",
+"New In Loolia Closet2025"
 ],
 "in": false
 },
 {
 "t": "Ladies Florence Eau De Parfum",
 "u": "https://looliacloset.com/products/paradiso-women-eau-de-parfum-copy",
-"p": 97.76,
-"c": 115.01,
+"p": 115.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_2_3de4d45e-9f0c-458c-852b-68d5c1e2a8a1.png?v=1746609047&width=400",
 "type": "Eau De Parfum",
@@ -53047,8 +53058,8 @@
 {
 "t": "Paradiso Azzurro Women Eau De Parfum",
 "u": "https://looliacloset.com/products/roberto-cavalli-paradiso-azzurro-women-eau-de-parfum",
-"p": 97.76,
-"c": 115.01,
+"p": 115.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_3_ce08338d-94f6-4cb6-9b95-990a6945fdf5.png?v=1746609460&width=400",
 "type": "Eau De Parfum",
@@ -53067,8 +53078,8 @@
 {
 "t": "Paradiso Assoluto Women Eau de Parfum",
 "u": "https://looliacloset.com/products/roberto-cavalli-paradiso-assoluto-women-eau-de-parfum",
-"p": 97.76,
-"c": 115.01,
+"p": 115.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/RobertoCavalli_3.jpg?v=1744971154&width=400",
 "type": "Eau De Parfum",
@@ -53087,8 +53098,8 @@
 {
 "t": "Sweet Ferocious Eau De Parfum",
 "u": "https://looliacloset.com/products/sweet-ferocious-eau-de-parfum",
-"p": 97.76,
-"c": 115.01,
+"p": 115.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Sweet_Ferocious_Eau_De_Parfum.jpg?v=1745841502&width=400",
 "type": "Eau De Parfum",
@@ -53367,8 +53378,8 @@
 {
 "t": "L12. 12. Noir Eau De Toilette",
 "u": "https://looliacloset.com/products/l1212-noir-eau-de-toilette",
-"p": 82.45,
-"c": 97.0,
+"p": 97.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/L12._12._Noir_Eau_De_Toilette.png?v=1744373159&width=400",
 "type": "Eau De Toilette",
@@ -53387,8 +53398,8 @@
 {
 "t": "L.12.12. Rose Eau Intense",
 "u": "https://looliacloset.com/products/lacoste-l1212-rose-eau-intense-eau-de-toilette",
-"p": 82.45,
-"c": 97.0,
+"p": 97.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Lacoste_L.12.12._Rose_Eau_Intense.png?v=1744364494&width=400",
 "type": "Eau De Toilette",
@@ -53407,8 +53418,8 @@
 {
 "t": "L.12.12 Eau de Toilette Rose Eau Fraiche",
 "u": "https://looliacloset.com/products/lacoste-l1212-rose-eau-fraiche-eau-de-toilette",
-"p": 82.45,
-"c": 97.0,
+"p": 97.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/lancome_2.png?v=1745841422&width=400",
 "type": "Eau De Toilette",
@@ -53427,8 +53438,8 @@
 {
 "t": "L.12.12 Rose Eau de Parfum",
 "u": "https://looliacloset.com/products/lacoste-l1212-rose-eau-de-parfum",
-"p": 93.5,
-"c": 110.0,
+"p": 110.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/L.12.12_Rose_Eau_de_Parfum.png?v=1744365011&width=400",
 "type": "Eau De Parfum",
@@ -53447,8 +53458,8 @@
 {
 "t": "L'homme Lacoste Eau De Toilette",
 "u": "https://looliacloset.com/products/lacoste-lhomme-eau-de-toilette",
-"p": 82.45,
-"c": 97.0,
+"p": 97.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/L_homme_Lacoste_Eau_De_Toilette.png?v=1744366950&width=400",
 "type": "Eau De Toilette",
@@ -53467,8 +53478,8 @@
 {
 "t": "L.12.12. Blanc Eau Intense",
 "u": "https://looliacloset.com/products/lacoste-l1212-blanc-eau-intense-eau-de-toilette",
-"p": 82.45,
-"c": 97.0,
+"p": 97.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/L.12.12._Blanc_Eau_Intense.png?v=1744370500&width=400",
 "type": "Eau De Toilette",
@@ -53487,8 +53498,8 @@
 {
 "t": "L.12.12 Blanc Eau Fraîche",
 "u": "https://looliacloset.com/products/lacoste-l1212-blanc-eau-fraiche-eau-de-toilette",
-"p": 82.45,
-"c": 97.0,
+"p": 97.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/L.12.12_Blanc_Eau_Fra_che.png?v=1744370895&width=400",
 "type": "Eau De Toilette",
@@ -53507,8 +53518,8 @@
 {
 "t": "L.12.12 Blanc Eau de Parfum",
 "u": "https://looliacloset.com/products/lacoste-l1212-blanc-eau-de-parfum",
-"p": 90.95,
-"c": 107.0,
+"p": 107.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/L.12.12_Blanc_Eau_de_Parfum.png?v=1744371073&width=400",
 "type": "Eau De Parfum",
@@ -53527,8 +53538,8 @@
 {
 "t": "Red Eau De Toilette",
 "u": "https://looliacloset.com/products/lacoste-red-edt-125ml",
-"p": 82.45,
-"c": 97.0,
+"p": 97.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Red_Eau_De_Toilette.png?v=1744371476&width=400",
 "type": "Eau De Toilette",
@@ -53547,8 +53558,8 @@
 {
 "t": "Essential Eau De Toilette",
 "u": "https://looliacloset.com/products/lacoste-essential-edt-125ml",
-"p": 82.45,
-"c": 97.0,
+"p": 97.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Essential_Eau_De_Toilette.png?v=1744371554&width=400",
 "type": "Eau De Toilette",
@@ -53567,8 +53578,8 @@
 {
 "t": "Uomo Intenso Eau de Parfum",
 "u": "https://looliacloset.com/products/uomo-intenso-eau-de-parfum",
-"p": 56.1,
-"c": 66.0,
+"p": 66.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Uomo_Intenso_Eau_de_Parfum.png?v=1744376568&width=400",
 "type": "Eau De Parfum",
@@ -53580,15 +53591,15 @@
 "budget50_100",
 "discount-20-and-under",
 "fattal_sale_bf",
-"Frag_Xmas_Promo"
+"Fragrance Water"
 ],
 "in": false
 },
 {
 "t": "Originals Type Three Eau de Parfum",
 "u": "https://looliacloset.com/products/guess-originals-type-three-eau-de-parfum",
-"p": 84.15,
-"c": 99.0,
+"p": 99.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Guess_Originals_Type_Three_Eau_de_Parfum.png?v=1744201951&width=400",
 "type": "Eau De Parfum",
@@ -53607,8 +53618,8 @@
 {
 "t": "Originals Type Two Eau de Parfum",
 "u": "https://looliacloset.com/products/originals-type-two-eau-de-parfum",
-"p": 84.15,
-"c": 99.0,
+"p": 99.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Originals_Type_Two_Eau_de_Parfum.png?v=1744202092&width=400",
 "type": "Eau De Parfum",
@@ -53627,8 +53638,8 @@
 {
 "t": "Originals Type One Eau de Parfum",
 "u": "https://looliacloset.com/products/originals-type-1-eau-de-parfum",
-"p": 84.15,
-"c": 99.0,
+"p": 99.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Originals_Type_One_Eau_de_Parfum.png?v=1744202350&width=400",
 "type": "Eau De Parfum",
@@ -53647,8 +53658,8 @@
 {
 "t": "Uomo Eau de Toilette",
 "u": "https://looliacloset.com/products/uomo-eau-de-toilette-1",
-"p": 54.4,
-"c": 64.0,
+"p": 64.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Guess_Uomo_Eau_de_Toilette.png?v=1744202454&width=400",
 "type": "Eau De Toilette",
@@ -53667,8 +53678,8 @@
 {
 "t": "Amore Capri Eau De Toilette",
 "u": "https://looliacloset.com/products/guess-amore-capri-edt-100ml",
-"p": 51.01,
-"c": 60.01,
+"p": 60.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Amore_Capri_Eau_De_Toilette.png?v=1746087221&width=400",
 "type": "Eau De Toilette",
@@ -53680,15 +53691,15 @@
 "discount-20-and-under",
 "Eau De Toilette",
 "fattal_sale_bf",
-"Frag_Xmas_Promo"
+"Fragrances"
 ],
 "in": false
 },
 {
 "t": "Amore Portofino Eau De Toilette",
 "u": "https://looliacloset.com/products/guess-amore-portofino-edt-100ml",
-"p": 51.01,
-"c": 60.01,
+"p": 60.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Amore_Portofino_Eau_De_Toilette.jpg?v=1744202778&width=400",
 "type": "Eau De Toilette",
@@ -53707,8 +53718,8 @@
 {
 "t": "Iconic For Women Eau De Parfum",
 "u": "https://looliacloset.com/products/guess-iconic-for-women-edp-100ml",
-"p": 75.66,
-"c": 89.01,
+"p": 89.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Guess.jpg?v=1742313264&width=400",
 "type": "Eau De Parfum",
@@ -53727,8 +53738,8 @@
 {
 "t": "Uomo Aqcua Eau De Toilette",
 "u": "https://looliacloset.com/products/guess-uomo-aqcua-edt-100ml-a1",
-"p": 69.71,
-"c": 82.01,
+"p": 82.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Uomo_Aqcua_Eau_De_Toilette.png?v=1744202951&width=400",
 "type": "Eau De Toilette",
@@ -53747,8 +53758,8 @@
 {
 "t": "Uomo Eau De Toilette",
 "u": "https://looliacloset.com/products/guess-uomo-edt-100ml",
-"p": 69.71,
-"c": 82.01,
+"p": 82.01,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/GUE-262406.jpg?v=1742307931&width=400",
 "type": "Eau De Toilette",
@@ -53760,7 +53771,7 @@
 "discount-20-and-under",
 "Eau De Toilette",
 "fattal_sale_bf",
-"Frag_Xmas_Promo"
+"guess"
 ],
 "in": false
 },
@@ -54466,8 +54477,8 @@
 {
 "t": "Everyone Eau De Toilette",
 "u": "https://looliacloset.com/products/calvin-klein-everyone-eau-de-toilette",
-"p": 78.7,
-"c": 92.59,
+"p": 92.59,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitled_design_18.png?v=1743405871&width=400",
 "type": "Eau De Toilette",
@@ -54486,8 +54497,8 @@
 {
 "t": "My Euphoria Women Eau De Parfum",
 "u": "https://looliacloset.com/products/calvin-klein-my-euphoria-women-eau-de-parfum",
-"p": 94.35,
-"c": 111.0,
+"p": 111.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Calvin_Klein_My_Euphoria_Women_Eau_De_Parfum.png?v=1743406197&width=400",
 "type": "Eau De Parfum",
@@ -54506,8 +54517,8 @@
 {
 "t": "Defy Eau De Parfum",
 "u": "https://looliacloset.com/products/calvin-klein-defy-perfume",
-"p": 73.85,
-"c": 86.88,
+"p": 86.88,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Calvin_Klein_4.jpg?v=1743516912&width=400",
 "type": "Eau De Parfum",
@@ -54526,8 +54537,8 @@
 {
 "t": "Everyone Eau De Parfum",
 "u": "https://looliacloset.com/products/calvin-klein-everyone-eau-de-parfum",
-"p": 50.95,
-"c": 59.94,
+"p": 59.94,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Calvin_Klein_Everyone_Eau_De_Parfum.png?v=1743406738&width=400",
 "type": "Eau De Parfum",
@@ -54546,8 +54557,8 @@
 {
 "t": "Man Eau De Toilette",
 "u": "https://looliacloset.com/products/calvin-klein-eau-de-toilette-man",
-"p": 84.92,
-"c": 99.9,
+"p": 99.9,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Calvin_Klein_Man_Eau_De_Toilette.png?v=1743409131&width=400",
 "type": "Eau De Toilette",
@@ -54566,8 +54577,8 @@
 {
 "t": "Euphoria Men Eau De Toilette",
 "u": "https://looliacloset.com/products/euphoria-man-eau-de-toilette-ns",
-"p": 66.05,
-"c": 77.7,
+"p": 77.7,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Calvin_Klein_Euphoria_Men_Eau_De_Toilette.png?v=1743409415&width=400",
 "type": "Eau De Toilette",
@@ -54586,8 +54597,8 @@
 {
 "t": "Women Eau De Parfum",
 "u": "https://looliacloset.com/products/calvin-klein-new-women-eau-de-parfum",
-"p": 122.66,
-"c": 144.3,
+"p": 144.3,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Calvin_Klein_Women_Perfume.png?v=1743410042&width=400",
 "type": "Eau De Parfum",
@@ -54626,8 +54637,8 @@
 {
 "t": "Euphoria Amber Gold Eau De Parfum",
 "u": "https://looliacloset.com/products/euphoria-amber-gold-eau-de-parfum",
-"p": 132.09,
-"c": 155.4,
+"p": 155.4,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Euphoria_Amber_Gold_Eau_De_Parfum.png?v=1743410425&width=400",
 "type": "Eau De Parfum",
@@ -54646,8 +54657,8 @@
 {
 "t": "IN2U Men Eau De Toilette",
 "u": "https://looliacloset.com/products/in-2u-m-eau-de-toilette",
-"p": 66.05,
-"c": 77.7,
+"p": 77.7,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/IN2U_Men_Eau_De_Toilette.png?v=1743411454&width=400",
 "type": "Eau De Toilette",
@@ -54666,8 +54677,8 @@
 {
 "t": "Women Intense Eau De Parfum",
 "u": "https://looliacloset.com/products/w-int-eau-de-parfum",
-"p": 84.92,
-"c": 99.9,
+"p": 99.9,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/WomenIntenseEauDeParfum.jpg?v=1703680525&width=400",
 "type": "Eau De Parfum",
@@ -54686,8 +54697,8 @@
 {
 "t": "One Eau De Toilette",
 "u": "https://looliacloset.com/products/one-eau-de-toilette",
-"p": 66.05,
-"c": 77.7,
+"p": 77.7,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Untitleddesign_1_89730b68-1b69-4785-845e-302a99419e85.jpg?v=1707487920&width=400",
 "type": "Eau De Toilette",
@@ -54706,8 +54717,8 @@
 {
 "t": "Be Eau De Toilette",
 "u": "https://looliacloset.com/products/be-eau-de-toilette",
-"p": 66.05,
-"c": 77.7,
+"p": 77.7,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Calvin_Klein_Be_Eau_De_Toilette.png?v=1743410578&width=400",
 "type": "Eau De Toilette",
@@ -54726,8 +54737,8 @@
 {
 "t": "Defy Eau De Parfum",
 "u": "https://looliacloset.com/products/defy-for-men-eau-de-parfum",
-"p": 94.42,
-"c": 111.08,
+"p": 111.08,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Calvin_Klein.jpg?v=1743516248&width=400",
 "type": "Eau De Parfum",
@@ -54806,8 +54817,8 @@
 {
 "t": "Cool Water Intense Men Eau De Parfum",
 "u": "https://looliacloset.com/products/davidoff-cool-water-intense-men-eau-de-parfum",
-"p": 92.0,
-"c": 108.23,
+"p": 108.23,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Davidoff_Cool_Water_Intense_Men_Eau_De_Parfum.png?v=1743174982&width=400",
 "type": "Eau De Parfum",
@@ -54846,8 +54857,8 @@
 {
 "t": "Adventure Eau De Toilette",
 "u": "https://looliacloset.com/products/davidoff-adventure-eau-de-toilette",
-"p": 75.48,
-"c": 88.8,
+"p": 88.8,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Davidoff_Adventure_Eau_De_Toilette.jpg?v=1743222739&width=400",
 "type": "Eau De Toilette",
@@ -54866,8 +54877,8 @@
 {
 "t": "Zino Eau De Toilette",
 "u": "https://looliacloset.com/products/davidoff-zino-eau-de-toilette-natural-spray",
-"p": 37.74,
-"c": 44.4,
+"p": 44.4,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Davidoff_Eau_De_Toilette_Natural_Spray.png?v=1743222999&width=400",
 "type": "Eau De Toilette",
@@ -54886,8 +54897,8 @@
 {
 "t": "Cool Water Wave Eau De Toilette Natural Spray",
 "u": "https://looliacloset.com/products/davidoff-cool-water-wave-eau-de-toilette-ns",
-"p": 92.46,
-"c": 108.78,
+"p": 108.78,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Davidoff_Cool_Water_Wave_Eau_De_Toilette_Natural_Spray.png?v=1743172252&width=400",
 "type": "Eau De Toilette",
@@ -54906,8 +54917,8 @@
 {
 "t": "Hot Water Eau de Toilette",
 "u": "https://looliacloset.com/products/hot-water-eau-de-toilette",
-"p": 75.48,
-"c": 88.8,
+"p": 88.8,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Guess_5.jpg?v=1742483748&width=400",
 "type": "Eau De Toilette",
@@ -54926,8 +54937,8 @@
 {
 "t": "Euphoria Women Eau De Toilette",
 "u": "https://looliacloset.com/products/calvin-klein-euphoria-women-eau-de-toilette",
-"p": 42.46,
-"c": 49.95,
+"p": 49.95,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Euphoria_Women_Eau_De_Toilette.jpg?v=1743406629&width=400",
 "type": "Eau De Toilette",
@@ -55046,8 +55057,8 @@
 {
 "t": "One Essence Parfum Intense",
 "u": "https://looliacloset.com/products/calvin-klein-one-essence-parfum-intense",
-"p": 66.59,
-"c": 78.34,
+"p": 78.34,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Calvin_Klein_One_Essence_Parfum_Intense.png?v=1743223733&width=400",
 "type": "Eau De Parfum",
@@ -56538,26 +56549,6 @@
 "budget20_50",
 "budget40-60",
 "check-sets",
-"discount-20-to-30",
-"first_in_collection"
-],
-"in": true
-},
-{
-"t": "Liftactiv Collagen Specialist Day Cream Anti Aging Face Moisturizer",
-"u": "https://looliacloset.com/products/vichy-liftactiv-collagen-specialist-day-cream-anti-aging-face-moisturizer-50ml",
-"p": 50.99,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2298/5927/files/Vichy_-_Liftactiv_Collagen_Specialist_Day_Cream_Anti_Aging_Face_Moisturizer_50ml.jpg?v=1741866726&width=400",
-"type": "Face Cream",
-"tags": [
-"BF_2025",
-"Blue_Monday26",
-"BP_France",
-"budget20_50",
-"check-sets",
-"cream",
 "discount-20-to-30",
 "first_in_collection"
 ],

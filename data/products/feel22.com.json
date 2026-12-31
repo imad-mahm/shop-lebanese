@@ -1199,7 +1199,7 @@
 "tags": [
 "DECSKU26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Essence Club Soleil Eyeshadow Palette",
@@ -2134,9 +2134,9 @@
 "CPDALLOFALL",
 "CPDBF26",
 "CPDBND1226",
+"CPDBND127",
 "GARBF26",
-"garxmas26",
-"GRHAIR1126"
+"GARBO26"
 ],
 "in": true
 },
@@ -2277,9 +2277,10 @@
 "BTG926",
 "CPDALLOFALL",
 "CPDBND1226",
+"CPDBND127",
+"GARBO26",
 "garxmas26",
-"grolia",
-"nogiftinc"
+"grolia"
 ],
 "in": true
 },
@@ -2903,7 +2904,7 @@
 "CPDALLOFALL",
 "CPDBF26",
 "CPDBND1226",
-"CPDTODO426"
+"CPDBND127"
 ],
 "in": false
 },
@@ -2919,11 +2920,11 @@
 "ALLexcldVERTICALS",
 "CPDALLOFALL",
 "CPDBF26",
+"CPDBND127",
 "GARBF26",
+"GARBO26",
 "garxmas26",
-"GRSKIN1126",
-"Hidden recommendation",
-"SEARCHANISE_IGNORE"
+"GRSKIN1126"
 ],
 "in": true
 },
@@ -2974,10 +2975,10 @@
 "CPDALLOFALL",
 "CPDBF26",
 "CPDBND1226",
+"CPDBND127",
 "GARBF26",
-"garxmas26",
-"GRSKIN1126",
-"xmash"
+"GARBO26",
+"garxmas26"
 ],
 "in": true
 },
@@ -6830,7 +6831,7 @@
 "HBTBRANDS",
 "NOVSKU26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Anua Rice 70 Intensive Moisturizing Milk",
@@ -7344,7 +7345,7 @@
 "OCTSKU26",
 "PMUP1126"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Got2b Glued Wax Stick",
@@ -10112,9 +10113,10 @@
 "BTG926",
 "CPDALLOFALL",
 "CPDBND1226",
+"CPDBND127",
+"GARBO26",
 "garxmas26",
-"grcn",
-"nogiftinc"
+"grcn"
 ],
 "in": true
 },
@@ -12639,16 +12641,13 @@
 {
 "t": "Filorga Daily Repair Mineral UV50 Moisturizing Fluid",
 "u": "https://feel22.com/products/filorga-daily-repair-mineral-uv50-moisturizing-fluid",
-"p": 38.07,
-"c": 54.39,
+"p": 54.39,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/FilorgaDailyRepairMineralUV50MoisturizingFluid.png?v=1790951464&width=400",
 "type": "Sun Protection",
 "tags": [
 "3RDFILO1126",
-"BFSALE26",
-"CYBER26",
-"NOV26",
 "OCTSKU26",
 "PHARMAALL"
 ],
@@ -12657,16 +12656,13 @@
 {
 "t": "Filorga Daily Peel Dark Spots Resurfacing Solution",
 "u": "https://feel22.com/products/filorga-daily-peel-dark-spots-resurfacing-solution",
-"p": 48.17,
-"c": 68.82,
+"p": 68.82,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/Filorga_Daily_Peel_Dark_Spots_Resurfacing_Solution.png?v=1790950908&width=400",
 "type": "Serum and Treatment",
 "tags": [
 "3RDFILO1126",
-"BFSALE26",
-"CYBER26",
-"NOV26",
 "OCTSKU26",
 "PHARMAALL"
 ],
@@ -12675,16 +12671,13 @@
 {
 "t": "Filorga Daily Peel Anti Wrinkle Resurfacing Solution",
 "u": "https://feel22.com/products/filorga-wrinkles-daily-peel-anti-dark-spots-resurfacing-solution",
-"p": 48.17,
-"c": 68.82,
+"p": 68.82,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/FilorgaDailyPeelAntiWrinkleResurfacingSolution.png?v=1790950864&width=400",
 "type": "Serum and Treatment",
 "tags": [
 "3RDFILO1126",
-"BFSALE26",
-"CYBER26",
-"NOV26",
 "OCTSKU26",
 "PHARMAALL"
 ],
@@ -17706,7 +17699,7 @@
 "collagenloreal",
 "CPDALLOFALL"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L'Oréal Paris Elvive Collagen Peptides Lifter For Thin Flat Hair Fiber Densifying Conditioner",
@@ -17984,20 +17977,20 @@
 {
 "t": "Frezyderm Sensitive Red Skin Facial Cream 50ml",
 "u": "https://feel22.com/products/frezyderm-sensitive-red-skin-facial-cream-50ml",
-"p": 25.2,
-"c": 36.0,
+"p": 36.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/21_22c409c6-e2c5-42d2-8e80-cb8a81b68baf.png?v=1693247435&width=400",
 "type": "Day and Night Cream",
 "tags": [
 "1STFREZ1126",
-"BFSALE26",
-"CYBER26",
 "EVERYTHING",
 "FRZFI626",
 "MUPSKINALL926",
-"NOV26",
-"omnipharmbf"
+"omnipharmbf",
+"pharma",
+"PHARMAALL",
+"PHARMAALL2.0"
 ],
 "in": false
 },
@@ -18529,7 +18522,7 @@
 "MUPSKINALL926",
 "PMUP1126"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mary And May Tranexamic Acid + Glutathione Eye Cream",
@@ -20956,7 +20949,7 @@
 "AUGSKU26",
 "FF926"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Face Facts Tropic Serenity Hair & Body Mist",
@@ -32380,40 +32373,36 @@
 {
 "t": "Frezyderm Diamond Velvet Eye Gel Anti-aging Eye Hydrogel 15ml",
 "u": "https://feel22.com/products/frezyderm-diamond-velvet-eye-gel-15ml",
-"p": 49.0,
-"c": 70.0,
+"p": 70.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/FrezydermDiamondVelvetEyeGelAnti-agingEyeHydrogel15ml.png?v=1782312041&width=400",
 "type": "Eye Cream",
 "tags": [
 "1STFREZ1126",
 "1STWAVE826PHARMA",
-"BFSALE26",
-"CYBER26",
 "JUNESKU26",
 "MUPSKINALL926",
-"NOV26",
-"PHARMAALL"
+"PHARMAALL",
+"REFRE826"
 ],
 "in": false
 },
 {
 "t": "Frezyderm Ice Eyes Stick Anti-wrinkle Ice Hydrogel 18ml",
 "u": "https://feel22.com/products/frezyderm-ice-eyes-stick-anti-wrinkle-ice-hydrogel-18ml",
-"p": 31.5,
-"c": 45.0,
+"p": 45.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/FrezydermIceEyesStickAnti-wrinkleIceHydrogel18ml.png?v=1782312222&width=400",
 "type": "Eye Cream",
 "tags": [
 "1STFREZ1126",
 "1STWAVE826PHARMA",
-"BFSALE26",
-"CYBER26",
 "JUNESKU26",
 "MUPSKINALL926",
-"NOV26",
-"PHARMAALL"
+"PHARMAALL",
+"REFRE826"
 ],
 "in": false
 },
@@ -37463,16 +37452,14 @@
 {
 "t": "Filorga Global Repair Advanced Eyes & Lips Cream",
 "u": "https://feel22.com/products/filorga-global-repair-advanced-eyes-lips-cream",
-"p": 83.3,
-"c": 119.0,
+"p": 119.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/FilorgaGlobalRepairAdvancedEyes_LipsCream_4.png?v=1778176845&width=400",
 "type": "Eye Cream",
 "tags": [
 "3RDFILO1126",
 "ALLexcldVERTICALS",
-"BFSALE26",
-"CYBER26",
 "FILOZA325",
 "MAYSKU26",
 "MISFILO826",
@@ -37483,28 +37470,28 @@
 {
 "t": "Filorga NCEF Revitalize Mask 20ml",
 "u": "https://feel22.com/products/filorga-ncef-revitalize-mask-20ml",
-"p": 10.5,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/Packshotstemp-Lynn_1_25318ba6-86ff-4acf-8ad1-aa6a3eb10391.png?v=1751275763&width=400",
 "type": "Face Mask",
 "tags": [
 "3RDFILO1126",
-"BFSALE26",
-"CYBER26",
 "EIDSALE2026",
 "EVERYTHING",
 "FALLF5PHARMA",
 "FILO1025",
-"FILO326"
+"FILO326",
+"FILOZA325",
+"MISFILO826"
 ],
 "in": true
 },
 {
 "t": "Filorga Time-Filler Shot 5XP Serum 15ml",
 "u": "https://feel22.com/products/filorga-time-filler-shot-5xp-serum-15ml",
-"p": 47.6,
-"c": 68.0,
+"p": 68.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/BundlesPackshotsCarla-2024-06-04T151711.713.png?v=1717502999&width=400",
 "type": "Serum and Treatment",
@@ -37513,18 +37500,18 @@
 "3RDFILO1126",
 "allpharma1125",
 "BFPHARMA",
-"BFSALE26",
-"CYBER26",
 "dermocosmetics",
-"EIDSALE2026"
+"EIDSALE2026",
+"EVERYTHING",
+"FALLF5PHARMA"
 ],
 "in": false
 },
 {
 "t": "Filorga Sleep & Peel Micro Peeling Night Cream 4.5/40ml",
 "u": "https://feel22.com/products/filorga-sleep-peel-micro-peeling-night-cream-4-5-40ml",
-"p": 51.8,
-"c": 74.0,
+"p": 74.0,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/FilorgaSleep_PeelMicroPeelingNightCream4.540ml.png?v=1762161178&width=400",
 "type": "Day and Night Cream",
@@ -37533,78 +37520,78 @@
 "3RDFILO1126",
 "allpharma1125",
 "bestof2023pharma",
-"BFSALE26",
 "CATCH1025PHARMA",
 "CATCH2025PHARMA",
-"CYBER26"
+"dermocosmetics",
+"EIDSALE2026"
 ],
 "in": false
 },
 {
 "t": "Filorga Oxygen-Glow CC Cream Spf30 40ml",
 "u": "https://feel22.com/products/filorga-oxygen-glow-cc-cream-spf30-40ml",
-"p": 45.5,
-"c": 65.0,
+"p": 65.0,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/products/Packshots-2022-2022-08-29T130746.570.png?v=1661767982&width=400",
 "type": "BB and CC Cream",
 "tags": [
 "3RDFILO1126",
-"BFSALE26",
-"CYBER26",
 "dermocosmetics",
 "EVERYTHING",
 "feel22pharma",
 "FILO525",
-"FILOZA325"
+"FILOZA325",
+"giftid-7922323390602",
+"loveskinph"
 ],
 "in": false
 },
 {
 "t": "Filorga Universal Cream 100ml",
 "u": "https://feel22.com/products/filorga-universal-cream-100ml",
-"p": 34.3,
-"c": 49.0,
+"p": 49.0,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/products/Filorga-UCBLANC.png?v=1641382938&width=400",
 "type": "Day and Night Cream",
 "tags": [
 "3RDFILO1126",
 "bestof2023pharma",
-"BFSALE26",
-"CYBER26",
 "daycream1",
 "dermocosmetics",
 "EIDSALE2026",
-"EVERYTHING"
+"EVERYTHING",
+"FB",
+"feel22pharma"
 ],
 "in": false
 },
 {
 "t": "Filorga Age Purify Intensive Serum",
 "u": "https://feel22.com/products/filorga-age-purify-intensive",
-"p": 64.4,
-"c": 92.0,
+"p": 92.0,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/1_fe4528fc-dceb-4336-acd4-0aed0f097cdd.png?v=1696580661&width=400",
 "type": "Serum and Treatment",
 "tags": [
 "3RDFILO1126",
 "Anti-Ageing & Wrinkles",
-"BFSALE26",
-"CYBER26",
 "dermocosmetics",
 "EIDSALE2026",
 "EVERYTHING",
-"FB"
+"FB",
+"feel22pharma",
+"FILO326"
 ],
 "in": false
 },
 {
 "t": "Filorga Lift-Mask - Ultra-Lifting Face Mask",
 "u": "https://feel22.com/products/filorga-lift-mask",
-"p": 10.5,
-"c": 15.0,
+"p": 15.0,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/products/RimmelLondonScandaleyesWowWingsWaterproofMascara-2022-01-24T122054.938.png?v=1643019664&width=400",
 "type": "Face Mask",
@@ -37613,46 +37600,6 @@
 "3RDFILO1126",
 "allpharma1125",
 "bestof2023pharma",
-"BFSALE26",
-"CYBER26",
-"EIDSALE2026",
-"EVERYTHING"
-],
-"in": false
-},
-{
-"t": "Filorga Lift-Structure Radiance 50ml",
-"u": "https://feel22.com/products/filorga-lift-structure-radiance-50ml",
-"p": 65.8,
-"c": 94.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/1291/3633/products/Filorga-FLUID-LIFT-RADIANCE-FERME-BLANC_reflet_0919_png.png?v=1627471980&width=400",
-"type": "Day and Night Cream",
-"tags": [
-"1STWAVE826PHARMA",
-"3RDFILO1126",
-"bestof2023pharma",
-"BFSALE26",
-"CYBER26",
-"daycream1",
-"EIDSALE2026",
-"EVERYTHING"
-],
-"in": false
-},
-{
-"t": "Filorga Sleep & Lift Ultra-Lifting Night Cream",
-"u": "https://feel22.com/products/filorga-sleep-lift-ultra-lifting-night-cream",
-"p": 66.5,
-"c": 95.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/1291/3633/products/Untitleddesign-2022-01-13T125945.503_c9c04263-2e8a-4c22-8c8b-5d0e240ed1ee.png?v=1642071645&width=400",
-"type": "Day and Night Cream",
-"tags": [
-"3RDFILO1126",
-"bestof2023pharma",
-"BFSALE26",
-"CYBER26",
 "EIDSALE2026",
 "EVERYTHING",
 "FALLF5PHARMA",
@@ -37661,30 +37608,70 @@
 "in": false
 },
 {
+"t": "Filorga Lift-Structure Radiance 50ml",
+"u": "https://feel22.com/products/filorga-lift-structure-radiance-50ml",
+"p": 94.0,
+"c": 0.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/1291/3633/products/Filorga-FLUID-LIFT-RADIANCE-FERME-BLANC_reflet_0919_png.png?v=1627471980&width=400",
+"type": "Day and Night Cream",
+"tags": [
+"1STWAVE826PHARMA",
+"3RDFILO1126",
+"bestof2023pharma",
+"daycream1",
+"EIDSALE2026",
+"EVERYTHING",
+"FB",
+"feel22pharma"
+],
+"in": false
+},
+{
+"t": "Filorga Sleep & Lift Ultra-Lifting Night Cream",
+"u": "https://feel22.com/products/filorga-sleep-lift-ultra-lifting-night-cream",
+"p": 95.0,
+"c": 0.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/1291/3633/products/Untitleddesign-2022-01-13T125945.503_c9c04263-2e8a-4c22-8c8b-5d0e240ed1ee.png?v=1642071645&width=400",
+"type": "Day and Night Cream",
+"tags": [
+"3RDFILO1126",
+"bestof2023pharma",
+"EIDSALE2026",
+"EVERYTHING",
+"FALLF5PHARMA",
+"FB",
+"feel22pharma",
+"FILO1025"
+],
+"in": false
+},
+{
 "t": "Filorga Lift Structure Day Cream",
 "u": "https://feel22.com/products/filorga-lift-structure-day-cream",
-"p": 65.8,
-"c": 94.0,
+"p": 94.0,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/55_5152ad34-b012-4feb-bcdb-06eb14d80fbe.png?v=1696584064&width=400",
 "type": "Day and Night Cream",
 "tags": [
 "3RDFILO1126",
 "bestof2023pharma",
-"BFSALE26",
-"CYBER26",
 "daycream1",
 "dermocosmetics",
 "EIDSALE2026",
-"EVERYTHING"
+"EVERYTHING",
+"FALLF5PHARMA",
+"FB"
 ],
 "in": false
 },
 {
 "t": "Filorga Hydra-Filler Flash Hydrating And Anti-Wrinkles Mask",
 "u": "https://feel22.com/products/filorga-hydra-filler-mask",
-"p": 10.5,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/FilorgaHydra-FillerFlashHydratingAndAnti-WrinklesMask.png?v=1776245121&width=400",
 "type": "Face Mask",
@@ -37693,18 +37680,18 @@
 "3RDFILO1126",
 "BESTOF2023",
 "bestof2023pharma",
-"BFSALE26",
 "cf-vendor-filorga",
-"CYBER26",
-"dermocosmetics"
+"dermocosmetics",
+"EIDSALE2026",
+"EVERYTHING"
 ],
 "in": false
 },
 {
 "t": "Filorga MesoMask AntiWrinkle Lightening Mask 50ml",
 "u": "https://feel22.com/products/filorga-mesomask-antiwrinkle-lightening-mask-50ml",
-"p": 52.5,
-"c": 75.0,
+"p": 75.0,
+"c": 0.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/63_da92a6ff-dd98-4d4e-a55c-d1700f7cecd9.png?v=1696584444&width=400",
 "type": "Face Mask",
@@ -37714,9 +37701,9 @@
 "Anti-Aging",
 "bestof2023pharma",
 "BFPHARMA",
-"BFSALE26",
 "cf-vendor-filorga",
-"CYBER26"
+"dermocosmetics",
+"EIDSALE2026"
 ],
 "in": false
 },
@@ -37803,8 +37790,8 @@
 {
 "t": "Frezyderm Sensitive Red Skin Tinted Spf 30 Cream 30ml",
 "u": "https://feel22.com/products/frezyderm-sensitive-red-skin-tinted-spf-30-cream-30ml",
-"p": 28.0,
-"c": 40.0,
+"p": 40.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/22_945faad7-0dec-4675-aab0-3a6a5b9dff2a.png?v=1693247485&width=400",
 "type": "Sun Protection",
@@ -37815,10 +37802,10 @@
 "allpharma1125",
 "ANNIVERSARYBRANDS",
 "BESTOF26",
-"BFSALE26",
-"CYBER26"
+"EVERYTHING",
+"MUPSKINALL926"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Uriage Xemose C8+ Soothing Eye Contour Care Cream",
@@ -37843,60 +37830,54 @@
 {
 "t": "Filorga UV Cellular-Protect After-sun Tan Boosting Gel",
 "u": "https://feel22.com/products/filorga-uv-cellular-protect-after-sun-tan-boosting-gel",
-"p": 35.7,
-"c": 42.0,
+"p": 42.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/FilorgaUVCellular-ProtectAfter-sunTanBoostingGel.png?v=1779219490&width=400",
 "type": "After Sun",
 "tags": [
 "1STFILO1126",
-"BFSALE26",
-"CYBER26",
 "FILOZA325",
 "MAYSKU26",
 "MISFILO826",
 "MUPSKINALL926",
-"NOV26"
+"PHARMAALL"
 ],
 "in": false
 },
 {
 "t": "Filorga UV Cellular-Protect Face And Body Anti-aging Sunscreen",
 "u": "https://feel22.com/products/filorga-uv-cellular-protect-face-and-body-anti-aging-sunscreen",
-"p": 38.25,
-"c": 45.0,
+"p": 45.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/FilorgaUVCellular-ProtectFaceAndBodyAnti-agingSunscreen.png?v=1779218699&width=400",
 "type": "Sun Protection",
 "tags": [
 "1STFILO1126",
-"BFSALE26",
-"CYBER26",
 "FILOZA325",
 "MAYSKU26",
 "MISFILO826",
 "MUPSKINALL926",
-"NOV26"
+"PHARMAALL"
 ],
 "in": false
 },
 {
 "t": "Filorga UV Cellular-Protect Face Anti-aging Face Sunscreen",
 "u": "https://feel22.com/products/filorga-uv-cellular-protect-face-anti-aging-face-sunscreen",
-"p": 35.7,
-"c": 42.0,
+"p": 42.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/FilorgaUVCellular-ProtectFaceAnti-agingFaceSunscreen.png?v=1779218005&width=400",
 "type": "Sun Protection",
 "tags": [
 "1STFILO1126",
-"BFSALE26",
-"CYBER26",
 "FILOZA325",
 "MAYSKU26",
 "MISFILO826",
 "MUPSKINALL926",
-"NOV26"
+"PHARMAALL"
 ],
 "in": true
 },
@@ -41252,28 +41233,28 @@
 {
 "t": "Frezyderm Mild Wash Foam 150ml",
 "u": "https://feel22.com/products/frezyderm-mild-wash-foam-150ml",
-"p": 10.5,
-"c": 15.0,
+"p": 15.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/18_77479b89-a4a0-4786-a58d-5d6c47076814.png?v=1693246524&width=400",
 "type": "Cleanser and Face Soap",
 "tags": [
 "1STFREZ1126",
 "1STWAVE826PHARMA",
-"BFSALE26",
-"CYBER26",
 "dermocosmetics",
 "EVERYTHING",
 "MUPSKINALL926",
-"NOV26"
+"omnipharmbf",
+"pharma",
+"PHARMAALL"
 ],
 "in": false
 },
 {
 "t": "Frezyderm Sun Screen Color Velvet Face Cream Spf 50+ 50ml",
 "u": "https://feel22.com/products/frezyderm-sun-screen-color-velvet-face-cream-spf-50-50ml",
-"p": 22.4,
-"c": 32.0,
+"p": 32.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1291/3633/files/9_4c3f8e1e-23fb-4020-8d6e-24d35941531e.png?v=1693244676&width=400",
 "type": "Sun Protection",
@@ -41282,10 +41263,10 @@
 "1STWAVE826PHARMA",
 "allpharma1125",
 "ANNIVERSARYBRANDS",
-"BFSALE26",
-"CYBER26",
 "EVERYTHING",
-"MUPSKINALL926"
+"MUPSKINALL926",
+"omnipharmbf",
+"phanniv9"
 ],
 "in": false
 },
@@ -46212,7 +46193,7 @@
 "MUPSKINALL926",
 "neutdc726"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Max Factor Glow Framer Tint",
@@ -47461,7 +47442,7 @@
 "MUPSKINALL926",
 "PMUP1126"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Flormar Lightweight Lip Powder Lipstick",
