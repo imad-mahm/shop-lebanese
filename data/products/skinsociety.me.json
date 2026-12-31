@@ -1,5 +1,125 @@
 [
 {
+"t": "Fourfolic",
+"u": "https://skinsociety.me/products/fourfolic",
+"p": 21.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5281066008819.jpg?v=1798650307&width=400",
+"type": "Parapharmacy",
+"tags": [
+"5281066008819",
+"Anemia",
+"Brand_Skin Society Para",
+"Category_Parapharmacy",
+"Fertility & Pregnancy",
+"Food Supplements",
+"Parapharmacy",
+"Product Type_Anemia"
+],
+"in": true
+},
+{
+"t": "Mom-Life",
+"u": "https://skinsociety.me/products/mom-life",
+"p": 28.86,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5281066101534.jpg?v=1798648902&width=400",
+"type": "Parapharmacy",
+"tags": [
+"5281066101534",
+"Brand_Skin Society Para",
+"Category_Food Supplements",
+"Category_Parapharmacy",
+"Fertility & Pregnancy",
+"Food Supplements",
+"Parapharmacy",
+"Product Type_Fertility & Pregnancy"
+],
+"in": true
+},
+{
+"t": "Bropul Balsam",
+"u": "https://skinsociety.me/products/bropul-balsam",
+"p": 14.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/8425652100359.jpg?v=1798648566&width=400",
+"type": "Parapharmacy",
+"tags": [
+"8425652100359",
+"Brand_Novadiet",
+"Category_Parapharmacy",
+"Family Health",
+"Loyalty Program",
+"Medical Confectionery",
+"Parapharmacy",
+"Product Type_Medical Confectionery"
+],
+"in": true
+},
+{
+"t": "Wellbetx Berberine 500mg",
+"u": "https://skinsociety.me/products/wellbetx-berberine-500mg",
+"p": 45.01,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/627765035445.jpg?v=1798638155&width=400",
+"type": "Parapharmacy",
+"tags": [
+"627765035445",
+"Blood Sugar Control",
+"Brand_Natural Factors",
+"Category_Parapharmacy",
+"Digestive Problems",
+"Food Supplements",
+"Parapharmacy",
+"Product Type_Blood Sugar Control"
+],
+"in": true
+},
+{
+"t": "Life Plan Ginkgo Biloba 6000mg",
+"u": "https://skinsociety.me/products/life-plan-ginkgo-biloba-6000mg",
+"p": 22.2,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5019205001830.jpg?v=1798637984&width=400",
+"type": "Parapharmacy",
+"tags": [
+"5019205001830",
+"Brand_Life Plan",
+"Category_Parapharmacy",
+"Food Supplements",
+"Memory & Concentration",
+"Parapharmacy",
+"Product Type_Memory & Concentration",
+"Sub Category_Food Supplements"
+],
+"in": true
+},
+{
+"t": "Natural Factors Magnesium Bisglycinate 200mg",
+"u": "https://skinsociety.me/products/natural-factors-magnesium-bisglycinate-200mg",
+"p": 38.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/627765016413.jpg?v=1798636795&width=400",
+"type": "Parapharmacy",
+"tags": [
+"627765016413",
+"Brand_Natural Factors",
+"Category_Parapharmacy",
+"Food Supplements",
+"Pain & Cramps",
+"Parapharmacy",
+"Product Type_Pain & Cramps",
+"Sub Category_Food Supplements"
+],
+"in": true
+},
+{
 "t": "Zero Pore Pad Mild",
 "u": "https://skinsociety.me/products/zero-pore-pad-mild",
 "p": 22.5,
@@ -557,7 +677,7 @@
 "Eyes",
 "Eyeshadow"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revolution Skin Silk Serum Foundation",
@@ -1330,7 +1450,7 @@
 "Category_Make Up",
 "Color_Black Mascara"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Extraordinary- Nourishing Routine",
@@ -1370,7 +1490,7 @@
 "oapholidays",
 "Product Type_Hair Serums"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L’Oréal Paris Elvive Extraordinary Nourishing Full Routine",
@@ -1390,7 +1510,7 @@
 "Item Type_Shampoo",
 "Leave-in Conditioner"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L’Oréal Paris Elvive 72H Hyaluron Moisture Offer",
@@ -1410,7 +1530,7 @@
 "Conditioner",
 "Hair Expert"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Black And White Box",
@@ -1430,7 +1550,7 @@
 "POSM",
 "SEARCH_IGNORE"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Rice Pure Jelly Eye Patch",
@@ -1550,7 +1670,7 @@
 "new arrivals",
 "No-Sync"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Silk Peptide Intensive Lifting Ampoule",
@@ -1590,7 +1710,7 @@
 "Moisturizers",
 "new arrivals"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Silk Peptide EGF Intensive Smoothing Toner",
@@ -1970,7 +2090,7 @@
 "Item Type_Day & Night Care",
 "Loyalty Program"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Aqua Marine Jelly Mist",
@@ -2270,7 +2390,7 @@
 "EOY26",
 "Item Type_Day & Night Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Airy-Light Invisible Sun Stick",
@@ -2350,7 +2470,7 @@
 "Loyalty Program",
 "new arrivals"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Rejuvenating Caviar PDRN Capsule Cream",
@@ -2410,7 +2530,7 @@
 "Loyalty Program",
 "new arrivals"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Pore Perfecting Collagen Peptide Cream",
@@ -2470,7 +2590,7 @@
 "Loyalty Program",
 "new arrivals"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Caviar PDRN Eye Patches",
@@ -3620,7 +3740,7 @@
 "Item Type_Face Serums",
 "Loyalty Program"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Pro-Collagen Micro-Growth Factor Firming Lifting Cream",
@@ -5903,7 +6023,7 @@
 "Foot & Hand Care",
 "For Her"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Gentle Scoop Silicone Spoons",
@@ -5983,7 +6103,7 @@
 "Category_Fragrances",
 "Eau De Parfum"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Epitheliale Ultra Repair + Hand Nail Cream Duo",
@@ -6558,7 +6678,7 @@
 "3701429855024",
 "Brand_Adopt"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Cœur à Cœur Set - EDP 30ml & Shower Gel & Body Milk",
@@ -6978,7 +7098,7 @@
 "Loyalty Program",
 "Make Up"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revolution Brow Powder Stamp & Stencil Kit",
@@ -7058,7 +7178,7 @@
 "Loyalty Program",
 "Make Up"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revolution The Master Icon Matte Nudes Palette",
@@ -7078,7 +7198,7 @@
 "Loyalty Program",
 "Make Up"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revolution The Celestial Icon Ethereal Nudes Palette",
@@ -7098,7 +7218,7 @@
 "Loyalty Program",
 "Make Up"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revolution Fierce Lash Volume Mascara",
@@ -7118,7 +7238,7 @@
 "Item Type_Mascara",
 "Loyalty Program"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revolution Pressed Powder Pops",
@@ -7178,7 +7298,7 @@
 "new arrivals",
 "No-Sync"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revolution Mini Reloaded Palette Purple Please",
@@ -7278,7 +7398,7 @@
 "Loyalty Program",
 "Make Up"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revolution Glass Halo Highlighter Stick",
@@ -7777,7 +7897,7 @@
 "Gift Sets",
 "Loyalty Program"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Scented Garden Tin 3Pcs Gift Set",
@@ -8045,7 +8165,7 @@
 "POSM",
 "SEARCH_IGNORE"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Scented Bath Bronze Complete Care Set",
@@ -8185,7 +8305,7 @@
 "Gift Sets",
 "Loyalty Program"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Premium The Global Anti-Aging The Absolute Serum Routine",
@@ -9440,7 +9560,7 @@
 "Eau De Parfum",
 "For Her"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Gingembre Rouge Set - Sublimating Lip Balm & Hand Cream",
@@ -13753,7 +13873,7 @@
 "8011607393855",
 "8011607393855-43096565284957"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Let's Bloom Body Milk",
@@ -14436,7 +14556,7 @@
 "Product Type_Value Deals",
 "starry"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Telescopic Lift Washable Mascara Duo",
@@ -17249,7 +17369,7 @@
 "Loyalty Program",
 "new arrivals"
 ],
-"in": false
+"in": true
 },
 {
 "t": "PH Lip Balm With Vitamin E & SPF30",
@@ -17269,7 +17389,7 @@
 "Loyalty Program",
 "new arrivals"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Coffret 1ere Senteur Bebe + Pouch",
@@ -17587,7 +17707,7 @@
 "Slimming & Firming",
 "Sub Category_Food Supplements"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Carny Cranberry & Vitamin C",
@@ -19080,7 +19200,7 @@
 "Item Type_Day & Night Care",
 "korean"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Ladies Power Of You Eau de Parfum",
@@ -20600,7 +20720,7 @@
 "Casual",
 "Casual Hair Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Double Wood NAD+ 500Mg",
@@ -20997,7 +21117,7 @@
 "Loyalty Program",
 "Masks & Patches"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Flawless Fit Me Concealer Natural Coverage Duo",
@@ -25523,7 +25643,7 @@
 "Eye Patches",
 "Item Type_Eye Patches"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Ultra Light Invisible Sunscreen",
@@ -26203,7 +26323,7 @@
 "Loyalty Program",
 "Medicube"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Zero Pore Blackhead Mud Mask",
@@ -34558,7 +34678,7 @@
 "Luxury Skin Care",
 "new arrivals"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Futurist Blushmaker Dewy Cheek Tint",
@@ -36444,7 +36564,7 @@
 "PFBUNDLES",
 "Skin Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cleanance Cleansing Gel With Free Travel Size Duo Pack",
@@ -37729,7 +37849,7 @@
 "POSM",
 "SEARCH_IGNORE"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Skinactive Super UV Cooling Water Gel SPF50",
@@ -38283,7 +38403,7 @@
 "Loyalty Program",
 "Medical Skin Care"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Bariesun Tinted Sunscreen Cream SPF50+",
@@ -45583,7 +45703,7 @@
 "GERMANY",
 "Item Type_Mascara"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mugler Vanity Box - Gift",
@@ -49204,46 +49324,6 @@
 "in": true
 },
 {
-"t": "Ducky In Disguise Toy Soap",
-"u": "https://skinsociety.me/products/ducky-in-disguise-toy-soap",
-"p": 4.0,
-"c": 10.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5037028280546.jpg?v=1751974123&width=400",
-"type": "Casual",
-"tags": [
-"Bath & Body",
-"Bath & BodyBath & Shower",
-"Bath & Shower",
-"Bath Bomb & Bubble Bath",
-"Bomb Cosmetics Collection",
-"Bomb OUTLETSALE",
-"Brand_Bomb Cosmetics",
-"Casual"
-],
-"in": false
-},
-{
-"t": "Snuggle Duck Bath Blaster",
-"u": "https://skinsociety.me/products/snuggle-duck-bath-blaster",
-"p": 3.3,
-"c": 8.25,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5037028280515.jpg?v=1751974097&width=400",
-"type": "Casual",
-"tags": [
-"Bath & Body",
-"Bath & BodyBath & Shower",
-"Bath & Shower",
-"Bath Bomb & Bubble Bath",
-"Bomb Cosmetics Collection",
-"Bomb OUTLETSALE",
-"Brand_Bomb Cosmetics",
-"Casual"
-],
-"in": false
-},
-{
 "t": "Octopi My Mind Toy Soap",
 "u": "https://skinsociety.me/products/octopi-my-mind-toy-soap",
 "p": 3.21,
@@ -49262,46 +49342,6 @@
 "Casual"
 ],
 "in": true
-},
-{
-"t": "Quack Fu Panda Bath Blaster",
-"u": "https://skinsociety.me/products/quack-fu-panda-bath-blaster",
-"p": 3.3,
-"c": 8.25,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5037028280454.jpg?v=1751973908&width=400",
-"type": "Casual",
-"tags": [
-"Bath & Body",
-"Bath & BodyBath & Shower",
-"Bath & Shower",
-"Bath Bomb & Bubble Bath",
-"Bomb Cosmetics Collection",
-"Bomb OUTLETSALE",
-"Brand_Bomb Cosmetics",
-"Casual"
-],
-"in": false
-},
-{
-"t": "Number 1 Mum Bath Blaster",
-"u": "https://skinsociety.me/products/number-1-mum-bath-blaster",
-"p": 3.12,
-"c": 7.8,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/products/5037028275702.jpg?v=1680030670&width=400",
-"type": "Casual",
-"tags": [
-"5037028275702",
-"5037028275702-40950462349405",
-"Bath & Body",
-"Bath & Shower",
-"Bath Bomb & Bubble Bath",
-"Bomb Blasters",
-"Bomb Cosmetics Collection",
-"Bomb OUTLETSALE"
-],
-"in": false
 },
 {
 "t": "Juicy Bomb Moisturising body and hair mist",
@@ -49801,27 +49841,7 @@
 "eye creams & serums",
 "Eyes"
 ],
-"in": false
-},
-{
-"t": "Holly the Hot Choccy Buddy",
-"u": "https://skinsociety.me/products/holly-the-hot-choccy-buddy",
-"p": 3.2,
-"c": 8.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5037028281185.jpg?v=1766416414&width=400",
-"type": "Casual",
-"tags": [
-"Bath & Body",
-"Bath & Shower",
-"Bath Accessories",
-"Bath Sponges & Accessories",
-"Bomb OUTLETSALE",
-"Brand_Bomb Cosmetics",
-"Casual",
-"Casual Skin Care"
-],
-"in": false
+"in": true
 },
 {
 "t": "Freeze a Jolly Good Fellow Jumper",
@@ -49862,26 +49882,6 @@
 "Gift Sets"
 ],
 "in": true
-},
-{
-"t": "Sugar Plum Glow Gift Pack",
-"u": "https://skinsociety.me/products/sugar-plum-glow-gift-pack",
-"p": 11.8,
-"c": 29.5,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5037028280935_2e0ca963-2a2c-485b-b812-db73b38f566b.jpg?v=1766416047&width=400",
-"type": "Casual",
-"tags": [
-"Bath & Body",
-"Bath & Shower",
-"Bath Bomb & Bubble Bath",
-"Bomb OUTLETSALE",
-"Brand_Bomb Cosmetics",
-"Casual",
-"Category_Bath & Body",
-"new arrivals"
-],
-"in": false
 },
 {
 "t": "Santa Bae Mini Character Box",
@@ -49944,106 +49944,6 @@
 "in": true
 },
 {
-"t": "Poppy the Popcorn Buddy Buffer",
-"u": "https://skinsociety.me/products/poppy-the-popcorn-buddy-buffer",
-"p": 3.2,
-"c": 8.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5037028281390.jpg?v=1766416505&width=400",
-"type": "Casual",
-"tags": [
-"Bath & Body",
-"Bath & Shower",
-"Bath Accessories",
-"Bath Sponges & Accessories",
-"Bomb OUTLETSALE",
-"Brand_Bomb Cosmetics",
-"Casual",
-"Casual Skin Care"
-],
-"in": false
-},
-{
-"t": "Splash Surprise Bomb Surprise",
-"u": "https://skinsociety.me/products/splash-surprise-bomb-surprise",
-"p": 6.0,
-"c": 15.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5037028281277.jpg?v=1766416432&width=400",
-"type": "Casual",
-"tags": [
-"Bath & Body",
-"Bath & Shower",
-"Bath Bomb & Bubble Bath",
-"Bomb OUTLETSALE",
-"Casual",
-"Category_Bath & Body",
-"new arrivals",
-"No-Sync"
-],
-"in": false
-},
-{
-"t": "Penny the Peach Buddy Buffer",
-"u": "https://skinsociety.me/products/penny-the-peach-buddy-buffer",
-"p": 3.2,
-"c": 8.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5037028281161.jpg?v=1766416378&width=400",
-"type": "Casual",
-"tags": [
-"Bath & Body",
-"Bath & Shower",
-"Bath Accessories",
-"Bath Sponges & Accessories",
-"Bomb OUTLETSALE",
-"Brand_Bomb Cosmetics",
-"Casual",
-"Casual Skin Care"
-],
-"in": false
-},
-{
-"t": "Monet the Macaron Buddy Buffer",
-"u": "https://skinsociety.me/products/monet-the-macaron-buddy-buffer",
-"p": 3.2,
-"c": 8.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5037028281178.jpg?v=1766416394&width=400",
-"type": "Casual",
-"tags": [
-"Bath & Body",
-"Bath & Shower",
-"Bath Accessories",
-"Bath Sponges & Accessories",
-"Bomb OUTLETSALE",
-"Brand_Bomb Cosmetics",
-"Casual",
-"Casual Skin Care"
-],
-"in": false
-},
-{
-"t": "Stella the Strawberry Buddy Buffer",
-"u": "https://skinsociety.me/products/stella-the-strawberry-buddy-buffer",
-"p": 2.76,
-"c": 6.9,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5037028281154.jpg?v=1766416358&width=400",
-"type": "Casual",
-"tags": [
-"Bath & Body",
-"Bath & Shower",
-"Bath Accessories",
-"Bath Sponges & Accessories",
-"Bomb OUTLETSALE",
-"Brand_Bomb Cosmetics",
-"Casual",
-"Casual Skin Care"
-],
-"in": false
-},
-{
 "t": "Prancer & Dancer Jumper Gift Pack",
 "u": "https://skinsociety.me/products/prancer-dancer-jumper-gift-pack",
 "p": 7.7,
@@ -50062,126 +49962,6 @@
 "Gift Sets"
 ],
 "in": true
-},
-{
-"t": "Tony The Toast Buddy Buffer",
-"u": "https://skinsociety.me/products/tony-the-toast-buddy-buffer",
-"p": 3.2,
-"c": 8.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5037028281406.jpg?v=1766416524&width=400",
-"type": "Casual",
-"tags": [
-"Bath & Body",
-"Bath & Shower",
-"Bath Accessories",
-"Bath Sponges & Accessories",
-"Bomb OUTLETSALE",
-"Brand_Bomb Cosmetics",
-"Casual",
-"Casual Skin Care"
-],
-"in": false
-},
-{
-"t": "T'was the Night Before Gift Pack",
-"u": "https://skinsociety.me/products/twas-the-night-before-gift-pack",
-"p": 11.8,
-"c": 29.5,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5037028281024.jpg?v=1766416169&width=400",
-"type": "Casual",
-"tags": [
-"Bath & Body",
-"Bath & Shower",
-"Bath Bomb & Bubble Bath",
-"Bomb OUTLETSALE",
-"Brand_Bomb Cosmetics",
-"Casual",
-"Category_Bath & Body",
-"Gift Sets"
-],
-"in": false
-},
-{
-"t": "From Me To U-nicorn Character Box",
-"u": "https://skinsociety.me/products/from-me-to-u-nicorn-character-box",
-"p": 5.8,
-"c": 14.5,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5037028281055.jpg?v=1766416228&width=400",
-"type": "Casual",
-"tags": [
-"Bath & Body",
-"Bath & Shower",
-"Bath Bomb & Bubble Bath",
-"Bomb OUTLETSALE",
-"Brand_Bomb Cosmetics",
-"Casual",
-"Category_Bath & Body",
-"Gift Sets"
-],
-"in": false
-},
-{
-"t": "Gigi the Gelato Buddy Buffer",
-"u": "https://skinsociety.me/products/gigi-the-gelato-buddy-buffer",
-"p": 3.2,
-"c": 8.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5037028281147.jpg?v=1766416320&width=400",
-"type": "Casual",
-"tags": [
-"Bath & Body",
-"Bath & Shower",
-"Bath Accessories",
-"Bath Sponges & Accessories",
-"Bomb OUTLETSALE",
-"Brand_Bomb Cosmetics",
-"Casual",
-"Casual Skin Care"
-],
-"in": false
-},
-{
-"t": "Claude the Croissant Buddy Buffer",
-"u": "https://skinsociety.me/products/claude-the-croissant-buddy-buffer",
-"p": 3.2,
-"c": 8.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5037028281123.jpg?v=1766416259&width=400",
-"type": "Casual",
-"tags": [
-"Bath & Body",
-"Bath & Shower",
-"Bath Accessories",
-"Bath Sponges & Accessories",
-"Bomb OUTLETSALE",
-"Brand_Bomb Cosmetics",
-"Casual",
-"Casual Skin Care"
-],
-"in": false
-},
-{
-"t": "Coco the Cake Buddy Buffer",
-"u": "https://skinsociety.me/products/coco-the-cake-buddy-buffer",
-"p": 3.2,
-"c": 8.0,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/5037028281130.jpg?v=1766416305&width=400",
-"type": "Casual",
-"tags": [
-"Bath & Body",
-"Bath & Shower",
-"Bath Accessories",
-"Bath Sponges & Accessories",
-"Bomb OUTLETSALE",
-"Brand_Bomb Cosmetics",
-"Casual",
-"Casual Skin Care"
-],
-"in": false
 },
 {
 "t": "Organic Duo Cocoa Filled Biscuit",
@@ -59310,5 +59090,225 @@
 "Luxury"
 ],
 "in": false
+},
+{
+"t": "Man's Eau de Parfum Set",
+"u": "https://skinsociety.me/products/mans-eau-de-parfum-set",
+"p": 103.5,
+"c": 115.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/3386460158558.jpg?v=1764139376&width=400",
+"type": "Luxury",
+"tags": [
+"3386460157070",
+"Brand_Coach New York",
+"Category_Fragrances",
+"Eau De Parfum",
+"EOY26",
+"father27",
+"For Him",
+"Fragrances"
+],
+"in": false
+},
+{
+"t": "Reflux Mattress",
+"u": "https://skinsociety.me/products/reflux-mattress",
+"p": 61.05,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/6127400000000.jpg?v=1763992090&width=400",
+"type": "Parapharmacy",
+"tags": [
+"6127400000000",
+"Baby & Mom",
+"Brand_Sevi Bebe",
+"Breast Feeding",
+"Category_Baby & Mom",
+"Nursing Pillow",
+"OMG",
+"Product Type_Nursing Pillow"
+],
+"in": true
+},
+{
+"t": "Gluten Free Organic Cereal Rice Without Milk 4M+",
+"u": "https://skinsociety.me/products/gluten-free-organic-cereal-rice-without-milk-4m",
+"p": 6.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/9062300139775.jpg?v=1763991481&width=400",
+"type": "Parapharmacy",
+"tags": [
+"9062300139775",
+"Baby & Mom",
+"Baby Nutrition",
+"Brand_Hipp",
+"Category_Baby & Mom",
+"Cereals",
+"Product Type_Cereals",
+"Sub Category_Baby Nutrition"
+],
+"in": true
+},
+{
+"t": "Harmony Manual Breast Pump",
+"u": "https://skinsociety.me/products/harmony-manual-breast-pump",
+"p": 65.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/7612367073547.jpg?v=1763990919&width=400",
+"type": "Parapharmacy",
+"tags": [
+"7612367073547",
+"Baby & Mom",
+"Brand_Medela",
+"Breast Feeding",
+"Breast Pump",
+"Category_Baby & Mom",
+"Product Type_Breast Pump",
+"Sub category_Breast Feeding"
+],
+"in": true
+},
+{
+"t": "Baby Biscuits 5 Cereals",
+"u": "https://skinsociety.me/products/baby-biscuits-5-cereals",
+"p": 8.38,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/8008533540910.jpg?v=1763989771&width=400",
+"type": "Parapharmacy",
+"tags": [
+"8008533540910",
+"Baby & Mom",
+"Baby Nutrition",
+"Biscuits",
+"Brand_Lobello",
+"Category_Baby & Mom",
+"Product Type_Biscuits",
+"Snacks & Desserts"
+],
+"in": true
+},
+{
+"t": "Baby Biscuits Honey 6M+",
+"u": "https://skinsociety.me/products/baby-biscuits-honey-6m",
+"p": 8.38,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/8008533540439.jpg?v=1763989615&width=400",
+"type": "Parapharmacy",
+"tags": [
+"8008533540439",
+"Baby & Mom",
+"Baby Nutrition",
+"Biscuits",
+"Brand_Lobello",
+"Category_Baby & Mom",
+"Product Type_Biscuits",
+"Snacks & Desserts"
+],
+"in": true
+},
+{
+"t": "Peek-A-Boo Activity Book 0M+",
+"u": "https://skinsociety.me/products/peek-a-boo-activity-book-0m",
+"p": 17.76,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/037977806885.jpg?v=1792413691&width=400",
+"type": "Parapharmacy",
+"tags": [
+"37977806885",
+"Baby & Mom",
+"Brand_Sassy",
+"Category_Baby & Mom",
+"OMG",
+"Product Type_Soft Toys",
+"SAVE20",
+"SAVE22"
+],
+"in": true
+},
+{
+"t": "Baby Care Video Monitor BY110",
+"u": "https://skinsociety.me/products/baby-care-video-monitor-by110",
+"p": 199.8,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/4211125952617.jpg?v=1763988691&width=400",
+"type": "Parapharmacy",
+"tags": [
+"4211125952617",
+"Baby & Mom",
+"Brand_Beurer Health",
+"Category_Baby & Mom",
+"Health & Safety",
+"Monitors",
+"OMG",
+"Product Type_Monitors"
+],
+"in": true
+},
+{
+"t": "Baby Biscuits Banana 6M+",
+"u": "https://skinsociety.me/products/baby-biscuits-banana-6m",
+"p": 8.38,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/8008533540422.jpg?v=1763988035&width=400",
+"type": "Parapharmacy",
+"tags": [
+"8008533540422",
+"Baby & Mom",
+"Baby Nutrition",
+"Biscuits",
+"Brand_Lobello",
+"Category_Baby & Mom",
+"Product Type_Biscuits",
+"Snacks & Desserts"
+],
+"in": true
+},
+{
+"t": "Options+ Bottle Wide-Neck Single",
+"u": "https://skinsociety.me/products/options-bottle-wide-neck-single",
+"p": 14.1,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/72239318188.jpg?v=1763986595&width=400",
+"type": "Parapharmacy",
+"tags": [
+"72239318188",
+"Baby & Mom",
+"Baby Bottles",
+"Baby Feeding",
+"Brand_Dr. Brown's",
+"Category_Baby & Mom",
+"OMG",
+"Product Type_Baby Bottles"
+],
+"in": true
+},
+{
+"t": "Options+ Anti-Colic Bottle Wide Neck Multi Dino",
+"u": "https://skinsociety.me/products/options-anti-colic-bottle-wide-neck-multi-dino",
+"p": 15.04,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/0295/0545/4173/files/72239327920.jpg?v=1763986496&width=400",
+"type": "Parapharmacy",
+"tags": [
+"72239327920",
+"Baby & Mom",
+"Baby Bottles",
+"Baby Feeding",
+"Brand_Dr. Brown's",
+"Category_Baby & Mom",
+"OMG",
+"Product Type_Baby Bottles"
+],
+"in": true
 }
 ]

@@ -1,5 +1,25 @@
 [
 {
+"t": "MARIO VALENTINO BRIXTON CAMEL TOTE BAG",
+"u": "https://comostore.me/products/mario-valentino-brixton-camel-tote-bag-1",
+"p": 100.0,
+"c": 190.0,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-12-30T161405.898.png?v=1798640065&width=400",
+"type": "Bags",
+"tags": [
+"LOVEBYCOMO",
+"mario valentino",
+"mario valentino at love by como",
+"mario valentino lebanon",
+"mario valentino online",
+"mario valentino slides",
+"nada-hidden",
+"new mario valentino"
+],
+"in": true
+},
+{
 "t": "KURT GEIGER MICRO KENSINGTON BAG",
 "u": "https://comostore.me/products/kurt-geiger-micro-kensington-bag-1",
 "p": 92.0,
@@ -17,7 +37,7 @@
 "kurt geiger sneakers",
 "LOVEBYCOMO"
 ],
-"in": true
+"in": false
 },
 {
 "t": "KURT GEIGER KENSINGTON BIFOLD WALLET",
@@ -102,8 +122,8 @@
 {
 "t": "MARC JACOBS SNAPSHOT BLACK BAG",
 "u": "https://comostore.me/products/marc-jacobs-snapshot-black-bag",
-"p": 290.0,
-"c": null,
+"p": 232.0,
+"c": 290.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-12-17T125003.770.png?v=1797504630&width=400",
 "type": "Bags",
@@ -660,8 +680,8 @@
 {
 "t": "MARC JACOBS SNAPSHOT BEIGE BAG",
 "u": "https://comostore.me/products/marc-jacobs-snapshot-beige-bag",
-"p": 290.0,
-"c": null,
+"p": 232.0,
+"c": 290.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-12-17T124059.250.png?v=1797504121&width=400",
 "type": "Bags",
@@ -680,8 +700,8 @@
 {
 "t": "MARC JACOBS THE CROSSBODY BLACK BAG",
 "u": "https://comostore.me/products/marc-jacobs-the-crossbody-black-bag",
-"p": 345.0,
-"c": null,
+"p": 276.0,
+"c": 345.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-12-17T123250.266.png?v=1797503823&width=400",
 "type": "Bags",
@@ -700,8 +720,8 @@
 {
 "t": "MARC JACOBS THE CROSSBODY BEIGE BAG",
 "u": "https://comostore.me/products/marc-jacobs-the-crossbody-beige-bag",
-"p": 345.0,
-"c": null,
+"p": 276.0,
+"c": 345.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-12-17T122446.958.png?v=1797503243&width=400",
 "type": "Bags",
@@ -2136,7 +2156,7 @@
 "nada-hidden",
 "new mario valentino"
 ],
-"in": false
+"in": true
 },
 {
 "t": "LUISA WANG LARGE LEATHER BLACK HANDLE BAG",
@@ -3419,7 +3439,7 @@
 "JUST CAVALLI bags in lebanon",
 "JUST CAVALLI new collection"
 ],
-"in": true
+"in": false
 },
 {
 "t": "JUST CAVALLI  MOON LEATHER BLACK BAG",
@@ -4012,7 +4032,7 @@
 {
 "t": "MARC JACOBS THE CARGO CANVAS BEIGE CROSSBODY BAG",
 "u": "https://comostore.me/products/marc-jacobs-the-cargo-canvas-beige-crossbody-bag",
-"p": 345.0,
+"p": 276.0,
 "c": 345.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/C25A6605-F69C-4723-BC0B-71654337340A.png?v=1793352916&width=400",
@@ -4032,7 +4052,7 @@
 {
 "t": "MARC JACOBS THE CROSSBODY NUDE WHITE CROSSBODY LEATHER BAG",
 "u": "https://comostore.me/products/marc-jacobs-the-crossbody-nude-white-crossbody-leather-bag",
-"p": 345.0,
+"p": 276.0,
 "c": 345.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/1D6DB7DD-EA42-4840-9197-5283EBABD432.png?v=1793352911&width=400",
@@ -4052,7 +4072,7 @@
 {
 "t": "MARC JACOBS THE CROSSBODY RED CROSSBODY LEATHER BAG",
 "u": "https://comostore.me/products/marc-jacobs-the-crossbody-red-crossbody-leather-bag",
-"p": 345.0,
+"p": 276.0,
 "c": 345.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/FA1E3136-1D55-4915-A093-F83236BBD141.png?v=1793352905&width=400",
@@ -4112,7 +4132,7 @@
 {
 "t": "MARC JACOBS THE BLACK LEATHER CROSSBODY BAG",
 "u": "https://comostore.me/products/marc-jacobs-the-black-leather-crossbody-bag",
-"p": 290.0,
+"p": 232.0,
 "c": 290.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/E267468E-B1AF-449F-B90D-B8A6CE375906.png?v=1793352887&width=400",
@@ -4132,7 +4152,7 @@
 {
 "t": "MARC JACOBS THE QUILTED LEATHER CROSSBODY BAG",
 "u": "https://comostore.me/products/marc-jacobs-the-quilted-leather-crossbody-bag",
-"p": 345.0,
+"p": 276.0,
 "c": 345.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/C0D674AF-61D7-42CE-A944-3BDD3CB8E2E2.png?v=1793352881&width=400",
@@ -5510,7 +5530,7 @@
 {
 "t": "MARC JACOBS THE QUILTED DENIM CROSSBODY BAG",
 "u": "https://comostore.me/products/marc-jacobs-the-quilted-denim-crossbody-bag",
-"p": 250.0,
+"p": 236.0,
 "c": 295.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/2619F6FD-53CB-4DDD-83B3-354309B69500.png?v=1793352417&width=400",
@@ -5745,7 +5765,7 @@
 "get Marc Jacobs in beirut 2022",
 "get Marc Jacobs in Lebanon 2022"
 ],
-"in": false
+"in": true
 },
 {
 "t": "MARC JACOBS THE SMALL BLACK SATCHEL BAG",
@@ -5850,8 +5870,8 @@
 {
 "t": "BOSS KIERAN TENN BLACK LEATHER SNEAKERS MEN",
 "u": "https://comostore.me/products/boss-kieran-tenn-black-leather-sneakers-men",
-"p": 260.0,
-"c": null,
+"p": 208.0,
+"c": 260.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/F1DD5A65-5961-4555-8C90-9C112788F6FF.png?v=1793352310&width=400",
 "type": "SNEAKERS",
@@ -10679,7 +10699,7 @@
 "online shopping",
 "Original UGGs"
 ],
-"in": false
+"in": true
 },
 {
 "t": "UGG DISQUETTE HERITAGE CHESTNUT SLIDES",
@@ -11668,7 +11688,7 @@
 {
 "t": "BOSS DARK BLUE CANVAS SNEAKERS",
 "u": "https://comostore.me/products/boss-dark-blue-canvas-sneakers",
-"p": 220.0,
+"p": 176.0,
 "c": 220.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-10-13T141605.211.png?v=1791890484&width=400",
@@ -11688,8 +11708,8 @@
 {
 "t": "BOSS LIGHTWEIGHT LACE UP SNEAKERS",
 "u": "https://comostore.me/products/boss-lightweight-lace-up-sneakers",
-"p": 235.0,
-"c": null,
+"p": 188.0,
+"c": 235.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-10-13T140224.473.png?v=1791889666&width=400",
 "type": "Sneakers",
@@ -17848,8 +17868,8 @@
 {
 "t": "MARIO VALENTINO BRIXTON LARGE ECRU TOTE BAG",
 "u": "https://comostore.me/products/mario-valentino-brixton-large-ecru-tote-bag-1",
-"p": 85.0,
-"c": 170.0,
+"p": 100.0,
+"c": 190.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-06-24T122915.154.png?v=1782293410&width=400",
 "type": "Bags",
@@ -17868,8 +17888,8 @@
 {
 "t": "MARIO VALENTINO BRIXTON LARGE BLACK TOTE BAG",
 "u": "https://comostore.me/products/mario-valentino-brixton-large-ecru-tote-bag",
-"p": 85.0,
-"c": 170.0,
+"p": 100.0,
+"c": 190.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/1367/5161/files/comowebsitedesign-2026-06-24T122727.022.png?v=1782293254&width=400",
 "type": "Bags",
@@ -19383,7 +19403,7 @@
 "crime London Sneakers",
 "crime London Sneakers lebanon"
 ],
-"in": true
+"in": false
 },
 {
 "t": "CRIME LONDON DISTRESSED SHEER LILAC SNEAKERS",
@@ -26738,7 +26758,7 @@
 "moon boot in beirut",
 "moon boot in lebanon"
 ],
-"in": true
+"in": false
 },
 {
 "t": "MOON BOOT LOW GLANCE PLATINO BOOTS",
@@ -27829,7 +27849,7 @@
 "metisse in Lebanon",
 "metisse made in italy"
 ],
-"in": true
+"in": false
 },
 {
 "t": "METISSE XD2084 BLACK CHOK BOOTS",
@@ -29203,7 +29223,7 @@
 "Mario Valentino collection",
 "Mario Valentino in lebanon"
 ],
-"in": true
+"in": false
 },
 {
 "t": "MARIO VALENTINO BRIXTON RED BAG",
@@ -38103,7 +38123,7 @@
 "Mario Valentino collection",
 "Mario Valentino in lebanon"
 ],
-"in": false
+"in": true
 },
 {
 "t": "MARIO VALENTINO BRIXTON ECRU BAG",

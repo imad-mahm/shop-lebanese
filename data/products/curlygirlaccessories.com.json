@@ -8329,7 +8329,7 @@
 "hbt",
 "Skincare Face Mask"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Uyu Cream Ampoule 50 ML",
@@ -8796,54 +8796,6 @@
 "in": true
 },
 {
-"t": "Damage Care Treatment",
-"u": "https://curlygirlaccessories.com/products/kundal-damage-hair-care-treatment",
-"p": 7.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/Damage-Care-Treatment-KUNDAL.jpg?v=1798546706&width=400",
-"type": "",
-"tags": [
-"Hair care",
-"Hair Mask",
-"Hair Tools",
-"Hair Treatment",
-"hbt"
-],
-"in": true
-},
-{
-"t": "Protein Bonding care No wash Treatment",
-"u": "https://curlygirlaccessories.com/products/kundal-protein-bonding-care-no-wash-treatment",
-"p": 7.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/Protein-Bonding-care-No-wash-Treatment-KUNDAL.jpg?v=1798546704&width=400",
-"type": "",
-"tags": [
-"Haircare",
-"hbt"
-],
-"in": true
-},
-{
-"t": "Damage Care Shampoo",
-"u": "https://curlygirlaccessories.com/products/kundal-damage-hair-care-shampoo",
-"p": 8.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/Damage-Care-Shampoo-KUNDAL.jpg?v=1798546706&width=400",
-"type": "Shampoo",
-"tags": [
-"Hair",
-"Hair care",
-"Hair Treatment",
-"hbt",
-"Shampoo"
-],
-"in": true
-},
-{
 "t": "HONEY & MACADAMIA PURE BODY WASH - 5 SCENTS",
 "u": "https://curlygirlaccessories.com/products/kundal-body-wash",
 "p": 19.0,
@@ -8870,63 +8822,6 @@
 "hbt"
 ],
 "in": false
-},
-{
-"t": "Honey & Macadamia Nature Shampoo 500ML",
-"u": "https://curlygirlaccessories.com/products/kundal-shampoo",
-"p": 19.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/Honey-Macadamia-Nature-Shampoo-500ML-KUNDAL.jpg?v=1798546709&width=400",
-"type": "Shampoo",
-"tags": [
-"Hair",
-"Hair care",
-"hbt",
-"korean",
-"korean skincare",
-"Shampoo"
-],
-"in": true
-},
-{
-"t": "Macadamia Hair Serum 100 ML - 5 SCENTS",
-"u": "https://curlygirlaccessories.com/products/hair-serum",
-"p": 18.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/Macadamia-Hair-Serum-100-ML-5-SCENTS-KUNDAL.jpg?v=1798546711&width=400",
-"type": "",
-"tags": [
-"Hair Accessories",
-"hair Brush and Tools",
-"Hair care",
-"Hair Mask",
-"Hair Oil",
-"Hair Serum",
-"Hair Tools",
-"Hair Treatment"
-],
-"in": true
-},
-{
-"t": "Honey & Macadamia Protein Treatment - 7 SCENTS",
-"u": "https://curlygirlaccessories.com/products/hair-treatment",
-"p": 19.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/Honey-Macadamia-Protein-Treatment-7-SCENTS-KUNDAL.jpg?v=1798546712&width=400",
-"type": "",
-"tags": [
-"Hair",
-"Hair care",
-"Hair Mask",
-"Hair Tools",
-"Hair Treatment",
-"Hair Vitamins",
-"hbt"
-],
-"in": true
 },
 {
 "t": "RICE ENZYME BRIGHTENING CLEANSING POWDER",
@@ -11183,17 +11078,6 @@
 "in": true
 },
 {
-"t": "Healthy Curls Trio - Umberto Giannini",
-"u": "https://curlygirlaccessories.com/products/healthy-curls-trio-umberto-giannini",
-"p": 49.92,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/umberto-giannini-bundle-strong-curls-shampoo-conditioner-detangler.webp?v=1797511579&width=400",
-"type": "Hair Care",
-"tags": [],
-"in": true
-},
-{
 "t": "Frizz Free - Umberto Giannini",
 "u": "https://curlygirlaccessories.com/products/frizz-free-umberto-giannini",
 "p": 66.56,
@@ -11565,26 +11449,6 @@
 "tint:#8bba62"
 ],
 "in": false
-},
-{
-"t": "Eco Style Professional Styling Gel Krystal, 236 ml",
-"u": "https://curlygirlaccessories.com/products/eco-style-professional-styling-gel-krystal-236-ml",
-"p": 9.99,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/eco-style-professional-styling-gel-krystal-236-ml.webp?v=1792916994&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"cat:gels-custards",
-"cf:s|CKW|p|s|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Eco Style",
-"Gel"
-],
-"in": true
 },
 {
 "t": "OLAPLEX No.4C Bond Maintenance Clarifying Shampoo 1000Ml",
@@ -12131,7 +11995,7 @@
 "migrated-from-wordpress",
 "tint:#8c6e48"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Curly Men Styling Bundle OFFER",
@@ -12312,7 +12176,7 @@
 "migrated-from-wordpress",
 "tint:#d67611"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Skala Mais Cachos Strengthen Bundle OFFER",
@@ -12697,7 +12561,7 @@
 "migrated-from-wordpress",
 "tint:#b23692"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Skala Expert Passion Fruit and Patauá Oil Bundle",
@@ -12814,7 +12678,7 @@
 "migrated-from-wordpress",
 "tint:#7b408c"
 ],
-"in": false
+"in": true
 },
 {
 "t": "WAVY AND CURLY DYED HAIR SKALA PACKAGE",
@@ -12972,22 +12836,6 @@
 "in": true
 },
 {
-"t": "AC Collection Lightweight Soothing Moisturizer",
-"u": "https://curlygirlaccessories.com/products/ac-collection-lightweight-soothing-moisturizer-120302",
-"p": 0.0,
-"c": null,
-"cur": "USD",
-"img": "",
-"type": "Uncategorized",
-"tags": [
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress"
-],
-"in": false
-},
-{
 "t": "Flexi Detangling Brush",
 "u": "https://curlygirlaccessories.com/products/la-perla-tech-detangler-hair-brush-for-curly-hair-comb-for-women-color-may-vary-6414202114685",
 "p": 4.44,
@@ -13023,7 +12871,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/30.avif?v=1796487809&width=400",
 "type": "Gels & Custards",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "Cantu Shea Butter, Coconut Curling Cream 340g",
@@ -15081,7 +14929,7 @@
 "in": true
 },
 {
-"t": "Eco Styling Gel, Curl and Wave, 227 ml",
+"t": "Eco Styling Gel, Curl and Wave, 236ml",
 "u": "https://curlygirlaccessories.com/products/eco-styling-gel-curl-and-wave-227-ml",
 "p": 11.49,
 "c": null,
@@ -16113,24 +15961,6 @@
 "in": true
 },
 {
-"t": "Advanced Snail Mucin Glass Glow Hydrogel x3 Masks",
-"u": "https://curlygirlaccessories.com/products/advanced-snail-mucin-glass-glow-hydrogel-x3-masks",
-"p": 16.65,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/advanced-snail-mucin-glass-glow-hydrogel-x3-masks.webp?v=1792916571&width=400",
-"type": "Face Masks",
-"tags": [
-"cat:face-masks",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#ddd36b"
-],
-"in": false
-},
-{
 "t": "Silky Jojoba Conditioner For All Hair Types 500Ml",
 "u": "https://curlygirlaccessories.com/products/silky-jojoba-conditioner-for-all-hair-types-500ml",
 "p": 2.64,
@@ -16513,7 +16343,7 @@
 "discount-group-C",
 "migrated-from-wordpress"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Love Curls Shampoo with Solar Filter 400 ml - Griffus",
@@ -19370,7 +19200,7 @@
 "migrated-from-wordpress",
 "tint:#dbb51d"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Cosmal Cure Professional Oh My Curls Light Touch Mask 450Ml",
@@ -20587,7 +20417,7 @@
 "migrated-from-wordpress",
 "tint:#8f385d"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Yves Rocher Shine Shampoo With Raspberry Vinegar-Sulfate Free",
@@ -20811,7 +20641,7 @@
 "migrated-from-wordpress",
 "tint:#8c3c78"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Revuele Shampoo Revive & Nurture 250 ML",
@@ -21475,7 +21305,7 @@
 "migrated-from-wordpress",
 "tint:#ad1cb8"
 ],
-"in": false
+"in": true
 },
 {
 "t": "CICA Houttuynia Tea Tree Calming Mask",
@@ -22518,7 +22348,7 @@
 "migrated-from-wordpress",
 "tint:#d9256c"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Scaling Moisture Foot Cream 130g",
@@ -23424,26 +23254,6 @@
 "discount-group-C",
 "For Him",
 "Katia Al Masri's Favorites"
-],
-"in": true
-},
-{
-"t": "Eco Style Gel Olive Oil - 100% Pure Olive Oil 227 ml",
-"u": "https://curlygirlaccessories.com/products/eco-style-gel-olive-oil-100-pure-olive-oil-227-ml",
-"p": 11.49,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/eco-style-gel-olive-oil-100-pure-olive-oil-227-ml.webp?v=1792917027&width=400",
-"type": "Gels & Custards",
-"tags": [
-"All Products",
-"cat:gels-custards",
-"cf:s|CKW|deb|s|r|0",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"Eco Style",
-"For Him"
 ],
 "in": true
 },
@@ -24448,24 +24258,6 @@
 "in": true
 },
 {
-"t": "hydro cera-nol real deep mask - 1 BOX",
-"u": "https://curlygirlaccessories.com/products/hydro-cera-nol-real-deep-mask-1-box",
-"p": 31.08,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0850/8837/0921/files/hydro-cera-nol-real-deep-mask-1-box.webp?v=1792917292&width=400",
-"type": "Face Masks",
-"tags": [
-"cat:face-masks",
-"discount-group-A",
-"discount-group-B",
-"discount-group-C",
-"migrated-from-wordpress",
-"tint:#7397cd"
-],
-"in": false
-},
-{
 "t": "THE ORDINARY, Hair Care, Multi-Peptide Serum for Hair Density",
 "u": "https://curlygirlaccessories.com/products/the-ordinary-hair-care-multi-peptide-serum-for-hair-density",
 "p": 38.85,
@@ -24874,7 +24666,7 @@
 "discount-group-B",
 "discount-group-C"
 ],
-"in": false
+"in": true
 },
 {
 "t": "K18 Professional Molecular Repair Hair Mist 300 ml",
@@ -27078,7 +26870,7 @@
 "migrated-from-wordpress",
 "tint:#c47673"
 ],
-"in": false
+"in": true
 },
 {
 "t": "Noughty Hello Curls, Define & Reshape Curl Primer, 6.7 fl oz (200 ml)",
@@ -28223,7 +28015,7 @@
 "migrated-from-wordpress",
 "tint:#c0a852"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Kundal Honey & Macadamia Water Treatment White Musk 300 ML",
@@ -29513,7 +29305,7 @@
 "migrated-from-wordpress",
 "tint:#8c247f"
 ],
-"in": false
+"in": true
 },
 {
 "t": "BIO BALANCE Organic Citrus Shampoo For Greasy Hair 330ml",
@@ -30410,7 +30202,7 @@
 "migrated-from-wordpress",
 "tint:#39729e"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mielle Pomegranate & Honey Curl Defining Mousse With Hold",
@@ -31061,7 +30853,7 @@
 "migrated-from-wordpress",
 "tint:#8c195a"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Mielle Heat Protectant Spray For Hair, Intense Heat Defense With Mongongo Oil",
