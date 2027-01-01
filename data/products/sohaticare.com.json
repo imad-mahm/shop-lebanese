@@ -1,5 +1,21 @@
 [
 {
+"t": "Sohati Care Mystery Gift",
+"u": "https://sohaticare.com/products/sohati-care-mystery-gift",
+"p": 1.0,
+"c": null,
+"cur": "USD",
+"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/New_Year_1_Offer_Packshot.jpg?v=1798543722&width=400",
+"type": "GWP",
+"tags": [
+"appmaker.hide_product_status",
+"hide_product_status",
+"SEARCHANISE_IGNORE",
+"wizzy-ignore"
+],
+"in": true
+},
+{
 "t": "Filorga NCEF-Revitalize Serum Set",
 "u": "https://sohaticare.com/products/filorga-ncef-revitalize-serum-set",
 "p": 125.0,
@@ -914,7 +930,7 @@
 "Giftset",
 "tamina_bundles_dec26"
 ],
-"in": false
+"in": true
 },
 {
 "t": "A-derma Ultra-rich Cleansing Bar 100g",
@@ -3628,7 +3644,7 @@
 {
 "t": "Brighten Boost Kit",
 "u": "https://sohaticare.com/products/age-defense-kit-copy",
-"p": 107.25,
+"p": 90.75,
 "c": 165.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/SesedermaKitsPackshots2_2.jpg?v=1773413270&width=400",
@@ -13715,7 +13731,7 @@
 "remove-from-collection",
 "samenear_expiry26_6_10"
 ],
-"in": true
+"in": false
 },
 {
 "t": "L'Oréal Paris Revitalift Filler Glass Skin Hydrogel Glow Mask",
@@ -16767,8 +16783,8 @@
 {
 "t": "SOSKIN GLYCO-C SOIN CORRECTION RIDES-ECLAT 30ml",
 "u": "https://sohaticare.com/products/soskin-glyco-c-soin-correction-rides-eclat-30ml",
-"p": 17.2,
-"c": 43.0,
+"p": 43.0,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/packshot_31269cb2-867f-4ea4-87e1-847b37454255.png?v=1756392568&width=400",
 "type": "",
@@ -23277,8 +23293,8 @@
 {
 "t": "NOVACLEAR RETINOL SET (FACIAL CLEANSER, NIGHT CREAM- MASK, SERUM )",
 "u": "https://sohaticare.com/products/novaclear-retinol-set-facial-cleanser-night-cream-mask-serum",
-"p": 29.3,
-"c": 73.26,
+"p": 73.26,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/51Ia-uXz2CL.jpg?v=1740569900&width=400",
 "type": "Set",
@@ -23374,7 +23390,7 @@
 {
 "t": "NOVACLEAR URBAN SUNBLOCK KIDS SPF 50",
 "u": "https://sohaticare.com/products/novaclear-urban-sunblock-kids-spf-50",
-"p": 15.15,
+"p": 12.82,
 "c": 23.31,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/novaclear-urban-sunblock-very-high-protection-spf-50-kids.webp?v=1740569952&width=400",
@@ -23385,9 +23401,9 @@
 "backtoschool-exclusive",
 "BF-NE-BOGO-26",
 "CLEAR30",
+"increase-near-10",
 "near-expiry-mar27",
-"samenear_expiry26_6_10",
-"sun_june26"
+"samenear_expiry26_6_10"
 ],
 "in": true
 },
@@ -28628,12 +28644,13 @@
 {
 "t": "Gardenia Hands & Body Lotion",
 "u": "https://sohaticare.com/products/gardenia-hands-body-lotion",
-"p": 7.8,
+"p": 6.6,
 "c": 12.0,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/Gardenia_Hands_and_Body_Lotion_front_side.jpg?v=1761221337&width=400",
 "type": "Hands & Body Lotion",
 "tags": [
+"increase-near-10",
 "near-expiry-apr27",
 "samenear_expiry26_6_10"
 ],
@@ -31595,7 +31612,7 @@
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/TheOrdinaryAHA30_BHA2_PeelingSolution30ml.packshot_05865f09-815f-4054-a79f-aa4af1114762.webp?v=1757936155&width=400",
 "type": "",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "100% PLANT-DERIVED SQUALANE 30ML/1FLOZ",
@@ -33491,7 +33508,7 @@
 "glam-nye-dec26",
 "oap_christmas_activation25"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Lady Speed Stick Fresh Fusion 24/7 48H",
@@ -36315,7 +36332,7 @@
 "tags": [
 "samoa_eid26"
 ],
-"in": true
+"in": false
 },
 {
 "t": "Samoa, Amore Mio Soft Serve - 152",
@@ -40969,8 +40986,8 @@
 {
 "t": "Johnson's Baby Soap Regular 5+1 Offer",
 "u": "https://sohaticare.com/products/johnsons-baby-soap-regular-5-1-offer",
-"p": 2.49,
-"c": 6.22,
+"p": 6.22,
+"c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/2488/5102/files/JB_soap_reg_5_1.webp?v=1726835424&width=400",
 "type": "Soap Bar",
@@ -43461,21 +43478,6 @@
 "tags": [
 "10% on first order",
 "Baby",
-"closer to nature",
-"OPENSTOCK"
-],
-"in": true
-},
-{
-"t": "250ml Decorated Bottle Duo for Baby Feeding Experience",
-"u": "https://sohaticare.com/products/250ml-decorated-bottle-duo-for-baby-feeding-experience",
-"p": 16.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/2488/5102/files/4235cc0226bf4440a51550923a6fd476-Original.jpg?v=1746526111&width=400",
-"type": "Feeding",
-"tags": [
-"10% on first order",
 "closer to nature",
 "OPENSTOCK"
 ],
