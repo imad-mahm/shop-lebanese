@@ -33,28 +33,6 @@
 "in": true
 },
 {
-"t": "G-hoodie jacket",
-"u": "https://www.hashtag-lb.com/products/g-hoodie-jacket-9",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/034be34d-def8-40a4-a415-72bb7fa7365c.jpg?v=1798294258&width=400",
-"type": "jacket",
-"tags": [],
-"in": false
-},
-{
-"t": "G-hoodie jacket",
-"u": "https://www.hashtag-lb.com/products/g-hoodie-jacket-8",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/f72df786-839b-4834-ac32-a0a1e12ebf13.jpg?v=1798294119&width=400",
-"type": "jacket",
-"tags": [],
-"in": true
-},
-{
 "t": "G-Hoodie jacket",
 "u": "https://www.hashtag-lb.com/products/g-hoodie-jacket-7",
 "p": 29.0,
@@ -77,17 +55,6 @@
 "in": true
 },
 {
-"t": "G-hoodie jacket",
-"u": "https://www.hashtag-lb.com/products/g-hoodie-jaket",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/5d6c4aa5-b527-45b7-b5d9-7f72ca3b6381.jpg?v=1798293548&width=400",
-"type": "jacket",
-"tags": [],
-"in": true
-},
-{
 "t": "G-Hoodie jacket",
 "u": "https://www.hashtag-lb.com/products/g-hoodie-jacket-4",
 "p": 29.0,
@@ -97,17 +64,6 @@
 "type": "jacket",
 "tags": [],
 "in": true
-},
-{
-"t": "G-hoodie jacket",
-"u": "https://www.hashtag-lb.com/products/g-hoodie-jacket-3",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/74bc7682-0035-480f-aecc-9967eb4ffee0.jpg?v=1797955048&width=400",
-"type": "jacket",
-"tags": [],
-"in": false
 },
 {
 "t": "G-hoodie jacket",
@@ -237,17 +193,6 @@
 "c": null,
 "cur": "USD",
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/60d2da0e-a9df-4d46-9220-8f39d28643ac.jpg?v=1797515519&width=400",
-"type": "TOP",
-"tags": [],
-"in": true
-},
-{
-"t": "G-wool top 261012",
-"u": "https://www.hashtag-lb.com/products/g-wool-top-261012",
-"p": 29.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/05d5a970-8677-420f-9929-df9d4f8d0f45.jpg?v=1797515091&width=400",
 "type": "TOP",
 "tags": [],
 "in": true
@@ -946,17 +891,6 @@
 "in": true
 },
 {
-"t": "G- 2 pieces top 261010",
-"u": "https://www.hashtag-lb.com/products/g-2-pisces-top",
-"p": 35.0,
-"c": null,
-"cur": "USD",
-"img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/63203b8b-558f-4d09-be03-06762400e9c6.jpg?v=1795339365&width=400",
-"type": "TOP",
-"tags": [],
-"in": false
-},
-{
 "t": "G-Wool cardigan 5654",
 "u": "https://www.hashtag-lb.com/products/g-wool-cardigan-654",
 "p": 45.0,
@@ -976,7 +910,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0958/2562/5457/files/8c1c5ada-62db-4c35-9b0b-12e5ecee2a11.jpg?v=1795260826&width=400",
 "type": "jacket",
 "tags": [],
-"in": true
+"in": false
 },
 {
 "t": "G-wool set skirt",
